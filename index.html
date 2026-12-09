@@ -23,7 +23,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:5px}
 #world:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 16%,rgba(3,5,12,.12) 58%,rgba(3,5,12,.65) 100%),linear-gradient(180deg,rgba(5,8,15,.36),transparent 24%,transparent 65%,rgba(5,8,15,.56))}
 .top{position:absolute;z-index:8;top:0;left:0;right:0;display:flex;align-items:start;justify-content:space-between;padding:clamp(22px,3.8vw,56px);gap:24px}
 .wordmark{font-size:13px;font-weight:700;letter-spacing:.085em;text-transform:uppercase;text-shadow:0 2px 16px #0009}
-.top-note{font-size:10px;letter-spacing:.15em;text-transform:uppercase;text-align:right;opacity:.76;line-height:1.7}
+.top-right{display:flex;align-items:center;gap:25px}.site-menu{display:flex;gap:17px;align-items:center}.site-menu a{font-size:10px;letter-spacing:.13em;text-transform:uppercase;opacity:.83;text-shadow:0 2px 16px #000a}.site-menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}.top-note{font-size:10px;letter-spacing:.15em;text-transform:uppercase;text-align:right;opacity:.76;line-height:1.7}
 #intro{position:absolute;z-index:5;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;text-align:center;padding:20px;opacity:0;transition:opacity 2.5s ease}
 #intro.visible{opacity:1}
 .intro-lines{max-width:1000px;text-shadow:0 3px 42px #0009}
@@ -48,7 +48,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:5px}
 #details button{position:absolute;right:12px;top:9px;border:0;background:transparent;padding:8px;font-size:21px}
 #status{position:absolute;z-index:7;top:50%;left:50%;transform:translate(-50%,-50%);font-size:12px;letter-spacing:.12em;opacity:.5;pointer-events:none}
 @media(max-width:650px){
-.top-note{font-size:8px}.intro-lines h1{font-size:clamp(50px,13.6vw,90px)}.intro-lines p{font-size:11px}
+.top-right{align-items:flex-end;flex-direction:column;gap:10px}.site-menu{gap:12px}.site-menu a{font-size:9px}.top-note{display:none}.intro-lines h1{font-size:clamp(50px,13.6vw,90px)}.intro-lines p{font-size:11px}
 #art-info{bottom:105px;max-width:calc(100vw - 45px)}#art-info h2{font-size:32px}
 #art-info p{font-size:11px}.controls{bottom:24px;right:24px;left:24px;justify-content:flex-end}
 .controls button{font-size:9px;padding:9px 12px;min-height:40px}
@@ -61,7 +61,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:5px}
 <main id="world" aria-label="An immersive living artwork, changing between experimental visual worlds">
 <div id="scenes" aria-hidden="true"></div>
 <canvas id="particles" aria-hidden="true"></canvas>
-<div class="top"><a href="https://github.com/wwhatever/frozen-ananas-ecosystem" class="wordmark" aria-label="Frozen Ananas project">Frozen Ananas</a><div class="top-note">An evolving art experiment<br><span id="art-counter">00 / 00</span></div></div>
+<div class="top"><a href="./index.html" class="wordmark" aria-label="Frozen Ananas home">Frozen Ananas</a><div class="top-right"><nav class="site-menu" aria-label="Site navigation"><a href="./archive.html">Archive</a><a href="./about.html">About</a><a href="./process.html">Process</a></nav><div class="top-note">An evolving art experiment<br><span id="art-counter">00 / 00</span></div></div></div>
 <div id="intro"><div class="intro-lines"><div class="small">Frozen Ananas / A living experiment</div><h1>Nothing stays<br>still.</h1><p>An artwork is not an object to reach. It is a world to enter.</p></div></div>
 <div id="art-info" aria-live="polite"><div id="work-label" class="label">Experimental world</div><h2 id="work-title"></h2><p id="work-reflection"></p></div>
 <div id="status">Entering the experiment</div>
@@ -76,7 +76,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:5px}
 <p><strong id="details-title">Frozen Ananas</strong></p>
 <p id="details-text">This is a preview of the future autonomous creative ecosystem.</p>
 <p class="meta" id="details-source">Creative Lab not yet connected</p>
-<p><a href="https://github.com/wwhatever/frozen-ananas-ecosystem" rel="noopener noreferrer">View project</a></p>
+<p><a href="./archive.html">Explore archive</a></p><p><a href="https://github.com/wwhatever/frozen-ananas-ecosystem" rel="noopener noreferrer">View project</a></p>
 </aside>
 </main>
 <script>
