@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eeeae3"><meta name="description" content="Experiment 001: Drift, a generative interactive drawing by Frozen Ananas.">
+<title>001 — Drift | Frozen Ananas</title>
+<style>
+:root{--bg:#eeeae3;--ink:#252420;--soft:#68645e;--rule:#c8c2b7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+header,main,footer{max-width:1400px;padding-left:clamp(24px,6vw,100px);padding-right:clamp(24px,6vw,100px);margin:auto}
+header{min-height:100px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule)}
+.brand{font-size:14px;font-weight:700;letter-spacing:.075em;text-transform:uppercase}.back{font-size:12px;border-bottom:1px solid var(--rule);padding-bottom:5px}
+main{padding-top:66px;padding-bottom:95px}.eyebrow{font-size:11px;letter-spacing:.18em;color:var(--soft);text-transform:uppercase}h1{font:400 clamp(64px,10vw,140px)/1 Georgia,serif;letter-spacing:-.065em;margin:20px 0 24px}
+.intro{font-size:15px;line-height:1.7;color:var(--soft);max-width:580px;margin-bottom:48px}
+.stage{width:100%;aspect-ratio:1.42;min-height:360px;max-height:790px;background:#d8d2c5;position:relative;overflow:hidden;touch-action:pan-y}
+canvas{width:100%;height:100%;display:block}.stage-label{position:absolute;left:18px;bottom:16px;color:#3e3d38;letter-spacing:.13em;font-size:10px;pointer-events:none;mix-blend-mode:multiply}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding-top:22px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}button{border:1px solid #aaa49b;background:transparent;padding:12px 17px;color:var(--ink);font-size:12px}button:hover{background:#e5e0d7}button:focus-visible,a:focus-visible{outline:2px solid #252420;outline-offset:3px}
+.status{font-size:11px;color:var(--soft);max-width:320px;line-height:1.5}.detail{border-top:1px solid var(--rule);margin-top:75px;padding-top:25px;display:grid;grid-template-columns:1fr 2fr;gap:35px}.detail h2{font:400 34px Georgia,serif;margin:0}.detail p{max-width:600px;color:var(--soft);line-height:1.8;font-size:14px;margin:0 0 15px}footer{border-top:1px solid var(--rule);padding-top:22px;padding-bottom:27px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px;color:var(--soft);font-size:11px}
+@media(max-width:650px){header{min-height:75px}main{padding-top:50px}.stage{aspect-ratio:4/5;min-height:350px}.detail{grid-template-columns:1fr;gap:18px}}
+</style></head><body>
+<header><a class="brand" href="../">Frozen Ananas</a><a class="back" href="../">← Back to the beginning</a></header>
+<main><div class="eyebrow">Creative experiment / 001 · December 2026</div><h1>Drift.</h1>
+<p class="intro">A composition that never begins in exactly the same place. Move your pointer across the image to disturb its direction, or generate another variation.</p>
+<div class="stage" id="stage"><canvas id="art" aria-label="Generative abstract drawing of floating curves and translucent shapes."></canvas><span class="stage-label">FROZEN ANANAS / 001</span></div>
+<div class="controls"><div class="actions"><button id="regenerate" type="button">Generate another</button><button id="save" type="button">Save this variation (PNG)</button></div><span id="status" class="status" aria-live="polite">One composition, many possible states.</span></div>
+<div class="detail"><h2>On uncertainty</h2><div><p>Drift explores repetition without perfect replication. A small set of rules places curved forms, translucent fields and interrupted lines within a restrained visual space. Every variation is determined by a random seed.</p><p>Built as an original, browser-rendered generative study using JavaScript Canvas. Pointer movement adjusts the drawing, and the saved PNG records the current result. No external artwork, AI model or third-party image is used in this experiment.</p><p>The drawing is generative but not autonomous: new work is produced when a visitor chooses to generate it. Autonomous releases remain a separate future experiment.</p></div></div>
+</main><footer><span>© 2026 Frozen Ananas</span><span>Independent art experiment · Study 001</span></footer>
+<script>
+(()=>{
+const canvas=document.getElementById('art'),stage=document.getElementById('stage'),ctx=canvas.getContext('2d');
+const status=document.getElementById('status');let seed=0,dx=0,dy=0,drawn=false;
+const colors=['#615f56','#888173','#a69b88','#b5ada1','#6c625d'];
+function rnd(s){return function(){s|=0;s=(s+0x6D2B79F5)|0;let t=Math.imul(s^s>>>15,1|s);t=(t+Math.imul(t^t>>>7,61|t))^t;return ((t^t>>>14)>>>0)/4294967296;}}
+function makeSeed(){return Math.floor(Math.random()*4294967295)}
+function render(){
+const rect=stage.getBoundingClientRect();if(!rect.width||!rect.height)return;
+const ratio=Math.min(window.devicePixelRatio||1,2),w=Math.round(rect.width*ratio),h=Math.round(rect.height*ratio);
+if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+const W=rect.width,H=rect.height;ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,W,H);
+ctx.fillStyle='#d8d2c5';ctx.fillRect(0,0,W,H);
+const r=rnd(seed);ctx.save();ctx.translate(dx*W*.07,dy*H*.06);
+for(let i=0;i<9;i++){
+const x=r()*W,y=r()*H,rad=(.11+r()*.28)*Math.min(W,H);
+ctx.beginPath();ctx.ellipse(x,y,rad*(.48+r()),rad*(.55+r()),r()*Math.PI,0,Math.PI*2);
+ctx.fillStyle=colors[Math.floor(r()*colors.length)];ctx.globalAlpha=.08+r()*.13;ctx.fill();}
+ctx.globalAlpha=1;
+for(let i=0;i<12;i++){
+let x=(r()*1.6-.3)*W,y=(r()*1.4-.2)*H;
+let c1x=x+(r()-.5)*W*.65,c1y=y+(r()-.5)*H*.8,c2x=x+(r()-.5)*W*.9,c2y=y+(r()-.5)*H*.8;
+let ex=x+(r()-.5)*W*.8,ey=y+(r()-.5)*H*.9;
+ctx.beginPath();ctx.moveTo(x,y);ctx.bezierCurveTo(c1x,c1y,c2x,c2y,ex,ey);
+ctx.strokeStyle=colors[Math.floor(r()*colors.length)];ctx.lineWidth=(.002+r()*.023)*Math.min(W,H);ctx.lineCap='round';ctx.globalAlpha=.28+r()*.52;ctx.stroke();
+}
+ctx.globalAlpha=1;ctx.restore();drawn=true;
+}
+function generate(){seed=makeSeed();dx=0;dy=0;render();status.textContent='New variation generated · seed '+seed}
+document.getElementById('regenerate').addEventListener('click',generate);
+document.getElementById('save').addEventListener('click',()=>{if(!drawn)render();const a=document.createElement('a');a.download='frozen-ananas-drift-'+seed+'.png';a.href=canvas.toDataURL('image/png');a.click();status.textContent='Saved variation · seed '+seed});
+stage.addEventListener('pointermove',e=>{if(e.pointerType==='touch'&&e.buttons===0)return;const b=stage.getBoundingClientRect();dx=((e.clientX-b.left)/b.width-.5)*2;dy=((e.clientY-b.top)/b.height-.5)*2;render()});
+stage.addEventListener('pointerleave',()=>{dx=0;dy=0;render()});
+window.addEventListener('resize',render);seed=makeSeed();render();
+})();
+</script></body></html>
