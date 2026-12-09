@@ -55,7 +55,7 @@ const c=document.getElementById('matter'),host=document.getElementById('surface'
 if(!ctx||!ox){document.getElementById('live').textContent='CANVAS UNAVAILABLE';return}
 const $=id=>document.getElementById(id),presets={coral:[.035,.060],spots:[.030,.062],labyrinth:[.029,.057],unstable:[.018,.052]};
 let W=174,H=130,N=W*H,A,B,a2,b2,feed=.035,kill=.060,brush=12,paused=false,iterations=0,frame=0,raf=0,pointer=false,last=null,acc=0;
-let pixels,image,palette=new Uint8Array(256*3);const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let pixels,image,palette=new Uint8Array(256*3);const reduced=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 function color(t){ // subtle mineral inks on warm stone, 5-stop continuous palette
 const stops=[[233,227,211],[211,207,189],[135,154,140],[64,101,93],[27,57,60],[20,43,49]];
 const x=Math.max(0,Math.min(0.9999,t))*(stops.length-1),i=x|0,k=x-i;
@@ -63,7 +63,7 @@ return [0,1,2].map(j=>Math.round(stops[i][j]*(1-k)+stops[i+1][j]*k))}
 for(let i=0;i<256;i++){const rgb=color(i/255);palette.set(rgb,i*3)}
 function rescale(){
 const box=host.getBoundingClientRect();const aspect=box.width/Math.max(1,box.height);
-W=Math.max(110,Math.min(222,Math.round(174*Math.sqrt(aspect))));H=Math.max(110,Math.min(222,Math.round(W/aspect)));N=W*H;
+W=Math.max(110,Math.min(172,Math.round(144*Math.sqrt(aspect))));H=Math.max(110,Math.min(172,Math.round(W/aspect)));N=W*H;
 off.width=W;off.height=H;image=ox.createImageData(W,H);pixels=image.data;
 const dpr=Math.min(devicePixelRatio||1,2);c.width=Math.round(box.width*dpr);c.height=Math.round(box.height*dpr);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
 init();
@@ -74,7 +74,7 @@ function init(){
 A=new Float32Array(N).fill(1);B=new Float32Array(N);a2=new Float32Array(N);b2=new Float32Array(N);
 const random=()=>Math.random();
 for(let j=0;j<11;j++)stamp(W*(.10+random()*.80),H*(.12+random()*.76),Math.min(W,H)*(.025+random()*.045));
-iterations=0;last=null;render();
+iterations=0;last=null;for(let k=0;k<100;k++)evolve();render();$('tick').textContent=' / '+iterations.toLocaleString()+' STEPS';
 }
 function lap(arr,i,l,r,u,d){return -arr[i]+.2*(arr[l]+arr[r]+arr[u]+arr[d])+.05*(arr[idx((i%W)-1,Math.floor(i/W)-1)]+arr[idx((i%W)+1,Math.floor(i/W)-1)]+arr[idx((i%W)-1,Math.floor(i/W)+1)]+arr[idx((i%W)+1,Math.floor(i/W)+1)])}
 function evolve(){
@@ -93,7 +93,7 @@ ox.putImageData(image,0,0);ctx.drawImage(off,0,0,c.width,c.height);
 }
 function animate(t){raf=requestAnimationFrame(animate);if(paused||document.hidden)return;
 if(t-acc<27)return;acc=t;
-const steps=innerWidth<700?3:4;for(let n=0;n<steps;n++)evolve();render();
+const steps=innerWidth<700?2:3;for(let n=0;n<steps;n++)evolve();render();
 if((++frame)%15===0)$('tick').textContent=' / '+iterations.toLocaleString()+' STEPS';
 }
 function touch(e){const rect=c.getBoundingClientRect(),x=(e.clientX-rect.left)/rect.width*W,y=(e.clientY-rect.top)/rect.height*H;
@@ -106,7 +106,7 @@ for(const input of ['feed','kill','brush'])$(input).addEventListener('input',()=
 for(const button of document.querySelectorAll('[data-preset]'))button.addEventListener('click',()=>{[feed,kill]=presets[button.dataset.preset];$('feed').value=feed;$('kill').value=kill;$('feedVal').textContent=feed.toFixed(3);$('killVal').textContent=kill.toFixed(3);document.querySelectorAll('[data-preset]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));init()});
 $('pause').addEventListener('click',()=>{paused=!paused;$('pause').textContent=paused?'Resume':'Pause';$('live').textContent=paused?'SYSTEM PAUSED':'SYSTEM ACTIVE'});
 $('reset').addEventListener('click',init);
-const obs=new ResizeObserver(()=>{const w=host.clientWidth,h=host.clientHeight;if(w&&h&&(Math.abs(c.clientWidth-w)>2||Math.abs(c.clientHeight-h)>2||!N))rescale();else if(N){const dpr=Math.min(devicePixelRatio||1,2);if(Math.abs(c.width-w*dpr)>3||Math.abs(c.height-h*dpr)>3)rescale()}});obs.observe(host);
-rescale();if(reduced){paused=true;$('pause').textContent='Resume';$('live').textContent='PAUSED / REDUCED MOTION'}raf=requestAnimationFrame(animate);
+const onResize=()=>{const w=host.clientWidth,h=host.clientHeight;if(w&&h&&(Math.abs(c.clientWidth-w)>2||Math.abs(c.clientHeight-h)>2||!N))rescale();else if(N){const dpr=Math.min(devicePixelRatio||1,2);if(Math.abs(c.width-w*dpr)>3||Math.abs(c.height-h*dpr)>3)rescale()}};if('ResizeObserver' in window){new ResizeObserver(onResize).observe(host)}else window.addEventListener('resize',onResize,{passive:true});
+rescale();if(reduced){$('live').textContent='SYSTEM ACTIVE / REDUCED MOTION'}raf=requestAnimationFrame(animate);
 })();
 </script></body></html>
