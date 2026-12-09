@@ -93,10 +93,10 @@ def preflight(concept, sources):
       'Do not reward polished language, atmospheric spectacle, or vague metaphors. '
       'Respond ONLY as JSON with approved (boolean), conceptual_strength (integer 0-10), '
       'distinctiveness (integer 0-10), strongest_objection (string), '
-      'concrete_surprise (string), predictable_defaults (array of strings), '
+      'concrete_surprise (string), unresolved_defaults (array of generic visual patterns the concept fails to transform), '
       'and source_connection (string). Reject generic worldbuilding, literal diagrams '
       'and concepts whose scientific or historical evidence is unsupported by source metadata. '
-      'Approve ONLY if both scores >= 8, there are no unresolved predictable defaults, '
+      'Approve ONLY if both scores >= 8, unresolved_defaults is empty, '
       'and the sources genuinely motivate the proposed visual form. When unsure, reject. '
       'No extra attempts. Candidate and sources: '+
       json.dumps({'concept':concept,'sources':sources},ensure_ascii=False)[:12000])
@@ -105,7 +105,7 @@ def preflight(concept, sources):
     valid=(result.get('approved') is True and
       type(result.get('conceptual_strength')) is int and result['conceptual_strength']>=8 and
       type(result.get('distinctiveness')) is int and result['distinctiveness']>=8 and
-      isinstance(result.get('predictable_defaults'),list) and not result['predictable_defaults'] and
+      isinstance(result.get('unresolved_defaults'),list) and not result['unresolved_defaults'] and
       isinstance(result.get('concrete_surprise'),str) and len(result['concrete_surprise'].strip())>=25 and
       isinstance(result.get('strongest_objection'),str) and len(result['strongest_objection'].strip())>=20 and
       isinstance(result.get('source_connection'),str) and len(result['source_connection'].strip())>=25)
@@ -140,7 +140,7 @@ def critique(img,concept):
       'Critique the actual image against its concept and common model clichés. Respond ONLY JSON with '
       'composition, distinctiveness, immersive_impact, technical_quality, conceptual_strength: integers 0-10; '
       'approved: boolean; issues: array; blocking_issues: array; reason: short paragraph; '
-      'predictable_elements: array of concrete visual defaults; surprise_evidence: one specific sentence; '
+      'predictable_elements: array of observed familiar motifs; unresolved_defaults: array of familiar motifs that remain artistically untransformed; surprise_evidence: one specific sentence; '
       'strongest_case_against: one specific sentence. '
       'Reject work that is merely attractive or technically excellent but aesthetically predictable, '
       'generic sci-fi/fantasy scenery, glossy spectacle, familiar aurora effects, or shallow symbolism, '
@@ -163,11 +163,12 @@ def critique(img,concept):
     issues=obj.get('issues')
     blocking=obj.get('blocking_issues')
     predictable=obj.get('predictable_elements')
+    unresolved=obj.get('unresolved_defaults')
     surprise=obj.get('surprise_evidence')
     against=obj.get('strongest_case_against')
     passed=(obj.get('approved') is True and isinstance(issues,list) and
       isinstance(blocking,list) and not blocking and
-      isinstance(predictable,list) and not predictable and
+      isinstance(predictable,list) and isinstance(unresolved,list) and not unresolved and
       isinstance(surprise,str) and len(surprise.strip())>=30 and
       isinstance(against,str) and len(against.strip())>=20 and
       all(type(v) is int and 0<=v<=10 for v in scores.values()) and
@@ -175,6 +176,7 @@ def critique(img,concept):
       all(scores[k]>=7 for k in ('composition','immersive_impact','technical_quality')))
     return {'approved':passed,'scores':scores,'issues':issues,
       'blocking_issues':blocking,'predictable_elements':predictable,
+      'unresolved_defaults':unresolved,
       'surprise_evidence':surprise,'strongest_case_against':against,
       'reason':str(obj.get('reason',''))[:500]}
 def main():
