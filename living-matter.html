@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e9e4d9"><meta name="description" content="Living Matter — an interactive, real-time computational material experiment by Frozen Ananas.">
+<title>Living Matter — Frozen Ananas</title>
+<style>
+:root{--paper:#e9e4d9;--ink:#272c2a;--soft:#686e67;--stroke:#bdbbb0;--shadow:#222b2918}*{box-sizing:border-box}
+html{background:var(--paper)}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #486b62;outline-offset:3px}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,64px);border-bottom:1px solid var(--stroke);gap:15px}
+.brand{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.075em;white-space:nowrap}
+nav{display:flex;gap:clamp(12px,1.8vw,26px);align-items:center;flex-wrap:wrap}nav a{font-size:10px;text-transform:uppercase;letter-spacing:.09em;color:#545e59}nav a[aria-current]{border-bottom:1px solid #33493f;padding-bottom:4px;color:#1e332a}
+.hero{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;padding:clamp(30px,4vw,58px) clamp(18px,4vw,64px) 28px}
+.kicker{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#69736c}h1{font:normal clamp(48px,7.4vw,116px)/.95 Georgia,'Times New Roman',serif;letter-spacing:-.066em;margin:19px 0 18px}
+.lead{font-size:13px;max-width:490px;line-height:1.8;color:#666d67;margin:0}
+.badge{font-size:10px;color:#6e766e;text-transform:uppercase;letter-spacing:.12em;text-align:right;line-height:2.1;white-space:nowrap}
+.experiment{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:18px;padding:0 clamp(18px,4vw,64px)}
+.surface{position:relative;min-width:0;height:min(67vh,790px);min-height:440px;overflow:hidden;background:#d9d5c8;box-shadow:inset 0 0 0 1px #9e9f9380;touch-action:none}
+.surface canvas{width:100%;height:100%;display:block;cursor:crosshair}
+.overlay{position:absolute;pointer-events:none;left:22px;bottom:21px;display:flex;gap:9px;align-items:center;font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:#f6f2e5;text-shadow:0 1px 9px #1a2625b8}
+.overlay .dot{width:6px;height:6px;border-radius:50%;background:#f1e8d1;box-shadow:0 0 0 3px #faf7e82e}
+.hint{position:absolute;top:20px;left:20px;background:#ebe7dcdb;color:#333e37;font-size:10px;line-height:1.5;letter-spacing:.06em;padding:9px 12px;pointer-events:none}
+.panel{border-top:1px solid var(--stroke);padding:15px 0 0;display:flex;flex-direction:column;gap:24px}
+.panel-title{font:normal 27px Georgia,serif;letter-spacing:-.025em;margin:0}
+.panel-desc{font-size:12px;line-height:1.8;color:#626960;margin:10px 0 0}
+.field{display:flex;flex-direction:column;gap:9px}.field label{font-size:10px;letter-spacing:.13em;text-transform:uppercase;display:flex;justify-content:space-between;gap:10px}
+.field label span{font-variant-numeric:tabular-nums;color:#727a70}
+input[type=range]{width:100%;accent-color:#546f61;cursor:pointer}
+.presets{display:grid;grid-template-columns:1fr 1fr;gap:7px}.choice,.action{border:1px solid #aeb1a5;background:transparent;color:#344139;border-radius:0;padding:12px 8px;font-size:10px;text-transform:uppercase;letter-spacing:.075em;min-height:41px}
+.choice[aria-pressed=true]{background:#3c5448;color:#f5f1e6;border-color:#3c5448}.choice:hover,.action:hover{border-color:#3c5448}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}.action.primary{background:#3c5448;color:#fff;border-color:#3c5448}
+.data{padding-top:14px;border-top:1px solid var(--stroke);font-size:10px;line-height:1.9;letter-spacing:.025em;color:#737a72}
+.endnote{padding:28px clamp(18px,4vw,64px) 70px;display:flex;justify-content:space-between;gap:30px;color:#777d75;font-size:11px;line-height:1.8}
+.endnote p{margin:0;max-width:710px}.endnote a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.experiment{grid-template-columns:1fr}.surface{height:60vh;min-height:400px}.panel{display:grid;grid-template-columns:1fr 1fr;column-gap:25px;row-gap:22px}.panel>.intro{grid-column:1/-1}.data{grid-column:1/-1}.badge{display:none}}
+@media(max-width:560px){header{height:auto;min-height:70px;padding-top:18px;padding-bottom:17px;align-items:start;flex-direction:column;gap:15px}nav{gap:14px}nav a{font-size:9px}.hero{padding-top:35px}.surface{min-height:420px;height:57vh}.panel{display:flex;gap:20px}.endnote{flex-direction:column}.hint{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body>
+<header><a class="brand" href="./index.html">Frozen Ananas</a><nav aria-label="Main navigation"><a href="./index.html">Experience</a><a href="./living-matter.html" aria-current="page">Living Matter</a><a href="./evolution.html">Evolution</a><a href="./archive.html">Archive</a><a href="./about.html">About</a></nav></header>
+<main><section class="hero"><div><div class="kicker">Experiment 001 / computational ecology</div><h1>Living Matter.</h1><p class="lead">An unfamiliar material grows according to simple rules. Touch it, change its conditions, interrupt its formation. There is no pre-rendered image and no predetermined final composition.</p></div><div class="badge">A live simulation<br>Not a video · Not an AI image</div></section>
+<section class="experiment" aria-label="Interactive generative artwork"><div class="surface" id="surface"><canvas id="matter" aria-label="Real-time reaction-diffusion simulation; drag to introduce new material" role="img"></canvas><div class="hint" id="hint">TOUCH OR DRAG TO INTRODUCE MATTER</div><div class="overlay"><span class="dot"></span><span id="live">SYSTEM ACTIVE</span><span id="tick"></span></div></div>
+<aside class="panel" aria-label="Simulation controls">
+<div class="intro"><h2 class="panel-title">Change the conditions.</h2><p class="panel-desc">This material is governed by a reaction–diffusion model. Each variation changes the behaviour of the whole field.</p></div>
+<div class="field"><label>Material behaviour</label><div class="presets"><button class="choice" data-preset="coral" aria-pressed="true">Branching</button><button class="choice" data-preset="spots" aria-pressed="false">Cells</button><button class="choice" data-preset="labyrinth" aria-pressed="false">Labyrinth</button><button class="choice" data-preset="unstable" aria-pressed="false">Unstable</button></div></div>
+<div class="field"><label for="feed">Nutrients <span id="feedVal">0.035</span></label><input id="feed" type="range" min="0.015" max="0.070" step="0.001" value="0.035"></div>
+<div class="field"><label for="kill">Decay <span id="killVal">0.060</span></label><input id="kill" type="range" min="0.040" max="0.073" step="0.001" value="0.060"></div>
+<div class="field"><label for="brush">Touch radius <span id="brushVal">12</span></label><input id="brush" type="range" min="3" max="30" step="1" value="12"></div>
+<div class="actions"><button class="action primary" id="pause">Pause</button><button class="action" id="reset">Regenerate</button></div>
+<div class="data"><div id="edition">Each visit begins a new field.</div><div>Model: Gray–Scott reaction–diffusion</div><div>Medium: live HTML canvas / numerical simulation</div><div>No user data is collected or stored by this experiment.</div></div>
+</aside></section>
+<div class="endnote"><p><strong>How it behaves.</strong> Two virtual chemicals react and diffuse across a surface. Small disturbances develop into growing contours, cells or branching structures. This is a numerical material experiment inspired by natural pattern formation—not a simulation of a living organism or a claim of autonomous intelligence.</p><a href="./evolution.html">Return to the evolution map ↗</a></div></main>
+<script>
+(()=>{'use strict';
+const c=document.getElementById('matter'),host=document.getElementById('surface'),ctx=c.getContext('2d',{alpha:false}),off=document.createElement('canvas'),ox=off.getContext('2d',{alpha:false});
+if(!ctx||!ox){document.getElementById('live').textContent='CANVAS UNAVAILABLE';return}
+const $=id=>document.getElementById(id),presets={coral:[.035,.060],spots:[.030,.062],labyrinth:[.029,.057],unstable:[.018,.052]};
+let W=174,H=130,N=W*H,A,B,a2,b2,feed=.035,kill=.060,brush=12,paused=false,iterations=0,frame=0,raf=0,pointer=false,last=null,acc=0;
+let pixels,image,palette=new Uint8Array(256*3);const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function color(t){ // subtle mineral inks on warm stone, 5-stop continuous palette
+const stops=[[233,227,211],[211,207,189],[135,154,140],[64,101,93],[27,57,60],[20,43,49]];
+const x=Math.max(0,Math.min(0.9999,t))*(stops.length-1),i=x|0,k=x-i;
+return [0,1,2].map(j=>Math.round(stops[i][j]*(1-k)+stops[i+1][j]*k))}
+for(let i=0;i<256;i++){const rgb=color(i/255);palette.set(rgb,i*3)}
+function rescale(){
+const box=host.getBoundingClientRect();const aspect=box.width/Math.max(1,box.height);
+W=Math.max(110,Math.min(222,Math.round(174*Math.sqrt(aspect))));H=Math.max(110,Math.min(222,Math.round(W/aspect)));N=W*H;
+off.width=W;off.height=H;image=ox.createImageData(W,H);pixels=image.data;
+const dpr=Math.min(devicePixelRatio||1,2);c.width=Math.round(box.width*dpr);c.height=Math.round(box.height*dpr);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+init();
+}
+function idx(x,y){return ((y+H)%H)*W+(x+W)%W}
+function stamp(x,y,r){const cx=Math.round(x),cy=Math.round(y),R=Math.max(2,r);for(let dy=-R;dy<=R;dy++){const yy=cy+dy;if(yy<0||yy>=H)continue;for(let dx=-R;dx<=R;dx++){const xx=cx+dx;if(xx<0||xx>=W)continue;const dist=(dx*dx+dy*dy)/(R*R);if(dist>1)continue;const i=yy*W+xx;const v=(1-dist)*.92;B[i]=Math.max(B[i],v);A[i]=Math.max(.03,1-B[i]);}}}
+function init(){
+A=new Float32Array(N).fill(1);B=new Float32Array(N);a2=new Float32Array(N);b2=new Float32Array(N);
+const random=()=>Math.random();
+for(let j=0;j<11;j++)stamp(W*(.10+random()*.80),H*(.12+random()*.76),Math.min(W,H)*(.025+random()*.045));
+iterations=0;last=null;render();
+}
+function lap(arr,i,l,r,u,d){return -arr[i]+.2*(arr[l]+arr[r]+arr[u]+arr[d])+.05*(arr[idx((i%W)-1,Math.floor(i/W)-1)]+arr[idx((i%W)+1,Math.floor(i/W)-1)]+arr[idx((i%W)-1,Math.floor(i/W)+1)]+arr[idx((i%W)+1,Math.floor(i/W)+1)])}
+function evolve(){
+for(let y=0;y<H;y++){let ym=(y+H-1)%H,yp=(y+1)%H;for(let x=0;x<W;x++){let xm=(x+W-1)%W,xp=(x+1)%W;const i=y*W+x,l=y*W+xm,r=y*W+xp,u=ym*W+x,d=yp*W+x;const a=A[i],b=B[i],ab=a*b*b;
+const la=-a+.2*(A[l]+A[r]+A[u]+A[d])+.05*(A[ym*W+xm]+A[ym*W+xp]+A[yp*W+xm]+A[yp*W+xp]);
+const lb=-b+.2*(B[l]+B[r]+B[u]+B[d])+.05*(B[ym*W+xm]+B[ym*W+xp]+B[yp*W+xm]+B[yp*W+xp]);
+a2[i]=Math.max(0,Math.min(1,a+la-ab+feed*(1-a)));
+b2[i]=Math.max(0,Math.min(1,b+lb*.5+ab-(kill+feed)*b));
+}}
+[A,a2]=[a2,A];[B,b2]=[b2,B];iterations++;
+}
+function render(){
+for(let i=0;i<N;i++){const v=Math.max(0,Math.min(1,Math.pow(B[i]*1.9,0.82)));let ix=(v*255)|0,p=i*4,q=ix*3;
+pixels[p]=palette[q];pixels[p+1]=palette[q+1];pixels[p+2]=palette[q+2];pixels[p+3]=255}
+ox.putImageData(image,0,0);ctx.drawImage(off,0,0,c.width,c.height);
+}
+function animate(t){raf=requestAnimationFrame(animate);if(paused||document.hidden)return;
+if(t-acc<27)return;acc=t;
+const steps=innerWidth<700?3:4;for(let n=0;n<steps;n++)evolve();render();
+if((++frame)%15===0)$('tick').textContent=' / '+iterations.toLocaleString()+' STEPS';
+}
+function touch(e){const rect=c.getBoundingClientRect(),x=(e.clientX-rect.left)/rect.width*W,y=(e.clientY-rect.top)/rect.height*H;
+if(last){const dist=Math.hypot(x-last.x,y-last.y),num=Math.max(1,Math.ceil(dist/(brush*.42)));for(let i=1;i<=num;i++)stamp(last.x+(x-last.x)*i/num,last.y+(y-last.y)*i/num,brush*.55)}
+else stamp(x,y,brush*.55);last={x,y};render();}
+c.addEventListener('pointerdown',e=>{pointer=true;last=null;c.setPointerCapture(e.pointerId);touch(e);$('hint').style.display='none'});
+c.addEventListener('pointermove',e=>{if(pointer)touch(e)});
+function end(){pointer=false;last=null}c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);
+for(const input of ['feed','kill','brush'])$(input).addEventListener('input',()=>{const v=Number($(input).value);if(input==='feed')feed=v;else if(input==='kill')kill=v;else brush=v;$(input+'Val').textContent=input==='brush'?String(v):v.toFixed(3);document.querySelectorAll('[data-preset]').forEach(b=>b.setAttribute('aria-pressed','false'))});
+for(const button of document.querySelectorAll('[data-preset]'))button.addEventListener('click',()=>{[feed,kill]=presets[button.dataset.preset];$('feed').value=feed;$('kill').value=kill;$('feedVal').textContent=feed.toFixed(3);$('killVal').textContent=kill.toFixed(3);document.querySelectorAll('[data-preset]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));init()});
+$('pause').addEventListener('click',()=>{paused=!paused;$('pause').textContent=paused?'Resume':'Pause';$('live').textContent=paused?'SYSTEM PAUSED':'SYSTEM ACTIVE'});
+$('reset').addEventListener('click',init);
+const obs=new ResizeObserver(()=>{const w=host.clientWidth,h=host.clientHeight;if(w&&h&&(Math.abs(c.clientWidth-w)>2||Math.abs(c.clientHeight-h)>2||!N))rescale();else if(N){const dpr=Math.min(devicePixelRatio||1,2);if(Math.abs(c.width-w*dpr)>3||Math.abs(c.height-h*dpr)>3)rescale()}});obs.observe(host);
+rescale();if(reduced){paused=true;$('pause').textContent='Resume';$('live').textContent='PAUSED / REDUCED MOTION'}raf=requestAnimationFrame(animate);
+})();
+</script></body></html>
