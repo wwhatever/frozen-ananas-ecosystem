@@ -12,6 +12,7 @@ ROOT=Path(__file__).resolve().parent.parent
 CATALOGUE=ROOT/'gallery.json'
 HISTORY=ROOT/'creative_lab/history.jsonl'
 MODE=os.getenv('FA_MODE','dry-run')
+MANUAL=os.getenv('FA_MANUAL_REQUEST','false').lower()=='true'
 TEXT_MODEL=os.getenv('FA_TEXT_MODEL','gpt-5.5')
 IMAGE_MODEL=os.getenv('FA_IMAGE_MODEL','gpt-image-2.5-flare')
 KEY=os.getenv('OPENAI_API_KEY','')
@@ -184,8 +185,8 @@ def main():
     if MODE not in ('dry-run','publish'):raise RuntimeError('Invalid FA_MODE')
     d=catalogue()
     total=count_today(d)
-    if total>=2:
-        LOG.info('Already published 2 artworks today in Geneva; skipping');return
+    if total>=2 and not MANUAL:
+        LOG.info('Already published 2 artworks today in Geneva; skipping automatic attempt');return
     if MODE=='dry-run':
         LOG.info('DRY RUN passed: %s live publications today, no API requests',total);return
     if not KEY:raise RuntimeError('OPENAI_API_KEY secret missing')
@@ -199,8 +200,10 @@ def main():
                 attempts+=1
         except (KeyError,TypeError,ValueError):
             continue
-    if attempts>=1:
-        LOG.info('Daily cost guard: %s attempts already recorded; skipping',attempts);return
+    if attempts>=1 and not MANUAL:
+        LOG.info('Daily cost guard: %s attempts already recorded; skipping automatic attempt',attempts);return
+    if MANUAL:
+        LOG.info('Explicit manual request: one creative attempt permitted; automatic daily limits bypassed')
     identifier='fa-'+now().strftime('%Y%m%d%H%M%S')+'-'+uuid.uuid4().hex[:6]
     event={'id':identifier,'created_at':stamp(),'status':'started'}
     try:
