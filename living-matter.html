@@ -16,7 +16,7 @@ nav{display:flex;gap:clamp(12px,1.8vw,26px);align-items:center;flex-wrap:wrap}na
 .badge{font-size:10px;color:#6e766e;text-transform:uppercase;letter-spacing:.12em;text-align:right;line-height:2.1;white-space:nowrap}
 .experiment{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:18px;padding:0 clamp(18px,4vw,64px)}
 .surface{position:relative;min-width:0;height:min(67vh,790px);min-height:440px;overflow:hidden;background:#d9d5c8;box-shadow:inset 0 0 0 1px #9e9f9380;touch-action:none}
-.surface canvas{width:100%;height:100%;display:block;cursor:crosshair}
+.surface canvas{width:100%;height:100%;display:block;cursor:crosshair}.touch-mark{position:absolute;width:82px;height:82px;border:1.5px solid #f4ead0;border-radius:50%;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.5);box-shadow:0 0 0 7px #efe9d528,inset 0 0 18px #e7dfc458;transition:opacity .14s,transform .25s}.touch-mark.visible{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .overlay{position:absolute;pointer-events:none;left:22px;bottom:21px;display:flex;gap:9px;align-items:center;font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:#f6f2e5;text-shadow:0 1px 9px #1a2625b8}
 .overlay .dot{width:6px;height:6px;border-radius:50%;background:#f1e8d1;box-shadow:0 0 0 3px #faf7e82e}
 .hint{position:absolute;top:20px;left:20px;background:#ebe7dcdb;color:#333e37;font-size:10px;line-height:1.5;letter-spacing:.06em;padding:9px 12px;pointer-events:none}
@@ -38,14 +38,14 @@ input[type=range]{width:100%;accent-color:#546f61;cursor:pointer}
 </style></head><body>
 <header><a class="brand" href="./index.html">Frozen Ananas</a><nav aria-label="Main navigation"><a href="./index.html">Experience</a><a href="./living-matter.html" aria-current="page">Living Matter</a><a href="./evolution.html">Evolution</a><a href="./archive.html">Archive</a><a href="./about.html">About</a></nav></header>
 <main><section class="hero"><div><div class="kicker">Experiment 001 / computational ecology</div><h1>Living Matter.</h1><p class="lead">An unfamiliar material grows according to simple rules. Touch it, change its conditions, interrupt its formation. There is no pre-rendered image and no predetermined final composition.</p></div><div class="badge">A live simulation<br>Not a video · Not an AI image</div></section>
-<section class="experiment" aria-label="Interactive generative artwork"><div class="surface" id="surface"><canvas id="matter" aria-label="Real-time reaction-diffusion simulation; drag to introduce new material" role="img"></canvas><div class="hint" id="hint">TOUCH OR DRAG TO INTRODUCE MATTER</div><div class="overlay"><span class="dot"></span><span id="live">SYSTEM ACTIVE</span><span id="tick"></span></div></div>
+<section class="experiment" aria-label="Interactive generative artwork"><div class="surface" id="surface"><canvas id="matter" aria-label="Real-time reaction-diffusion simulation; tap or drag to introduce new material" role="img"></canvas><div class="touch-mark" id="touchMark" aria-hidden="true"></div><div class="hint" id="hint">TOUCH OR DRAG TO INTRODUCE MATTER</div><div class="overlay"><span class="dot"></span><span id="live">SYSTEM ACTIVE</span><span id="tick"></span></div></div>
 <aside class="panel" aria-label="Simulation controls">
 <div class="intro"><h2 class="panel-title">Change the conditions.</h2><p class="panel-desc">This material is governed by a reaction–diffusion model. Each variation changes the behaviour of the whole field.</p></div>
 <div class="field"><label>Material behaviour</label><div class="presets"><button class="choice" data-preset="coral" aria-pressed="true">Branching</button><button class="choice" data-preset="spots" aria-pressed="false">Cells</button><button class="choice" data-preset="labyrinth" aria-pressed="false">Labyrinth</button><button class="choice" data-preset="unstable" aria-pressed="false">Unstable</button></div></div>
 <div class="field"><label for="feed">Nutrients <span id="feedVal">0.035</span></label><input id="feed" type="range" min="0.015" max="0.070" step="0.001" value="0.035"></div>
 <div class="field"><label for="kill">Decay <span id="killVal">0.060</span></label><input id="kill" type="range" min="0.040" max="0.073" step="0.001" value="0.060"></div>
 <div class="field"><label for="brush">Touch radius <span id="brushVal">12</span></label><input id="brush" type="range" min="3" max="30" step="1" value="12"></div>
-<div class="actions"><button class="action primary" id="pause">Pause</button><button class="action" id="reset">Regenerate</button></div>
+<div class="actions"><button class="action primary" id="pause">Pause</button><button class="action" id="reset">Regenerate</button><button class="action" id="seed" style="grid-column:1/-1;background:#ded6c5">Introduce new matter +</button></div>
 <div class="data"><div id="edition">Each visit begins a new field.</div><div>Model: Gray–Scott reaction–diffusion</div><div>Medium: live HTML canvas / numerical simulation</div><div>No user data is collected or stored by this experiment.</div></div>
 </aside></section>
 <div class="endnote"><p><strong>How it behaves.</strong> Two virtual chemicals react and diffuse across a surface. Small disturbances develop into growing contours, cells or branching structures. This is a numerical material experiment inspired by natural pattern formation—not a simulation of a living organism or a claim of autonomous intelligence.</p><a href="./evolution.html">Return to the evolution map ↗</a></div></main>
@@ -55,7 +55,7 @@ const c=document.getElementById('matter'),host=document.getElementById('surface'
 if(!ctx||!ox){document.getElementById('live').textContent='CANVAS UNAVAILABLE';return}
 const $=id=>document.getElementById(id),presets={coral:[.035,.060],spots:[.030,.062],labyrinth:[.029,.057],unstable:[.018,.052]};
 let W=174,H=130,N=W*H,A,B,a2,b2,feed=.035,kill=.060,brush=12,paused=false,iterations=0,frame=0,raf=0,pointer=false,last=null,acc=0;
-let pixels,image,palette=new Uint8Array(256*3);const reduced=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+let touchCount=0,markTimer=0;let pixels,image,palette=new Uint8Array(256*3);const reduced=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 function color(t){ // subtle mineral inks on warm stone, 5-stop continuous palette
 const stops=[[233,227,211],[211,207,189],[135,154,140],[64,101,93],[27,57,60],[20,43,49]];
 const x=Math.max(0,Math.min(0.9999,t))*(stops.length-1),i=x|0,k=x-i;
@@ -96,16 +96,17 @@ if(t-acc<27)return;acc=t;
 const steps=innerWidth<700?2:3;for(let n=0;n<steps;n++)evolve();render();
 if((++frame)%15===0)$('tick').textContent=' / '+iterations.toLocaleString()+' STEPS';
 }
-function touch(e){const rect=c.getBoundingClientRect(),x=(e.clientX-rect.left)/rect.width*W,y=(e.clientY-rect.top)/rect.height*H;
-if(last){const dist=Math.hypot(x-last.x,y-last.y),num=Math.max(1,Math.ceil(dist/(brush*.42)));for(let i=1;i<=num;i++)stamp(last.x+(x-last.x)*i/num,last.y+(y-last.y)*i/num,brush*.55)}
-else stamp(x,y,brush*.55);last={x,y};render();}
-c.addEventListener('pointerdown',e=>{pointer=true;last=null;c.setPointerCapture(e.pointerId);touch(e);$('hint').style.display='none'});
-c.addEventListener('pointermove',e=>{if(pointer)touch(e)});
+function touch(e){const rect=c.getBoundingClientRect();if(!rect.width||!rect.height)return;const px=e.clientX-rect.left,py=e.clientY-rect.top,x=px/rect.width*W,y=py/rect.height*H;const mark=$('touchMark');mark.style.left=px+'px';mark.style.top=py+'px';mark.classList.add('visible');clearTimeout(markTimer);markTimer=setTimeout(()=>mark.classList.remove('visible'),430);$('hint').textContent='MATERIAL INTRODUCED · '+(++touchCount)+' INTERACTIONS';$('live').textContent='TOUCH REGISTERED';
+if(last){const dist=Math.hypot(x-last.x,y-last.y),num=Math.max(1,Math.ceil(dist/(brush*.42)));for(let i=1;i<=num;i++)stamp(last.x+(x-last.x)*i/num,last.y+(y-last.y)*i/num,brush*1.0)}
+else stamp(x,y,brush*1.0);last={x,y};for(let k=0;k<7;k++)evolve();render();}
+c.addEventListener('pointerdown',e=>{e.preventDefault();pointer=true;last=null;if(c.setPointerCapture)c.setPointerCapture(e.pointerId);touch(e)});
+c.addEventListener('pointermove',e=>{if(pointer){e.preventDefault();touch(e)}});
 function end(){pointer=false;last=null}c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);
 for(const input of ['feed','kill','brush'])$(input).addEventListener('input',()=>{const v=Number($(input).value);if(input==='feed')feed=v;else if(input==='kill')kill=v;else brush=v;$(input+'Val').textContent=input==='brush'?String(v):v.toFixed(3);document.querySelectorAll('[data-preset]').forEach(b=>b.setAttribute('aria-pressed','false'))});
 for(const button of document.querySelectorAll('[data-preset]'))button.addEventListener('click',()=>{[feed,kill]=presets[button.dataset.preset];$('feed').value=feed;$('kill').value=kill;$('feedVal').textContent=feed.toFixed(3);$('killVal').textContent=kill.toFixed(3);document.querySelectorAll('[data-preset]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));init()});
 $('pause').addEventListener('click',()=>{paused=!paused;$('pause').textContent=paused?'Resume':'Pause';$('live').textContent=paused?'SYSTEM PAUSED':'SYSTEM ACTIVE'});
-$('reset').addEventListener('click',init);
+$('reset').addEventListener('click',()=>{init();$('hint').textContent='NEW FIELD GENERATED';$('live').textContent='REGENERATED'});
+$('seed').addEventListener('click',()=>{stamp(W*(.25+Math.random()*.5),H*(.25+Math.random()*.5),brush*1.6);for(let k=0;k<18;k++)evolve();render();$('live').textContent='NEW MATTER INTRODUCED';$('hint').textContent='MATTER ADDED · OBSERVE THE NEW GROWTH'});
 const onResize=()=>{const w=host.clientWidth,h=host.clientHeight;if(w&&h&&(Math.abs(c.clientWidth-w)>2||Math.abs(c.clientHeight-h)>2||!N))rescale();else if(N){const dpr=Math.min(devicePixelRatio||1,2);if(Math.abs(c.width-w*dpr)>3||Math.abs(c.height-h*dpr)>3)rescale()}};if('ResizeObserver' in window){new ResizeObserver(onResize).observe(host)}else window.addEventListener('resize',onResize,{passive:true});
 rescale();if(reduced){$('live').textContent='SYSTEM ACTIVE / REDUCED MOTION'}raf=requestAnimationFrame(animate);
 })();
