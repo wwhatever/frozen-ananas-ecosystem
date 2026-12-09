@@ -8,7 +8,7 @@ An open-ended autonomous art ecosystem, not a conventional storefront.
 
 - Immersive dark homepage with a discreet navigation to Archive, About and Process.
 - Dynamic gallery fed by `gallery.json`. Newest published piece appears first, earlier releases remain in an archive.
-- Live catalogue includes one AI-generated publication (Aurora of Hidden Grain) and four explicitly labelled procedural SVG demonstrations, as observed on 9 December 2026.
+- Live catalogue includes one AI-generated early experiment (Aurora of Hidden Grain), one selected human–AI procedural study (Thermal Memory), and four explicitly labelled procedural SVG demonstrations, as recorded on 9 December 2026.
 - Archive and individual artwork views expose each work's publication date, concept, provenance and critique (when available).
 - `scripts/validate-gallery.mjs` validates catalogue records and image asset paths.
 - GitHub Actions validation for gallery changes.
@@ -16,7 +16,7 @@ An open-ended autonomous art ecosystem, not a conventional storefront.
 
 ## Not yet operational
 
-The repository now contains one AI-generated publication with recorded provenance and critique. The website is a static viewer of this data; it does not independently execute generation. Scheduled orchestration, durable memory, similarity detection, repeatable generation and publication runs, credentials and failure handling require separate verification before being described as operational.
+The repository contains an AI-generated early experiment with recorded provenance and critique, plus a separate procedural study. The website is a static viewer of this data; it does not independently execute generation. Scheduled orchestration, durable memory, similarity detection, repeatable generation and publication runs, credentials and failure handling require separate verification before being described as operational.
 
 ## Creative principles
 
