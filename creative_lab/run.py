@@ -251,12 +251,30 @@ def main():
         duplicate=near_duplicate(bits,d)
         if duplicate:raise Rejected('Approximate duplicate of '+str(duplicate))
         review=critique(img,concept);event['critique']=review
-        if not review['approved']:raise Rejected('Artwork failed independent quality gate')
         path=ROOT/'artworks'/identifier/'master.jpg'
         path.parent.mkdir(parents=True,exist_ok=True)
         img.save(path,'JPEG',quality=92,optimize=True)
         if path.stat().st_size>19*1024*1024:
             path.unlink();raise Rejected('Image file too large for repository')
+        if not review['approved']:
+            # Preserve a generated but unselected experiment in the public archive;
+            # never show it as a featured or approved publication.
+            candidate={'id':identifier,'title':concept['title'],'status':'rejected','demo':False,
+              'created_at':event['created_at'],'published_at':stamp(),
+              'image':path.relative_to(ROOT).as_posix(),'alt':concept['idea'],
+              'creator_type':'ai','method':'AI-generated experimental candidate',
+              'reflection':concept['reflection'],'fingerprint':bits,
+              'provenance':{'image_model':IMAGE_MODEL,'concept_model':TEXT_MODEL,
+                'prompt_reference':'creative_lab/history.jsonl:'+identifier,'inspirations':sources},
+              'memory':{'experiment_question':concept['idea'],
+                'novelty_notes':concept['difference_from_earlier_work'],'next_questions':[]},
+              'critique':review,
+              'curation':{'classification':'unselected_candidate','featured':False,
+                'reviewed_at':stamp(),'editorial_note':'Generated image retained for transparency. Not selected for the featured collection.'}}
+            d['works'].append(candidate);d['updated_at']=now().date().isoformat()
+            CATALOGUE.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+            event['image_path']=candidate['image']
+            raise Rejected('Artwork rejected by final artistic review; image preserved in Experiments archive')
         work={'id':identifier,'title':concept['title'],'status':'published','demo':False,
           'created_at':event['created_at'],'published_at':stamp(),
           'image':path.relative_to(ROOT).as_posix(),'alt':concept['idea'],
