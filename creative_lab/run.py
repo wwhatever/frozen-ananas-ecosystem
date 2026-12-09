@@ -199,7 +199,7 @@ def main():
                 attempts+=1
         except (KeyError,TypeError,ValueError):
             continue
-    attempt_limit=2 if os.getenv('FA_EXPLICIT_SECOND_ATTEMPT')=='true' else 1
+    attempt_limit=3 if os.getenv('FA_EXPLICIT_SECOND_ATTEMPT')=='true' else 1
     if attempts>=attempt_limit:
         LOG.info('Daily cost guard: %s attempts already recorded; skipping',attempts);return
     identifier='fa-'+now().strftime('%Y%m%d%H%M%S')+'-'+uuid.uuid4().hex[:6]
