@@ -27,6 +27,10 @@
         "next_questions": [
           "Connect real Creative Lab generation"
         ]
+      },
+      "curation": {
+        "classification": "prototype",
+        "featured": false
       }
     },
     {
@@ -52,6 +56,10 @@
         "next_questions": [
           "Connect real Creative Lab generation"
         ]
+      },
+      "curation": {
+        "classification": "prototype",
+        "featured": false
       }
     },
     {
@@ -77,6 +85,10 @@
         "next_questions": [
           "Connect real Creative Lab generation"
         ]
+      },
+      "curation": {
+        "classification": "prototype",
+        "featured": false
       }
     },
     {
@@ -102,6 +114,10 @@
         "next_questions": [
           "Connect real Creative Lab generation"
         ]
+      },
+      "curation": {
+        "classification": "prototype",
+        "featured": false
       }
     },
     {
@@ -149,6 +165,12 @@
         ],
         "blocking_issues": [],
         "reason": "The artwork strongly realizes the polar mineral plain concept with compelling depth, visible material layering, porous textures, and luminous auroral color fields without material flaws."
+      },
+      "curation": {
+        "classification": "early_experiment",
+        "featured": false,
+        "reviewed_at": "2026-12-09",
+        "editorial_note": "Retained as a documented early experiment. Its polished aurora landscape relies on familiar AI-art imagery and does not meet the gallery's emerging originality standard. Original critique is preserved as historical evidence."
       }
     }
   ]
