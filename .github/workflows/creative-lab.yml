@@ -70,6 +70,11 @@ jobs:
           git config user.name 'Frozen Ananas Creative Lab'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add gallery.json creative_lab/history.jsonl artworks/
+          if git diff --cached --quiet -- gallery.json; then
+            echo 'artwork_published=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'artwork_published=true' >> "$GITHUB_OUTPUT"
+          fi
           if git diff --cached --quiet; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
             echo 'No new artwork or experiment to commit.'
@@ -79,16 +84,16 @@ jobs:
           git push origin HEAD:main
           echo 'changed=true' >> "$GITHUB_OUTPUT"
       - name: Configure Pages
-        if: env.FA_MODE == 'publish' && steps.commit.outputs.changed == 'true'
+        if: env.FA_MODE == 'publish' && steps.commit.outputs.artwork_published == 'true'
         uses: actions/configure-pages@v5
       - name: Upload updated website
-        if: env.FA_MODE == 'publish' && steps.commit.outputs.changed == 'true'
+        if: env.FA_MODE == 'publish' && steps.commit.outputs.artwork_published == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: .
       - name: Deploy updated website
         id: deploy
-        if: env.FA_MODE == 'publish' && steps.commit.outputs.changed == 'true'
+        if: env.FA_MODE == 'publish' && steps.commit.outputs.artwork_published == 'true'
         uses: actions/deploy-pages@v4
       - name: Report creative engine failure after saving experiment log
         if: steps.creative.outcome == 'failure'
