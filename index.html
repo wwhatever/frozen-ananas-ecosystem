@@ -119,12 +119,12 @@ try{
 const r=await fetch('./gallery.json',{cache:'no-store'});if(!r.ok)return;const data=await r.json();if(!Array.isArray(data.works))return;
 const safe=s=>typeof s==='string'&&s&&!s.startsWith('/')&&!s.startsWith('//')&&!s.includes('..')&&!s.includes('\\')&&!/^[a-z][a-z0-9+.-]*:/i.test(s);
 const works=data.works.filter(x=>x&&x.status==='published'&&safe(x.image)&&typeof x.title==='string').sort((a,b)=>Date.parse(b.published_at||0)-Date.parse(a.published_at||0));
-document.getElementById('count').textContent='Works / '+String(works.length).padStart(3,'0');
+document.getElementById('count').textContent=(works.some(x=>x.demo)?'Demo archive / ':'Works / ')+String(works.length).padStart(3,'0');
 if(!works.length)return;
 empty.hidden=true;empty.style.display='none';
 for(const work of works){
 const fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption'),title=document.createElement('span'),meta=document.createElement('small');
-img.src=work.image;img.alt=work.alt||work.title;img.loading='lazy';title.textContent=work.title;meta.textContent=(work.published_at||'').slice(0,10);cap.append(title,meta);fig.append(img,cap);gallery.append(fig);
+img.src=work.image;img.alt=work.alt||work.title;img.loading='lazy';title.textContent=work.title;meta.textContent=(work.demo?'DEMO · ':'')+(work.published_at||'').slice(0,10);cap.append(title,meta);fig.append(img,cap);gallery.append(fig);
 }
 }catch(e){console.info('Gallery not yet available')}
 })();
