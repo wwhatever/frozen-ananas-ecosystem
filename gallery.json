@@ -266,6 +266,102 @@
         "featured": true,
         "editorial_note": "Original code-based artwork published to the Frozen Ananas gallery. Not autonomous image-model output."
       }
+    },
+    {
+      "id": "fa-20261209-folded-field",
+      "title": "The Folded Field",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-09T20:45:00Z",
+      "published_at": "2026-12-09T20:45:00Z",
+      "image": "artworks/fa-20261209-folded-field/master.svg",
+      "alt": "Dense parametrically generated line field with limited warm mineral accents.",
+      "creator_type": "human-ai",
+      "method": "Original seeded procedural SVG — Generative / algorithmic abstraction; code composed by GPT-6 in response to user request",
+      "reflection": "An accumulation of lines finds its own topography; order begins to fold into interference.",
+      "provenance": {
+        "image_model": "none — code-generated vector artwork",
+        "concept_model": "GPT-6",
+        "prompt_reference": "Frozen Ananas chat request to try and publish three creative directions, 9 December 2026",
+        "inspirations": []
+      },
+      "memory": {
+        "experiment_question": "Can a simple repeated instruction produce the feeling of geological movement?",
+        "novelty_notes": "A wave field built from interacting sine functions and deliberate color rhythm.",
+        "next_questions": [
+          "What happens when this approach is varied and evaluated over successive releases?"
+        ]
+      },
+      "curation": {
+        "classification": "experimental_study",
+        "featured": true,
+        "reviewed_at": "2026-12-09",
+        "editorial_note": "Published on direct user request. Not produced by an autonomous Creative Lab run."
+      }
+    },
+    {
+      "id": "fa-20261209-almost-organism",
+      "title": "The Organism That Almost Was",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-09T20:46:00Z",
+      "published_at": "2026-12-09T20:46:00Z",
+      "image": "artworks/fa-20261209-almost-organism/master.svg",
+      "alt": "Cell-like rings and soft organic clusters distributed by a seeded generative process.",
+      "creator_type": "human-ai",
+      "method": "Original seeded procedural SVG — Artificial-life / reaction-diffusion-inspired art; code composed by GPT-6 in response to user request",
+      "reflection": "Something between a colony, an imprint and a memory of an organism that never formed.",
+      "provenance": {
+        "image_model": "none — code-generated vector artwork",
+        "concept_model": "GPT-6",
+        "prompt_reference": "Frozen Ananas chat request to try and publish three creative directions, 9 December 2026",
+        "inspirations": []
+      },
+      "memory": {
+        "experiment_question": "How little biological structure is needed for a viewer to perceive life?",
+        "novelty_notes": "A reaction-diffusion-inspired visual exploration, not a scientific simulation.",
+        "next_questions": [
+          "What happens when this approach is varied and evaluated over successive releases?"
+        ]
+      },
+      "curation": {
+        "classification": "experimental_study",
+        "featured": true,
+        "reviewed_at": "2026-12-09",
+        "editorial_note": "Published on direct user request. Not produced by an autonomous Creative Lab run."
+      }
+    },
+    {
+      "id": "fa-20261209-forgetting-signal",
+      "title": "A Signal Forgetting Itself",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-09T20:47:00Z",
+      "published_at": "2026-12-09T20:47:00Z",
+      "image": "artworks/fa-20261209-forgetting-signal/master.svg",
+      "alt": "Horizontal interrupted scanning bands, displaced regions and residual color artifacts.",
+      "creator_type": "human-ai",
+      "method": "Original seeded procedural SVG — Glitch / transformation art; code composed by GPT-6 in response to user request",
+      "reflection": "A transmission begins to shed fragments of its own message, leaving the rhythm of an interrupted voice.",
+      "provenance": {
+        "image_model": "none — code-generated vector artwork",
+        "concept_model": "GPT-6",
+        "prompt_reference": "Frozen Ananas chat request to try and publish three creative directions, 9 December 2026",
+        "inspirations": []
+      },
+      "memory": {
+        "experiment_question": "When data breaks apart, what survives as an image?",
+        "novelty_notes": "An authored glitch composition, without claiming a corrupted real-world signal.",
+        "next_questions": [
+          "What happens when this approach is varied and evaluated over successive releases?"
+        ]
+      },
+      "curation": {
+        "classification": "experimental_study",
+        "featured": true,
+        "reviewed_at": "2026-12-09",
+        "editorial_note": "Published on direct user request. Not produced by an autonomous Creative Lab run."
+      }
     }
   ]
 }
