@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d19"><meta name="description" content="Explore a living constellation of creative experiments from Frozen Ananas.">
+<title>Evolution — Frozen Ananas</title>
+<style>
+:root{color-scheme:dark;--bg:#080d19;--white:#f1ede8;--muted:#aba9b2;--line:#566170}*{box-sizing:border-box}
+html{background:var(--bg)}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 46% 40%,#192839 0%,#0b1423 47%,#080d19 85%);font-family:Arial,Helvetica,sans-serif;color:var(--white)}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+header{height:92px;position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(24px,4vw,58px);gap:25px;border-bottom:1px solid #ffffff16}
+.brand{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.nav{display:flex;align-items:center;gap:23px;flex-wrap:wrap}.nav a{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#d0cbd0}.nav a[aria-current]{color:#fff;border-bottom:1px solid #fff;padding-bottom:5px}
+main{max-width:1720px;margin:0 auto}.heading{padding:clamp(30px,4vw,58px) clamp(24px,4vw,58px) 22px;display:flex;justify-content:space-between;gap:30px;align-items:end}
+.kicker,.micro{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#b1b2bf}h1{font:normal clamp(39px,6vw,88px)/.98 Georgia,serif;letter-spacing:-.052em;margin:15px 0 17px}.heading p{max-width:580px;color:#bab7c2;font-size:13px;line-height:1.7;margin:0}.count{font-size:11px;line-height:1.7;text-align:right;color:#aaa9b1;white-space:nowrap}
+.stage{position:relative;height:clamp(490px,65vh,820px);min-height:490px;overflow:hidden;isolation:isolate;border-top:1px solid #ffffff0f;border-bottom:1px solid #ffffff18;touch-action:pan-y}
+.stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#b3b9cd28 .65px,transparent .85px);background-size:30px 30px;opacity:.42;pointer-events:none}
+#lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+#lines line{stroke:#a3aabc;stroke-opacity:.18;stroke-width:1;transition:stroke-opacity .4s,stroke .4s}#lines line.active{stroke:#d5bfab;stroke-opacity:.74;stroke-width:1.8}#lines line.muted{stroke-opacity:.06}
+.orbit{position:absolute;border:1px solid #9fa4b015;border-radius:50%;left:50%;top:51%;transform:translate(-50%,-50%);width:min(63vw,780px);aspect-ratio:1;pointer-events:none}.orbit.two{width:min(40vw,490px);border-style:dashed;border-color:#a6b8b41b}
+.node{position:absolute;transform:translate(-50%,-50%);width:clamp(66px,8.4vw,135px);border:0;padding:0;background:none;text-align:center;z-index:2}
+.node .image{display:block;margin:auto;width:100%;aspect-ratio:1;border:1px solid #d0d2d04d;border-radius:50%;overflow:hidden;box-shadow:0 0 27px #03060c85,0 0 40px #678e9622;transition:transform .3s,border-color .3s,box-shadow .3s;position:relative}
+.node img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}.node:hover .image,.node.selected .image{transform:scale(1.11);border-color:#f1d7c3;box-shadow:0 0 0 5px #e5d7c010,0 0 55px #c6b6a64d}.node:hover img{transform:scale(1.1)}
+.node .name{display:block;margin-top:10px;font-size:11px;line-height:1.35;letter-spacing:.015em;text-shadow:0 2px 12px #040810;max-width:160px;position:relative;left:50%;transform:translateX(-50%)}.node .index{display:block;font-size:9px;margin-top:5px;letter-spacing:.1em;color:#b3b7c4}.node.dim{opacity:.26}.node.selected{z-index:4}
+.center{position:absolute;top:51%;left:50%;transform:translate(-50%,-50%);z-index:1;width:170px;height:170px;display:flex;align-items:center;justify-content:center;flex-direction:column;pointer-events:none}
+.center:before{content:"";position:absolute;inset:17px;background:radial-gradient(circle,#b9cfc12d,transparent 68%);border-radius:50%;box-shadow:0 0 90px #708e8735;animation:breathe 7s ease-in-out infinite alternate}
+.center .glyph{font:normal 53px Georgia,serif;color:#d5d6cd90;position:relative}.center .label{font-size:9px;letter-spacing:.19em;color:#d5d0c5a8;text-transform:uppercase;position:relative}
+@keyframes breathe{to{transform:scale(1.27);opacity:.5}}
+.toolbar{padding:18px clamp(24px,4vw,58px);display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.toolbar .help{font-size:11px;color:#9da3b3}.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn{background:#ffffff08;border:1px solid #ffffff3d;border-radius:40px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:11px 16px;min-height:40px}.btn:hover{background:#ffffff1c}.btn[aria-pressed=true]{background:#d8cabc;color:#14212a;border-color:#d8cabc}
+.drawer{position:fixed;z-index:10;right:clamp(12px,3vw,42px);bottom:clamp(14px,3vw,42px);width:min(400px,calc(100vw - 24px));max-height:min(78vh,710px);overflow-y:auto;background:#101b29ee;border:1px solid #ffffff38;box-shadow:0 18px 90px #0009;backdrop-filter:blur(28px);padding:20px;display:none}
+.drawer.open{display:block}.drawer-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.drawer-header button{border:1px solid #ffffff52;border-radius:50%;width:35px;height:35px;background:transparent;font-size:18px}
+.preview{display:block;width:100%;height:min(26vh,240px);object-fit:cover;margin-bottom:20px}
+.drawer h2{font:normal 31px/1.07 Georgia,serif;letter-spacing:-.03em;margin:9px 0 16px}.drawer p{font-size:12px;line-height:1.8;color:#d0cdd2}.drawer .question{border-left:1px solid #c3b3a6;padding-left:14px;color:#eee2d6}
+.drawer .related{font-size:11px;color:#aaa9b9}.drawer a{display:inline-block;font-size:11px;border-bottom:1px solid #ccc7c3;margin-top:15px;padding-bottom:5px}
+footer{padding:30px clamp(24px,4vw,58px) 55px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#989aa5;font-size:11px;line-height:1.7}footer p{max-width:660px;margin:0}
+@media(max-width:750px){header{height:auto;min-height:84px;align-items:start;flex-direction:column;padding-top:21px;padding-bottom:18px;gap:17px}.nav{gap:14px}.nav a{font-size:9px}.heading{align-items:start}.count{display:none}.stage{height:62vh;min-height:490px}.node{width:clamp(55px,14vw,95px)}.node .name{font-size:9px;max-width:112px}.center{width:110px;height:110px}.center .glyph{font-size:36px}.center .label{font-size:7px}.orbit{width:83vw}.orbit.two{width:57vw}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style></head>
+<body><header><a class="brand" href="./index.html">Frozen Ananas</a><nav class="nav" aria-label="Main navigation"><a href="./index.html">Experience</a><a href="./evolution.html" aria-current="page">Evolution</a><a href="./archive.html">Archive</a><a href="./about.html">About</a><a href="./process.html">Process</a></nav></header>
+<main><div class="heading"><div><div class="kicker">Creative ecosystem / living atlas</div><h1>Everything is connected.<br>Nothing is fixed.</h1><p>Follow the threads between artworks, questions and possible futures. Each work is a point in an expanding experiment. Touch any image to enter its world.</p></div><div class="count" id="count">Loading the constellation</div></div>
+<section class="stage" id="stage" aria-label="Interactive constellation of artworks"><div class="orbit"></div><div class="orbit two"></div><svg id="lines" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true"></svg><div class="center"><div class="glyph">✳</div><div class="label">Frozen Ananas</div></div><div id="nodes"></div></section>
+<div class="toolbar"><span class="help" id="help">Select an artwork to see its creative questions and connections.</span><div class="actions"><button type="button" class="btn" id="wander">Surprise me ↗</button><button type="button" class="btn" id="connect" aria-pressed="true">Show connections</button><button type="button" class="btn" id="clear">Reset</button></div></div>
+</main>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="false" aria-labelledby="detail-title" aria-hidden="true"><div class="drawer-header"><span class="micro">An experiment / selected work</span><button type="button" id="close" aria-label="Close artwork details">×</button></div><img class="preview" id="detail-img" alt=""><span class="micro" id="detail-class"></span><h2 id="detail-title"></h2><p id="detail-reflection"></p><div class="micro">The creative question</div><p class="question" id="detail-question"></p><p class="related" id="detail-related"></p><a id="detail-link" href="./archive.html">Explore artwork and provenance ↗</a></aside>
+<footer><p><strong>About the links.</strong> The lines show curated conceptual associations, not documented causal ancestry. A future Creative Lab can record actual parentage, mutations and decisions as evidence becomes available. No self-awareness or autonomous evolution is implied.</p><span>Frozen Ananas · An evolving art experiment</span></footer>
+<script>
+(()=>{
+'use strict';
+const positions={
+'fa-20261209-tidal-grammar':[25,24],
+'fa-20261209-folded-field':[55,13],
+'fa-20261209-almost-organism':[80,28],
+'fa-20261209-forgetting-signal':[82,73],
+'fa-20261209-thermal-memory':[52,83],
+'fa-20261209172353-bea6db':[16,71]
+};
+const links=[
+['fa-20261209-tidal-grammar','fa-20261209-folded-field'],
+['fa-20261209-folded-field','fa-20261209-almost-organism'],
+['fa-20261209-almost-organism','fa-20261209-thermal-memory'],
+['fa-20261209-forgetting-signal','fa-20261209-tidal-grammar'],
+['fa-20261209-forgetting-signal','fa-20261209-thermal-memory'],
+['fa-20261209172353-bea6db','fa-20261209-thermal-memory'],
+['fa-20261209172353-bea6db','fa-20261209-tidal-grammar']
+];
+const $=id=>document.getElementById(id),nodes=$('nodes'),svg=$('lines'),drawer=$('drawer');
+let works=[],selected=null,connections=true,previousFocus=null;
+const safe=s=>typeof s==='string'&&!!s&&!s.startsWith('/')&&!s.startsWith('//')&&!s.includes('..')&&!s.includes('\\')&&!/^[a-z][a-z0-9+.-]*:/i.test(s);
+const byId=id=>works.find(w=>w.id===id);
+const relevant=id=>links.filter(l=>l.includes(id)).map(l=>l.find(x=>x!==id)).filter(x=>byId(x));
+function drawEdges(){
+svg.replaceChildren();
+if(!connections)return;
+for(const [a,b] of links){if(!byId(a)||!byId(b))continue;const [x1,y1]=positions[a], [x2,y2]=positions[b];const line=document.createElementNS('http://www.w3.org/2000/svg','line');
+line.setAttribute('x1',x1*10);line.setAttribute('y1',y1*7);line.setAttribute('x2',x2*10);line.setAttribute('y2',y2*7);
+if(selected)line.classList.add(a===selected||b===selected?'active':'muted');svg.append(line)}
+}
+function refresh(){for(const el of nodes.querySelectorAll('.node')){const id=el.dataset.id;el.classList.toggle('selected',id===selected);el.classList.toggle('dim',!!selected&&id!==selected&&!relevant(selected).includes(id));el.setAttribute('aria-pressed',String(id===selected))}drawEdges()}
+function close(){selected=null;drawer.classList.remove('open');drawer.setAttribute('aria-hidden','true');refresh();$('help').textContent='Select an artwork to see its creative questions and connections.';if(previousFocus)previousFocus.focus()}
+function open(id){const w=byId(id);if(!w)return;previousFocus=document.activeElement;selected=id;refresh();$('detail-img').src=w.image;$('detail-img').alt=w.alt||w.title;$('detail-title').textContent=w.title;$('detail-class').textContent=w.method||'Creative study';$('detail-reflection').textContent=w.reflection||'An open-ended experiment';$('detail-question').textContent=w.memory?.experiment_question||'Where might this experiment lead next?';
+const related=relevant(id).map(x=>byId(x)?.title).filter(Boolean);
+$('detail-related').textContent=related.length?'Conceptually associated with: '+related.join(' · '):'No associations recorded yet.';
+$('detail-link').href='./artwork.html?id='+encodeURIComponent(w.id);drawer.classList.add('open');drawer.setAttribute('aria-hidden','false');$('help').textContent='Exploring '+w.title+' · connected works remain highlighted';$('close').focus()}
+$('close').addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&selected)close()});
+$('connect').addEventListener('click',()=>{connections=!connections;$('connect').setAttribute('aria-pressed',String(connections));$('connect').textContent=connections?'Show connections':'Hide connections';drawEdges()});
+$('clear').addEventListener('click',close);
+$('wander').addEventListener('click',()=>{if(!works.length)return;const remaining=works.filter(w=>w.id!==selected);open(remaining[Math.floor(Math.random()*remaining.length)]?.id||works[0].id)});
+fetch('./gallery.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalogue unavailable');return r.json()}).then(data=>{
+works=(data.works||[]).filter(w=>w.status==='published'&&!w.demo&&positions[w.id]&&safe(w.image));
+works.sort((a,b)=>Date.parse(a.published_at||0)-Date.parse(b.published_at||0));
+$('count').textContent=works.length+' recorded works / '+links.length+' conceptual connections';
+if(!works.length){$('help').textContent='The constellation is awaiting its first experiments.';return}
+works.forEach((w,i)=>{const [x,y]=positions[w.id],button=document.createElement('button');button.type='button';button.className='node';button.dataset.id=w.id;button.style.left=x+'%';button.style.top=y+'%';button.setAttribute('aria-label','Explore '+w.title);button.setAttribute('aria-pressed','false');
+const im=document.createElement('span');im.className='image';const img=document.createElement('img');img.src=w.image;img.alt='';img.loading='lazy';im.append(img);const name=document.createElement('span');name.className='name';name.textContent=w.title;const index=document.createElement('span');index.className='index';index.textContent=String(i+1).padStart(2,'0');button.append(im,name,index);button.addEventListener('click',()=>open(w.id));nodes.append(button)});drawEdges();
+}).catch(()=>{$('help').textContent='The catalogue could not be loaded. Please return to the archive.'});
+})();
+</script></body></html>
