@@ -33,6 +33,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     env:
       FA_MODE: ${{ inputs.mode }}
+      FA_MANUAL_REQUEST: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       FA_TEXT_MODEL: gpt-5.5
       FA_IMAGE_MODEL: gpt-image-2.5-flare
