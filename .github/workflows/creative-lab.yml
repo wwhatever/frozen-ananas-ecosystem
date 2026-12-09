@@ -28,6 +28,8 @@ permissions:
 
 jobs:
   create:
+    outputs:
+      artwork_published: ${{ steps.commit.outputs.artwork_published }}
     if: github.event_name == 'workflow_dispatch' || vars.FA_AUTONOMOUS_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -83,18 +85,29 @@ jobs:
           git commit -m 'Creative Lab: record autonomous experiment'
           git push origin HEAD:main
           echo 'changed=true' >> "$GITHUB_OUTPUT"
-      - name: Configure Pages
-        if: env.FA_MODE == 'publish' && steps.commit.outputs.artwork_published == 'true'
-        uses: actions/configure-pages@v5
-      - name: Upload updated website
-        if: env.FA_MODE == 'publish' && steps.commit.outputs.artwork_published == 'true'
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: .
-      - name: Deploy updated website
-        id: deploy
-        if: env.FA_MODE == 'publish' && steps.commit.outputs.artwork_published == 'true'
-        uses: actions/deploy-pages@v4
       - name: Report creative engine failure after saving experiment log
         if: steps.creative.outcome == 'failure'
         run: exit 1
+
+  deploy:
+    needs: create
+    if: needs.create.result == 'success' && needs.create.outputs.artwork_published == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+      - name: Allow artifact metadata to propagate
+        run: sleep 15
+      - name: Deploy updated website
+        id: deploy
+        uses: actions/deploy-pages@v4
