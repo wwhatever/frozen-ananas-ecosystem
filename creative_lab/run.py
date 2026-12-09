@@ -50,17 +50,37 @@ def get_optional(url,params=None):
         LOG.warning('Optional inspiration source unavailable: %s',type(e).__name__)
         return None
 def discover():
+    """Explore varying metadata-only inspirations, retaining explicit source checks."""
     sources=[]
-    met=get_optional('https://collectionapi.metmuseum.org/public/collection/v1/objects/436528')
-    if isinstance(met,dict) and met.get('isPublicDomain'):
-        sources.append({'source':'Met Museum','title':str(met.get('title',''))[:160],
-          'url':str(met.get('objectURL',''))[:500],'retrieval':'live','public_domain':True})
-    works=get_optional('https://api.openalex.org/works',{'search':'visual perception material structure','per-page':3})
-    results=works.get('results',[]) if isinstance(works,dict) else []
+    seeds=[
+      ('mending textile','material perception tactile visual'),
+      ('architectural fragment','cognitive maps memory perception'),
+      ('ceramic vessel','emergence pattern formation mathematics'),
+      ('musical instrument','acoustic ecology physical resonance'),
+      ('woven basket','collective behavior distributed systems'),
+      ('ancient tool','embodied cognition affordances')
+    ]
+    seed=seeds[(now().date().toordinal()+len(past()))%len(seeds)]
+    met_search=get_optional('https://collectionapi.metmuseum.org/public/collection/v1/search',
+      {'q':seed[0],'isPublicDomain':'true'})
+    ids=met_search.get('objectIDs') or [] if isinstance(met_search,dict) else []
+    if ids:
+        candidate=ids[(now().date().toordinal()+len(past()))%min(len(ids),100)]
+        met=get_optional('https://collectionapi.metmuseum.org/public/collection/v1/objects/'+str(candidate))
+        if isinstance(met,dict) and met.get('isPublicDomain') is True and met.get('objectURL'):
+            sources.append({'source':'Met Museum','title':str(met.get('title',''))[:160],
+              'url':str(met['objectURL'])[:500],'retrieval':'live',
+              'public_domain':True,'rights_check':'Met API isPublicDomain true; metadata inspiration only',
+              'object_id':met.get('objectID')})
+    works=get_optional('https://api.openalex.org/works',
+      {'search':seed[1],'per-page':10})
+    results=works.get('results') or [] if isinstance(works,dict) else []
     if results:
-        p=results[0]
-        sources.append({'source':'OpenAlex','title':str(p.get('display_name',''))[:160],
-          'url':str(p.get('id',''))[:500],'retrieval':'live'})
+        p=results[(now().date().toordinal()+len(past()))%len(results)]
+        if p.get('id') and p.get('display_name'):
+            sources.append({'source':'OpenAlex','title':str(p['display_name'])[:160],
+              'url':str(p['id'])[:500],'retrieval':'live',
+              'rights_check':'Research metadata used for conceptual inspiration only; figures not licensed for reuse'})
     return sources
 def api(endpoint,payload,timeout=180):
     if not KEY:raise RuntimeError('Missing OPENAI_API_KEY')
@@ -87,15 +107,17 @@ def invent(d,sources):
     prompt='''You are Frozen Ananas, an exploratory autonomous artist. Invent one original
 full-bleed immersive visual world, not an interior or website. Let art and science sources spark
 connections, never copy images or imitate a recognizable artist. Avoid harmful, graphic or sexual content.
-No fixed house style. Avoid repetition. Reply ONLY valid JSON with title (2-8 words),
+No fixed house style. Avoid repetition. Avoid default AI-art spectacle, cinematic glow, generic surreal landscapes and shallow symbolism unless transformed in a genuinely unexpected way. Reply ONLY valid JSON with title (2-8 words),
 reflection (one poetic sentence), idea (two sentences), image_prompt (80-160 words of
-precise visual directions with no text or watermark), difference_from_earlier_work (one sentence).
+precise visual directions with no text or watermark), difference_from_earlier_work (one sentence), obvious_outputs (array of 2 likely generic model defaults this concept must avoid), conceptual_necessity (one sentence explaining why this visual form matters).
 Aim for high visual quality, conceptual surprise and an immersive image.
 Context: '''+json.dumps({'sources':sources,'previous':previous,'experiments':past()[-8:]},ensure_ascii=False)[:10500]
     obj=json_answer(response_text(api('responses',{'model':TEXT_MODEL,'input':prompt,'max_output_tokens':2500},120)))
-    for field in ('title','reflection','idea','image_prompt','difference_from_earlier_work'):
+    for field in ('title','reflection','idea','image_prompt','difference_from_earlier_work','conceptual_necessity'):
         if not isinstance(obj.get(field),str) or not obj[field].strip():raise Rejected('Incomplete concept: '+field)
         obj[field]=obj[field][:2000]
+    if not isinstance(obj.get('obvious_outputs'),list) or len(obj['obvious_outputs'])<2 or any(not isinstance(x,str) or not x.strip() for x in obj['obvious_outputs'][:2]):raise Rejected('Concept did not identify predictable defaults')
+    obj['obvious_outputs']=obj['obvious_outputs'][:3]
     return obj
 def generate(prompt):
     result=api('images/generations',{'model':IMAGE_MODEL,'size':'1536x1024','quality':'medium','n':1,
@@ -121,29 +143,47 @@ def critique(img,concept):
     small=img.copy();small.thumbnail((1000,1000))
     tmp=io.BytesIO();small.save(tmp,'JPEG',quality=78)
     encoded=base64.b64encode(tmp.getvalue()).decode('ascii')
-    task=('Independently critique this generated artwork. Respond ONLY with JSON: '
-      'composition, distinctiveness, immersive_impact, technical_quality: integer 0-10; '
-      'approved: boolean; issues: array of short strings; blocking_issues: array of strings; reason: one sentence. '
-      'Set approved=true if each score is at least 7 and there are no MATERIAL problems. '
-      'Record minor flaws as advisory issues, not blocking_issues; do not reject excellent work '
-      'for mild busyness, tiny anatomy quirks or slightly excessive highlights. '
-      'Blocking issues include serious visual artifacts, unsafe imagery, major conceptual mismatch '
-      'or poor composition. If unsure whether an issue is material, reject. '
-      'Do not claim you can guarantee originality or copyright clearance. '
-      'Artwork concept: '+json.dumps({'title':concept['title'],'idea':concept['idea']},ensure_ascii=False))
+    task=('You are an independent ADVERSARIAL artistic editor, not a quality-control assistant. '
+      'Critique the actual image against its concept and common model clichés. Respond ONLY JSON with '
+      'composition, distinctiveness, immersive_impact, technical_quality, conceptual_strength: integers 0-10; '
+      'approved: boolean; issues: array; blocking_issues: array; reason: short paragraph; '
+      'predictable_elements: array of concrete visual defaults; surprise_evidence: one specific sentence; '
+      'strongest_case_against: one specific sentence. '
+      'Reject work that is merely attractive or technically excellent but aesthetically predictable, '
+      'generic sci-fi/fantasy scenery, glossy spectacle, familiar aurora effects, or shallow symbolism, '
+      'UNLESS the artwork transforms those conventions in a demonstrable and compelling way. '
+      'A high technical score must never compensate for low originality or weak conceptual necessity. '
+      'To approve, composition, immersive_impact and technical_quality must each be >=7, '
+      'distinctiveness and conceptual_strength must each be >=8, and no blocking issues or unresolved '
+      'obvious visual defaults can remain. If unsure, reject. '
+      'A critique cannot prove external originality, copyright clearance, or absence of plagiarism. '
+      'Concept: '+json.dumps({'title':concept['title'],'idea':concept['idea'],
+      'obvious_outputs':concept['obvious_outputs'],
+      'conceptual_necessity':concept['conceptual_necessity']},ensure_ascii=False))
+
     result=api('responses',{'model':TEXT_MODEL,'max_output_tokens':1200,'input':[
       {'role':'user','content':[{'type':'input_text','text':task},
         {'type':'input_image','image_url':'data:image/jpeg;base64,'+encoded,'detail':'high'}]}]},150)
     obj=json_answer(response_text(result))
-    keys=['composition','distinctiveness','immersive_impact','technical_quality']
+    keys=['composition','distinctiveness','immersive_impact','technical_quality','conceptual_strength']
     scores={k:obj.get(k) for k in keys}
     issues=obj.get('issues')
     blocking=obj.get('blocking_issues')
+    predictable=obj.get('predictable_elements')
+    surprise=obj.get('surprise_evidence')
+    against=obj.get('strongest_case_against')
     passed=(obj.get('approved') is True and isinstance(issues,list) and
       isinstance(blocking,list) and not blocking and
-      all(type(v) is int and 7<=v<=10 for v in scores.values()))
+      isinstance(predictable,list) and not predictable and
+      isinstance(surprise,str) and len(surprise.strip())>=30 and
+      isinstance(against,str) and len(against.strip())>=20 and
+      all(type(v) is int and 0<=v<=10 for v in scores.values()) and
+      scores['distinctiveness']>=8 and scores['conceptual_strength']>=8 and
+      all(scores[k]>=7 for k in ('composition','immersive_impact','technical_quality')))
     return {'approved':passed,'scores':scores,'issues':issues,
-      'blocking_issues':blocking,'reason':str(obj.get('reason',''))[:500]}
+      'blocking_issues':blocking,'predictable_elements':predictable,
+      'surprise_evidence':surprise,'strongest_case_against':against,
+      'reason':str(obj.get('reason',''))[:500]}
 def main():
     logging.basicConfig(level=logging.INFO,format='%(levelname)s %(message)s')
     if MODE not in ('dry-run','publish'):raise RuntimeError('Invalid FA_MODE')
@@ -158,6 +198,7 @@ def main():
     event={'id':identifier,'created_at':stamp(),'status':'started'}
     try:
         sources=discover();event['sources']=sources
+        if len(sources)<2:raise Rejected('Insufficient verified cross-disciplinary sources; do not invent provenance')
         concept=invent(d,sources);event['concept']=concept
         img=generate(concept['image_prompt']);bits=fingerprint(img)
         duplicate=near_duplicate(bits,d)
@@ -178,7 +219,9 @@ def main():
             'prompt_reference':'creative_lab/history.jsonl:'+identifier,'inspirations':sources},
           'memory':{'experiment_question':concept['idea'],
             'novelty_notes':concept['difference_from_earlier_work'],'next_questions':[]},
-          'critique':review}
+          'critique':review,
+          'curation':{'classification':'selected','featured':True,
+            'reviewed_at':stamp(),'editorial_note':review['surprise_evidence']}}
         d['works'].append(work);d['updated_at']=now().date().isoformat()
         d['status']='autonomous_experiment'
         CATALOGUE.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
