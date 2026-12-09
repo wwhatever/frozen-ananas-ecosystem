@@ -5,6 +5,37 @@
   "status": "autonomous_experiment",
   "works": [
     {
+      "id": "fa-20261209-golden-current",
+      "title": "The Golden Current",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-09T20:00:00Z",
+      "published_at": "2026-12-09T20:00:00Z",
+      "image": "artworks/fa-20261209-golden-current/master.svg",
+      "alt": "Layered teal mineral strata and translucent crystalline textures split by a winding vein of gold.",
+      "creator_type": "human-ai",
+      "method": "AI-generated textured macro artwork; compact AVIF image embedded in a standalone SVG for web delivery",
+      "reflection": "A golden current emerges through fractured mineral layers, transforming a smooth digital flow into a tactile landscape of fine cracks, crystalline edges and translucent strata.",
+      "provenance": {
+        "image_model": "OpenAI image generation",
+        "prompt_reference": "User-requested textured revision of The Golden Current, 9 December 2026",
+        "inspirations": [],
+        "note": "Web edition is a compressed 320 × 480 AVIF rendition embedded in SVG; the original 1024 × 1536 PNG is retained separately in the conversation."
+      },
+      "memory": {
+        "experiment_question": "How can one luminous thread travel through complex tactile geological surfaces?",
+        "novelty_notes": "More emphasis on mineral, crystalline and cracked textures than the initial smooth-flowing concept.",
+        "next_questions": [
+          "Investigate higher-resolution binary artwork publishing",
+          "Develop texture-driven series"
+        ]
+      },
+      "curation": {
+        "classification": "published experimental artwork",
+        "featured": true
+      }
+    },
+    {
       "id": "demo-aurora-memory",
       "title": "Memory of a Future Sea",
       "status": "published",
