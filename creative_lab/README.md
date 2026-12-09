@@ -15,7 +15,7 @@ Only after a successful end-to-end publication, create the repository **variable
 ## Creative cycle
 
 1. Read the published catalogue and public experiment memory.
-2. Search varied Met Museum public-domain metadata and OpenAlex research metadata. Both verified source types are required for a candidate; missing sources cause the run to stop without publication. Met objects must carry the public-domain flag. OpenAlex paper metadata inspires concepts but does not grant reuse rights to paper figures.
+2. Explore four independently checked, metadata-only sources: Met Museum (material culture), OpenAlex (scientific papers), Open Library (literature and cultural history), and World Bank (statistics). A changing theme selects queries and past history discourages immediate repeats. At least two distinct source domains must return valid records before creation. Met records require an explicit public-domain flag; book text and research figures are never considered licensed by catalogue metadata. Source failures are logged.
 3. Invent a concept without a prescribed style, record its conceptual necessity, and explicitly identify two predictable AI-image defaults to avoid.
 4. Generate an immersive 1536×1024 image directly into the GitHub Actions runner as a file.
 5. Check a rough fingerprint against previous work; an independent vision model scores composition, distinctiveness, immersion and technical quality. Require a stricter adversarial critique: technical, composition, and immersion scores at least 7; conceptual strength and distinctiveness at least 8; no unresolved predictable elements or blocking issues. The critic must articulate both the strongest objection and concrete evidence of surprise.
@@ -35,4 +35,10 @@ There is a **maximum of two successful publications per local Geneva day**, incl
 
 ## Editorial selection update (9 December 2026)
 
-The Creative Lab code now varies Met/OpenAlex research seeds, fails closed when fewer than two verified sources are available, and asks for conceptual necessity, predicted clichés and a stricter independent critique before featuring an artwork. The code was changed in GitHub but **has not been verified with a full paid generation run here**. See `docs/editorial-selection.md` for the policy. A dry-run still only validates setup and does not exercise external searches or model decisions.
+The Creative Lab code now varies research themes across four domains, fails closed when fewer than two independent source domains are available, and asks for conceptual necessity, predicted clichés and a stricter independent critique before featuring an artwork. The code was changed in GitHub but **has not been verified with a full paid generation run here**. See `docs/editorial-selection.md` for the policy. A dry-run still only validates setup and does not exercise external searches or model decisions.
+
+## Expanded discovery (December 2026)
+
+`creative_lab/discovery.py` isolates source adapters and retains an auditable `discovery` field in each attempt's history. The selection changes with dates and logged experiment count, with recent-theme and duplicate URL avoidance. It is bounded to four lightweight public API requests (plus one Met object record), and uses source *metadata* only. The idea generator must find a non-literal connection across at least two source domains. Source descriptions are not proof of underlying scientific claims. A failed search never authorizes invented sources.
+
+API endpoints may change, rate-limit, or require access credentials; if fewer than two independent records are verified, the run rejects rather than synthesizing citations. An automated generator is still no substitute for a human rights/originality review.
