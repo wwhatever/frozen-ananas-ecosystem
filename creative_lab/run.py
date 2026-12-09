@@ -6,6 +6,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
 from PIL import Image
+from .discovery import discover as discover_sources
 
 ROOT=Path(__file__).resolve().parent.parent
 CATALOGUE=ROOT/'gallery.json'
@@ -49,39 +50,6 @@ def get_optional(url,params=None):
     except (requests.RequestException,ValueError) as e:
         LOG.warning('Optional inspiration source unavailable: %s',type(e).__name__)
         return None
-def discover():
-    """Explore varying metadata-only inspirations, retaining explicit source checks."""
-    sources=[]
-    seeds=[
-      ('mending textile','material perception tactile visual'),
-      ('architectural fragment','cognitive maps memory perception'),
-      ('ceramic vessel','emergence pattern formation mathematics'),
-      ('musical instrument','acoustic ecology physical resonance'),
-      ('woven basket','collective behavior distributed systems'),
-      ('ancient tool','embodied cognition affordances')
-    ]
-    seed=seeds[(now().date().toordinal()+len(past()))%len(seeds)]
-    met_search=get_optional('https://collectionapi.metmuseum.org/public/collection/v1/search',
-      {'q':seed[0],'isPublicDomain':'true'})
-    ids=met_search.get('objectIDs') or [] if isinstance(met_search,dict) else []
-    if ids:
-        candidate=ids[(now().date().toordinal()+len(past()))%min(len(ids),100)]
-        met=get_optional('https://collectionapi.metmuseum.org/public/collection/v1/objects/'+str(candidate))
-        if isinstance(met,dict) and met.get('isPublicDomain') is True and met.get('objectURL'):
-            sources.append({'source':'Met Museum','title':str(met.get('title',''))[:160],
-              'url':str(met['objectURL'])[:500],'retrieval':'live',
-              'public_domain':True,'rights_check':'Met API isPublicDomain true; metadata inspiration only',
-              'object_id':met.get('objectID')})
-    works=get_optional('https://api.openalex.org/works',
-      {'search':seed[1],'per-page':10})
-    results=works.get('results') or [] if isinstance(works,dict) else []
-    if results:
-        p=results[(now().date().toordinal()+len(past()))%len(results)]
-        if p.get('id') and p.get('display_name'):
-            sources.append({'source':'OpenAlex','title':str(p['display_name'])[:160],
-              'url':str(p['id'])[:500],'retrieval':'live',
-              'rights_check':'Research metadata used for conceptual inspiration only; figures not licensed for reuse'})
-    return sources
 def api(endpoint,payload,timeout=180):
     if not KEY:raise RuntimeError('Missing OPENAI_API_KEY')
     r=SESSION.post('https://api.openai.com/v1/'+endpoint,json=payload,
@@ -110,7 +78,7 @@ connections, never copy images or imitate a recognizable artist. Avoid harmful, 
 No fixed house style. Avoid repetition. Avoid default AI-art spectacle, cinematic glow, generic surreal landscapes and shallow symbolism unless transformed in a genuinely unexpected way. Reply ONLY valid JSON with title (2-8 words),
 reflection (one poetic sentence), idea (two sentences), image_prompt (80-160 words of
 precise visual directions with no text or watermark), difference_from_earlier_work (one sentence), obvious_outputs (array of 2 likely generic model defaults this concept must avoid), conceptual_necessity (one sentence explaining why this visual form matters).
-Aim for high visual quality, conceptual surprise and an immersive image.
+Draw a non-literal conceptual connection between at least two of the cited source domains. Do not imply that titles alone establish a research finding. Sources may be inspiration without direct depiction; do not recreate book text, paper figures, or museum images. Identify the connected source URLs in the idea where useful. Aim for high visual quality, conceptual surprise and an immersive image.
 Context: '''+json.dumps({'sources':sources,'previous':previous,'experiments':past()[-8:]},ensure_ascii=False)[:10500]
     obj=json_answer(response_text(api('responses',{'model':TEXT_MODEL,'input':prompt,'max_output_tokens':2500},120)))
     for field in ('title','reflection','idea','image_prompt','difference_from_earlier_work','conceptual_necessity'):
@@ -197,8 +165,9 @@ def main():
     identifier='fa-'+now().strftime('%Y%m%d%H%M%S')+'-'+uuid.uuid4().hex[:6]
     event={'id':identifier,'created_at':stamp(),'status':'started'}
     try:
-        sources=discover();event['sources']=sources
-        if len(sources)<2:raise Rejected('Insufficient verified cross-disciplinary sources; do not invent provenance')
+        sources,discovery=discover_sources(get_optional,past());event['sources']=sources
+        event['discovery']=discovery
+        if len({s.get('domain') for s in sources})<2:raise Rejected('Insufficient verified cross-disciplinary sources; do not invent provenance')
         concept=invent(d,sources);event['concept']=concept
         img=generate(concept['image_prompt']);bits=fingerprint(img)
         duplicate=near_duplicate(bits,d)
