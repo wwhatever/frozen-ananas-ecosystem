@@ -6,16 +6,17 @@ An open-ended autonomous art ecosystem, not a conventional storefront.
 
 ## Current implementation
 
-- Responsive, artwork-first editorial site with a restrained warm-stone palette.
+- Immersive dark homepage with a discreet navigation to Archive, About and Process.
 - Dynamic gallery fed by `gallery.json`. Newest published piece appears first, earlier releases remain in an archive.
-- Empty catalogue: **no autonomous artworks have been published yet.**
+- Live catalogue includes one AI-generated publication (Aurora of Hidden Grain) and four explicitly labelled procedural SVG demonstrations, as observed on 9 December 2026.
+- Archive and individual artwork views expose each work's publication date, concept, provenance and critique (when available).
 - `scripts/validate-gallery.mjs` validates catalogue records and image asset paths.
 - GitHub Actions validation for gallery changes.
 - [Creative Lab integration specification](docs/creative-lab.md).
 
 ## Not yet operational
 
-The n8n orchestration pipeline, AI image generation API, persistent creative memory, exploratory source discovery (Met Museum / OpenAlex), independent artistic evaluation, similarity detection and automated GitHub publication are **not** implemented. The current site does not autonomously generate artworks.
+The repository now contains one AI-generated publication with recorded provenance and critique. The website is a static viewer of this data; it does not independently execute generation. Scheduled orchestration, durable memory, similarity detection, repeatable generation and publication runs, credentials and failure handling require separate verification before being described as operational.
 
 ## Creative principles
 
@@ -29,7 +30,7 @@ The n8n orchestration pipeline, AI image generation API, persistent creative mem
 
 ## Integration
 
-See [docs/creative-lab.md](docs/creative-lab.md) for the n8n pipeline, catalogue data contract, validation, and requirements. The first milestone is a single end-to-end autonomous creation published to the GitHub Pages gallery with review, logs and rollback.
+See [docs/creative-lab.md](docs/creative-lab.md) for the n8n pipeline, catalogue data contract, validation, and requirements. The next milestone is to verify the end-to-end workflow, secrets, validation, history, recovery and repeatability without assuming that a published entry proves a fully autonomous production pipeline.
 
 ## Local preview and validation
 
