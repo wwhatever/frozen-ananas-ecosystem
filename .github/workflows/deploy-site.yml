@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - index.html
+      - archive.html
+      - artwork.html
+      - site.js
+      - site.css
       - gallery.json
       - artworks/**
 permissions:
