@@ -36,6 +36,34 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:25px clamp(25
 @media(max-width:900px){.hero-side{display:none}.statement{grid-template-columns:1fr}.detail-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}.art-ui{top:44%}}
 @media(max-width:600px){#stage{min-height:600px}nav{padding-top:23px}.nav-right{gap:17px;font-size:10px}.nav-right a:last-child{display:none}.hero-copy{bottom:95px}h1{font-size:clamp(61px,13vw,85px)}.hero-copy p{max-width:320px}.art-ui{right:20px;top:31%;gap:9px}.art-ui button{font-size:9px;padding:10px 13px}.art-ui .hint{display:none}.panel{padding-top:80px;padding-bottom:90px}.detail-grid,.gallery{grid-template-columns:1fr}.detail-grid{margin-top:65px;gap:34px}.section-top{margin-bottom:36px}footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Artwork is discoverable immediately in the first viewport. */
+.preview-dock{position:absolute;z-index:5;left:clamp(24px,4.7vw,75px);right:clamp(24px,4.7vw,75px);bottom:18px;display:flex;align-items:end;justify-content:space-between;gap:20px;pointer-events:none}
+.preview-dock>*{pointer-events:auto}
+.dock-label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#d7d8dd;margin-bottom:9px;text-shadow:0 2px 8px #000}
+.dock-cards{display:flex;gap:9px}
+.dock-card{width:76px;height:89px;padding:0;border:1px solid rgba(255,255,255,.3);border-radius:4px;overflow:hidden;background:#1f2330;transition:transform .2s,border-color .2s;box-shadow:0 6px 20px #0005}
+.dock-card:hover{transform:translateY(-7px);border-color:#fff}
+.dock-card img{width:100%;height:100%;object-fit:cover}
+.dock-open{padding:12px 20px;border:1px solid rgba(255,255,255,.5);background:rgba(10,13,23,.5);backdrop-filter:blur(16px);border-radius:100px;text-transform:uppercase;letter-spacing:.12em;font-size:10px}
+.dock-open:hover{background:rgba(245,245,255,.2)}
+#stage .hero-copy{bottom:clamp(145px,19vh,208px)}
+#stage .scroll-tag{display:none}
+.gallery-overlay[hidden]{display:none}
+.gallery-overlay{position:fixed;inset:0;z-index:20;background:rgba(6,9,18,.96);backdrop-filter:blur(18px);overflow-y:auto;padding:90px clamp(24px,5vw,80px) 50px}
+.overlay-bar{position:fixed;z-index:25;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:25px clamp(24px,5vw,80px);background:#0a0d17e8;border-bottom:1px solid var(--line)}
+.overlay-bar span{font-size:12px;letter-spacing:.17em;text-transform:uppercase}
+.overlay-close{font-size:12px;letter-spacing:.15em;text-transform:uppercase;border:1px solid #ffffff55;background:transparent;border-radius:100px;padding:11px 17px}
+.overlay-gallery{max-width:1450px;margin:30px auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.overlay-gallery figure{margin:0}.overlay-gallery img{width:100%;aspect-ratio:4/5;display:block;object-fit:contain;background:#222532}
+.overlay-gallery figcaption{margin-top:13px;display:flex;flex-direction:column;gap:7px}
+.overlay-gallery strong{font-family:Georgia,serif;font-weight:400;font-size:20px}
+.overlay-gallery small{font-size:10px;color:#aeb0bd;text-transform:uppercase;letter-spacing:.1em}
+.overlay-gallery p{font-size:12px;color:#b7b8c1;line-height:1.65;margin:4px 0 0}
+body.overlay-active{overflow:hidden}
+@media(max-width:900px){.overlay-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#stage .hero-copy{bottom:165px}.hero-copy h1{font-size:clamp(50px,11vw,76px)}.hero-copy p{font-size:12px;max-width:270px}.dock-card{width:54px;height:68px}.dock-cards{gap:6px}.dock-open{font-size:9px;padding:10px 13px}.preview-dock{bottom:15px;align-items:end}.overlay-gallery{grid-template-columns:1fr}.gallery-overlay{padding-top:95px}}
+@media(max-height:720px){#stage .hero-copy{bottom:130px}.hero-copy h1{font-size:clamp(48px,7vw,90px);margin-bottom:15px}.dock-card{width:51px;height:62px}.preview-dock{bottom:10px}}
 </style>
 </head>
 <body>
@@ -44,8 +72,9 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:25px clamp(25
 <nav><a href="#stage" class="logo">Frozen Ananas</a><div class="nav-right"><a href="#concept">The experiment</a><a href="#archive">Archive</a><a href="https://github.com/wwhatever/frozen-ananas-ecosystem" rel="noopener noreferrer">Source ↗</a></div></nav>
 <div class="art-ui"><button id="evolve" type="button" aria-label="Generate another composition">Evolve ↗</button><button id="motion" type="button" aria-pressed="true">Pause motion</button><span class="hint">Move your pointer · explore</span></div>
 <div class="hero-copy"><div><div class="eyebrow">A living experiment / 001</div><h1>Beyond<br>the expected.</h1><p>Not a static gallery. A space that changes as you encounter it. Move, observe, intervene — the artwork is already happening.</p></div><div class="hero-side">No fixed style<br>No final form<br>Always becoming</div></div>
-<div class="scroll-tag">Scroll to enter ↓</div>
+<div class="preview-dock"><div><div class="dock-label">Explore the emerging archive <span id="dock-count"></span></div><div class="dock-cards" id="dock-cards"></div></div><button class="dock-open" id="open-gallery" type="button">Enter gallery ↗</button></div>
 </section>
+<div id="gallery-overlay" class="gallery-overlay" role="dialog" aria-modal="true" aria-label="Artwork gallery" hidden><div class="overlay-bar"><span>Frozen Ananas / Works</span><button id="close-gallery" class="overlay-close" type="button">Close ×</button></div><div id="overlay-gallery" class="overlay-gallery"></div></div>
 <main>
 <section class="panel" id="concept"><div class="section-top"><span>01 / The experiment</span><span>Art as a process</span></div><div class="statement"><span class="small">Frozen Ananas</span><div><h2>What if a work of art could keep becoming?</h2><p>Frozen Ananas explores curiosity without a predetermined destination. Its future creative engine will encounter ideas, remember experiments, question its own patterns and publish what emerges. The interactive artwork above is an original procedural canvas — the first expression of this idea, not a claim that the autonomous AI lab is already running.</p></div></div>
 <div class="detail-grid"><div class="detail"><h3>01 — Encounter</h3><p>New influences from art, science and unexpected connections, recorded with their sources.</p></div><div class="detail"><h3>02 — Remember</h3><p>Preserve a living memory of previous works, unfinished questions and failed experiments.</p></div><div class="detail"><h3>03 — Transform</h3><p>Generate, critique and explore directions beyond the familiar, without locking into a house style.</p></div><div class="detail"><h3>04 — Emerge</h3><p>Publish new creations, their context and traces of how they came to exist.</p></div></div></section>
@@ -115,12 +144,33 @@ window.addEventListener('resize',resize,{passive:true});resize();setPlay(!reduce
 })();
 (async()=>{
 const gallery=document.getElementById('gallery'),empty=document.getElementById('empty');
+const dialog=document.getElementById('gallery-overlay');
+const openButton=document.getElementById('open-gallery'),closeButton=document.getElementById('close-gallery');
+const openGallery=()=>{dialog.hidden=false;document.body.classList.add('overlay-active');closeButton.focus()};
+const closeGallery=()=>{dialog.hidden=true;document.body.classList.remove('overlay-active');openButton.focus()};
+openButton.addEventListener('click',openGallery);closeButton.addEventListener('click',closeGallery);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dialog.hidden)closeGallery()});
+dialog.addEventListener('click',e=>{if(e.target===dialog)closeGallery()});
+
 try{
 const r=await fetch('./gallery.json',{cache:'no-store'});if(!r.ok)return;const data=await r.json();if(!Array.isArray(data.works))return;
 const safe=s=>typeof s==='string'&&s&&!s.startsWith('/')&&!s.startsWith('//')&&!s.includes('..')&&!s.includes('\\')&&!/^[a-z][a-z0-9+.-]*:/i.test(s);
 const works=data.works.filter(x=>x&&x.status==='published'&&safe(x.image)&&typeof x.title==='string').sort((a,b)=>Date.parse(b.published_at||0)-Date.parse(a.published_at||0));
 document.getElementById('count').textContent=(works.some(x=>x.demo)?'Demo archive / ':'Works / ')+String(works.length).padStart(3,'0');
-if(!works.length)return;
+document.getElementById('dock-count').textContent=' / '+String(works.length).padStart(2,'0');
+if(!works.length){document.getElementById('dock-cards').textContent='Awaiting first release';return;}
+for(const work of works.slice(0,4)){
+ const b=document.createElement('button');b.type='button';b.className='dock-card';b.title=work.title+(work.demo?' (demo)':'');
+ const im=document.createElement('img');im.src=work.image;im.alt=work.title;b.append(im);b.addEventListener('click',openGallery);
+ document.getElementById('dock-cards').append(b);
+}
+for(const work of works){
+ const fig=document.createElement('figure'),im=document.createElement('img'),cap=document.createElement('figcaption');
+ const title=document.createElement('strong'),meta=document.createElement('small'),reflection=document.createElement('p');
+ im.src=work.image;im.alt=work.alt||work.title;im.loading='lazy';title.textContent=work.title;meta.textContent=work.demo?'Demo artwork / not autonomous':'Published artwork';reflection.textContent=work.reflection||'';
+ cap.append(title,meta,reflection);fig.append(im,cap);document.getElementById('overlay-gallery').append(fig);
+}
+
 empty.hidden=true;empty.style.display='none';
 for(const work of works){
 const fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption'),title=document.createElement('span'),meta=document.createElement('small');
