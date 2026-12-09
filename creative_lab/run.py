@@ -13,6 +13,7 @@ CATALOGUE=ROOT/'gallery.json'
 HISTORY=ROOT/'creative_lab/history.jsonl'
 MODE=os.getenv('FA_MODE','dry-run')
 MANUAL=os.getenv('FA_MANUAL_REQUEST','false').lower()=='true'
+OUTCOME=ROOT/'creative_lab/outcome.json'
 TEXT_MODEL=os.getenv('FA_TEXT_MODEL','gpt-5.5')
 IMAGE_MODEL=os.getenv('FA_IMAGE_MODEL','gpt-image-2.5-flare')
 KEY=os.getenv('OPENAI_API_KEY','')
@@ -41,6 +42,9 @@ def count_today(d):
 def past():
     if not HISTORY.exists():return []
     return [json.loads(s) for s in HISTORY.read_text(encoding='utf-8').splitlines()[-15:] if s.strip()]
+def write_outcome(status, reason='', artwork_id=''):
+    OUTCOME.write_text(json.dumps({'status':status,'reason':reason,'artwork_id':artwork_id},ensure_ascii=False)+'\n',encoding='utf-8')
+
 def log_event(event):
     HISTORY.parent.mkdir(parents=True,exist_ok=True)
     with HISTORY.open('a',encoding='utf-8') as f:f.write(json.dumps(event,ensure_ascii=False)+'\n')
@@ -113,6 +117,25 @@ def preflight(concept, sources):
     result['approved']=valid
     return result
 
+def revise_concept(concept, review, sources):
+    """One text-only revision; never retries image generation."""
+    prompt=('Revise this rejected visual art proposal once to address the specific critical objections. '
+      'Preserve the intended conceptual link between the cited source domains. '
+      'Do not copy recognizable artworks or make unsupported scientific claims. '
+      'Return ONLY valid JSON with title, reflection, idea, image_prompt, '
+      'difference_from_earlier_work, obvious_outputs (at least 2), and conceptual_necessity. '
+      'The image_prompt should be 80-160 words and describe one coherent original image. '
+      'Do not simply inflate poetic language; make a concrete change in visual structure. '
+      'Proposal and critique: '+json.dumps({'concept':concept,'review':review,'sources':sources},ensure_ascii=False)[:14000])
+    obj=json_answer(response_text(api('responses',{'model':TEXT_MODEL,'input':prompt,'max_output_tokens':2500},120)))
+    for field in ('title','reflection','idea','image_prompt','difference_from_earlier_work','conceptual_necessity'):
+        if not isinstance(obj.get(field),str) or not obj[field].strip():raise Rejected('Incomplete revised concept: '+field)
+        obj[field]=obj[field][:2000]
+    if not isinstance(obj.get('obvious_outputs'),list) or len(obj['obvious_outputs'])<2 or any(not isinstance(v,str) or not v.strip() for v in obj['obvious_outputs'][:2]):
+        raise Rejected('Revised concept failed to name predictable defaults')
+    obj['obvious_outputs']=obj['obvious_outputs'][:3]
+    return obj
+
 def generate(prompt):
     result=api('images/generations',{'model':IMAGE_MODEL,'size':'1536x1024','quality':'medium','n':1,
       'prompt':'An original full-bleed immersive image. No writing, logos, frames, mockups or borders. '+prompt},240)
@@ -184,11 +207,14 @@ def main():
     logging.basicConfig(level=logging.INFO,format='%(levelname)s %(message)s')
     if MODE not in ('dry-run','publish'):raise RuntimeError('Invalid FA_MODE')
     d=catalogue()
+    write_outcome('started')
     total=count_today(d)
     if total>=2 and not MANUAL:
-        LOG.info('Already published 2 artworks today in Geneva; skipping automatic attempt');return
+        LOG.info('Already published 2 artworks today in Geneva; skipping automatic attempt')
+        write_outcome('skipped','Automatic daily publication cap reached');return
     if MODE=='dry-run':
-        LOG.info('DRY RUN passed: %s live publications today, no API requests',total);return
+        LOG.info('DRY RUN passed: %s live publications today, no API requests',total)
+        write_outcome('dry_run','Validated without calling the paid API');return
     if not KEY:raise RuntimeError('OPENAI_API_KEY secret missing')
     # A single paid creative attempt per Geneva calendar day; prevent repeated failed image charges.
     today=now().astimezone(TZ).date()
@@ -201,7 +227,8 @@ def main():
         except (KeyError,TypeError,ValueError):
             continue
     if attempts>=1 and not MANUAL:
-        LOG.info('Daily cost guard: %s attempts already recorded; skipping automatic attempt',attempts);return
+        LOG.info('Daily cost guard: %s attempts already recorded; skipping automatic attempt',attempts)
+        write_outcome('skipped','Automatic attempt quota reached');return
     if MANUAL:
         LOG.info('Explicit manual request: one creative attempt permitted; automatic daily limits bypassed')
     identifier='fa-'+now().strftime('%Y%m%d%H%M%S')+'-'+uuid.uuid4().hex[:6]
@@ -213,7 +240,13 @@ def main():
         concept=invent(d,sources);event['concept']=concept
         concept_review=preflight(concept,sources);event['preflight']=concept_review
         if not concept_review['approved']:
-            raise Rejected('Concept rejected before image generation; no image API charge')
+            LOG.info('First concept rejected; applying one text-only revision')
+            concept=revise_concept(concept,concept_review,sources)
+            event['revised_concept']=concept
+            revised_review=preflight(concept,sources)
+            event['revised_preflight']=revised_review
+            if not revised_review['approved']:
+                raise Rejected('Concept and single text-only revision rejected; no image API charge')
         img=generate(concept['image_prompt']);bits=fingerprint(img)
         duplicate=near_duplicate(bits,d)
         if duplicate:raise Rejected('Approximate duplicate of '+str(duplicate))
@@ -240,18 +273,21 @@ def main():
         d['status']='autonomous_experiment'
         CATALOGUE.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         event['status']='published';event['image_path']=work['image']
+        write_outcome('published','',identifier)
         LOG.info('Published: %s',identifier)
         if os.getenv('GITHUB_STEP_SUMMARY'):
             with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as summary:
-                summary.write('## Artwork published\\n\\n'+concept['title']+' (`'+identifier+'`)\\n')
+                summary.write('## Artwork published\n\n'+concept['title']+' (`'+identifier+'`)\n')
     except Rejected as ex:
         event['status']='rejected';event['reason']=str(ex)
+        write_outcome('rejected',str(ex),identifier)
         LOG.warning('No publication: %s',ex)
         if os.getenv('GITHUB_STEP_SUMMARY'):
             with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as summary:
-                summary.write('## No artwork published\\n\\nCreative attempt rejected: '+str(ex)+'\\n\\nThe workflow completed, but the homepage will not gain a new artwork.\\n')
+                summary.write('## No artwork published\n\nCreative attempt rejected: '+str(ex)+'\n\nNo new artwork is available on the homepage.\n')
     except Exception as ex:
         event['status']='failed';event['reason']=str(ex)[:400]
+        write_outcome('failed',event['reason'],identifier)
         log_event(event);raise
     log_event(event)
 if __name__=='__main__':main()
