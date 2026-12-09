@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "Frozen Ananas",
   "updated_at": "2026-12-09",
-  "status": "demo_mode",
+  "status": "autonomous_experiment",
   "works": [
     {
       "id": "demo-aurora-memory",
@@ -102,6 +102,53 @@
         "next_questions": [
           "Connect real Creative Lab generation"
         ]
+      }
+    },
+    {
+      "id": "fa-20261209172353-bea6db",
+      "title": "Aurora of Hidden Grain",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-09T17:23:53Z",
+      "published_at": "2026-12-09T17:24:34Z",
+      "image": "artworks/fa-20261209172353-bea6db/master.jpg",
+      "alt": "A polar mineral plain reveals its material anatomy through drifting auroral light, turning hardness, porosity, and layering into visible color fields. Instead of objects being touched, the landscape itself performs touch as a luminous forecast of what it is made from.",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world",
+      "reflection": "The sky combs the earth until every buried structure begins to glow.",
+      "fingerprint": "0000000000000111000000001001011000000001100011010000000111111111000011111111111111111110111111111111111100001111111111110000011111111100000000011111111000000000111111100000000010011101101111111111100000001111011000000000001100011100000000010011110000000000",
+      "provenance": {
+        "image_model": "gpt-image-2.5-flare",
+        "concept_model": "gpt-5.5",
+        "prompt_reference": "creative_lab/history.jsonl:fa-20261209172353-bea6db",
+        "inspirations": [
+          {
+            "source": "OpenAlex",
+            "title": "Predicting Visual Perception of Material Structure in Virtual Environments",
+            "url": "https://openalex.org/W2552490807",
+            "retrieval": "live"
+          }
+        ]
+      },
+      "memory": {
+        "experiment_question": "A polar mineral plain reveals its material anatomy through drifting auroral light, turning hardness, porosity, and layering into visible color fields. Instead of objects being touched, the landscape itself performs touch as a luminous forecast of what it is made from.",
+        "novelty_notes": "This replaces the rejected glass savannah and animal-like forms with a quieter polar mineral plain where auroral illumination reveals hidden structure.",
+        "next_questions": []
+      },
+      "critique": {
+        "approved": true,
+        "scores": {
+          "composition": 9,
+          "distinctiveness": 8,
+          "immersive_impact": 9,
+          "technical_quality": 8
+        },
+        "issues": [
+          "Slightly familiar aurora landscape framing",
+          "Some foreground porous textures feel a bit exaggerated"
+        ],
+        "blocking_issues": [],
+        "reason": "The artwork strongly realizes the polar mineral plain concept with compelling depth, visible material layering, porous textures, and luminous auroral color fields without material flaws."
       }
     }
   ]
