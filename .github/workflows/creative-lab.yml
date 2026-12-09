@@ -83,6 +83,25 @@ jobs:
           git commit -m 'Creative Lab: record autonomous experiment'
           git push origin HEAD:main
           echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Verify requested publication outcome
+        if: always() && env.FA_MODE == 'publish' && steps.creative.outcome == 'success'
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          path=Path('creative_lab/outcome.json')
+          if not path.exists():
+              print('::error::Creative Lab did not write its outcome record')
+              sys.exit(1)
+          outcome=json.loads(path.read_text())
+          status=outcome.get('status')
+          reason=outcome.get('reason','')
+          print(f'Creative Lab outcome: {status}; {reason}')
+          if status != 'published':
+              print(f'::error::No artwork published: {status} — {reason}')
+              sys.exit(1)
+          print('New artwork recorded in the gallery.')
+          PY
       - name: Report creative engine failure after saving experiment log
         if: steps.creative.outcome == 'failure'
         run: exit 1
