@@ -1,10 +1,6 @@
 name: Frozen Ananas Autonomous Creative Lab
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'creative_lab/publish-request.txt'
   workflow_dispatch:
     inputs:
       mode:
@@ -29,15 +25,14 @@ jobs:
   create:
     outputs:
       artwork_published: ${{ steps.commit.outputs.artwork_published }}
-    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     env:
-      FA_MODE: ${{ github.event_name == 'push' && 'publish' || inputs.mode }}
-      FA_EXPLICIT_SECOND_ATTEMPT: ${{ github.event_name == 'push' && 'true' || 'false' }}
+      FA_MODE: ${{ inputs.mode }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       FA_TEXT_MODEL: gpt-5.5
       FA_IMAGE_MODEL: gpt-image-2.5-flare
