@@ -62,7 +62,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:5px}
 <div id="scenes" aria-hidden="true"></div>
 <canvas id="particles" aria-hidden="true"></canvas>
 <div class="top"><a href="./index.html" class="wordmark" aria-label="Frozen Ananas home">Frozen Ananas</a><div class="top-right"><nav class="site-menu" aria-label="Site navigation"><a href="./archive.html">Archive</a><a href="./about.html">About</a><a href="./process.html">Process</a></nav><div class="top-note">An evolving art experiment<br><span id="art-counter">00 / 00</span></div></div></div>
-<div id="intro"><div class="intro-lines"><div class="small">Frozen Ananas / A living experiment</div><h1>Nothing stays<br>still.</h1><p>An artwork is not an object to reach. It is a world to enter.</p></div></div>
+<div id="intro"><div class="intro-lines"><div class="small">Frozen Ananas / A living experiment</div><h1>Nothing stays<br>still.</h1><p>An open experiment in creation. Only the unexpected makes it into the gallery.</p></div></div>
 <div id="art-info" aria-live="polite"><div id="work-label" class="label">Experimental world</div><h2 id="work-title"></h2><p id="work-reflection"></p></div>
 <div id="status">Entering the experiment</div>
 <div class="controls">
@@ -144,8 +144,8 @@ size();raf=requestAnimationFrame(animate);
  const res=await fetch('./gallery.json',{cache:'no-store'});if(!res.ok)throw Error('Catalogue unavailable');
  const data=await res.json();
  if(!Array.isArray(data.works))throw Error('Invalid catalogue');
- works=data.works.filter(w=>w&&w.status==='published'&&safePath(w.image)&&typeof w.title==='string').sort((a,b)=>Date.parse(b.published_at||0)-Date.parse(a.published_at||0));
- if(!works.length){status.textContent='The first autonomous world is still to emerge';intro.classList.add('visible');qs('next').disabled=true;return}
+ works=data.works.filter(w=>w&&w.status==='published'&&w.curation?.featured===true&&!w.demo&&safePath(w.image)&&typeof w.title==='string').sort((a,b)=>Date.parse(b.published_at||0)-Date.parse(a.published_at||0));
+ if(!works.length){status.textContent='';intro.classList.add('visible');qs('next').disabled=true;qs('pause').disabled=true;qs('art-counter').textContent='IN PROGRESS';return}
  sceneNodes=works.map(addScene);status.hidden=true;show(0);startCycle();
  }catch(e){status.textContent='The creative archive is temporarily unavailable'}
 })();
