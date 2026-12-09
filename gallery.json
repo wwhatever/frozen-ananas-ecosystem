@@ -7,7 +7,7 @@
     {
       "id": "fa-20261209-golden-current",
       "title": "The Golden Current",
-      "status": "published",
+      "status": "draft",
       "demo": false,
       "created_at": "2026-12-09T20:00:00Z",
       "published_at": "2026-12-09T20:00:00Z",
@@ -20,7 +20,7 @@
         "image_model": "OpenAI image generation",
         "prompt_reference": "User-requested textured revision of The Golden Current, 9 December 2026",
         "inspirations": [],
-        "note": "Web edition is a compressed 320 × 480 AVIF rendition embedded in SVG; the original 1024 × 1536 PNG is retained separately in the conversation."
+        "note": "Temporarily withdrawn: web encoding was only 320×480 and looked pixelated. Original master is 1024×1536 PNG; re-upload as a real image asset required."
       },
       "memory": {
         "experiment_question": "How can one luminous thread travel through complex tactile geological surfaces?",
@@ -32,7 +32,7 @@
       },
       "curation": {
         "classification": "published experimental artwork",
-        "featured": true
+        "featured": false
       }
     },
     {
