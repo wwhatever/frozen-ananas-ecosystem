@@ -153,7 +153,7 @@ size();raf=requestAnimationFrame(animate);
  const data=await res.json();
  if(!Array.isArray(data.works))throw Error('Invalid catalogue');
  works=data.works.filter(w=>w&&w.status==='published'&&w.curation?.featured===true&&!w.demo&&safePath(w.image)&&typeof w.title==='string').sort((a,b)=>Date.parse(b.published_at||0)-Date.parse(a.published_at||0));
- if(!works.length){status.textContent='';intro.classList.add('visible');qs('next').hidden=true;qs('pause').hidden=true;qs('art-counter').textContent='EXPERIMENT IN PROGRESS';return}
+ if(!works.length){status.textContent='No featured artworks yet — see the archive';intro.classList.add('visible');qs('next').hidden=true;qs('pause').hidden=true;qs('art-counter').textContent='EXPERIMENT IN PROGRESS';return}
  qs('ambient').hidden=true;sceneNodes=works.map(addScene);status.hidden=true;show(0);startCycle();
  }catch(e){status.textContent='The creative archive is temporarily unavailable'}
 })();
