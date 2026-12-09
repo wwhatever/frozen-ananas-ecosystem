@@ -1,0 +1,5 @@
+one-shot publish request
+requested: 2026-12-09
+mode: publish
+source: user command in ChatGPT
+The Creative Lab may reject the candidate. No bypass of curation gate.
