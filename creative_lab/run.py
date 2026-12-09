@@ -87,6 +87,31 @@ Context: '''+json.dumps({'sources':sources,'previous':previous,'experiments':pas
     if not isinstance(obj.get('obvious_outputs'),list) or len(obj['obvious_outputs'])<2 or any(not isinstance(x,str) or not x.strip() for x in obj['obvious_outputs'][:2]):raise Rejected('Concept did not identify predictable defaults')
     obj['obvious_outputs']=obj['obvious_outputs'][:3]
     return obj
+def preflight(concept, sources):
+    """Cheap text-only concept evaluation before a single image request."""
+    task=('Act as a strict independent art editor. Judge the proposed concept BEFORE image generation. '
+      'Do not reward polished language, atmospheric spectacle, or vague metaphors. '
+      'Respond ONLY as JSON with approved (boolean), conceptual_strength (integer 0-10), '
+      'distinctiveness (integer 0-10), strongest_objection (string), '
+      'concrete_surprise (string), predictable_defaults (array of strings), '
+      'and source_connection (string). Reject generic worldbuilding, literal diagrams '
+      'and concepts whose scientific or historical evidence is unsupported by source metadata. '
+      'Approve ONLY if both scores >= 8, there are no unresolved predictable defaults, '
+      'and the sources genuinely motivate the proposed visual form. When unsure, reject. '
+      'No extra attempts. Candidate and sources: '+
+      json.dumps({'concept':concept,'sources':sources},ensure_ascii=False)[:12000])
+    result=json_answer(response_text(api('responses',
+      {'model':TEXT_MODEL,'input':task,'max_output_tokens':1000},90)))
+    valid=(result.get('approved') is True and
+      type(result.get('conceptual_strength')) is int and result['conceptual_strength']>=8 and
+      type(result.get('distinctiveness')) is int and result['distinctiveness']>=8 and
+      isinstance(result.get('predictable_defaults'),list) and not result['predictable_defaults'] and
+      isinstance(result.get('concrete_surprise'),str) and len(result['concrete_surprise'].strip())>=25 and
+      isinstance(result.get('strongest_objection'),str) and len(result['strongest_objection'].strip())>=20 and
+      isinstance(result.get('source_connection'),str) and len(result['source_connection'].strip())>=25)
+    result['approved']=valid
+    return result
+
 def generate(prompt):
     result=api('images/generations',{'model':IMAGE_MODEL,'size':'1536x1024','quality':'medium','n':1,
       'prompt':'An original full-bleed immersive image. No writing, logos, frames, mockups or borders. '+prompt},240)
@@ -162,6 +187,18 @@ def main():
     if MODE=='dry-run':
         LOG.info('DRY RUN passed: %s live publications today, no API requests',total);return
     if not KEY:raise RuntimeError('OPENAI_API_KEY secret missing')
+    # A single paid creative attempt per Geneva calendar day; prevent repeated failed image charges.
+    today=now().astimezone(TZ).date()
+    attempts=0
+    for prior in past():
+        try:
+            started=datetime.fromisoformat(prior['created_at'].replace('Z','+00:00'))
+            if started.astimezone(TZ).date()==today and prior.get('status') in ('published','rejected','failed'):
+                attempts+=1
+        except (KeyError,TypeError,ValueError):
+            continue
+    if attempts>=1:
+        LOG.info('Daily cost guard: an attempt is already recorded today; skipping');return
     identifier='fa-'+now().strftime('%Y%m%d%H%M%S')+'-'+uuid.uuid4().hex[:6]
     event={'id':identifier,'created_at':stamp(),'status':'started'}
     try:
@@ -169,6 +206,9 @@ def main():
         event['discovery']=discovery
         if len({s.get('domain') for s in sources})<2:raise Rejected('Insufficient verified cross-disciplinary sources; do not invent provenance')
         concept=invent(d,sources);event['concept']=concept
+        concept_review=preflight(concept,sources);event['preflight']=concept_review
+        if not concept_review['approved']:
+            raise Rejected('Concept rejected before image generation; no image API charge')
         img=generate(concept['image_prompt']);bits=fingerprint(img)
         duplicate=near_duplicate(bits,d)
         if duplicate:raise Rejected('Approximate duplicate of '+str(duplicate))
