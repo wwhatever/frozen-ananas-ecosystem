@@ -123,8 +123,12 @@ def critique(img,concept):
     encoded=base64.b64encode(tmp.getvalue()).decode('ascii')
     task=('Independently critique this generated artwork. Respond ONLY with JSON: '
       'composition, distinctiveness, immersive_impact, technical_quality: integer 0-10; '
-      'approved: boolean; issues: array of short strings; reason: one sentence. '
-      'Reject visual artefacts, unsafe material and poor composition. '
+      'approved: boolean; issues: array of short strings; blocking_issues: array of strings; reason: one sentence. '
+      'Set approved=true if each score is at least 7 and there are no MATERIAL problems. '
+      'Record minor flaws as advisory issues, not blocking_issues; do not reject excellent work '
+      'for mild busyness, tiny anatomy quirks or slightly excessive highlights. '
+      'Blocking issues include serious visual artifacts, unsafe imagery, major conceptual mismatch '
+      'or poor composition. If unsure whether an issue is material, reject. '
       'Do not claim you can guarantee originality or copyright clearance. '
       'Artwork concept: '+json.dumps({'title':concept['title'],'idea':concept['idea']},ensure_ascii=False))
     result=api('responses',{'model':TEXT_MODEL,'max_output_tokens':1200,'input':[
@@ -134,9 +138,12 @@ def critique(img,concept):
     keys=['composition','distinctiveness','immersive_impact','technical_quality']
     scores={k:obj.get(k) for k in keys}
     issues=obj.get('issues')
-    passed=(obj.get('approved') is True and isinstance(issues,list) and not issues and
+    blocking=obj.get('blocking_issues')
+    passed=(obj.get('approved') is True and isinstance(issues,list) and
+      isinstance(blocking,list) and not blocking and
       all(type(v) is int and 7<=v<=10 for v in scores.values()))
-    return {'approved':passed,'scores':scores,'issues':issues,'reason':str(obj.get('reason',''))[:500]}
+    return {'approved':passed,'scores':scores,'issues':issues,
+      'blocking_issues':blocking,'reason':str(obj.get('reason',''))[:500]}
 def main():
     logging.basicConfig(level=logging.INFO,format='%(levelname)s %(message)s')
     if MODE not in ('dry-run','publish'):raise RuntimeError('Invalid FA_MODE')
