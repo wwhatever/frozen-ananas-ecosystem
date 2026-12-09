@@ -241,9 +241,15 @@ def main():
         CATALOGUE.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         event['status']='published';event['image_path']=work['image']
         LOG.info('Published: %s',identifier)
+        if os.getenv('GITHUB_STEP_SUMMARY'):
+            with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as summary:
+                summary.write('## Artwork published\\n\\n'+concept['title']+' (`'+identifier+'`)\\n')
     except Rejected as ex:
         event['status']='rejected';event['reason']=str(ex)
         LOG.warning('No publication: %s',ex)
+        if os.getenv('GITHUB_STEP_SUMMARY'):
+            with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as summary:
+                summary.write('## No artwork published\\n\\nCreative attempt rejected: '+str(ex)+'\\n\\nThe workflow completed, but the homepage will not gain a new artwork.\\n')
     except Exception as ex:
         event['status']='failed';event['reason']=str(ex)[:400]
         log_event(event);raise
