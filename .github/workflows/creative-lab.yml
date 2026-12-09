@@ -57,6 +57,8 @@ jobs:
           cache: pip
           cache-dependency-path: creative_lab/requirements.txt
       - run: pip install -r creative_lab/requirements.txt
+      - name: Test discovery adapters without network or paid APIs
+        run: python -m unittest creative_lab.test_discovery -v
       - name: Validate existing gallery
         run: node scripts/validate-gallery.mjs
       - name: Generate, critique and stage artwork
