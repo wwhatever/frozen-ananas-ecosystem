@@ -200,9 +200,40 @@
       },
       "curation": {
         "classification": "selected",
-        "featured": true,
+        "featured": false,
         "reviewed_at": "2026-12-09",
         "editorial_note": "Original abstract procedural study. Not an autonomous image-model release."
+      }
+    },
+    {
+      "id": "fa-20261209-tidal-grammar",
+      "title": "Tidal Grammar",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-09T19:50:00Z",
+      "published_at": "2026-12-09T19:50:00Z",
+      "image": "artworks/fa-20261209-tidal-grammar/master.svg",
+      "alt": "A field of fine mineral-blue and bone-white rippling lines, crossed by a luminous ochre seam and small glowing points on a deep teal ground.",
+      "creator_type": "human-ai",
+      "method": "Original parametric SVG artwork generated through a coded creative experiment, not an image-model rendering",
+      "reflection": "The sea tries to write a sentence. Every tide changes its alphabet.",
+      "provenance": {
+        "image_model": "none — original parametric SVG",
+        "concept_model": "GPT-6",
+        "prompt_reference": "User request to publish a new Frozen Ananas artwork, 9 December 2026",
+        "inspirations": []
+      },
+      "memory": {
+        "experiment_question": "Can repetition acquire the quality of language when disrupted by a single luminous fracture?",
+        "novelty_notes": "Algorithmic line fields and controlled interruption; deliberately departs from the earlier figurative aurora imagery.",
+        "next_questions": [
+          "How might a line system evolve in response to its own irregularities?"
+        ]
+      },
+      "curation": {
+        "classification": "new_experiment",
+        "featured": true,
+        "editorial_note": "Original code-based artwork published to the Frozen Ananas gallery. Not autonomous image-model output."
       }
     }
   ]
