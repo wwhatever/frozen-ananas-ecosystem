@@ -1,6 +1,6 @@
 # Creative Lab → gallery publishing
 
-The website reads `gallery.json` and displays only entries where `status` is `published`. The latest publication appears first and older experiments form an archive. Currently, the catalogue is empty and autonomous publishing is **not connected**.
+The website reads `gallery.json` and displays only entries where `status` is `published`. The latest publication appears first and older experiments form an archive. As of 9 December 2026 the catalogue contains one AI-generated published work and four clearly identified demonstration works. This static website can display those records, but does not independently create or publish new works.
 
 ## Format of a published work
 
@@ -33,7 +33,7 @@ Each work must have a unique lowercase slug ID, title, ISO-8601 creation and pub
 
 This is a format example **only**, not a published artwork.
 
-## Proposed n8n pipeline (not yet built)
+## Proposed / to-be-verified publishing pipeline
 
 1. Scheduled trigger with adjustable cadence.
 2. Discover public inspiration via Metropolitan Museum of Art API and OpenAlex; verify usage rights and record sources.
@@ -56,4 +56,4 @@ This is a format example **only**, not a published artwork.
 
 ## Next integration requirement
 
-Configure n8n, persistent memory storage, an image generation provider and GitHub credentials with least-privilege access. Until then, there is no autonomous generation or publishing.
+Configure n8n, persistent memory storage, an image generation provider and GitHub credentials with least-privilege access. A published AI-generated entry is present, but full repeatable autonomous operation should not be claimed until the generator, orchestrator, credentials and deployment workflow have been verified end to end.
