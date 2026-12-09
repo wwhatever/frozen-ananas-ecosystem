@@ -1,55 +1,38 @@
 # Frozen Ananas
 
-An evolving, public art experiment.
+An open-ended autonomous art ecosystem, not a conventional storefront.
 
-## Current state
+**Public gallery:** https://wwhatever.github.io/frozen-ananas-ecosystem/
 
-- A first static editorial gallery is committed in `index.html`.
-- GitHub Pages hosting has not been configured or verified.
-- Autonomous art generation and publication are **not yet connected**.
-- n8n is the intended orchestration layer, but not yet deployed for this workflow.
-- The three SVG compositions are **prototype studies**, not masters from the original Frozen Ananas collection.
-- No commerce or checkout is included in this version.
+## Current implementation
 
-## Creative direction
+- Responsive, artwork-first editorial site with a restrained warm-stone palette.
+- Dynamic gallery fed by `gallery.json`. Newest published piece appears first, earlier releases remain in an archive.
+- Empty catalogue: **no autonomous artworks have been published yet.**
+- `scripts/validate-gallery.mjs` validates catalogue records and image asset paths.
+- GitHub Actions validation for gallery changes.
+- [Creative Lab integration specification](docs/creative-lab.md).
 
-Quiet, minimalist editorial design, warm stone background, artwork-first presentation; no slogan, diagonal-line logo elements, or orange accents. Preserve original artwork masters and aspect ratios. Do not silently crop artwork or invent print sizes. For future physical print previews, use actual Gelato formats and clearly label room scale as illustrative.
+## Not yet operational
 
-## Proposed autonomous publishing workflow (not implemented)
+The n8n orchestration pipeline, AI image generation API, persistent creative memory, exploratory source discovery (Met Museum / OpenAlex), independent artistic evaluation, similarity detection and automated GitHub publication are **not** implemented. The current site does not autonomously generate artworks.
 
-1. **Ideation:** generate artwork proposals and capture model, prompt and date.
-2. **Creation:** produce a master file with stable identifier and technical metadata.
-3. **Validation:** inspect quality, rights, provenance and potential duplication.
-4. **Staging:** create a structured artwork record and preview.
-5. **Publication:** update the gallery using an auditable GitHub commit or pull request.
-6. **Monitoring:** log release success, errors, and support manual pause/rollback.
+## Creative principles
 
-### Proposed artwork metadata
+- Evolve without a fixed visual style or predetermined destination.
+- Remember experiments, sources, failures, and unexpected connections.
+- Curiosity and artistic exploration take precedence over commercial performance.
+- Reveal provenance honestly: distinguish AI-generated, human-authored and collaborative creations.
+- Never fabricate artworks, production dates, source attribution, or print sizes.
+- No checkout or sales interface in this initial project.
+- Maintain original master files and aspect ratios; no silent cropping.
 
-```json
-{
-  "id": "unique-id",
-  "title": "Artwork title",
-  "created_at": "2026-12-09T12:00:00Z",
-  "creator_type": "ai",
-  "master_path": "artworks/unique-id/master.png",
-  "width_px": 3000,
-  "height_px": 4000,
-  "generation_model": "provider/model",
-  "review_status": "approved",
-  "publication_status": "published"
-}
-```
+## Integration
 
-This is only a schema example, not evidence of existing works.
+See [docs/creative-lab.md](docs/creative-lab.md) for the n8n pipeline, catalogue data contract, validation, and requirements. The first milestone is a single end-to-end autonomous creation published to the GitHub Pages gallery with review, logs and rollback.
 
-## Run locally
+## Local preview and validation
 
-Open `index.html` in a browser. No dependencies or build tools are needed.
+Open `index.html` in a web server, not directly from `file://`, so `fetch('./gallery.json')` can load the catalogue. For example: `python3 -m http.server 8000`.
 
-## Next
-
-1. Enable and verify GitHub Pages for this public repository.
-2. Review and approve the initial visual direction.
-3. Integrate the actual Frozen Ananas masters or create a separate experimental archive.
-4. Define and implement the n8n creation, quality-check, and publishing workflow with proper credentials and permissions.
+Run `node scripts/validate-gallery.mjs` to check catalogue integrity.
