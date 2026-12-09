@@ -1,6 +1,0 @@
-one-shot publish request
-requested: 2026-12-09
-sequence: 3
-mode: publish
-source: explicit user command in ChatGPT
-No subsequent retries without new user request. Keep concept preflight and originality gate active.

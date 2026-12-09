@@ -1,162 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080d19">
-<meta name="description" content="Frozen Ananas — enter a living artwork. An evolving experiment in autonomous creation.">
-<title>Frozen Ananas — Enter the artwork</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eeeae3">
+<meta name="description" content="Frozen Ananas. An independent creative experiment.">
+<title>Frozen Ananas</title>
 <style>
-:root{color-scheme:dark;--white:#f5f1ed}
+:root{--bg:#eeeae3;--ink:#252420;--soft:#666258;--rule:#c8c2b7}
 *{box-sizing:border-box}
-html,body{height:100%;margin:0;overflow:hidden;background:#080d19}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--white);-webkit-font-smoothing:antialiased}
-button{font:inherit;color:inherit;cursor:pointer}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-button:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:5px}
-#world{position:fixed;inset:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 55% 40%,#172b3e 0%,#0a1222 55%,#070b14 100%)}
-.scene{position:absolute;inset:-5%;opacity:0;transition:opacity 2.8s ease;will-change:opacity}
-.scene.active{opacity:1}
-.scene img{position:absolute;width:100%;height:100%;object-fit:cover;transform:scale(1.06);filter:saturate(1.12) contrast(1.07);animation:drift 32s ease-in-out infinite alternate;will-change:transform}
-.scene:nth-child(even) img{animation-direction:alternate-reverse}
-@keyframes drift{0%{transform:scale(1.06) translate(-1%,0)}100%{transform:scale(1.2) translate(1.6%,-1.6%)}}
-#ambient{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:.83;background:radial-gradient(ellipse at 42% 54%,#25343a 0%,#0c1927 48%,#080d19 90%);transition:opacity 1.5s}
-#ambient[hidden]{display:none}
-.ambient-shape{position:absolute;top:50%;left:50%;width:min(76vw,740px);height:min(74vw,740px);border:1px solid rgba(204,197,180,.26);border-radius:45% 55% 38% 62% / 57% 36% 64% 43%;transform:translate(-50%,-50%) rotate(-21deg);box-shadow:inset 18px -25px 90px rgba(177,160,129,.09),0 0 90px rgba(79,103,107,.13);animation:ambient-turn 55s linear infinite}
-.ambient-shape:before,.ambient-shape:after{content:"";position:absolute;border-radius:56% 44% 62% 38% / 38% 56% 44% 62%;inset:13%;border:1px solid rgba(216,209,191,.19);transform:rotate(42deg)}
-.ambient-shape:after{inset:26%;transform:rotate(-29deg);border-color:rgba(218,190,167,.25);background:radial-gradient(ellipse at 54% 47%,rgba(165,154,138,.21),transparent 62%)}
-.ambient-line{position:absolute;inset:-25%;opacity:.42;background:repeating-linear-gradient(113deg,transparent 0px,transparent 81px,rgba(174,179,174,.08) 82px,transparent 83px);mask-image:radial-gradient(ellipse,black 15%,transparent 68%)}
-@keyframes ambient-turn{to{transform:translate(-50%,-50%) rotate(339deg)}}
-@media(prefers-reduced-motion:reduce){.ambient-shape{animation:none}}
-#particles{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;mix-blend-mode:screen}
-#world:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 16%,rgba(3,5,12,.12) 58%,rgba(3,5,12,.65) 100%),linear-gradient(180deg,rgba(5,8,15,.36),transparent 24%,transparent 65%,rgba(5,8,15,.56))}
-.top{position:absolute;z-index:8;top:0;left:0;right:0;display:flex;align-items:start;justify-content:space-between;padding:clamp(22px,3.8vw,56px);gap:24px}
-.wordmark{font-size:13px;font-weight:700;letter-spacing:.085em;text-transform:uppercase;text-shadow:0 2px 16px #0009}
-.top-right{display:flex;align-items:center;gap:25px}.site-menu{display:flex;gap:17px;align-items:center}.site-menu a{font-size:10px;letter-spacing:.13em;text-transform:uppercase;opacity:.83;text-shadow:0 2px 16px #000a}.site-menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}.top-note{font-size:10px;letter-spacing:.15em;text-transform:uppercase;text-align:right;opacity:.76;line-height:1.7}
-#intro{position:absolute;z-index:5;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;text-align:center;padding:20px;opacity:0;transition:opacity 2.5s ease}
-#intro.visible{opacity:1}
-.intro-lines{max-width:1000px;text-shadow:0 3px 42px #0009}
-.intro-lines .small{font-size:10px;letter-spacing:.32em;text-transform:uppercase;margin-bottom:22px}
-.intro-lines h1{font:normal clamp(53px,9.5vw,153px)/.96 Georgia,'Times New Roman',serif;letter-spacing:-.06em;margin:0}
-.intro-lines p{font-size:13px;letter-spacing:.055em;line-height:1.7;margin:28px auto 0;max-width:480px}
-#art-info{position:absolute;z-index:6;bottom:clamp(30px,5vw,70px);left:clamp(22px,3.8vw,56px);max-width:min(550px,64vw);opacity:0;transform:translateY(10px);transition:opacity 1.5s,transform 1.5s;pointer-events:none;text-shadow:0 2px 22px #000c}
-#art-info.visible{opacity:1;transform:none}
-#art-info .label{font-size:10px;text-transform:uppercase;letter-spacing:.2em;margin-bottom:10px;opacity:.8}
-#art-info h2{margin:0 0 8px;font:normal clamp(28px,4vw,56px)/1.1 Georgia,'Times New Roman',serif;letter-spacing:-.04em}
-#art-info p{margin:0;font-size:12px;line-height:1.65;max-width:440px;color:#e4e1e7}
-.controls{position:absolute;z-index:9;right:clamp(22px,3.8vw,56px);bottom:clamp(28px,5vw,66px);display:flex;align-items:center;gap:10px}
-.controls button{border:1px solid rgba(255,255,255,.44);background:rgba(10,13,23,.22);backdrop-filter:blur(16px);min-height:43px;padding:11px 16px;border-radius:100px;letter-spacing:.13em;text-transform:uppercase;font-size:10px;transition:background .2s}
-.controls button:hover{background:rgba(255,255,255,.2)}
-.controls .iconbutton{min-width:43px;padding:11px 14px;font-size:15px}
-#details{position:absolute;z-index:12;right:clamp(22px,3.8vw,56px);top:100px;width:min(365px,calc(100vw - 44px));padding:24px;background:rgba(8,11,20,.78);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(24px);font-size:12px;line-height:1.7;box-shadow:0 15px 50px #0006}
-#details[hidden]{display:none}
-#details strong{font-family:Georgia,serif;font-size:24px;font-weight:400;letter-spacing:-.02em}
-#details p{color:#d4d3df}
-#details .meta{font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
-#details a{text-decoration:underline;text-underline-offset:4px}
-#details button{position:absolute;right:12px;top:9px;border:0;background:transparent;padding:8px;font-size:21px}
-#status{position:absolute;z-index:7;top:50%;left:50%;transform:translate(-50%,-50%);font-size:12px;letter-spacing:.12em;opacity:.5;pointer-events:none}
-@media(max-width:650px){
-.top-right{align-items:flex-end;flex-direction:column;gap:10px}.site-menu{gap:12px}.site-menu a{font-size:9px}.top-note{display:none}.intro-lines h1{font-size:clamp(50px,13.6vw,90px)}.intro-lines p{font-size:11px}
-#art-info{bottom:105px;max-width:calc(100vw - 45px)}#art-info h2{font-size:32px}
-#art-info p{font-size:11px}.controls{bottom:24px;right:24px;left:24px;justify-content:flex-end}
-.controls button{font-size:9px;padding:9px 12px;min-height:40px}
-#details{top:85px}
-}
-@media(prefers-reduced-motion:reduce){.scene,.scene img,#intro,#art-info{animation:none!important;transition:none!important}}
+main,header,footer{max-width:1400px;margin:0 auto;padding-left:clamp(25px,6vw,100px);padding-right:clamp(25px,6vw,100px)}
+header{min-height:105px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule)}
+.brand{font-size:14px;font-weight:700;letter-spacing:.075em;text-transform:uppercase}
+header .small,footer{font-size:11px;color:var(--soft);letter-spacing:.05em}
+main{min-height:calc(100svh - 170px);display:flex;flex-direction:column;justify-content:center;padding-top:90px;padding-bottom:115px}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--soft)}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(70px,11.8vw,168px);line-height:.93;letter-spacing:-.07em;margin:35px 0 35px}
+h1 span{display:block}
+.lead{max-width:520px;font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:#57534d;margin:0}
+.bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:25px;margin-top:100px}
+.mark{width:100px;height:100px;border:1px solid #8d8980;border-radius:45% 55% 51% 49% / 61% 42% 58% 39%;transform:rotate(-25deg)}
+.note{max-width:260px;font-size:11px;color:var(--soft);line-height:1.7}
+footer{border-top:1px solid var(--rule);padding-top:22px;padding-bottom:25px;display:flex;justify-content:space-between;gap:24px}
+@media(max-width:650px){header{min-height:80px}main{padding-top:65px;padding-bottom:90px;min-height:calc(100svh - 140px)}h1{font-size:clamp(64px,15vw,108px)}.bottom{margin-top:75px}.mark{width:70px;height:70px}footer{flex-wrap:wrap}}
 </style>
 </head>
 <body>
-<main id="world" aria-label="An immersive living artwork, changing between experimental visual worlds">
-<div id="scenes" aria-hidden="true"></div><div id="ambient" aria-hidden="true"><div class="ambient-line"></div><div class="ambient-shape"></div></div>
-<canvas id="particles" aria-hidden="true"></canvas>
-<div class="top"><a href="./index.html" class="wordmark" aria-label="Frozen Ananas home">Frozen Ananas</a><div class="top-right"><nav class="site-menu" aria-label="Site navigation"><a href="./living-matter.html">Living Matter</a><a href="./evolution.html">Evolution</a><a href="./archive.html">Archive</a><a href="./about.html">About</a><a href="./process.html">Process</a></nav><div class="top-note">An evolving art experiment<br><span id="art-counter">00 / 00</span></div></div></div>
-<div id="intro"><div class="intro-lines"><div class="small">Frozen Ananas / A living experiment</div><h1>Nothing stays<br>still.</h1><p>An open experiment in creation. Only the unexpected makes it into the gallery.</p></div></div>
-<div id="art-info" aria-live="polite"><div id="work-label" class="label">Experimental world</div><h2 id="work-title"></h2><p id="work-reflection"></p></div>
-<div id="status">Entering the experiment</div>
-<div class="controls">
-<button id="about" type="button" aria-expanded="false">About</button>
-<button id="pause" type="button" aria-pressed="false">Pause</button>
-<button id="next" class="iconbutton" type="button" aria-label="Next artwork">→</button>
-</div>
-<aside id="details" hidden aria-label="About the current artwork">
-<button id="close" type="button" aria-label="Close details">×</button>
-<div class="meta" id="details-meta">An experimental space</div>
-<p><strong id="details-title">Frozen Ananas</strong></p>
-<p id="details-text">This is a preview of the future autonomous creative ecosystem.</p>
-<p class="meta" id="details-source">Creative Lab not yet connected</p>
-<p><a href="./archive.html">Explore archive</a></p><p><a href="https://github.com/wwhatever/frozen-ananas-ecosystem" rel="noopener noreferrer">View project</a></p>
-</aside>
+<header><a href="./" class="brand">Frozen Ananas</a><span class="small">An independent experiment</span></header>
+<main>
+<div class="kicker">A new beginning / 001</div>
+<h1><span>Frozen</span><span>Ananas.</span></h1>
+<p class="lead">A space for art, curiosity, and creative experiments. No shop. No noise. Just the freedom to see what emerges.</p>
+<div class="bottom"><div class="mark" aria-hidden="true"></div><div class="note">This is the new beginning of Frozen Ananas. A deliberately simple starting point, built to evolve one piece at a time.</div></div>
 </main>
-<script>
-(()=>{
-const qs=id=>document.getElementById(id);
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const sceneHost=qs('scenes'),intro=qs('intro'),info=qs('art-info'),status=qs('status');
-let works=[],index=0,paused=reduce,cycle=null,infoTimer=null,introTimer=null,sceneNodes=[];
-let pointerX=.5,pointerY=.5;
-function safePath(s){return typeof s==='string'&&s.length>0&&!s.startsWith('/')&&!s.startsWith('//')&&!s.includes('..')&&!s.includes('\\')&&!/^[a-z][a-z0-9+.-]*:/i.test(s)}
-function addScene(w,i){
- const div=document.createElement('div');div.className='scene';
- const img=document.createElement('img');img.src=w.image;img.alt='';img.decoding='async';if(i>1)img.loading='lazy';div.append(img);sceneHost.append(div);return div
-}
-function clearTimers(){if(cycle)clearInterval(cycle);clearTimeout(infoTimer);clearTimeout(introTimer)}
-function setCopy(){
- const w=works[index];qs('art-counter').textContent=String(index+1).padStart(2,'0')+' / '+String(works.length).padStart(2,'0');
- qs('work-label').textContent=w.demo?'Demo artwork / experimental environment':'Creative Lab / Published work';
- qs('work-title').textContent=w.title;qs('work-reflection').textContent=w.reflection||'';
- qs('details-title').textContent=w.title;qs('details-text').textContent=w.reflection||'An evolving experiment';
- qs('details-meta').textContent=w.demo?'Demo artwork — not autonomously generated':'Published creative experiment';
- qs('details-source').textContent=w.demo?'Procedural SVG study · Sample gallery data':(w.method||'Digital creation');
-}
-function reveal(){
- clearTimeout(infoTimer);clearTimeout(introTimer);
- intro.classList.remove('visible');info.classList.remove('visible');
- infoTimer=setTimeout(()=>{if(works.length)info.classList.add('visible')},3400);
- introTimer=setTimeout(()=>{intro.classList.add('visible');setTimeout(()=>intro.classList.remove('visible'),4200)},1000);
-}
-function show(n){
- if(!works.length)return;
- index=(n+works.length)%works.length;
- sceneNodes.forEach((node,i)=>node.classList.toggle('active',i===index));
- setCopy();reveal();
-}
-function startCycle(){if(cycle)clearInterval(cycle);cycle=null;if(!paused&&works.length>1)cycle=setInterval(()=>show(index+1),13500)}
-function setPause(p){paused=p;qs('pause').textContent=p?'Play':'Pause';qs('pause').setAttribute('aria-pressed',String(p));startCycle()}
-qs('next').addEventListener('click',()=>{show(index+1);startCycle()});
-qs('pause').addEventListener('click',()=>setPause(!paused));
-qs('about').addEventListener('click',()=>{const isOpen=!qs('details').hidden;qs('details').hidden=isOpen;qs('about').setAttribute('aria-expanded',String(!isOpen));if(!isOpen)qs('close').focus()});
-qs('close').addEventListener('click',()=>{qs('details').hidden=true;qs('about').setAttribute('aria-expanded','false');qs('about').focus()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!qs('details').hidden)qs('close').click();if(e.key==='ArrowRight')qs('next').click()});
-const canvas=qs('particles'),ctx=canvas.getContext('2d');let cw=0,ch=0,dpr=1,frame=0,raf=0,visible=true;
-const dots=Array.from({length:165},(_,i)=>({x:((i*101.13)%167)/167,y:((i*71.37)%181)/181,size:.4+(i%7)*.18,speed:.03+(i%9)*.005}));
-function size(){const b=canvas.getBoundingClientRect();cw=b.width;ch=b.height;dpr=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(cw*dpr);canvas.height=Math.round(ch*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);paint()}
-function paint(){
- ctx.clearRect(0,0,cw,ch);
- const t=frame*.006;
- const px=(pointerX-.5)*25,py=(pointerY-.5)*25;
- const gradient=ctx.createRadialGradient(cw*(.5+(pointerX-.5)*.08),ch*.45,10,cw*.5,ch*.48,Math.max(cw,ch)*.7);
- gradient.addColorStop(0,'rgba(172,207,237,.07)');gradient.addColorStop(1,'rgba(2,6,17,0)');ctx.fillStyle=gradient;ctx.fillRect(0,0,cw,ch);
- for(const p of dots){
- const x=(p.x*cw+Math.sin(t*p.speed*19+p.y*8)*24+px+cw)%cw;
- const y=(p.y*ch+Math.cos(t*p.speed*13+p.x*9)*17+py+ch)%ch;
- ctx.beginPath();ctx.fillStyle='rgba(226,233,247,'+(.1+Math.sin(t*.5+p.x*18)*.08)+')';ctx.arc(x,y,p.size,0,Math.PI*2);ctx.fill();
- }
-}
-function animate(){if(!visible)return;if(!reduce&&!paused)frame++;paint();raf=requestAnimationFrame(animate)}
-window.addEventListener('resize',size,{passive:true});
-window.addEventListener('pointermove',e=>{pointerX=e.clientX/innerWidth;pointerY=e.clientY/innerHeight},{passive:true});
-document.addEventListener('visibilitychange',()=>{visible=!document.hidden;if(visible){cancelAnimationFrame(raf);raf=requestAnimationFrame(animate)}else cancelAnimationFrame(raf)});
-size();raf=requestAnimationFrame(animate);
-(async()=>{
- try{
- const res=await fetch('./gallery.json',{cache:'no-store'});if(!res.ok)throw Error('Catalogue unavailable');
- const data=await res.json();
- if(!Array.isArray(data.works))throw Error('Invalid catalogue');
- works=data.works.filter(w=>w&&w.status==='published'&&w.curation?.featured===true&&!w.demo&&safePath(w.image)&&typeof w.title==='string').sort((a,b)=>Date.parse(b.published_at||0)-Date.parse(a.published_at||0));
- if(!works.length){status.textContent='No featured artworks yet — see the archive';intro.classList.add('visible');qs('next').hidden=true;qs('pause').hidden=true;qs('art-counter').textContent='EXPERIMENT IN PROGRESS';return}
- qs('ambient').hidden=true;sceneNodes=works.map(addScene);status.hidden=true;show(0);startCycle();
- }catch(e){status.textContent='The creative archive is temporarily unavailable'}
-})();
-})();
-</script>
-</body></html>
+<footer><span>© 2026 Frozen Ananas</span><span>Restarted from scratch · December 2026</span></footer>
+</body>
+</html>
