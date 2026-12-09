@@ -1,0 +1,33 @@
+name: Publish original-quality artworks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'uploads/**'
+      - 'scripts/ingest_uploads.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: frozen-ananas-publishing
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Validate and register original artwork files
+        run: python3 scripts/ingest_uploads.py
+      - name: Commit published artwork and catalogue
+        run: |
+          git config user.name "Frozen Ananas Publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A uploads artworks gallery.json
+          if git diff --cached --quiet; then
+            echo "Nothing new to publish."
+            exit 0
+          fi
+          git commit -m "Publish original-quality artwork"
+          git push origin HEAD:main
