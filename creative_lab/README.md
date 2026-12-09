@@ -15,14 +15,14 @@ Only after a successful end-to-end publication, create the repository **variable
 ## Creative cycle
 
 1. Read the published catalogue and public experiment memory.
-2. Optionally read Met Museum public-domain metadata and OpenAlex research metadata (source failure does not block creation).
-3. Invent a new original concept without a prescribed artistic style.
+2. Search varied Met Museum public-domain metadata and OpenAlex research metadata. Both verified source types are required for a candidate; missing sources cause the run to stop without publication. Met objects must carry the public-domain flag. OpenAlex paper metadata inspires concepts but does not grant reuse rights to paper figures.
+3. Invent a concept without a prescribed style, record its conceptual necessity, and explicitly identify two predictable AI-image defaults to avoid.
 4. Generate an immersive 1536×1024 image directly into the GitHub Actions runner as a file.
-5. Check a rough fingerprint against previous work; an independent vision model scores composition, distinctiveness, immersion and technical quality. Every score must be at least 7, with no issues.
-6. If accepted, save an image to `artworks/<id>/master.jpg`, update `gallery.json`, and record provenance and the critic results. The website displays the new image automatically after GitHub Pages redeploys.
+5. Check a rough fingerprint against previous work; an independent vision model scores composition, distinctiveness, immersion and technical quality. Require a stricter adversarial critique: technical, composition, and immersion scores at least 7; conceptual strength and distinctiveness at least 8; no unresolved predictable elements or blocking issues. The critic must articulate both the strongest objection and concrete evidence of surprise.
+6. Only if selected, save an image to `artworks/<id>/master.jpg`, update `gallery.json`, and record provenance and the critic results. The homepage displays only selected, featured images after GitHub Pages redeploys; the Archive retains earlier experiments.
 7. If rejected or blocked, log the outcome but do not publish the image or retry the blocked request.
 
-There is a **maximum of two successful publications per local Geneva day**, including manual testing. Two slots are attempted; successful publication is not guaranteed. The image-similarity check is approximate and the AI critic cannot prove originality, licensing or copyright clearance.
+There is a **maximum of two successful publications per local Geneva day**, including manual testing. Two slots are attempted; successful publication is not guaranteed. The image-similarity check is approximate and the AI critic cannot prove originality, licensing or copyright clearance. External-source checks validate source metadata and usage constraints, not that every artistic claim in the source is true.
 
 ## Operational notes
 
@@ -32,3 +32,7 @@ There is a **maximum of two successful publications per local Geneva day**, incl
 - The workflow uses a dedicated publisher token because commits created with the default GitHub Actions token may not trigger downstream page deployments.
 - The live repository, Pages storage, image generation and model critiques can generate costs.
 - To validate locally: `pip install -r creative_lab/requirements.txt` then `FA_MODE=dry-run python -m creative_lab.run`.
+
+## Editorial selection update (9 December 2026)
+
+The Creative Lab code now varies Met/OpenAlex research seeds, fails closed when fewer than two verified sources are available, and asks for conceptual necessity, predicted clichés and a stricter independent critique before featuring an artwork. The code was changed in GitHub but **has not been verified with a full paid generation run here**. See `docs/editorial-selection.md` for the policy. A dry-run still only validates setup and does not exercise external searches or model decisions.
