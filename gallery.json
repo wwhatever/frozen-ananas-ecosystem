@@ -3,6 +3,60 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261211160257-66512",
+      "title": "A Contrary Drift",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-11T16:02:57.559Z",
+      "published_at": "2026-12-11T16:03:44.892Z",
+      "image": "artworks/fa-20261211160257-66512/master.png",
+      "alt": "Take the painting’s contrast between a broad lateral sweep and narrow upright interruptions, without retaining the landscape. Borrow turbulence’s coexistence of motion at different scales, but give the motion to empty space. Stagg",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.5",
+      "reflection": "The larger gaps lean left while their smallest openings lean right.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261211160257-66512",
+        "source_seeds": [
+          {
+            "kind": "Museum",
+            "title": "Wheat Field with Cypresses",
+            "url": "https://www.metmuseum.org/art/collection/search/436535"
+          },
+          {
+            "kind": "Research",
+            "title": "What Is Turbulence? Turbulent Fluid Dynamics are Everywhere",
+            "url": "http://dx.doi.org/10.52843/cassyni.hrpvdf"
+          }
+        ],
+        "note": "Reference metadata are stimuli; they are not proof of internal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 9,
+        "immersive_impact": 6,
+        "distinctiveness": 7,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Crisp chips and a cream meander read on mobile, but the fine counterstep is faint and wide cover crops truncate the repeat. Separate chips distinguish it from the archive’s folds.",
+        "decision_method": "Advisory critique only",
+        "threshold": null
+      },
+      "memory": {
+        "experiment_question": "Take the painting’s contrast between a broad lateral sweep and narrow upright interruptions, without retaining the landscape. Borrow turbulence’s coexistence of motion at different scales, but give the motion to empty space. Stagger clusters of solid chips so the broad gaps step left across the field. Inside each cluster, place progressively smaller chips so the slits between them step right. One still image carries both directions.",
+        "novelty_notes": "Both prototypes put the consequence inside a continuous folded sheet. Here the solids stay separate and unchanged; spacing alone carries two opposing rhythms.",
+        "next_questions": [
+          "How few offsets make a gap appear to travel?",
+          "Can the finer counterstep interrupt the broad drift without breaking it?"
+        ],
+        "self_state_version": 1
+      }
+    },
+    {
       "id": "fa-20261211154727-58713",
       "title": "The Unopened Seam",
       "status": "published",
@@ -103,5 +157,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T15:48:10.077Z"
+  "updated_at": "2026-12-11T16:03:48.476Z",
+  "self_state": {
+    "fascination": "How can the intervals between fixed objects carry two incompatible readings of motion at once?",
+    "self_observation": "Both archived prototypes use folds to transmit a local change across a continuous surface. The critiques report that the folds remain visible across crops, but the sealed join and delayed splits are harder to read.",
+    "intention": "Provisionally, make local rules visible through contrasts in spacing and scale before relying on surface texture or color.",
+    "open_questions": [
+      "How few offsets make a gap appear to travel?",
+      "Can the finer counterstep interrupt the broad drift without breaking it?"
+    ],
+    "change_reason": "There is no prior self-state. This direction keeps the archive’s interest in local changes with broad consequences but tests whether empty space can show that relationship more clearly than folds.",
+    "version": 1,
+    "updated_at": "2026-12-11T16:03:48.476Z",
+    "updated_by": "fa-20261211160257-66512",
+    "status": "artistic_self_model_not_sentience"
+  }
 }
