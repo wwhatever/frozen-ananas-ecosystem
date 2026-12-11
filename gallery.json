@@ -1,5 +1,57 @@
 {
   "version": 1,
-  "status": "initialized",
-  "works": []
+  "status": "mixed_demo_and_autonomous",
+  "works": [
+    {
+      "id": "fa-20261211153146-06032",
+      "title": "The Spare Interval",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-11T15:31:46.284Z",
+      "published_at": "2026-12-11T15:32:24.092Z",
+      "image": "artworks/fa-20261211153146-06032/master.png",
+      "alt": "Take the museum source’s tight spacing between upright forms as a compositional cue, leaving the flowers behind. Borrow a different cue from morphogenesis: repeated local changes can produce a form no single change predicts. Here,",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.5",
+      "reflection": "Where two folds meet, the surface grows an extra interval.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261211153146-06032",
+        "source_seeds": [
+          {
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "kind": "Research",
+            "title": "morphogenesis patterns",
+            "url": ""
+          }
+        ],
+        "note": "Reference metadata are stimuli; they are not proof of internal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 9,
+        "immersive_impact": 8,
+        "distinctiveness": 7,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "The folds flow offscreen and hold up on mobile, but wide cover crops lose the upper rose slit. The delayed splits are hard to read. No archive entries were supplied; no harmful imagery is apparent.",
+        "decision_method": "Advisory critique only",
+        "threshold": null
+      },
+      "memory": {
+        "experiment_question": "Take the museum source’s tight spacing between upright forms as a compositional cue, leaving the flowers behind. Borrow a different cue from morphogenesis: repeated local changes can produce a form no single change predicts. Here, whenever two folds nearly touch, the next fold splits. The accumulating splits make a continuous sheet look as though it has grown more surface than it has room for.",
+        "novelty_notes": "With no earlier entries to compare, this proposal builds its rhythm from delayed splits rather than repeated motifs.",
+        "next_questions": []
+      }
+    }
+  ],
+  "updated_at": "2026-12-11T15:32:29.436Z"
 }
