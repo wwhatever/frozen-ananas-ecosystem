@@ -3,6 +3,56 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261211154727-58713",
+      "title": "The Unopened Seam",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-11T15:47:27.360Z",
+      "published_at": "2026-12-11T15:48:06.302Z",
+      "image": "artworks/fa-20261211154727-58713/master.png",
+      "alt": "Translate the refusal at the center of The Death of Socrates into a rule of adjacency: neighboring sheets can exchange layers at every seam except one. That sealed seam forces each arriving fold to pass its displacement sideways, ",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.5",
+      "reflection": "One seam stays shut, and the whole surface acquires a new rhythm.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261211154727-58713",
+        "source_seeds": [
+          {
+            "kind": "Museum",
+            "title": "The Death of Socrates",
+            "url": "https://www.metmuseum.org/art/collection/search/436105"
+          },
+          {
+            "kind": "Research",
+            "title": "network topology and emergent forms",
+            "url": ""
+          }
+        ],
+        "note": "Reference metadata are stimuli; they are not proof of internal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 7,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Textured folds fill the frame, and the central swell survives both crops. On wide desktop the fold rhythm is compressed, and the pale seam reads more like a lit lip than a sealed join.",
+        "decision_method": "Advisory critique only",
+        "threshold": null
+      },
+      "memory": {
+        "experiment_question": "Translate the refusal at the center of The Death of Socrates into a rule of adjacency: neighboring sheets can exchange layers at every seam except one. That sealed seam forces each arriving fold to pass its displacement sideways, until a single local exception produces a broad, uneven swell. Nothing breaks or opens; the consequence is visible in how much space the neighboring folds need.",
+        "novelty_notes": "The archive is empty; this proposal starts with a single exception in a repeating surface, without setting a palette or form for future work.",
+        "next_questions": []
+      }
+    },
+    {
       "id": "fa-20261211153146-06032",
       "title": "The Spare Interval",
       "status": "published",
@@ -53,5 +103,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T15:32:29.436Z"
+  "updated_at": "2026-12-11T15:48:10.077Z"
 }
