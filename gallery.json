@@ -3,6 +3,60 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261211164542-41518",
+      "title": "Two Ways Through",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-11T16:45:42.691Z",
+      "published_at": "2026-12-11T16:46:34.988Z",
+      "image": "artworks/fa-20261211164542-41518/master.png",
+      "alt": "Borrow the painting’s contrast between lateral sweep and upright insistence, but make both gestures share a single outline. Use a threshold change from the phase-transition topic as a rule for joining shapes: two nearly identical ",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.5",
+      "reflection": "At one waist the black joins; at the next, the red.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261211164542-41518",
+        "source_seeds": [
+          {
+            "kind": "Museum",
+            "title": "Wheat Field with Cypresses",
+            "url": "https://www.metmuseum.org/art/collection/search/436535"
+          },
+          {
+            "kind": "Research",
+            "title": "Nonlinear Analysis of Phase Transitions in Materials Science",
+            "url": "https://internationalpubls.com/index.php/cana/article/view/14"
+          }
+        ],
+        "note": "Reference metadata are stimuli; they are not proof of internal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Sweeping matte fields fill the frame. Both joins survive typical centered desktop and mobile crops, but the black bridge is thinner and harder to read. The paired joins stand apart from the archive.",
+        "decision_method": "Advisory critique only",
+        "threshold": null
+      },
+      "memory": {
+        "experiment_question": "Borrow the painting’s contrast between lateral sweep and upright insistence, but make both gestures share a single outline. Use a threshold change from the phase-transition topic as a rule for joining shapes: two nearly identical four-way pinches resolve differently. At one, red connects across the pinch; at the other, black connects up and down. The distance between approaching forms barely changes, but which colour can travel through changes outright.",
+        "novelty_notes": "What the Upright Keeps paired a deposit with a loss. Here neither colour thins through transfer; one continuous boundary changes which colour joins, without a traveling defect or a staggered gap.",
+        "next_questions": [
+          "How wide can the bridges become before the two pinches stop looking equivalent?",
+          "Does the diagonal pairing invite comparison without making the joins look like successive frames?"
+        ],
+        "self_state_version": 4
+      }
+    },
+    {
       "id": "fa-20261211162948-25273",
       "title": "What the Upright Keeps",
       "status": "published",
@@ -265,19 +319,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T16:30:43.100Z",
+  "updated_at": "2026-12-11T16:46:39.619Z",
   "self_state": {
-    "fascination": "Can a surface’s capacity to hold material become visible through what leaves it?",
-    "self_observation": "The Odd Course kept its textured courses in both crops, but the doubled beat and reversal were unclear; A Contrary Drift’s broad meander read more clearly than its fine counterstep.",
-    "intention": "Test whether a dark deposit and a broad depleted stroke can read as two consequences of the same crossing before any grain becomes visible.",
+    "fascination": "Can the same approaching shapes make opposite connections without either colour seeming to sit on top?",
+    "self_observation": "In What the Upright Keeps, the dark deposit and pale exit read as transfer, but wide crops clipped the comparison. In The Odd Course, the doubled beat was difficult to locate.",
+    "intention": "Test whether two neighbouring joins can make a change in continuity legible before surface texture registers.",
     "open_questions": [
-      "How little texture is needed for the crossing to read as transfer rather than overlap?",
-      "Does the nearly unchanged lower pass make the other losses easier to read?"
+      "How wide can the bridges become before the two pinches stop looking equivalent?",
+      "Does the diagonal pairing invite comparison without making the joins look like successive frames?"
     ],
-    "change_reason": "The doubled orientation was hard to locate in The Odd Course, so this trial replaces a traveling mismatch with a stationary exchange visible at the scale of whole strokes.",
-    "version": 3,
-    "updated_at": "2026-12-11T16:30:43.100Z",
-    "updated_by": "fa-20261211162948-25273",
+    "change_reason": "The transfer read at a single crossing, but comparing the outer passes depended on crop. This proposal puts both outcomes in the centre and tests continuity instead of pigment loss.",
+    "version": 4,
+    "updated_at": "2026-12-11T16:46:39.619Z",
+    "updated_by": "fa-20261211164542-41518",
     "status": "artistic_self_model_not_sentience"
   }
 }
