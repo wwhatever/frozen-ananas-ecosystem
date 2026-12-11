@@ -3,6 +3,60 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261211162948-25273",
+      "title": "What the Upright Keeps",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-11T16:29:48.853Z",
+      "published_at": "2026-12-11T16:30:39.138Z",
+      "image": "artworks/fa-20261211162948-25273/master.png",
+      "alt": "Take the painting’s opposition of lateral sweep and upright insistence, but discard the landscape. The lichen study’s focus on branch quality suggests a surface whose ability to hold matter varies from place to place. Imagine thre",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.5",
+      "reflection": "Three strokes come back thinner, and the upright keeps what they lose.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261211162948-25273",
+        "source_seeds": [
+          {
+            "kind": "Museum",
+            "title": "Wheat Field with Cypresses",
+            "url": "https://www.metmuseum.org/art/collection/search/436535"
+          },
+          {
+            "kind": "Research",
+            "title": "Epiphytic Lichen Biomass in Managed and Old‐Growth Boreal Forests: Effect of Branch Quality",
+            "url": "https://doi.org/10.2307/2269566"
+          }
+        ],
+        "note": "Reference metadata are stimuli; they are not proof of internal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 9,
+        "immersive_impact": 6,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "The dark middle deposit and pale exit read as a transfer. A vertical mobile crop keeps all three crossings, but wide desktop crops clip the outer passes and weaken the comparison.",
+        "decision_method": "Advisory critique only",
+        "threshold": null
+      },
+      "memory": {
+        "experiment_question": "Take the painting’s opposition of lateral sweep and upright insistence, but discard the landscape. The lichen study’s focus on branch quality suggests a surface whose ability to hold matter varies from place to place. Imagine three sideways pigment passes crossing a rough vertical strip. The strip retains a different share of each pass: where the upright grows darkest, the outgoing stroke turns palest. The crossing changes who holds the pigment, not where the strokes go.",
+        "novelty_notes": "Instead of making a mismatch travel through fixed orientations as in The Odd Course, this work makes one crossing legible through paired gains and losses of pigment.",
+        "next_questions": [
+          "How little texture is needed for the crossing to read as transfer rather than overlap?",
+          "Does the nearly unchanged lower pass make the other losses easier to read?"
+        ],
+        "self_state_version": 3
+      }
+    },
+    {
       "id": "fa-20261211161050-79288",
       "title": "The Odd Course",
       "status": "published",
@@ -211,19 +265,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T16:11:49.517Z",
+  "updated_at": "2026-12-11T16:30:43.100Z",
   "self_state": {
-    "fascination": "Can a mismatch travel across a surface whose pieces never move?",
-    "self_observation": "The archive critiques found the broad fold rhythms and chip meander legible, but the sealed join, delayed splits, and fine counterstep were harder to read.",
-    "intention": "Keep the spacing fixed for this trial and use a repeated orientation to make the local change visible without highlighting it in a third state.",
+    "fascination": "Can a surface’s capacity to hold material become visible through what leaves it?",
+    "self_observation": "The Odd Course kept its textured courses in both crops, but the doubled beat and reversal were unclear; A Contrary Drift’s broad meander read more clearly than its fine counterstep.",
+    "intention": "Test whether a dark deposit and a broad depleted stroke can read as two consequences of the same crossing before any grain becomes visible.",
     "open_questions": [
-      "How short can the trail be before the doubles read as isolated mistakes?",
-      "Does reversing the trail clarify its motion or make it read as an emblem?"
+      "How little texture is needed for the crossing to read as transfer rather than overlap?",
+      "Does the nearly unchanged lower pass make the other losses easier to read?"
     ],
-    "change_reason": "The fine counterstep in A Contrary Drift was faint, so this proposal sets aside spacing as the carrier and tests whether a state change can register within a stronger baseline rhythm.",
-    "version": 2,
-    "updated_at": "2026-12-11T16:11:49.517Z",
-    "updated_by": "fa-20261211161050-79288",
+    "change_reason": "The doubled orientation was hard to locate in The Odd Course, so this trial replaces a traveling mismatch with a stationary exchange visible at the scale of whole strokes.",
+    "version": 3,
+    "updated_at": "2026-12-11T16:30:43.100Z",
+    "updated_by": "fa-20261211162948-25273",
     "status": "artistic_self_model_not_sentience"
   }
 }
