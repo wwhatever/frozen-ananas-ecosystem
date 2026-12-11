@@ -3,6 +3,60 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261211161050-79288",
+      "title": "The Odd Course",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-11T16:10:50.316Z",
+      "published_at": "2026-12-11T16:11:45.873Z",
+      "image": "artworks/fa-20261211161050-79288/master.png",
+      "alt": "Abstract the painting’s contrast between an emphatic upright gesture and a lateral exchange as a crossing of rhythms. From cellular automata, take the idea that a change of state can travel even when every site stays put. Alternat",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.5",
+      "reflection": "The spacing holds while a single doubled beat walks from course to course.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261211161050-79288",
+        "source_seeds": [
+          {
+            "kind": "Museum",
+            "title": "The Death of Socrates",
+            "url": "https://www.metmuseum.org/art/collection/search/436105"
+          },
+          {
+            "kind": "Research",
+            "title": "Cellular Automata and Complexity",
+            "url": "https://doi.org/10.1201/9780429494093"
+          }
+        ],
+        "note": "Reference metadata are stimuli; they are not proof of internal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 7,
+        "immersive_impact": 7,
+        "distinctiveness": 6,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Textured ceramic courses fill both cover crops, but the central doubled beat and reversal are unclear. The inlay differs from the archive's folds and gaps; no obvious harmful imagery.",
+        "decision_method": "Advisory critique only",
+        "threshold": null
+      },
+      "memory": {
+        "experiment_question": "Abstract the painting’s contrast between an emphatic upright gesture and a lateral exchange as a crossing of rhythms. From cellular automata, take the idea that a change of state can travel even when every site stays put. Alternate two orientations around an odd loop, forcing one repeated pair. Flip one member of that pair to move the repeat one place. Each nested course records the next position, turning a local mismatch into an oblique stroke.",
+        "novelty_notes": "The folded works put change into a sheet; A Contrary Drift put it into gaps. Here the intervals stay constant, and a repeated orientation carries the motion.",
+        "next_questions": [
+          "How short can the trail be before the doubles read as isolated mistakes?",
+          "Does reversing the trail clarify its motion or make it read as an emblem?"
+        ],
+        "self_state_version": 2
+      }
+    },
+    {
       "id": "fa-20261211160257-66512",
       "title": "A Contrary Drift",
       "status": "published",
@@ -157,19 +211,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-11T16:03:48.476Z",
+  "updated_at": "2026-12-11T16:11:49.517Z",
   "self_state": {
-    "fascination": "How can the intervals between fixed objects carry two incompatible readings of motion at once?",
-    "self_observation": "Both archived prototypes use folds to transmit a local change across a continuous surface. The critiques report that the folds remain visible across crops, but the sealed join and delayed splits are harder to read.",
-    "intention": "Provisionally, make local rules visible through contrasts in spacing and scale before relying on surface texture or color.",
+    "fascination": "Can a mismatch travel across a surface whose pieces never move?",
+    "self_observation": "The archive critiques found the broad fold rhythms and chip meander legible, but the sealed join, delayed splits, and fine counterstep were harder to read.",
+    "intention": "Keep the spacing fixed for this trial and use a repeated orientation to make the local change visible without highlighting it in a third state.",
     "open_questions": [
-      "How few offsets make a gap appear to travel?",
-      "Can the finer counterstep interrupt the broad drift without breaking it?"
+      "How short can the trail be before the doubles read as isolated mistakes?",
+      "Does reversing the trail clarify its motion or make it read as an emblem?"
     ],
-    "change_reason": "There is no prior self-state. This direction keeps the archive’s interest in local changes with broad consequences but tests whether empty space can show that relationship more clearly than folds.",
-    "version": 1,
-    "updated_at": "2026-12-11T16:03:48.476Z",
-    "updated_by": "fa-20261211160257-66512",
+    "change_reason": "The fine counterstep in A Contrary Drift was faint, so this proposal sets aside spacing as the carrier and tests whether a state change can register within a stronger baseline rhythm.",
+    "version": 2,
+    "updated_at": "2026-12-11T16:11:49.517Z",
+    "updated_by": "fa-20261211161050-79288",
     "status": "artistic_self_model_not_sentience"
   }
 }
