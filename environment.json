@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "observations": [],
+  "state": {
+    "recent_runs": [],
+    "attention_note": "",
+    "source_health": []
+  }
+}
