@@ -72,6 +72,23 @@ html,body{height:auto;min-height:100%;overflow-x:clip}
 .close{white-space:normal;text-align:right}.study-grid img{max-height:80svh}
 @media(max-width:650px){.stage{min-height:440px}.caption{bottom:calc(max(var(--pad),env(safe-area-inset-bottom)) + 46px)}.discover{bottom:max(16px,env(safe-area-inset-bottom));max-width:calc(100% - 155px);gap:8px;line-height:1.25}.stage .language-control{bottom:max(16px,env(safe-area-inset-bottom))}.panel{padding:42px var(--pad)}.study-grid img{max-height:none}.panel-head{gap:14px}.archive-intro{font-size:14px}.study-text .story{font-size:16px}}
 @media(max-height:480px) and (orientation:landscape){.stage{min-height:470px}}
+
+/* A quiet, uncropped image viewer. No change to the underlying gallery. */
+.canvas-expand{position:absolute;inset:0;z-index:1;width:100%;height:100%;cursor:zoom-in;touch-action:pan-y}
+.canvas-expand:focus-visible{outline:2px solid #fff;outline-offset:-5px}
+.caption{pointer-events:none}
+.study-expand{display:block;width:100%;cursor:zoom-in;touch-action:pan-y;align-self:start}
+.study-expand img{display:block;width:100%;height:auto}
+.tile .archive-expand,.tile .archive-study{display:block;width:100%}
+.tile .archive-expand{cursor:zoom-in;touch-action:pan-y}
+.tile .archive-study{cursor:pointer}
+html.viewing-art{overflow:hidden;overscroll-behavior:none}
+.art-viewer{position:fixed;inset:0;margin:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;padding:0;border:0;background:#000;color:#fff;overflow:hidden;overscroll-behavior:contain}
+.art-viewer::backdrop{background:#000}
+.art-viewer[open]{display:block}
+#artViewerClose{display:flex;align-items:center;justify-content:center;width:100%;height:100%;cursor:zoom-out;touch-action:manipulation}
+#artViewerClose img{display:block;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+#artViewerClose:focus-visible{outline:2px solid #fff;outline-offset:-4px}
 </style>
 </head>
 <body>
@@ -79,6 +96,7 @@ html,body{height:auto;min-height:100%;overflow-x:clip}
 <img class="art" id="art0" alt=""><img class="art" id="art1" alt="">
 <div class="shade" aria-hidden="true"></div>
 <div class="status" id="status" role="status">Loading the canvas…</div>
+<button class="canvas-expand" id="canvasExpand" type="button" aria-haspopup="dialog" aria-label="View full artwork" hidden></button>
 <header>
 <div><button id="brand" class="brand">FROZEN ANANAS</button><span class="lab" id="lab">[ AUTONOMOUS ART ECOSYSTEM // GENEVA LAB // 2026 ]</span></div>
 <nav aria-label="Main navigation"><button id="studyBtn">01 / STUDY</button><button id="canvasBtn" aria-current="true">02 / CANVAS</button><button id="indexBtn">03 / ARCHIVE</button><button id="aboutBtn">04 / ABOUT</button></nav>
@@ -87,11 +105,12 @@ html,body{height:auto;min-height:100%;overflow-x:clip}
 <section class="caption" id="caption" hidden aria-live="polite"><h1 id="title"></h1><p class="reflection" id="reflection"></p><div class="specimen" id="specimen"></div></section>
 <button class="discover" id="discoverBtn" type="button"><span id="discoverLabel">Discover the story</span><span aria-hidden="true">↓</span></button>
 </section>
-<section class="panel" id="studyPanel" aria-labelledby="studyHeading"><div class="panel-inner"><div class="panel-head"><h2 id="studyHeading">Study</h2><button class="close" data-close>CLOSE / ESC</button></div><div class="study-grid"><img id="studyImage" alt=""><div class="study-text" id="studyText"></div></div></div></section>
+<section class="panel" id="studyPanel" aria-labelledby="studyHeading"><div class="panel-inner"><div class="panel-head"><h2 id="studyHeading">Study</h2><button class="close" data-close>CLOSE / ESC</button></div><div class="study-grid"><button type="button" class="study-expand" id="studyExpand" aria-haspopup="dialog" aria-label="View full artwork" hidden><img id="studyImage" alt=""></button><div class="study-text" id="studyText"></div></div></div></section>
 <section class="panel" id="indexPanel" aria-labelledby="indexHeading"><div class="panel-inner"><div class="panel-head"><h2 id="indexHeading">Archive</h2><button class="close" data-close>CLOSE / ESC</button></div><p class="archive-intro" id="archiveIntro"></p><div class="index-list" id="indexList"></div><button class="more-art" id="moreArt" hidden></button></div></section>
 <section class="panel" id="aboutPanel" aria-labelledby="aboutHeading"><div class="panel-inner"><div class="panel-head"><h2 id="aboutHeading">About</h2><button class="close" data-close>CLOSE / ESC</button></div><article class="about-copy" id="aboutCopy"></article></div></section>
 <footer class="gallery-footer"><button id="footerTop">↑ Back to canvas</button><span>FROZEN ANANAS / GENEVA LAB</span></footer>
 </main>
+<dialog id="artViewer" class="art-viewer" aria-label="Full artwork"><button type="button" id="artViewerClose" aria-label="Return to gallery"><img id="viewerImage" alt=""></button></dialog>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
@@ -104,12 +123,21 @@ let studyId=null,studyFromArchive=false;
 const scrollLabels={"en":{"scroll":"Discover the story","top":"Back to canvas","latestStudy":"Study of the current canvas","more":"Show more artworks","archiveIntro":"Every work is a moment in an ongoing experiment. Choose one to discover its story."},"fr":{"scroll":"Découvrir l’histoire","top":"Retour à la toile","latestStudy":"Étude de la toile actuelle","more":"Voir plus d’œuvres","archiveIntro":"Chaque œuvre est un moment d’une expérience en cours. Choisissez-en une pour découvrir son histoire."},"es":{"scroll":"Descubre la historia","top":"Volver al lienzo","latestStudy":"Estudio del lienzo actual","more":"Ver más obras","archiveIntro":"Cada obra es un momento de un experimento en curso. Elige una para descubrir su historia."},"de":{"scroll":"Die Geschichte entdecken","top":"Zurück zur Leinwand","latestStudy":"Studie zur aktuellen Leinwand","more":"Weitere Werke anzeigen","archiveIntro":"Jedes Werk ist ein Moment eines laufenden Experiments. Wählen Sie eines aus, um seine Geschichte zu entdecken."},"it":{"scroll":"Scopri la storia","top":"Torna alla tela","latestStudy":"Studio della tela attuale","more":"Mostra altre opere","archiveIntro":"Ogni opera è un momento di un esperimento in corso. Scegline una per scoprirne la storia."}};
 for(const key of Object.keys(scrollLabels))Object.assign(translations[key],scrollLabels[key]);
 let archiveLimit=12;
+const viewerLabels={en:['View full artwork','Return to gallery','Full artwork'],fr:['Voir l’œuvre entière','Retour à la galerie','Œuvre entière'],es:['Ver la obra completa','Volver a la galería','Obra completa'],de:['Ganzes Kunstwerk ansehen','Zurück zur Galerie','Ganzes Kunstwerk'],it:['Guarda l’opera intera','Torna alla galleria','Opera intera']};
+let viewerScroll=null,viewerTrigger=null;
+function updateViewerLabels(){const labels=viewerLabels[lang]||viewerLabels.en;for(const id of ['canvasExpand','studyExpand'])$(id).setAttribute('aria-label',labels[0]);$('artViewerClose').setAttribute('aria-label',labels[1]);$('artViewer').setAttribute('aria-label',labels[2])}
+function viewArtwork(w,trigger){if(!w)return;const src=imageURL(w.image),dialog=$('artViewer');if(!src||dialog.open)return;viewerScroll={x:window.scrollX,y:window.scrollY};viewerTrigger=trigger||document.activeElement;$('viewerImage').src=src;$('viewerImage').alt=w.title||'';dialog.showModal();document.documentElement.classList.add('viewing-art');$('artViewerClose').focus({preventScroll:true})}
+function closeArtwork(){if($('artViewer').open)$('artViewer').close()}
+$('artViewerClose').addEventListener('click',closeArtwork);
+$('artViewer').addEventListener('close',()=>{document.documentElement.classList.remove('viewing-art');$('viewerImage').removeAttribute('src');if(viewerTrigger?.isConnected)viewerTrigger.focus({preventScroll:true});if(viewerScroll)window.scrollTo(viewerScroll.x,viewerScroll.y);viewerScroll=null;viewerTrigger=null});
+$('canvasExpand').addEventListener('click',e=>viewArtwork(current,e.currentTarget));
+$('studyExpand').addEventListener('click',e=>viewArtwork(selectedStudy(),e.currentTarget));
 let languagePreference='auto';
 try{languagePreference=localStorage.getItem('fa-language')||'auto'}catch(e){}
 function pickLanguage(){if(translations[languagePreference])return languagePreference;for(const l of (navigator.languages||[navigator.language||'en'])){const k=l.toLowerCase().split('-')[0];if(translations[k])return k}return 'en'}
 let lang=pickLanguage();
 const tr=k=>translations[lang][k]||translations.en[k]||k;
-function applyLanguage(){document.documentElement.lang=lang;document.querySelector('nav').setAttribute('aria-label',tr('nav'));$('lab').textContent=tr('lab');['study','canvas','index','about'].forEach((n,i)=>{$(n+'Btn').textContent='0'+(i+1)+' / '+tr(n).toLocaleUpperCase(lang)});$('studyHeading').textContent=tr('study');$('indexHeading').textContent=tr('index');$('aboutHeading').textContent=tr('about');document.querySelectorAll('[data-close]').forEach(b=>b.textContent='↑ '+tr('top'));$('discoverLabel').textContent=tr('scroll');$('footerTop').textContent='↑ '+tr('top');$('archiveIntro').textContent=tr('archiveIntro');$('moreArt').textContent=tr('more');$('languageLabel').textContent=tr('language');$('autoLang').textContent='Auto · '+lang.toUpperCase();$('languageSelect').value=translations[languagePreference]?languagePreference:'auto';if(current)fillCaption(current);else if(!works.length)notice(tr('loading'));renderStudy();renderIndex();renderAbout()}
+function applyLanguage(){document.documentElement.lang=lang;updateViewerLabels();document.querySelector('nav').setAttribute('aria-label',tr('nav'));$('lab').textContent=tr('lab');['study','canvas','index','about'].forEach((n,i)=>{$(n+'Btn').textContent='0'+(i+1)+' / '+tr(n).toLocaleUpperCase(lang)});$('studyHeading').textContent=tr('study');$('indexHeading').textContent=tr('index');$('aboutHeading').textContent=tr('about');document.querySelectorAll('[data-close]').forEach(b=>b.textContent='↑ '+tr('top'));$('discoverLabel').textContent=tr('scroll');$('footerTop').textContent='↑ '+tr('top');$('archiveIntro').textContent=tr('archiveIntro');$('moreArt').textContent=tr('more');$('languageLabel').textContent=tr('language');$('autoLang').textContent='Auto · '+lang.toUpperCase();$('languageSelect').value=translations[languagePreference]?languagePreference:'auto';if(current)fillCaption(current);else if(!works.length)notice(tr('loading'));renderStudy();renderIndex();renderAbout()}
 function renderAbout(){const host=$('aboutCopy');host.replaceChildren();text('h2',tr('aboutTitle'),host);const lead=text('p',tr('lead'),host);lead.className='intro';for(const [heading,body] of [['mission','missionText'],['how','howText'],['learn','learnText'],['limits','limitsText']]){text('h3',tr(heading),host);text('p',tr(body),host)}if(typeof selfState?.intention==='string'&&selfState.intention.trim()){const box=document.createElement('div');box.className='intention';host.append(box);text('h3',tr('now'),box);const intention=text('p',selfState.intention,box);intention.lang='en';if(lang!=='en'){const hint=text('p',tr('original'),box);hint.className='fine'}}const note=text('p',tr('voiceNote'),host);note.className='fine'}
 $('languageSelect').addEventListener('change',e=>{languagePreference=e.target.value;try{localStorage.setItem('fa-language',languagePreference)}catch(e){}lang=pickLanguage();applyLanguage()});
 const text=(tag,value,host)=>{const node=document.createElement(tag);node.textContent=value;host.append(node);return node};
@@ -117,14 +145,14 @@ function imageURL(path){if(typeof path!=='string'||!path.startsWith('artworks/')
 function number(w){return String(works.length-works.findIndex(x=>x.id===w.id)).padStart(2,'0')}
 function date(w){const d=new Date(w.published_at||w.created_at);return Number.isFinite(d.getTime())?new Intl.DateTimeFormat(lang==='en'?'en-GB':lang,{day:'2-digit',month:'short',year:'numeric',timeZone:'Europe/Zurich'}).format(d):''}
 function notice(message,retry=false){$('status').replaceChildren();const holder=document.createElement('div');text('span',message,holder);if(retry){const b=text('button',tr('retry').toLocaleUpperCase(lang),holder);b.addEventListener('click',load)}$('status').append(holder);$('status').hidden=false}
-function fillCaption(w){$('title').textContent=number(w)+' / '+w.title;$('reflection').textContent=w.reflection||'';$('specimen').textContent=[tr('specimen').toLocaleUpperCase(lang)+' '+w.id.toUpperCase(),date(w),w.width_px&&w.height_px?w.width_px+' × '+w.height_px+' PX':''].filter(Boolean).join(' // ');$('caption').hidden=false}
+function fillCaption(w){$('title').textContent=number(w)+' / '+w.title;$('reflection').textContent=w.reflection||'';$('specimen').textContent=[tr('specimen').toLocaleUpperCase(lang)+' '+w.id.toUpperCase(),date(w),w.width_px&&w.height_px?w.width_px+' × '+w.height_px+' PX':''].filter(Boolean).join(' // ');$('caption').hidden=false;$('canvasExpand').hidden=false}
 async function show(w){if(!w)return;const ticket=++request;const url=imageURL(w.image);if(!url)return;const img=new Image();img.src=url;try{if(img.decode)await img.decode();else await new Promise((res,rej)=>{if(img.complete){img.naturalWidth?res():rej();return}img.onload=res;img.onerror=rej})}catch(e){if(ticket===request&&!current)notice(tr('imageError'),true);return}if(ticket!==request)return;const next=1-layer;$('art'+next).src=url;$('art'+next).alt=w.title;$('art'+next).classList.add('visible');$('art'+layer).classList.remove('visible');layer=next;current=w;fillCaption(w);$('status').hidden=true;renderStudy()}
 function section(label,value,host){if(typeof value!=='string'||!value.trim())return;text('h3',label,host);text('p',value,host)}
 function selectedStudy(){return works.find(w=>w.id===studyId)||current||works[0]}
 function storyFor(w){const localized=w.public_study?.[lang]||w.memory?.public_study?.[lang]||editorialStudies[w.id]?.[lang];const english=w.public_study?.en||w.memory?.public_study?.en||editorialStudies[w.id]?.en;const entry=localized||english;return entry&&typeof entry.story==='string'&&entry.story.trim()?{...entry,language:localized?lang:'en',editorial:!!editorialStudies[w.id]&&!w.public_study&&!w.memory?.public_study}:null}
 function renderStudy(){
- const host=$('studyText');host.replaceChildren();const w=selectedStudy();if(!w){text('p',tr('noWorks'),host);$('studyImage').hidden=true;return}
- $('studyImage').hidden=false;$('studyImage').src=imageURL(w.image);$('studyImage').alt=w.title;
+ const host=$('studyText');host.replaceChildren();const w=selectedStudy();if(!w){text('p',tr('noWorks'),host);$('studyImage').hidden=true;$('studyExpand').hidden=true;return}
+ $('studyImage').hidden=false;$('studyExpand').hidden=false;$('studyImage').src=imageURL(w.image);$('studyImage').alt=w.title;
  const actions=document.createElement('div');actions.className='study-actions';host.append(actions);
  if(studyFromArchive){const back=text('button','← '+tr('back'),actions);back.onclick=()=>openMode('index');const latest=text('button',tr('latestStudy'),actions);latest.onclick=()=>{studyId=null;studyFromArchive=false;renderStudy()}}
  const view=text('button',tr('view')+' ↗',actions);view.onclick=()=>{followLatest=w.id===works[0]?.id;studyId=null;studyFromArchive=false;show(w);openMode('canvas')};
@@ -139,7 +167,7 @@ function renderStudy(){
  section(tr('method'),w.method,details);
  if(lang!=='en'){const p=text('p',tr('original'),details);p.className='fine'}
 }
-function renderIndex(){const list=$('indexList');list.replaceChildren();$('moreArt').hidden=works.length<=archiveLimit;if(!works.length){text('p',tr('noWorks'),list);return}for(const w of works.slice(0,archiveLimit)){const tile=document.createElement('button');tile.className='tile';const img=document.createElement('img');img.loading='lazy';img.decoding='async';img.src=imageURL(w.image);img.alt='';tile.append(img);text('span',number(w)+' / '+w.title,tile);text('small',date(w),tile);const hint=text('span',tr('read')+' ↗',tile);hint.className='study-link';tile.addEventListener('click',()=>{studyId=w.id;studyFromArchive=true;renderStudy();openMode('study')});list.append(tile)}}
+function renderIndex(){const list=$('indexList');list.replaceChildren();$('moreArt').hidden=works.length<=archiveLimit;if(!works.length){text('p',tr('noWorks'),list);return}for(const w of works.slice(0,archiveLimit)){const tile=document.createElement('div');tile.className='tile';const expand=document.createElement('button');expand.type='button';expand.className='archive-expand';expand.setAttribute('aria-haspopup','dialog');expand.setAttribute('aria-label',(viewerLabels[lang]||viewerLabels.en)[0]+': '+w.title);const img=document.createElement('img');img.loading='lazy';img.decoding='async';img.src=imageURL(w.image);img.alt=w.title;expand.append(img);expand.addEventListener('click',()=>viewArtwork(w,expand));tile.append(expand);const study=document.createElement('button');study.type='button';study.className='archive-study';text('span',number(w)+' / '+w.title,study);text('small',date(w),study);const hint=text('span',tr('read')+' ↗',study);hint.className='study-link';study.addEventListener('click',()=>{studyId=w.id;studyFromArchive=true;renderStudy();openMode('study')});tile.append(study);list.append(tile)}}
 const sectionIds={canvas:'canvasSection',study:'studyPanel',index:'indexPanel',about:'aboutPanel'};
 function setMode(next){mode=next;for(const key of Object.keys(sectionIds))$(key+'Btn').setAttribute('aria-current',String(key===next))}
 function openMode(next){setMode(next);const target=$(sectionIds[next]);target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
@@ -147,8 +175,8 @@ let scrollPending=false;
 window.addEventListener('scroll',()=>{if(scrollPending)return;scrollPending=true;requestAnimationFrame(()=>{scrollPending=false;let active='canvas';for(const [key,id] of Object.entries(sectionIds))if($(id).getBoundingClientRect().top<=window.innerHeight*.35)active=key;setMode(active)})},{passive:true});
 $('moreArt').onclick=()=>{archiveLimit+=12;renderIndex()};
 let catalogueFingerprint=null;
-async function load(){try{
- const res=await fetch('gallery.json',{cache:'no-store'});if(!res.ok)throw Error('catalogue '+res.status);const data=await res.json();if(!Array.isArray(data.works))throw Error('invalid catalogue');
+async function load(){if($('artViewer').open)return;try{
+ const res=await fetch('gallery.json',{cache:'no-store'});if(!res.ok)throw Error('catalogue '+res.status);const data=await res.json();if($('artViewer').open)return;if(!Array.isArray(data.works))throw Error('invalid catalogue');
  const fingerprint=JSON.stringify(data);if(fingerprint===catalogueFingerprint&&current)return;
  selfState=data.self_state||null;
  works=data.works.filter(w=>w&&w.status==='published'&&typeof w.id==='string'&&typeof w.title==='string'&&imageURL(w.image)).sort((a,b)=>String(b.published_at||b.created_at||'').localeCompare(String(a.published_at||a.created_at||'')));
@@ -165,7 +193,7 @@ $('studyBtn').onclick=currentStudy;$('discoverBtn').onclick=currentStudy;
 $('indexBtn').onclick=()=>openMode('index');$('aboutBtn').onclick=()=>openMode('about');
 $('footerTop').onclick=()=>openMode('canvas');
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>openMode('canvas'));
-document.addEventListener('keydown',e=>{if(e.key==='Escape')openMode('canvas')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('artViewer').open){e.preventDefault();closeArtwork()}else if(!e.defaultPrevented)openMode('canvas')}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 applyLanguage();load();setInterval(load,300000);
 </script>
