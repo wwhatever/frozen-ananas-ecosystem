@@ -111,6 +111,15 @@ nav button:hover{opacity:.75}
 @media(hover:hover) and (pointer:fine){.archive-expand:hover img,.archive-expand:focus-visible img{transform:scale(1.025)}.discover:hover{background:#1119;border-color:#ffffff90}.discover:hover span:last-child{transform:translateY(3px)}}
 @media(max-width:650px){.discover{max-width:calc(100% - 188px)}.stage .language-control select{max-width:105px}.motion-toggle{height:28px;width:28px}}
 @media(prefers-reduced-motion:reduce){.art-motion{inset:0;transform:none!important;transition:none}.art-motion .art{animation:none;transform:none}.tile img,.discover,.discover span:last-child,nav button,.motion-toggle{transition:none}.archive-expand:hover img,.archive-expand:focus-visible img,.discover:hover span:last-child{transform:none}}
+
+/* Shared artwork transition: interpolate the actual image and its crop. */
+.art-viewer{background:transparent}
+.art-viewer::backdrop{background:transparent}
+#viewerBackdrop{position:absolute;inset:0;background:#08090a;opacity:0;pointer-events:none}
+#artViewerClose{position:absolute;inset:0;display:block;overflow:hidden}
+#artViewerClose img{position:absolute;max-width:none;max-height:none;object-fit:fill;pointer-events:none;will-change:left,top,width,height,clip-path,opacity}
+#artViewerClose:focus-visible{outline-offset:-4px}
+html.viewing-art .art-motion{transition:none}
 </style>
 </head>
 <body>
@@ -132,7 +141,7 @@ nav button:hover{opacity:.75}
 <section class="panel" id="aboutPanel" aria-labelledby="aboutHeading"><div class="panel-inner"><div class="panel-head"><h2 id="aboutHeading">About</h2><button class="close" data-close>CLOSE / ESC</button></div><article class="about-copy" id="aboutCopy"></article></div></section>
 <footer class="gallery-footer"><button id="footerTop">↑ Back to canvas</button><span>FROZEN ANANAS / GENEVA LAB</span></footer>
 </main>
-<dialog id="artViewer" class="art-viewer" aria-label="Full artwork"><button type="button" id="artViewerClose" aria-label="Return to gallery"><img id="viewerImage" alt=""></button></dialog>
+<dialog id="artViewer" class="art-viewer" aria-label="Full artwork"><div id="viewerBackdrop" aria-hidden="true"></div><button type="button" id="artViewerClose" aria-label="Return to gallery"><img id="viewerImage" alt=""></button></dialog>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
@@ -146,12 +155,31 @@ const scrollLabels={"en":{"scroll":"Discover the story","top":"Back to canvas","
 for(const key of Object.keys(scrollLabels))Object.assign(translations[key],scrollLabels[key]);
 let archiveLimit=12;
 const viewerLabels={en:['View full artwork','Return to gallery','Full artwork'],fr:['Voir l’œuvre entière','Retour à la galerie','Œuvre entière'],es:['Ver la obra completa','Volver a la galería','Obra completa'],de:['Ganzes Kunstwerk ansehen','Zurück zur Galerie','Ganzes Kunstwerk'],it:['Guarda l’opera intera','Torna alla galleria','Opera intera']};
-let viewerScroll=null,viewerTrigger=null;
+let viewerScroll=null,viewerTrigger=null,viewerWork=null,viewerState='closed',viewerAnimations=[];
 function updateViewerLabels(){const labels=viewerLabels[lang]||viewerLabels.en;for(const id of ['canvasExpand','studyExpand'])$(id).setAttribute('aria-label',labels[0]);$('artViewerClose').setAttribute('aria-label',labels[1]);$('artViewer').setAttribute('aria-label',labels[2])}
-function viewArtwork(w,trigger){if(!w)return;const src=imageURL(w.image),dialog=$('artViewer');if(!src||dialog.open)return;viewerScroll={x:window.scrollX,y:window.scrollY};viewerTrigger=trigger||document.activeElement;$('viewerImage').src=src;$('viewerImage').alt=w.title||'';dialog.showModal();document.documentElement.classList.add('viewing-art');$('artViewerClose').focus({preventScroll:true})}
-function closeArtwork(){if($('artViewer').open)$('artViewer').close()}
+function viewerSource(){return viewerTrigger?.id==='canvasExpand'?document.querySelector('.art.visible'):viewerTrigger?.querySelector('img')}
+function viewerRatio(){const source=viewerSource(),img=$('viewerImage');return (source?.naturalWidth&&source.naturalHeight?source.naturalWidth/source.naturalHeight:img.naturalWidth&&img.naturalHeight?img.naturalWidth/img.naturalHeight:viewerWork?.width_px&&viewerWork?.height_px?viewerWork.width_px/viewerWork.height_px:4/5)}
+function fittedFrame(box,ratio,cover=false,top=false){const width=cover?Math.max(box.width,box.height*ratio):Math.min(box.width,box.height*ratio),height=width/ratio;return {x:box.left+(box.width-width)/2,y:box.top+(top?0:(box.height-height)/2),width,height}}
+function sourceFrame(){const source=viewerSource();if(!source?.isConnected)return null;const box=source.getBoundingClientRect(),style=getComputedStyle(source),frame=fittedFrame(box,viewerRatio(),style.objectFit==='cover',style.objectPosition.includes('top')||style.objectPosition.endsWith('0%'));
+const dialog=$('artViewer'),bounds=dialog.getBoundingClientRect(),clip=viewerTrigger?.id==='canvasExpand'?$('canvasSection').getBoundingClientRect():viewerTrigger?.getBoundingClientRect()||box;
+const l=Math.max(0,clip.left,frame.x,box.left),t=Math.max(0,clip.top,frame.y,box.top),r=Math.min(bounds.width,clip.right,frame.x+frame.width,box.right),b=Math.min(bounds.height,clip.bottom,frame.y+frame.height,box.bottom);if(r<=l||b<=t||!frame.width||!frame.height)return null;
+return {...frame,crop:[Math.max(0,t-frame.y),Math.max(0,frame.x+frame.width-r),Math.max(0,frame.y+frame.height-b),Math.max(0,l-frame.x)]}}
+function fullFrame(){const d=$('artViewer').getBoundingClientRect();return {...fittedFrame({left:0,top:0,width:d.width,height:d.height},viewerRatio()),crop:[0,0,0,0]}}
+function frameCSS(f,opacity=1){return {left:f.x+'px',top:f.y+'px',width:f.width+'px',height:f.height+'px',clipPath:'inset('+f.crop.map(v=>v+'px').join(' ')+')',opacity:String(opacity)}}
+function stopViewerAnimations(){for(const a of viewerAnimations)a.cancel();viewerAnimations=[]}
+function playViewerAnimation(from,to,opening,done){const img=$('viewerImage'),backdrop=$('viewerBackdrop'),reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+stopViewerAnimations();const end=frameCSS(to,opening?1:0);Object.assign(img.style,end);backdrop.style.opacity=opening?'1':'0';
+if(reduced||!img.animate){done();return}
+const duration=opening?540:440,easing='cubic-bezier(.22,.8,.22,1)';
+const initial=frameCSS(from,opening?0:1),middle=frameCSS({x:from.x+(to.x-from.x)*.14,y:from.y+(to.y-from.y)*.14,width:from.width+(to.width-from.width)*.14,height:from.height+(to.height-from.height)*.14,crop:from.crop.map((v,i)=>v+(to.crop[i]-v)*.14)},1);
+const keys=opening?[{...initial,offset:0},{...middle,offset:.14},{...end,offset:1}]:[{...initial,offset:0},{...frameCSS({x:from.x+(to.x-from.x)*.84,y:from.y+(to.y-from.y)*.84,width:from.width+(to.width-from.width)*.84,height:from.height+(to.height-from.height)*.84,crop:from.crop.map((v,i)=>v+(to.crop[i]-v)*.84)},1),offset:.84},{...end,offset:1}];
+const imageAnimation=img.animate(keys,{duration,easing,fill:'none'});const fade=backdrop.animate([{opacity:opening?0:1},{opacity:opening?1:0}],{duration,easing:'ease-in-out',fill:'none'});viewerAnimations=[imageAnimation,fade];imageAnimation.finished.then(()=>{viewerAnimations=[];done()}).catch(()=>{})}
+function viewArtwork(w,trigger){if(!w)return;const src=imageURL(w.image),dialog=$('artViewer');if(!src||dialog.open)return;viewerScroll={x:window.scrollX,y:window.scrollY};viewerTrigger=trigger||document.activeElement;viewerWork=w;viewerState='opening';$('viewerImage').src=src;$('viewerImage').alt=w.title||'';$('viewerImage').style.opacity='0';$('viewerBackdrop').style.opacity='0';dialog.showModal();document.documentElement.classList.add('viewing-art');$('artViewerClose').focus({preventScroll:true});const full=fullFrame(),source=sourceFrame()||full;playViewerAnimation(source,full,true,()=>{viewerState='open'})}
+function closeArtwork(){const dialog=$('artViewer');if(!dialog.open||viewerState==='closing')return;if(viewerState==='opening')return;viewerState='closing';const full=fullFrame(),source=sourceFrame()||full;playViewerAnimation(full,source,false,()=>dialog.close())}
 $('artViewerClose').addEventListener('click',closeArtwork);
-$('artViewer').addEventListener('close',()=>{queueMotion();document.documentElement.classList.remove('viewing-art');$('viewerImage').removeAttribute('src');if(viewerTrigger?.isConnected)viewerTrigger.focus({preventScroll:true});if(viewerScroll)window.scrollTo(viewerScroll.x,viewerScroll.y);viewerScroll=null;viewerTrigger=null});
+$('artViewer').addEventListener('cancel',e=>{e.preventDefault();closeArtwork()});
+$('artViewer').addEventListener('close',()=>{stopViewerAnimations();viewerState='closed';document.documentElement.classList.remove('viewing-art');$('viewerImage').removeAttribute('src');$('viewerImage').removeAttribute('style');$('viewerBackdrop').style.opacity='0';if(viewerTrigger?.isConnected)viewerTrigger.focus({preventScroll:true});if(viewerScroll)window.scrollTo(viewerScroll.x,viewerScroll.y);viewerScroll=null;viewerTrigger=null;viewerWork=null;queueMotion()});
+window.addEventListener('resize',()=>{if(!$('artViewer').open)return;if(viewerState==='closing'){stopViewerAnimations();$('artViewer').close();return}stopViewerAnimations();Object.assign($('viewerImage').style,frameCSS(fullFrame()));$('viewerBackdrop').style.opacity='1';viewerState='open'});
 $('canvasExpand').addEventListener('click',e=>viewArtwork(current,e.currentTarget));
 $('studyExpand').addEventListener('click',e=>viewArtwork(selectedStudy(),e.currentTarget));
 const motionLabels={en:['Pause motion','Enable motion'],fr:['Mettre le mouvement en pause','Activer le mouvement'],es:['Pausar movimiento','Activar movimiento'],de:['Bewegung pausieren','Bewegung aktivieren'],it:['Metti in pausa il movimento','Attiva il movimento']};
