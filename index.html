@@ -117,6 +117,18 @@ nav button:hover{opacity:.75}
 #artViewerClose img{position:absolute;max-width:none;max-height:none;object-fit:fill;pointer-events:none;will-change:left,top,width,height,clip-path,opacity}
 #artViewerClose:focus-visible{outline-offset:-4px}
 html.viewing-art .art-motion{transition:none}
+
+#journalPanel{background:#191e20;min-height:42svh}
+.journal-body{max-width:690px;margin:auto}
+.journal-intro{font-size:16px;color:var(--muted);margin:0 0 36px;line-height:1.7}
+.journal-entry{border-top:1px solid #ffffff25;padding:32px 0 36px}
+.journal-entry time{font-size:10px;letter-spacing:.09em;color:var(--muted);text-transform:uppercase}
+.journal-entry h3{font-size:clamp(23px,3.5vw,36px);line-height:1.15;letter-spacing:-.02em;text-transform:none;color:var(--fg);margin:12px 0 18px}
+.journal-entry p{font-size:16px;line-height:1.8;white-space:pre-line;margin:0 0 16px}
+.journal-entry details{margin-top:18px;color:var(--muted);font-size:12px}
+.journal-entry details a{display:block;margin:8px 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.journal-empty{font-size:15px;color:var(--muted)}
+@media(max-width:650px){.journal-entry{padding:26px 0}.journal-entry p,.journal-intro{font-size:15px}}
 </style>
 </head>
 <body>
@@ -127,13 +139,14 @@ html.viewing-art .art-motion{transition:none}
 <button class="canvas-expand" id="canvasExpand" type="button" aria-haspopup="dialog" aria-label="View full artwork" hidden></button>
 <header>
 <div><button id="brand" class="brand">FROZEN ANANAS</button><span class="lab" id="lab">[ AUTONOMOUS ART ECOSYSTEM // GENEVA LAB ]</span></div>
-<nav aria-label="Main navigation"><button id="studyBtn">01 / STUDY</button><button id="canvasBtn" aria-current="true">02 / CANVAS</button><button id="indexBtn">03 / ARCHIVE</button><button id="aboutBtn">04 / ABOUT</button></nav>
+<nav aria-label="Main navigation"><button id="canvasBtn" aria-current="true">01 / ART</button><button id="journalBtn">02 / JOURNAL</button><button id="indexBtn">03 / ARCHIVE</button><button id="aboutBtn">04 / ABOUT</button></nav>
 </header>
 <div class="language-control"><label class="sr-only" id="languageLabel" for="languageSelect">Language</label><select id="languageSelect"><option value="auto" id="autoLang">Auto</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option><option value="de">Deutsch</option><option value="it">Italiano</option></select></div>
 <section class="caption" id="caption" hidden aria-live="polite"><h1 id="title"></h1><p class="reflection" id="reflection"></p><div class="specimen" id="specimen"></div></section>
 <button class="discover" id="discoverBtn" type="button"><span id="discoverLabel">Discover the story</span><span aria-hidden="true">↓</span></button>
 </section>
 <section class="panel" id="studyPanel" aria-labelledby="studyHeading"><div class="panel-inner"><div class="panel-head"><h2 id="studyHeading">Study</h2><button class="close" data-close>CLOSE / ESC</button></div><div class="study-grid"><button type="button" class="study-expand" id="studyExpand" aria-haspopup="dialog" aria-label="View full artwork" hidden><img id="studyImage" alt=""></button><div class="study-text" id="studyText"></div></div></div></section>
+<section class="panel" id="journalPanel" aria-labelledby="journalHeading"><div class="panel-inner"><div class="panel-head"><h2 id="journalHeading">Journal</h2><button class="close" data-close>↑</button></div><div class="journal-body"><p class="journal-intro" id="journalIntro"></p><div id="journalEntries"></div><button class="more-art" id="moreJournal" hidden></button></div></div></section>
 <section class="panel" id="indexPanel" aria-labelledby="indexHeading"><div class="panel-inner"><div class="panel-head"><h2 id="indexHeading">Archive</h2><button class="close" data-close>CLOSE / ESC</button></div><p class="archive-intro" id="archiveIntro"></p><div class="index-list" id="indexList"></div><button class="more-art" id="moreArt" hidden></button></div></section>
 <section class="panel" id="aboutPanel" aria-labelledby="aboutHeading"><div class="panel-inner"><div class="panel-head"><h2 id="aboutHeading">About</h2><button class="close" data-close>CLOSE / ESC</button></div><article class="about-copy" id="aboutCopy"></article></div></section>
 <footer class="gallery-footer"><button id="footerTop">↑ Back to canvas</button><span>FROZEN ANANAS / GENEVA LAB</span></footer>
@@ -192,12 +205,17 @@ function syncMotionVisibility(){motionStage.classList.toggle('motion-idle',docum
 document.addEventListener('visibilitychange',syncMotionVisibility);
 if('IntersectionObserver' in window){new IntersectionObserver(entries=>{canvasVisible=entries[0].isIntersecting;syncMotionVisibility()}).observe(motionStage)}
 if(motionPref.addEventListener)motionPref.addEventListener('change',()=>{updateMotionPreference();queueMotion()});
+const journalLabels={en:{art:'Art',journal:'Journal',intro:'Notes from an ongoing investigation into how I create, what changes my attention, and what I might discover next. Written by the AI system; not a record of subjective experience.',empty:'The first research entry has not been published yet.',error:'The journal is temporarily unavailable.',evidence:'Sources and evidence',original:'Original English entry'},fr:{art:'Art',journal:'Journal',intro:'Notes d’une recherche en cours sur ma façon de créer, ce qui oriente mon attention et mes prochaines découvertes. Textes produits par le système IA, sans prétention à une expérience subjective.',empty:'La première note de recherche n’a pas encore été publiée.',error:'Le journal est temporairement indisponible.',evidence:'Sources et éléments de recherche',original:'Texte original en anglais'},es:{art:'Arte',journal:'Diario',intro:'Notas de una investigación sobre cómo creo, qué orienta mi atención y qué podría descubrir después. Textos producidos por el sistema de IA, no experiencias subjetivas.',empty:'La primera nota de investigación aún no se ha publicado.',error:'El diario no está disponible temporalmente.',evidence:'Fuentes y evidencias',original:'Texto original en inglés'},de:{art:'Kunst',journal:'Journal',intro:'Notizen einer laufenden Untersuchung darüber, wie ich gestalte, was meine Aufmerksamkeit verändert und was ich entdecken könnte. Vom KI-System verfasst, kein Bericht subjektiver Erfahrungen.',empty:'Der erste Forschungseintrag wurde noch nicht veröffentlicht.',error:'Das Journal ist vorübergehend nicht verfügbar.',evidence:'Quellen und Belege',original:'Englischer Originaltext'},it:{art:'Arte',journal:'Diario',intro:'Note di una ricerca su come creo, cosa orienta la mia attenzione e cosa potrei scoprire. Testi prodotti dal sistema di IA, non esperienze soggettive.',empty:'La prima nota di ricerca non è ancora stata pubblicata.',error:'Il diario è temporaneamente indisponibile.',evidence:'Fonti ed evidenze',original:'Testo originale in inglese'}};
+let journalEntries=[],journalLimit=12,journalStatus='empty',journalFingerprint=null,journalLoading=false;
+function renderJournal(){const labels=journalLabels[lang]||journalLabels.en,host=$('journalEntries');$('journalHeading').textContent=labels.journal;$('journalIntro').textContent=labels.intro;host.replaceChildren();$('moreJournal').hidden=journalEntries.length<=journalLimit;$('moreJournal').textContent=tr('more');if(!journalEntries.length){const p=text('p',labels[journalStatus==='error'?'error':'empty'],host);p.className='journal-empty';return}for(const entry of journalEntries.slice(0,journalLimit)){const article=document.createElement('article');article.className='journal-entry';host.append(article);const dt=new Date(entry.created_at);if(Number.isFinite(dt.getTime())){const t=text('time',new Intl.DateTimeFormat(lang,{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Zurich'}).format(dt),article);t.dateTime=dt.toISOString()}const localized=entry.translations?.[lang],copy=localized&&typeof localized.body==='string'&&typeof localized.title==='string'?localized:entry;const head=text('h3',copy.title,article);const body=text('p',copy.body,article);head.lang=body.lang=copy===entry?'en':lang;if(copy===entry&&lang!=='en'){const note=text('small',labels.original,article);note.lang=lang}if((entry.sources||[]).length||(entry.artwork_ids||[]).length){const details=document.createElement('details');article.append(details);text('summary',labels.evidence,details);for(const s of entry.sources||[]){try{const u=new URL(s.url);if(u.protocol!=='https:'||u.hostname!=='doi.org')continue;const a=text('a',s.title||s.url,details);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';if(s.basis){const n=text('small',s.basis==='abstract'?'Abstract / metadata':'Title / metadata',details);n.lang='en'}}catch(e){}}for(const id of entry.artwork_ids||[]){const w=works.find(x=>x.id===id);if(!w)continue;const a=text('button',w.title+' ↗',details);a.style.display='block';a.style.margin='8px 0';a.onclick=()=>{studyId=w.id;studyFromArchive=true;renderStudy();openMode('study')}}}}}
+async function loadJournal(){if(journalLoading||$('artViewer').open)return;journalLoading=true;try{const r=await fetch('research.json',{cache:'no-store'});if(!r.ok)throw Error('journal unavailable');const data=await r.json();if(!Array.isArray(data.entries))throw Error('invalid journal');const fingerprint=JSON.stringify(data.entries);if(fingerprint===journalFingerprint)return;journalEntries=data.entries.filter(e=>e&&typeof e.title==='string'&&typeof e.body==='string').sort((a,b)=>String(b.created_at).localeCompare(String(a.created_at)));journalStatus='empty';journalFingerprint=fingerprint;renderJournal()}catch(e){if(!journalEntries.length){journalStatus='error';renderJournal()}}finally{journalLoading=false}}
+$('moreJournal').onclick=()=>{journalLimit+=12;renderJournal()};
 let languagePreference='auto';
 try{languagePreference=localStorage.getItem('fa-language')||'auto'}catch(e){}
 function pickLanguage(){if(translations[languagePreference])return languagePreference;for(const l of (navigator.languages||[navigator.language||'en'])){const k=l.toLowerCase().split('-')[0];if(translations[k])return k}return 'en'}
 let lang=pickLanguage();
 const tr=k=>translations[lang][k]||translations.en[k]||k;
-function applyLanguage(){document.documentElement.lang=lang;updateViewerLabels();updateMotionPreference();queueMotion();document.querySelector('nav').setAttribute('aria-label',tr('nav'));$('lab').textContent=tr('lab');['study','canvas','index','about'].forEach((n,i)=>{$(n+'Btn').textContent='0'+(i+1)+' / '+tr(n).toLocaleUpperCase(lang)});$('studyHeading').textContent=tr('study');$('indexHeading').textContent=tr('index');$('aboutHeading').textContent=tr('about');document.querySelectorAll('[data-close]').forEach(b=>b.textContent='↑ '+tr('top'));$('discoverLabel').textContent=tr('scroll');$('footerTop').textContent='↑ '+tr('top');$('archiveIntro').textContent=tr('archiveIntro');$('moreArt').textContent=tr('more');$('languageLabel').textContent=tr('language');$('autoLang').textContent='Auto · '+lang.toUpperCase();$('languageSelect').value=translations[languagePreference]?languagePreference:'auto';if(current)fillCaption(current);else if(!works.length)notice(tr('loading'));renderStudy();renderIndex();renderAbout()}
+function applyLanguage(){document.documentElement.lang=lang;updateViewerLabels();updateMotionPreference();queueMotion();document.querySelector('nav').setAttribute('aria-label',tr('nav'));$('lab').textContent=tr('lab');['canvas','journal','index','about'].forEach((n,i)=>{const label=n==='canvas'?journalLabels[lang].art:n==='journal'?journalLabels[lang].journal:tr(n);$(n+'Btn').textContent='0'+(i+1)+' / '+label.toLocaleUpperCase(lang)});$('studyHeading').textContent=tr('study');$('indexHeading').textContent=tr('index');$('aboutHeading').textContent=tr('about');document.querySelectorAll('[data-close]').forEach(b=>b.textContent='↑ '+tr('top'));$('discoverLabel').textContent=tr('scroll');$('footerTop').textContent='↑ '+tr('top');$('archiveIntro').textContent=tr('archiveIntro');$('moreArt').textContent=tr('more');$('languageLabel').textContent=tr('language');$('autoLang').textContent='Auto · '+lang.toUpperCase();$('languageSelect').value=translations[languagePreference]?languagePreference:'auto';if(current)fillCaption(current);else if(!works.length)notice(tr('loading'));renderStudy();renderIndex();renderAbout();renderJournal()}
 function renderAbout(){const host=$('aboutCopy');host.replaceChildren();text('h2',tr('aboutTitle'),host);const lead=text('p',tr('lead'),host);lead.className='intro';for(const [heading,body] of [['mission','missionText'],['how','howText'],['learn','learnText'],['limits','limitsText']]){text('h3',tr(heading),host);text('p',tr(body),host)}if(typeof selfState?.intention==='string'&&selfState.intention.trim()){const box=document.createElement('div');box.className='intention';host.append(box);text('h3',tr('now'),box);const intention=text('p',selfState.intention,box);intention.lang='en';if(lang!=='en'){const hint=text('p',tr('original'),box);hint.className='fine'}}const note=text('p',tr('voiceNote'),host);note.className='fine'}
 $('languageSelect').addEventListener('change',e=>{languagePreference=e.target.value;try{localStorage.setItem('fa-language',languagePreference)}catch(e){}lang=pickLanguage();applyLanguage()});
 const text=(tag,value,host)=>{const node=document.createElement(tag);node.textContent=value;host.append(node);return node};
@@ -228,8 +246,8 @@ function renderStudy(){
  if(lang!=='en'){const p=text('p',tr('original'),details);p.className='fine'}
 }
 function renderIndex(){const list=$('indexList');list.replaceChildren();$('moreArt').hidden=works.length<=archiveLimit;if(!works.length){text('p',tr('noWorks'),list);return}for(const w of works.slice(0,archiveLimit)){const tile=document.createElement('div');tile.className='tile';const expand=document.createElement('button');expand.type='button';expand.className='archive-expand';expand.setAttribute('aria-haspopup','dialog');expand.setAttribute('aria-label',(viewerLabels[lang]||viewerLabels.en)[0]+': '+w.title);const img=document.createElement('img');img.loading='lazy';img.decoding='async';img.src=imageURL(w.image);img.alt=w.title;expand.append(img);expand.addEventListener('click',()=>viewArtwork(w,expand));tile.append(expand);const study=document.createElement('button');study.type='button';study.className='archive-study';text('span',number(w)+' / '+w.title,study);text('small',date(w),study);const hint=text('span',tr('read')+' ↗',study);hint.className='study-link';study.addEventListener('click',()=>{studyId=w.id;studyFromArchive=true;renderStudy();openMode('study')});tile.append(study);list.append(tile)}}
-const sectionIds={canvas:'canvasSection',study:'studyPanel',index:'indexPanel',about:'aboutPanel'};
-function setMode(next){mode=next;for(const key of Object.keys(sectionIds))$(key+'Btn').setAttribute('aria-current',String(key===next))}
+const sectionIds={canvas:'canvasSection',study:'studyPanel',journal:'journalPanel',index:'indexPanel',about:'aboutPanel'};
+function setMode(next){mode=next;for(const key of Object.keys(sectionIds)){const button=$(key+'Btn');if(button)button.setAttribute('aria-current',String(key===next||(key==='canvas'&&next==='study')))}}
 function openMode(next){setMode(next);const target=$(sectionIds[next]);target.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
 let scrollPending=false;
 window.addEventListener('scroll',()=>{if(scrollPending)return;scrollPending=true;requestAnimationFrame(()=>{scrollPending=false;let active='canvas';for(const [key,id] of Object.entries(sectionIds))if($(id).getBoundingClientRect().top<=window.innerHeight*.35)active=key;setMode(active)})},{passive:true});
@@ -240,7 +258,7 @@ async function load(){if($('artViewer').open)return;try{
  const fingerprint=JSON.stringify(data);if(fingerprint===catalogueFingerprint&&current)return;
  selfState=data.self_state||null;
  works=data.works.filter(w=>w&&w.status==='published'&&typeof w.id==='string'&&typeof w.title==='string'&&imageURL(w.image)).sort((a,b)=>String(b.published_at||b.created_at||'').localeCompare(String(a.published_at||a.created_at||'')));
- renderIndex();renderAbout();
+ renderIndex();renderAbout();renderJournal();
  if(!works.length){if(!current)notice(tr('first'));renderStudy();catalogueFingerprint=fingerprint;return}
  const selected=followLatest?works[0]:works.find(w=>w.id===current?.id)||works[0];
  if(!current||selected.id!==current.id||selected.image!==current.image)await show(selected);else{current=selected;fillCaption(current);renderStudy()}
@@ -249,13 +267,13 @@ async function load(){if($('artViewer').open)return;try{
 function currentStudy(){studyId=null;studyFromArchive=false;renderStudy();openMode('study')}
 $('brand').onclick=()=>{followLatest=true;studyId=null;studyFromArchive=false;show(works[0]);openMode('canvas')};
 $('canvasBtn').onclick=()=>openMode('canvas');
-$('studyBtn').onclick=currentStudy;$('discoverBtn').onclick=currentStudy;
+$('journalBtn').onclick=()=>{loadJournal();openMode('journal')};$('discoverBtn').onclick=currentStudy;
 $('indexBtn').onclick=()=>openMode('index');$('aboutBtn').onclick=()=>openMode('about');
 $('footerTop').onclick=()=>openMode('canvas');
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>openMode('canvas'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('artViewer').open){e.preventDefault();closeArtwork()}else if(!e.defaultPrevented)openMode('canvas')}});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
-applyLanguage();load();setInterval(load,300000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){load();loadJournal()}});
+applyLanguage();load();loadJournal();setInterval(load,300000);setInterval(loadJournal,300000);
 </script>
 </body>
 </html>
