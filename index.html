@@ -115,7 +115,7 @@ nav button:hover{opacity:.75}
 /* Shared artwork transition: interpolate the actual image and its crop. */
 .art-viewer{background:transparent}
 .art-viewer::backdrop{background:transparent}
-#viewerBackdrop{position:absolute;inset:0;background:#08090a;opacity:0;pointer-events:none}
+#viewerBackdrop{position:absolute;inset:0;background:rgba(8,10,12,.46);opacity:0;pointer-events:none;-webkit-backdrop-filter:blur(14px) saturate(.85);backdrop-filter:blur(14px) saturate(.85)}
 #artViewerClose{position:absolute;inset:0;display:block;overflow:hidden}
 #artViewerClose img{position:absolute;max-width:none;max-height:none;object-fit:fill;pointer-events:none;will-change:left,top,width,height,clip-path,opacity}
 #artViewerClose:focus-visible{outline-offset:-4px}
