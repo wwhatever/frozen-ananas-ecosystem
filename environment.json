@@ -1,15 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:16:22.922Z",
+  "updated_at": null,
   "observations": [],
   "state": {
-    "recent_runs": [
-      {
-        "day": "2026-12-12",
-        "at": "2026-12-12T16:16:22.499Z",
-        "status": "attempt_reserved"
-      }
-    ],
+    "recent_runs": [],
     "attention_note": "",
     "source_health": []
   }
