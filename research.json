@@ -1,13 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": null,
+  "updated_at": "2026-12-12T16:07:53.257Z",
   "entries": [],
   "state": {
-    "next_due": null,
+    "next_due": "2026-12-12T22:07:53.257Z",
     "search_query": "creative cognition memory curiosity open ended learning",
     "threads": [],
     "voice_notes": [],
     "continuity_note": "",
-    "recent_runs": []
+    "recent_runs": [
+      {
+        "day": "2026-12-12",
+        "at": "2026-12-12T16:07:52.496Z",
+        "published": false,
+        "status": "attempt_reserved"
+      }
+    ]
   }
 }
