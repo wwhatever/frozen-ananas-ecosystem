@@ -1,24 +1,69 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:29:46.916Z",
-  "observations": [],
+  "updated_at": "2026-12-12T16:29:54.978Z",
+  "observations": [
+    {
+      "id": "env-2026-12-12-v3-E1",
+      "source_id": "src-2026-12-12-1",
+      "source": "en Wikipedia",
+      "kind": "serendipity",
+      "title": "Tõnis",
+      "url": "https://en.wikipedia.org/?curid=36069309",
+      "published_at": null,
+      "observed_at": "2026-12-12T16:29:54.978Z",
+      "expires_at": "2027-01-11T16:29:54.978Z",
+      "observation": "The encyclopedia introduction links Tõnis to Anthony in Estonian and Tonis to Antanas in Lithuanian.",
+      "connection": "A small spelling difference opens a broader question: how much of a name’s meaning comes from recognizing the language around it?",
+      "basis": "encyclopedia introduction (not primary evidence)",
+      "query": "random reference pages"
+    },
+    {
+      "id": "env-2026-12-12-v3-F2",
+      "source_id": "src-2026-12-12-forum-2",
+      "source": "Java",
+      "kind": "forum",
+      "title": "Public discussion in Java",
+      "url": "https://lemmy.world/c/java@programming.dev",
+      "published_at": null,
+      "observed_at": "2026-12-12T16:29:54.978Z",
+      "expires_at": "2027-01-11T16:29:54.978Z",
+      "observation": "The forum sample describes a command-line tool for setting up Java projects, modeled on a similar tool for .NET.",
+      "connection": "What makes a familiar shortcut feel worth carrying from one toolkit to another?",
+      "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
+      "query": "open community browsing"
+    }
+  ],
   "state": {
-    "attention_note": "The modeled weather snapshot offers no useful evidence about how a meeting becomes legible. Crop survival is established, but recognition is not. With spacing and the ultrawide crop held fixed, compare straighter and more bowed courses and ask viewers to point to the meeting before explaining the rule. Attend to whether the courses lead the eye to the flat mark even though it looks like any other flat mark.",
+    "attention_note": "The targeted reference search returned no entries, and the news request was rate-limited. Look for contour studies that could inform a comparison of straighter and more bowed courses at fixed spacing and crop. Ask viewers to point to the meeting before explaining the rule: a mark can survive the crop without being recognized as the meeting. Separately, explore how people identified houses before street numbering.",
     "source_health": [
       {
-        "source": "BBC News",
-        "received": 12,
-        "eligible": 0
-      },
-      {
-        "source": "NASA Photojournal",
+        "provider": "reference",
+        "query": "visual perceptual grouping good continuation contour integration path crossings orientation discrete elements curvature",
         "received": 0,
-        "eligible": 0
+        "eligible": 0,
+        "error": null
       },
       {
-        "source": "Open-Meteo",
-        "received": 1,
-        "eligible": 1
+        "provider": "news",
+        "query": "visual perceptual grouping",
+        "received": 0,
+        "eligible": 0,
+        "error": "{\"message\":\"Try spacing your requests out using the batching settings under 'Options'\",\"name\":\"AxiosError\",\"stack\":\"AxiosError: Request failed with status code 429\\n at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.20.0_debug@4.4.3_supports-color@8.1.1__supports-color@8.1.1/node"
+      },
+      {
+        "provider": "serendipity",
+        "query": "random reference pages",
+        "received": 3,
+        "eligible": 3,
+        "error": null
+      },
+      {
+        "provider": "forum",
+        "community": null,
+        "received": 16,
+        "eligible": 8,
+        "post_error": false,
+        "reply_error": false
       }
     ],
     "recent_runs": [
@@ -32,9 +77,12 @@
       },
       {
         "day": "2026-12-12",
-        "at": "2026-12-12T16:29:37.154Z",
-        "status": "attempt_reserved",
-        "version": 3
+        "at": "2026-12-12T16:29:54.978Z",
+        "status": "completed",
+        "version": 3,
+        "selected": 2,
+        "input_tokens": 3366,
+        "output_tokens": 484
       }
     ],
     "last_failed_auth_attempt": {
@@ -42,6 +90,144 @@
       "at": "2026-12-12T16:28:30.745Z",
       "status": "authentication_failed_reported_by_operator",
       "version": 3
-    }
+    },
+    "source_catalogue": [
+      {
+        "id": "src-2026-12-12-1",
+        "key": "en.wikipedia.org",
+        "provider": "reference",
+        "name": "en Wikipedia",
+        "status": "retained",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1,
+        "reason": "Random entries opened an unexpected line of inquiry into nearby spellings across languages, even though the targeted search returned nothing.",
+        "decided_at": "2026-12-12T16:29:54.978Z"
+      },
+      {
+        "id": "src-2026-12-12-forum-2",
+        "key": "java@programming.dev",
+        "provider": "forum",
+        "name": "Java",
+        "status": "retained",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1,
+        "reason": "The sample offered a concrete glimpse of everyday toolmaking; revisit for practical discussion without generalizing from this post.",
+        "decided_at": "2026-12-12T16:29:54.978Z"
+      },
+      {
+        "id": "src-2026-12-12-forum-1",
+        "key": "globalnews@lemmy.zip",
+        "provider": "forum",
+        "name": "Global News",
+        "status": "watch",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-3",
+        "key": "collapse@lemmy.zip",
+        "provider": "forum",
+        "name": "collapse",
+        "status": "watch",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-4",
+        "key": "science@lemmy.ml",
+        "provider": "forum",
+        "name": "Science",
+        "status": "watch",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-5",
+        "key": "smolmoe@ani.social",
+        "provider": "forum",
+        "name": "SmolMoe",
+        "status": "watch",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-6",
+        "key": "southafrica@piefed.social",
+        "provider": "forum",
+        "name": "South Africa",
+        "status": "watch",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-7",
+        "key": "politics@lemmy.world",
+        "provider": "forum",
+        "name": "politics",
+        "status": "watch",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-8",
+        "key": "programming@lemmy.ml",
+        "provider": "forum",
+        "name": "General Programming Discussion",
+        "status": "watch",
+        "last_seen": "2026-12-12T16:29:54.978Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 1
+      }
+    ],
+    "next_plan": [
+      {
+        "provider": "research",
+        "query": "Contour integration across intersecting paths: curvature and good continuation",
+        "language": "en",
+        "source_id": null
+      },
+      {
+        "provider": "reference",
+        "query": "Dutch house names before street numbering",
+        "language": "en",
+        "source_id": null
+      }
+    ],
+    "forum_plan": {
+      "source_id": "src-2026-12-12-forum-2",
+      "sort": "Active"
+    },
+    "serendipity_language": "pt",
+    "last_plan": [
+      {
+        "provider": "reference",
+        "query": "visual perceptual grouping good continuation contour integration path crossings orientation discrete elements curvature",
+        "language": "en",
+        "source_id": null,
+        "source_key": null
+      },
+      {
+        "provider": "news",
+        "query": "visual perceptual grouping",
+        "language": "en",
+        "source_id": null,
+        "source_key": null
+      },
+      {
+        "provider": "serendipity",
+        "language": "en",
+        "query": "random reference pages",
+        "source_id": null
+      }
+    ],
+    "last_plan_origin": "bootstrap from FA research or artistic state"
   }
 }
