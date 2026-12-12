@@ -51,7 +51,12 @@
           ]
         },
         "options": {
-          "timeout": 30000
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
         }
       },
       "id": "fa-journal-3",
@@ -80,7 +85,12 @@
       "parameters": {
         "url": "https://raw.githubusercontent.com/wwhatever/frozen-ananas-ecosystem/main/gallery.json",
         "options": {
-          "timeout": 30000
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
         }
       },
       "id": "fa-journal-5",
@@ -113,7 +123,12 @@
           ]
         },
         "options": {
-          "timeout": 30000
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
         }
       },
       "id": "fa-journal-6",
@@ -146,9 +161,14 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ $json.body }}",
+        "jsonBody": "={{ $('Assemble Research Context').first().json.body }}",
         "options": {
-          "timeout": 120000
+          "timeout": 120000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
         }
       },
       "id": "fa-journal-8",
@@ -156,20 +176,20 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        1560,
+        2080,
         300
       ]
     },
     {
       "parameters": {
-        "jsCode": "const gate=$('Respect FA Rhythm').first().json,ctx=$('Assemble Research Context').first().json,res=$input.first().json;\nconst choice=res.choices?.[0];\nif(!choice||choice.finish_reason==='length'||!choice.message?.content)throw Error('Incomplete research response; no publication');\nconst obj=JSON.parse(choice.message.content),st=obj.state;\nif(typeof obj.publish!=='boolean'||!st||typeof st!=='object')throw Error('Invalid research response');\nconst clean=(x,n)=>typeof x==='string'?x.trim().slice(0,n):'';\nconst arr=(x,n)=>Array.isArray(x)?x.slice(0,n):[];\nconst interval=Number(st.next_interval_hours);\nconst hours=Number.isFinite(interval)?Math.max(6,Math.min(72,interval)):24;\nconst now=new Date(),journal=gate.journal;\nconst state={next_due:new Date(now.getTime()+hours*3600000).toISOString(),search_query:clean(st.search_query,180)||gate.search,threads:arr(st.threads,8).filter(t=>t&&typeof t==='object').map(t=>({id:clean(t.id,80),question:clean(t.question,500),status:['active','paused','resolved'].includes(t.status)?t.status:'active',horizon:clean(t.horizon,160),next_step:clean(t.next_step,500),evidence:clean(t.evidence,800)})).filter(t=>t.id&&t.question),voice_notes:arr(st.voice_notes,6).map(v=>clean(v,250)).filter(Boolean),continuity_note:clean(st.continuity_note,1000),recent_runs:[...arr(journal.state.recent_runs,60),{day:gate.day,at:now.toISOString(),published:obj.publish,input_tokens:Number(res.usage?.prompt_tokens)||0,output_tokens:Number(res.usage?.completion_tokens)||0}].slice(-60)};\nif(obj.publish){\nconst title=clean(obj.title,180),body=clean(obj.body,3500);\nif(!title||!body)throw Error('Missing public note');\nconst sources=arr(obj.source_ids,6).map(id=>ctx.papers.find(p=>p.id===id)).filter(Boolean).map(({title,url,year,basis})=>({title,url,year,basis}));\nconst artwork_ids=[...new Set(arr(obj.artwork_ids,12).filter(id=>ctx.history.some(w=>w.id===id)))];\nconst translations={};for(const lang of ['fr','es','de','it']){const t=obj.translations?.[lang];if(t&&clean(t.title,180)&&clean(t.body,3500))translations[lang]={title:clean(t.title,180),body:clean(t.body,3500)}}\nconst id='rj-'+gate.now.replace(/[^0-9]/g,'')+'-'+String($execution.id);\nif(journal.entries.some(e=>e.id===id))throw Error('Duplicate research entry');\njournal.entries.push({id,created_at:now.toISOString(),title,body,thread_id:clean(obj.thread_id,80),sources,artwork_ids,translations,author:'Frozen Ananas / AI-generated research journal'});\n}\njournal.state=state;journal.updated_at=now.toISOString();\nreturn [{json:{published:obj.publish,entry_count:journal.entries.length,next_due:state.next_due,body:JSON.stringify({message:obj.publish?'Publish autonomous research note':'Update research rhythm and memory',branch:'main',sha:gate.sha,content:Buffer.from(JSON.stringify(journal,null,2)+'\\n','utf8').toString('base64')})}}];"
+        "jsCode": "const gate=$('Respect FA Rhythm').first().json,ctx=$('Assemble Research Context').first().json,res=$input.first().json;\nconst choice=res.choices?.[0];\nif(!choice||choice.finish_reason==='length'||!choice.message?.content)throw Error('Incomplete research response; no publication');\nconst reservedSha=$('Reserve Research Attempt').first().json.content?.sha;if(!reservedSha)throw Error('Attempt reservation SHA missing');\nconst obj=JSON.parse(choice.message.content),st=obj.state;\nif(typeof obj.publish!=='boolean'||!st||typeof st!=='object')throw Error('Invalid research response');\nconst clean=(x,n)=>typeof x==='string'?x.trim().slice(0,n):'';\nconst arr=(x,n)=>Array.isArray(x)?x.slice(0,n):[];\nconst interval=Number(st.next_interval_hours);\nconst hours=Number.isFinite(interval)?Math.max(6,Math.min(72,interval)):24;\nconst now=new Date(),journal=gate.journal;\nconst state={next_due:new Date(now.getTime()+hours*3600000).toISOString(),search_query:clean(st.search_query,180)||gate.search,threads:arr(st.threads,8).filter(t=>t&&typeof t==='object').map(t=>({id:clean(t.id,80),question:clean(t.question,500),status:['active','paused','resolved'].includes(t.status)?t.status:'active',horizon:clean(t.horizon,160),next_step:clean(t.next_step,500),evidence:clean(t.evidence,800)})).filter(t=>t.id&&t.question),voice_notes:arr(st.voice_notes,6).map(v=>clean(v,250)).filter(Boolean),continuity_note:clean(st.continuity_note,1000),recent_runs:[...arr(journal.state.recent_runs,60),{day:gate.day,at:now.toISOString(),published:obj.publish,status:'completed',input_tokens:Number(res.usage?.prompt_tokens)||0,output_tokens:Number(res.usage?.completion_tokens)||0}].slice(-60)};\nif(obj.publish){\nconst title=clean(obj.title,180),body=clean(obj.body,3500);\nif(!title||!body)throw Error('Missing public note');\nconst sources=arr(obj.source_ids,6).map(id=>ctx.papers.find(p=>p.id===id)).filter(Boolean).map(({title,url,year,basis})=>({title,url,year,basis}));\nconst artwork_ids=[...new Set(arr(obj.artwork_ids,12).filter(id=>ctx.history.some(w=>w.id===id)))];\nconst translations={};for(const lang of ['fr','es','de','it']){const t=obj.translations?.[lang];if(t&&clean(t.title,180)&&clean(t.body,3500))translations[lang]={title:clean(t.title,180),body:clean(t.body,3500)}}\nconst id='rj-'+gate.now.replace(/[^0-9]/g,'')+'-'+String($execution.id);\nif(journal.entries.some(e=>e.id===id))throw Error('Duplicate research entry');\njournal.entries.push({id,created_at:now.toISOString(),title,body,thread_id:clean(obj.thread_id,80),sources,artwork_ids,translations,author:'Frozen Ananas / AI-generated research journal'});\n}\njournal.state=state;journal.updated_at=now.toISOString();\nreturn [{json:{published:obj.publish,entry_count:journal.entries.length,next_due:state.next_due,body:JSON.stringify({message:obj.publish?'Publish autonomous research note':'Update research rhythm and memory',branch:'main',sha:reservedSha,content:Buffer.from(JSON.stringify(journal,null,2)+'\\n','utf8').toString('base64')})}}];"
       },
       "id": "fa-journal-9",
       "name": "Validate and Preserve Research",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        1820,
+        2340,
         300
       ]
     },
@@ -196,7 +216,12 @@
         "specifyBody": "json",
         "jsonBody": "={{ $json.body }}",
         "options": {
-          "timeout": 30000
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
         }
       },
       "id": "fa-journal-10",
@@ -204,7 +229,60 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        2080,
+        2600,
+        300
+      ]
+    },
+    {
+      "name": "Prepare Attempt Reservation",
+      "id": "fa-journal-reservation-code",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1560,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const gate=$('Respect FA Rhythm').first().json;\nconst journal=JSON.parse(JSON.stringify(gate.journal)),now=new Date();\nconst recent=Array.isArray(journal.state.recent_runs)?journal.state.recent_runs:[];\njournal.state.recent_runs=[...recent,{day:gate.day,at:gate.now,published:false,status:'attempt_reserved'}].slice(-60);\njournal.state.next_due=new Date(now.getTime()+6*3600000).toISOString();\njournal.updated_at=now.toISOString();\nreturn [{json:{body:JSON.stringify({message:'Reserve bounded research attempt',branch:'main',sha:gate.sha,content:Buffer.from(JSON.stringify(journal,null,2)+'\\n','utf8').toString('base64')})}}];"
+      }
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/research.json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "fa-journal-reservation-http",
+      "name": "Reserve Research Attempt",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1820,
         300
       ]
     }
@@ -280,7 +358,7 @@
       "main": [
         [
           {
-            "node": "Research and Reflect",
+            "node": "Prepare Attempt Reservation",
             "type": "main",
             "index": 0
           }
@@ -303,6 +381,28 @@
         [
           {
             "node": "Save Journal State",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare Attempt Reservation": {
+      "main": [
+        [
+          {
+            "node": "Reserve Research Attempt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reserve Research Attempt": {
+      "main": [
+        [
+          {
+            "node": "Research and Reflect",
             "type": "main",
             "index": 0
           }
