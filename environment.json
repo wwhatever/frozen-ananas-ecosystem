@@ -1,16 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:18:58.507Z",
+  "updated_at": "2026-12-12T16:19:02.709Z",
   "observations": [],
   "state": {
+    "attention_note": "The modeled weather snapshot offers no useful evidence about how a meeting becomes legible. Crop survival is established, but recognition is not. With spacing and the ultrawide crop held fixed, compare straighter and more bowed courses and ask viewers to point to the meeting before explaining the rule. Attend to whether the courses lead the eye to the flat mark even though it looks like any other flat mark.",
+    "source_health": [
+      {
+        "source": "BBC News",
+        "received": 12,
+        "eligible": 0
+      },
+      {
+        "source": "NASA Photojournal",
+        "received": 0,
+        "eligible": 0
+      },
+      {
+        "source": "Open-Meteo",
+        "received": 1,
+        "eligible": 1
+      }
+    ],
     "recent_runs": [
       {
         "day": "2026-12-12",
         "at": "2026-12-12T16:18:58.071Z",
-        "status": "attempt_reserved"
+        "status": "completed",
+        "selected": 0,
+        "input_tokens": 1609,
+        "output_tokens": 99
       }
-    ],
-    "attention_note": "",
-    "source_health": []
+    ]
   }
 }
