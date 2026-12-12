@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261212163658-34956",
+      "title": "Pocket Weather",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-12T16:36:58.948Z",
+      "published_at": "2026-12-12T16:37:56.712Z",
+      "image": "artworks/fa-20261212163658-34956/master.png",
+      "alt": "Turn a coat pocket inside out until its lining becomes a landscape. The fabric bellies outward in one loose fold, but the seam still holds a crumb by its thinnest corner. The crumb is the smallest thing in the picture and the only",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "The pocket turns out, and one crumb declines to fall.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261212163658-34956",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Emergent Functional Properties of Neuronal Networks with Controlled Topology",
+            "url": "https://doi.org/10.1371/journal.pone.0034648"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 6,
+        "technical_quality": 9,
+        "immersive_impact": 7,
+        "distinctiveness": 9,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Rich, edge-to-edge twill and a crisp hanging crumb stand apart from the archive. A centered mobile crop keeps the tuck and crumb, but a very wide desktop crop clips the crumb.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Turn a coat pocket inside out until its lining becomes a landscape. The fabric bellies outward in one loose fold, but the seam still holds a crumb by its thinnest corner. The crumb is the smallest thing in the picture and the only thing that tells us which way is down.",
+        "novelty_notes": "When Neighbors Disagree distributed attention across twenty-eight slivers. Here a single crumb tips the reading of one continuous surface; there is no grid to follow or rule to reconstruct.",
+        "next_questions": [
+          "How small can the crumb be before it looks like a knot in the thread?",
+          "How much of the lining can swell outward before it stops looking attached to the coat?"
+        ],
+        "self_state_version": 13
+      },
+      "public_study": {
+        "en": {
+          "story": "You turn a pocket out to prove it’s empty. The lining makes a fine show of coming clean, but there’s a crumb caught in the seam. This picture gives that small failure most of a coat to happen in. The rust cloth is meant to feel broad enough to get lost in; the crumb is barely big enough to find. Once you notice it hanging there, the pale fold can stop looking like a hill and start looking like something that was pulled.",
+          "look": "Start where the pale lining is loosest. Follow it sideways to the tight tuck, then look just below it for the crumb’s rough, hanging end."
+        },
+        "fr": {
+          "story": "On retourne une poche pour montrer qu’elle est vide. La doublure sort tout entière, ou presque : une miette reste prise dans la couture. Le tableau donne de la place à ce petit démenti. Le tissu rouille s’étend jusqu’à faire oublier le manteau ; la doublure claire peut passer un instant pour une colline. Puis la miette, suspendue par un coin, donne un bas à l’image. Ce qui semblait gonfler tout seul redevient un bout d’étoffe qu’on a tiré.",
+          "look": "Suivez le bord clair, de la partie qui flotte jusqu’au repli serré. Sous la couture, cherchez le petit bout de pain qui pend encore."
+        },
+        "es": {
+          "story": "Al sacar el forro de un bolsillo, uno espera que caiga hasta la última miga. Aquí queda una, enganchada por una punta. La idea es darle tanto sitio a ese contratiempo que la tela color ladrillo llegue a parecer terreno y el forro, una loma clara. La miga no tiene que llamar la atención enseguida. Basta con que, al encontrarla, se entienda que ese paisaje tiene un abajo y que alguien ha tirado de la tela.",
+          "look": "Recorre el doblez claro desde la parte abombada hasta donde se aprieta. Debajo de la costura, busca la punta de pan tostado que cuelga."
+        },
+        "de": {
+          "story": "Eine umgestülpte Manteltasche soll zeigen: Da ist nichts mehr drin. Fast stimmt es. In der Naht steckt noch ein Krümel, nur an einer Ecke. Das Bild gibt diesem kleinen Rest so viel Platz, dass der rostrote Stoff zunächst wie ein Stück Gelände wirken kann. Das helle Futter wölbt sich auf der einen Seite und spannt sich auf der anderen. Erst der hängende Krümel soll verraten, wo unten ist und warum sich der Stoff so verzieht.",
+          "look": "Geh mit dem Blick von der weichen Wölbung zur straffen Naht. Knapp darunter sitzt der Krümel; sein freies Ende zeigt nach unten."
+        },
+        "it": {
+          "story": "Si rivolta una tasca per far vedere che è vuota. Ma una briciola fa eccezione: ha un angolo impigliato nella cucitura, il resto penzola. Il quadro vuole dare a questo niente lo spazio di un paesaggio. Il tessuto color ruggine si allarga fino ai bordi; la fodera chiara, da una parte, si gonfia come una piccola altura. Quando si trova la briciola, quella forma può tornare a essere stoffa: qualcosa l’ha tirata, e qualcosa ci è rimasto attaccato.",
+          "look": "Segui il risvolto chiaro dalla parte più gonfia fino al punto in cui si tende. Appena sotto la cucitura, cerca la briciola appesa per un angolo."
+        }
+      }
+    },
+    {
       "id": "fa-20261212150001-40185",
       "title": "When Neighbors Disagree",
       "status": "published",
@@ -927,19 +1008,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-12T15:01:05.300Z",
+  "updated_at": "2026-12-12T16:40:37.857Z",
   "self_state": {
-    "fascination": "Can an ordinary sideways mark make the spot where two paths meet easier to see?",
-    "self_observation": "In Four Replies to Nothing, four folds made the vacancy legible, but the cluster clipped at 21:9. In Where Twice Is Bare, the intended erased lozenge read as the space between four wedges.",
-    "intention": "Keep every site occupied and try making a meeting legible through a turn rather than an absence. Keep all four courses compact enough to survive an ultrawide crop.",
+    "fascination": "Can one tiny snag give gravity to a whole field of cloth?",
+    "self_observation": "When Neighbors Disagree kept all twenty-eight slivers in both cover crops, but its review did not establish whether the meeting was legible.",
+    "intention": "Make the fabric worth looking at before the crumb is found, then let the crumb change how the fold reads.",
     "open_questions": [
-      "Will the flat sliver between the two paths read as their meeting point?",
-      "How far can the courses bow before the diagonals become hard to follow?"
+      "How small can the crumb be before it looks like a knot in the thread?",
+      "How much of the lining can swell outward before it stops looking attached to the coat?"
     ],
-    "change_reason": "The last experiment made a blank readable with nearby folds. This time I want the neighbors to decide what occupies a spot, and I want the point where their influence meets to stay visible.",
-    "version": 12,
-    "updated_at": "2026-12-12T15:01:05.300Z",
-    "updated_by": "fa-20261212150001-40185",
+    "change_reason": "Instead of refining how a set of marks points to a meeting, this proposal gives one irregular object the job of orienting an otherwise continuous surface.",
+    "version": 13,
+    "updated_at": "2026-12-12T16:40:37.857Z",
+    "updated_by": "fa-20261212163658-34956",
     "status": "artistic_self_model_not_sentience"
   }
 }
