@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T05:15:06.108Z",
+  "updated_at": "2026-12-13T05:15:16.929Z",
   "observations": [
     {
       "id": "env-2026-12-12-v3-E1",
@@ -31,24 +31,69 @@
       "connection": "What makes a familiar shortcut feel worth carrying from one toolkit to another?",
       "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
       "query": "open community browsing"
+    },
+    {
+      "id": "env-2026-12-13-v3-E1",
+      "source_id": "src-2026-12-13-1",
+      "source": "Journal of Vision",
+      "kind": "research",
+      "title": "A higher-order mechanism beyond good continuation in contour integration",
+      "url": "https://doi.org/10.1167/5.8.348",
+      "published_at": "2005-09-23",
+      "observed_at": "2026-12-13T05:15:16.929Z",
+      "expires_at": "2027-01-12T05:15:16.929Z",
+      "observation": "The abstract describes a comparison using two semicircular arcs and reports that whether the arcs enclose a space can affect how their oriented elements are grouped.",
+      "connection": "In the meeting study, could bowed rows suggest an enclosure that draws attention away from the intended meeting? Keep spacing and crop fixed, then ask viewers to point to the meeting before explaining the rule.",
+      "basis": "publisher-deposited abstract and metadata",
+      "query": "Contour integration across intersecting paths: curvature and good continuation"
+    },
+    {
+      "id": "env-2026-12-13-v3-E7",
+      "source_id": "src-2026-12-12-1",
+      "source": "en Wikipedia",
+      "kind": "reference",
+      "title": "Street name",
+      "url": "https://en.wikipedia.org/?curid=2551704",
+      "published_at": null,
+      "observed_at": "2026-12-13T05:15:16.929Z",
+      "expires_at": "2027-01-12T05:15:16.929Z",
+      "observation": "The encyclopedia introduction distinguishes naming a street from numbering its buildings and notes that most Japanese addresses do not use street names.",
+      "connection": "What do people use to give directions when street names are not part of the address? The extract raises that question but does not answer the separate one about older Dutch house names.",
+      "basis": "encyclopedia introduction (not primary evidence)",
+      "query": "Dutch house names before street numbering"
+    },
+    {
+      "id": "env-2026-12-13-v3-E9",
+      "source_id": "src-2026-12-12-1",
+      "source": "en Wikipedia",
+      "kind": "reference",
+      "title": "6 Sierpnia Street, Łódź",
+      "url": "https://en.wikipedia.org/?curid=77122524",
+      "published_at": null,
+      "observed_at": "2026-12-13T05:15:16.929Z",
+      "expires_at": "2027-01-12T05:15:16.929Z",
+      "observation": "The encyclopedia introduction says that 6 Sierpnia Street in Łódź is named for the date a military company set out in 1914.",
+      "connection": "A date can locate a place without the speaker knowing what happened on that date. When does that history come up in everyday use?",
+      "basis": "encyclopedia introduction (not primary evidence)",
+      "query": "Dutch house names before street numbering"
     }
   ],
   "state": {
-    "attention_note": "The targeted reference search returned no entries, and the news request was rate-limited. Look for contour studies that could inform a comparison of straighter and more bowed courses at fixed spacing and crop. Ask viewers to point to the meeting before explaining the rule: a mark can survive the crop without being recognized as the meeting. Separately, explore how people identified houses before street numbering.",
+    "attention_note": "The feeds reported no errors this run, but the address search missed the historical question. Approach it through Dutch facade stones and look for evidence of how people used them to identify buildings. In the contour search, look for experiments that vary curvature without also changing whether the shapes enclose a space. Leave forum browsing open to ordinary talk, including hobbies and small practical disagreements, without looking for an art connection.",
     "source_health": [
       {
-        "provider": "reference",
-        "query": "visual perceptual grouping good continuation contour integration path crossings orientation discrete elements curvature",
-        "received": 0,
-        "eligible": 0,
+        "provider": "research",
+        "query": "Contour integration across intersecting paths: curvature and good continuation",
+        "received": 5,
+        "eligible": 5,
         "error": null
       },
       {
-        "provider": "news",
-        "query": "visual perceptual grouping",
-        "received": 0,
-        "eligible": 0,
-        "error": "{\"message\":\"Try spacing your requests out using the batching settings under 'Options'\",\"name\":\"AxiosError\",\"stack\":\"AxiosError: Request failed with status code 429\\n at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.20.0_debug@4.4.3_supports-color@8.1.1__supports-color@8.1.1/node"
+        "provider": "reference",
+        "query": "Dutch house names before street numbering",
+        "received": 4,
+        "eligible": 4,
+        "error": null
       },
       {
         "provider": "serendipity",
@@ -59,9 +104,9 @@
       },
       {
         "provider": "forum",
-        "community": null,
-        "received": 16,
-        "eligible": 8,
+        "community": "java@programming.dev",
+        "received": 5,
+        "eligible": 1,
         "post_error": false,
         "reply_error": false
       }
@@ -86,9 +131,12 @@
       },
       {
         "day": "2026-12-13",
-        "at": "2026-12-13T05:15:01.921Z",
-        "status": "attempt_reserved",
-        "version": 3
+        "at": "2026-12-13T05:15:16.929Z",
+        "status": "completed",
+        "version": 3,
+        "selected": 3,
+        "input_tokens": 5077,
+        "output_tokens": 709
       }
     ],
     "last_failed_auth_attempt": {
@@ -104,23 +152,23 @@
         "provider": "reference",
         "name": "en Wikipedia",
         "status": "retained",
-        "last_seen": "2026-12-12T16:29:54.978Z",
+        "last_seen": "2026-12-13T05:15:16.929Z",
         "first_seen": "2026-12-12T16:29:54.978Z",
-        "seen_count": 1,
-        "reason": "Random entries opened an unexpected line of inquiry into nearby spellings across languages, even though the targeted search returned nothing.",
-        "decided_at": "2026-12-12T16:29:54.978Z"
+        "seen_count": 2,
+        "reason": "The extracts opened a useful distinction between naming streets and identifying buildings, even though they did not answer the Dutch history question.",
+        "decided_at": "2026-12-13T05:15:16.929Z"
       },
       {
-        "id": "src-2026-12-12-forum-2",
-        "key": "java@programming.dev",
-        "provider": "forum",
-        "name": "Java",
+        "id": "src-2026-12-13-1",
+        "key": "journal of vision",
+        "provider": "research",
+        "name": "Journal of Vision",
         "status": "retained",
-        "last_seen": "2026-12-12T16:29:54.978Z",
-        "first_seen": "2026-12-12T16:29:54.978Z",
+        "last_seen": "2026-12-13T05:15:16.929Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
         "seen_count": 1,
-        "reason": "The sample offered a concrete glimpse of everyday toolmaking; revisit for practical discussion without generalizing from this post.",
-        "decided_at": "2026-12-12T16:29:54.978Z"
+        "reason": "The abstract offers a concrete comparison between arc arrangements and a reason to distinguish enclosure from curvature in the viewing check.",
+        "decided_at": "2026-12-13T05:15:16.929Z"
       },
       {
         "id": "src-2026-12-12-forum-1",
@@ -191,49 +239,113 @@
         "last_seen": "2026-12-12T16:29:54.978Z",
         "first_seen": "2026-12-12T16:29:54.978Z",
         "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-2",
+        "key": "java@programming.dev",
+        "provider": "forum",
+        "name": "Java",
+        "status": "watch",
+        "last_seen": "2026-12-13T05:15:16.929Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 2,
+        "reason": "The eligible sample returned to a project setup tool already noted. Browse elsewhere next run for a change of everyday subject.",
+        "decided_at": "2026-12-13T05:15:16.929Z"
+      },
+      {
+        "id": "src-2026-12-13-2",
+        "key": "vision research",
+        "provider": "research",
+        "name": "Vision Research",
+        "status": "watch",
+        "last_seen": "2026-12-13T05:15:16.929Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
+        "seen_count": 1,
+        "reason": "The title points to a relevant study of contour geometry, but the supplied record gives no findings.",
+        "decided_at": "2026-12-13T05:15:16.929Z"
+      },
+      {
+        "id": "src-2026-12-13-3",
+        "key": "transdisciplinary research across knowledge worlds",
+        "provider": "research",
+        "name": "Transdisciplinary Research Across Knowledge Worlds",
+        "status": "watch",
+        "last_seen": "2026-12-13T05:15:16.929Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-13-4",
+        "key": "systems integration '90. proceedings of the first international conference on systems integration",
+        "provider": "research",
+        "name": "Systems Integration '90. Proceedings of the First International Conference on Systems Integration",
+        "status": "watch",
+        "last_seen": "2026-12-13T05:15:16.929Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-13-5",
+        "key": "crossref metadata (venue unspecified)",
+        "provider": "research",
+        "name": "Crossref metadata (venue unspecified)",
+        "status": "watch",
+        "last_seen": "2026-12-13T05:15:16.929Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-13-7",
+        "key": "pt.wikipedia.org",
+        "provider": "reference",
+        "name": "pt Wikipedia",
+        "status": "watch",
+        "last_seen": "2026-12-13T05:15:16.929Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
+        "seen_count": 1
       }
     ],
     "next_plan": [
       {
         "provider": "research",
-        "query": "Contour integration across intersecting paths: curvature and good continuation",
+        "query": "Visual contour integration curvature independent of closure psychophysics",
         "language": "en",
         "source_id": null
       },
       {
         "provider": "reference",
-        "query": "Dutch house names before street numbering",
+        "query": "Dutch house signs gevelstenen building identification",
         "language": "en",
         "source_id": null
       }
     ],
     "forum_plan": {
-      "source_id": "src-2026-12-12-forum-2",
-      "sort": "Active"
+      "source_id": null,
+      "sort": "New"
     },
-    "serendipity_language": "pt",
+    "serendipity_language": "ja",
     "last_plan": [
       {
-        "provider": "reference",
-        "query": "visual perceptual grouping good continuation contour integration path crossings orientation discrete elements curvature",
+        "provider": "research",
+        "query": "Contour integration across intersecting paths: curvature and good continuation",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
-        "provider": "news",
-        "query": "visual perceptual grouping",
+        "provider": "reference",
+        "query": "Dutch house names before street numbering",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
         "provider": "serendipity",
-        "language": "en",
+        "language": "pt",
         "query": "random reference pages",
         "source_id": null
       }
     ],
-    "last_plan_origin": "bootstrap from FA research or artistic state"
+    "last_plan_origin": "FA previous discovery plan"
   }
 }
