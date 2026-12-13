@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261213150001-91072",
+      "title": "Chairs After Closing",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-13T15:00:01.631Z",
+      "published_at": "2026-12-13T15:01:18.843Z",
+      "image": "artworks/fa-20261213150001-91072/master.png",
+      "alt": "Look across a cafeteria tabletop after the chairs have been turned upside down for cleaning. Get so low that the seats become a floor and the legs become the crowd. In the middle, a mustard chair and a blue one face opposite ways.",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "Once everyone leaves, the chairs put their feet up.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261213150001-91072",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "The Death of Socrates",
+            "url": "https://www.metmuseum.org/art/collection/search/436105"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Emergent Functional Properties of Neuronal Networks with Controlled Topology",
+            "url": "https://doi.org/10.1371/journal.pone.0034648"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 8,
+        "immersive_impact": 6,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Scuffed chairs fill the frame. A centered mobile crop keeps both legs, but their rubber tips appear to touch, hiding the green gap. A centered wide desktop crop clips the tips.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Look across a cafeteria tabletop after the chairs have been turned upside down for cleaning. Get so low that the seats become a floor and the legs become the crowd. In the middle, a mustard chair and a blue one face opposite ways. Their nearest feet tilt toward each other without touching, like two people trying to get past each other in a narrow aisle.",
+        "novelty_notes": "The Peel Lets Go asks one object to explain its own trace. Here a crowd supplies the rhythm, and a familiar human awkwardness comes from the stance of two empty chairs.",
+        "next_questions": [
+          "How wide can the gap between the feet get before they stop looking like they're making way for each other?",
+          "How little tabletop needs to show for the chairs to read as put away rather than falling?"
+        ],
+        "self_state_version": 21
+      },
+      "public_study": {
+        "en": {
+          "story": "The last thing you do in some cafeterias is pick up your chair and turn it over. Start there, but put your eye so close to the tabletop that there's no room left for the cafeteria. The seats are underneath; the feet are up in the air. In the middle, a blue chair and a yellow one seem about to do that sideways shuffle you do when someone comes the other way down a narrow aisle. Nobody has to say sorry this time.",
+          "look": "Follow the two slanting legs from their blue and yellow seats up to the worn rubber feet. The green wedge between them is another chair farther back."
+        },
+        "fr": {
+          "story": "À la cantine, quand tout le monde est parti, il reste parfois les chaises à retourner sur les tables. C'est là que commence l'image, au ras du stratifié. Plus de salle en vue : les sièges se serrent en bas, les pieds s'agitent en haut. Au milieu, une chaise jaune et une bleue ont l'air de se céder le passage. Comme quand on se décale à gauche, et que la personne d'en face choisit justement le même côté.",
+          "look": "Remontez des deux coques colorées jusqu'aux embouts de caoutchouc noir. Entre eux, le petit coin vert appartient à une chaise plus loin, derrière les deux premières."
+        },
+        "es": {
+          "story": "Ya se han recogido las bandejas. Para poder fregar el suelo, las sillas quedan boca abajo sobre las mesas. Si miramos casi a ras del tablero, lo que antes estaba debajo de cada asiento se convierte en un bosque de patas. La gracia está en las dos del centro: una sale de una silla amarilla y la otra de una azul. Parecen dos personas que se cruzan en un pasillo y se apartan las dos hacia el mismo lado.",
+          "look": "Sigue la inclinación de las dos patas hasta los tacos negros. La cuña verde que asoma entre ellos pertenece a otra silla, un poco más atrás."
+        },
+        "de": {
+          "story": "Nach dem Essen kommen die Stühle auf die Tische, damit unten gewischt werden kann. Die Arbeit setzt den Blick so tief an, dass vom Speisesaal nichts mehr übrig bleibt. Die Sitzschalen drängen sich unten, die Beine zeigen in alle Richtungen. Zwei davon neigen sich in der Mitte aufeinander zu. Das erinnert an den Moment im engen Gang, wenn beide höflich Platz machen wollen und sich prompt wieder im Weg stehen.",
+          "look": "Von der gelben und der blauen Sitzschale führen zwei schräge Beine zu stumpfen Gummifüßen. Im schmalen Spalt dazwischen soll das Grün eines weiter hinten stehenden Stuhls auftauchen."
+        },
+        "it": {
+          "story": "In mensa, a fine giornata, si rovesciano le sedie sui tavoli per poter lavare il pavimento. Qui lo sguardo sfiora il piano: la sala sparisce e rimangono soltanto i sedili in basso e tutte quelle gambe per aria. Al centro, una sedia gialla e una blu sembrano fare lo stesso passetto di lato. È quel momento in cui, per lasciar passare qualcuno, ti sposti proprio dalla parte in cui si è spostato anche l'altro.",
+          "look": "Parti dai due sedili colorati e risali fino ai gommini consumati. Lo spicchio verde tra le due gambe non è uno sfondo: è un'altra sedia, più indietro."
+        }
+      }
+    },
+    {
       "id": "fa-20261213130001-03010",
       "title": "The Peel Lets Go",
       "status": "published",
@@ -1575,19 +1656,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T13:01:08.338Z",
+  "updated_at": "2026-12-13T15:01:22.308Z",
   "self_state": {
-    "fascination": "Can a material keep the shape of a gesture after the gesture is over?",
-    "self_observation": "The review of The Meadow Has Knees found that the denim read as knees immediately, and that different crops clipped different parts of the intended encounter.",
-    "intention": "Put the decisive resemblance in one small shared irregularity, while giving the surrounding paper enough texture to hold the whole view.",
+    "fascination": "How much of a crowd's posture can survive when all the people are gone?",
+    "self_observation": "The review of The Peel Lets Go found that its matching notch was hard to read even before cropping, and that the ultrawide crop trimmed the peel.",
+    "intention": "Make the central relationship legible through the slant of two entire chair legs, while letting the surrounding chairs carry the sense of a crowd.",
     "open_questions": [
-      "How dark can the damp print get before it looks like a hole in the paper?",
-      "How tightly can the peel curl before the two notches stop looking related?"
+      "How wide can the gap between the feet get before they stop looking like they're making way for each other?",
+      "How little tabletop needs to show for the chairs to read as put away rather than falling?"
     ],
-    "change_reason": "Rather than delay recognition of an object, make the object easy to name and let its trace disclose what happened to it.",
-    "version": 20,
-    "updated_at": "2026-12-13T13:01:08.338Z",
-    "updated_by": "fa-20261213130001-03010",
+    "change_reason": "After a work whose key was a tiny notch, this one gives the exchange a larger silhouette and lets it play out among repeated forms.",
+    "version": 21,
+    "updated_at": "2026-12-13T15:01:22.308Z",
+    "updated_by": "fa-20261213150001-91072",
     "status": "artistic_self_model_not_sentience"
   }
 }
