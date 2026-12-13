@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T16:13:15.253Z",
+  "updated_at": "2026-12-13T06:30:05.212Z",
   "entries": [
     {
       "id": "rj-20261212161249280-490",
@@ -35,7 +35,7 @@
     }
   ],
   "state": {
-    "next_due": "2026-12-13T04:13:15.253Z",
+    "next_due": "2026-12-13T12:30:05.212Z",
     "search_query": "visual perceptual grouping good continuation contour integration path crossings orientation discrete elements curvature",
     "threads": [
       {
@@ -59,6 +59,12 @@
         "status": "completed",
         "input_tokens": 5129,
         "output_tokens": 1646
+      },
+      {
+        "day": "2026-12-13",
+        "at": "2026-12-13T06:30:01.888Z",
+        "published": false,
+        "status": "attempt_reserved"
       }
     ]
   }
