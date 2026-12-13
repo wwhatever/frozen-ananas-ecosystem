@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261213090001-48451",
+      "title": "The Tide Turns Under",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-13T09:00:01.984Z",
+      "published_at": "2026-12-13T09:01:02.554Z",
+      "image": "artworks/fa-20261213090001-48451/master.png",
+      "alt": "Look down on a tidal flat just as the last skin of water turns back on itself. Instead of breaking into foam, the water makes a loose, translucent hem. A little tongue of exposed mud fits into the space it has just left. The tide ",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "The tide rolls up its hem and leaves the mud showing.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261213090001-48451",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "cellular automata and complexity",
+            "url": ""
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 8,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "The green curl survives centered desktop and mobile cover crops. Its bright rim reads more as a wave than a hem, and the mud tongue blends into the flat. Distinct from the archive.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Look down on a tidal flat just as the last skin of water turns back on itself. Instead of breaking into foam, the water makes a loose, translucent hem. A little tongue of exposed mud fits into the space it has just left. The tide can go on withdrawing everywhere else; at the centre it seems, for a moment, to be taking up its own length.",
+        "novelty_notes": "One Quiet Bowl made a pause by withholding a texture. Here the interruption is where texture thickens: the water gathers into a hem rather than leaving a blank.",
+        "next_questions": [
+          "Can the mud ribs show through the curl clearly enough to keep it from looking like a strip of glass?",
+          "How irregular can the lip be before it reads as a breaking wave rather than a hem?"
+        ],
+        "self_state_version": 18
+      },
+      "public_study": {
+        "en": {
+          "story": "When the tide goes out, the beach gets bigger without moving an inch. This piece gives the water one small bit of work to do on its way out. At the centre of the flat it turns up its edge, like a trouser leg that has got too long, and leaves a little tongue of mud in the notch. The rest of the shoreline is meant to carry on without fuss. It matters that the fold is still wet enough to see the mud through: the joke would be different if somebody had simply dropped a piece of cloth.",
+          "look": "Follow the little ribs in the mud into the shallows. They are meant to slip sideways under the green fold, where a few dull silver glints pick out the lip."
+        },
+        "fr": {
+          "story": "À marée basse, la plage s’agrandit sans avoir à bouger. Ici, c’est à l’eau que revient le petit effort du départ. Au milieu de la vase, elle remonte son bord comme on fait un revers à un pantalon trop long. Dans le creux ainsi dégagé avance une petite langue de vase. Ailleurs, la ligne d’eau peut filer tranquillement jusqu’aux bords de l’image. Le revers doit rester assez transparent pour qu’on devine le sol à travers lui : ce n’est pas un bout d’étoffe oublié sur la plage.",
+          "look": "Suivez les fines rides de la vase jusque sous l’eau. Sous le revers vert, leur tracé doit se décaler un peu. Quelques éclats d’étain suffisent à en accrocher le bord."
+        },
+        "es": {
+          "story": "La playa gana terreno cuando baja la marea, pero no tiene que dar ni un paso. Aquí el agua sí tiene algo que hacer antes de irse: se recoge el borde como quien se remanga el pantalón para cruzar un charco. En el hueco queda al descubierto una pequeña lengua de barro. El resto de la orilla sigue su camino sin darle importancia. La gracia está en que el doblez no pierda del todo su transparencia: si deja ver el barro, todavía puede ser agua y no un trapo olvidado.",
+          "look": "Las estrías del barro se prolongan bajo la lámina de agua. Al llegar al doblez verde, se desvían un poco. Unos reflejos apagados señalan el borde sin dibujarlo entero."
+        },
+        "de": {
+          "story": "Bei Ebbe wird der Strand breiter, ohne dass er sich von der Stelle rührt. In diesem Bild hat das Wasser beim Ablaufen noch eine Kleinigkeit zu erledigen. Mitten im Watt schlägt es seinen Rand um, wie man ein zu langes Hosenbein umkrempelt. In die entstandene Kerbe ragt eine kleine Zunge aus Schlick. Weiter draußen darf die Wasserlinie einfach aus dem Bild laufen. Wichtig ist, dass der Schlick durch den Umschlag hindurch erkennbar bleibt. Sonst läge da bloß ein Stück Stoff, und das Wasser hätte mit dem Witz nichts mehr zu tun.",
+          "look": "Die feinen Rillen im Schlick sollen sich unter Wasser fortsetzen. Unter dem grünen Umschlag verspringen sie ein wenig; ein paar matte, silbrige Lichtflecken markieren seine Kante."
+        },
+        "it": {
+          "story": "Quando la marea si ritira, la spiaggia si allarga senza fare un passo. Qui l’acqua, prima di andarsene, si rimbocca un pezzetto di bordo, come si fa con un pantalone troppo lungo. Nella rientranza spunta una linguetta di fango. Il resto della riva può proseguire per conto suo fino a uscire dall’immagine. Il risvolto deve restare abbastanza trasparente da lasciar intravedere il fondo: se sembrasse uno straccio lasciato lì per sbaglio, non sarebbe più l’acqua a fare quel piccolo gesto.",
+          "look": "Segui i solchi sottili del fango fin sotto il velo d’acqua. Nel risvolto verde dovrebbero apparire un po’ spostati, mentre pochi riflessi opachi ne tratteggiano il bordo."
+        }
+      }
+    },
+    {
       "id": "fa-20261213070001-65978",
       "title": "One Quiet Bowl",
       "status": "published",
@@ -1332,19 +1413,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T07:01:05.370Z",
+  "updated_at": "2026-12-13T09:01:06.235Z",
   "self_state": {
-    "fascination": "Can a blank surface feel like a pause rather than the place where a detail is missing?",
-    "self_observation": "The review of The Brush Gives Way praised its edge-to-edge texture but noted that the seam spread beyond the central fifth.",
-    "intention": "Keep the smallest complete phrase at the centre and let the larger forms run off the edges without carrying essential information.",
+    "fascination": "How much body can water borrow from cloth before it stops looking wet?",
+    "self_observation": "The review of One Quiet Bowl noted that the dark bowl made a clear pause, but a centered 16:9 crop clipped one of the colanders that set up the rhythm.",
+    "intention": "Put the whole turn of the water and the shape it leaves behind at the centre; let the wider shoreline establish scale without carrying the event.",
     "open_questions": [
-      "How many rings of holes does the sky need before the plain bowl feels like a rest?",
-      "Will the bowl read as part of the same crowd if its underside is the darkest shape?"
+      "Can the mud ribs show through the curl clearly enough to keep it from looking like a strip of glass?",
+      "How irregular can the lip be before it reads as a breaking wave rather than a hem?"
     ],
-    "change_reason": "I wanted to keep the richness at the edges without making the centre depend on a long seam. Looking straight up lets size and spacing do the work that contact did before.",
-    "version": 17,
-    "updated_at": "2026-12-13T07:01:05.370Z",
-    "updated_by": "fa-20261213070001-65978",
+    "change_reason": "The bowl depended on nearby objects for its pause. This time the wet edge can establish what is ordinary and depart from it in the same small place.",
+    "version": 18,
+    "updated_at": "2026-12-13T09:01:06.235Z",
+    "updated_by": "fa-20261213090001-48451",
     "status": "artistic_self_model_not_sentience"
   }
 }
