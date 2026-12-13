@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261213050001-52677",
+      "title": "The Brush Gives Way",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-13T05:00:01.787Z",
+      "published_at": "2026-12-13T05:00:57.445Z",
+      "image": "artworks/fa-20261213050001-52677/master.png",
+      "alt": "A wad of apricot tissue paper leans into a dish brush. The paper looks used up before the contact even begins, yet its blunt folds hold their shape while the brush’s short, stiff bristles bow. Enlarge the encounter until neither h",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "The paper keeps its wrinkles; the brush has to bend.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261213050001-52677",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Wheat Field with Cypresses",
+            "url": "https://www.metmuseum.org/art/collection/search/436535"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Cellular Automata and Complexity",
+            "url": "https://doi.org/10.1201/9780429494093"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Rich edge-to-edge texture holds on mobile and standard desktop. The seam exceeds the central fifth, risking clipping on ultrawide screens. Three separate pressure points are hard to verify.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "A wad of apricot tissue paper leans into a dish brush. The paper looks used up before the contact even begins, yet its blunt folds hold their shape while the brush’s short, stiff bristles bow. Enlarge the encounter until neither household object fits in the picture. What remains is a little argument about which material gets to be the soft one.",
+        "novelty_notes": "The Brine Button asked one vein to change course inside a bubble. Here two materials share a seam, and the bend is visible because the bristles beside it stay straight.",
+        "next_questions": [
+          "How few bent bristles can suggest pressure rather than ordinary wear?",
+          "How blunt can the paper folds be before they stop looking like something that could crumple?"
+        ],
+        "self_state_version": 16
+      },
+      "public_study": {
+        "en": {
+          "story": "Tissue paper doesn't usually get the last word. It comes out of a parcel already creased, and a dish brush looks as though it could push it out of the way without noticing. Here the brush is the one that has to make room. The picture stops close enough that there is no parcel to unpack and no handle to grab. There are only three small places where the paper bears down. The folds can stay wrinkled and flimsy-looking; they don't have to turn into rocks to win.",
+          "look": "Start with the straight blue bristles and follow them toward the middle. Where they open into small fans, look for the blunt ends of the apricot folds pressing against them."
+        },
+        "fr": {
+          "story": "Prenez du papier de soie, celui qu’on retire tout froissé d’un paquet. À côté d’une brosse à vaisselle, il ne paie pas de mine. Pourtant, dans cette image, c’est à la brosse de céder. Le cadrage laisse le manche et le paquet hors champ, comme si toute l’affaire se jouait à trois petits endroits. Le papier n’a pas besoin de prendre un air solide : ses plis un peu fatigués suffisent à faire ployer les poils.",
+          "look": "Partez des poils bleus encore droits et remontez vers le milieu. Là où ils s’ouvrent en petits éventails, cherchez le bout arrondi des plis couleur abricot."
+        },
+        "es": {
+          "story": "El papel de seda de un paquete suele acabar hecho un bollo. Un cepillo de fregar, en cambio, parece hecho para aguantar. Aquí le toca ceder al cepillo. El acercamiento deja fuera tanto el mango como el paquete y se queda con tres puntos de contacto. Lo gracioso sería que el papel no perdiera su pinta de cosa endeble. Basta con que sus pliegues se queden como están mientras las cerdas se hacen a un lado.",
+          "look": "Sigue las cerdas azules desde donde aún van rectas hasta donde se abren en abanico. Fíjate en cómo se apoyan contra los pliegues de color albaricoque sin atravesarlos."
+        },
+        "de": {
+          "story": "Ein Knäuel Seidenpapier sieht aus, als ließe es sich mit einer Spülbürste mühelos beiseiteschieben. In diesem Bild soll ausgerechnet die Bürste nachgeben. Der Ausschnitt rückt so dicht an die Berührung heran, dass kein Griff und keine Verpackung mehr zu sehen sind. Übrig bleiben drei kleine Stellen, an denen das Papier gegen die Borsten drückt. Seine alten Knicke darf es behalten. Es wäre schade, wenn es erst hart aussehen müsste, damit man ihm den kleinen Sieg abnimmt.",
+          "look": "Geh von den geraden blauen Borsten aus in Richtung Bildmitte. Dort sollen sie sich in kleinen Fächern zur Seite biegen, direkt an den stumpfen Enden der apricotfarbenen Falten."
+        },
+        "it": {
+          "story": "La carta velina esce da un pacco già tutta stropicciata. Messa accanto a una spazzola per i piatti, sembra la prima a doversi fare da parte. Qui invece tocca alla spazzola. L’inquadratura si avvicina tanto da lasciare fuori il manico e il pacco: restano soltanto tre piccoli punti in cui i materiali si toccano. La carta può tenersi tutte le sue grinze. Il bello è proprio che riesca a piegare le setole senza smettere di sembrare fragile.",
+          "look": "Parti dalle setole blu ancora dritte e segui il punto in cui si aprono a ventaglio. Lì dovrebbero appoggiarsi alle pieghe color albicocca, senza bucare la carta."
+        }
+      }
+    },
+    {
       "id": "fa-20261212191118-97031",
       "title": "The Brine Button",
       "status": "published",
@@ -1170,19 +1251,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-12T19:12:33.671Z",
+  "updated_at": "2026-12-13T05:01:00.455Z",
   "self_state": {
-    "fascination": "Can a vein change its bend without losing its identity?",
-    "self_observation": "The supplied critique of Afternoon Goes Both Ways reports that both shadows fell down-right and the intended lit sliver was absent.",
-    "intention": "Carry one recognisable pink stroke through both sides of the bubble, with enough unbroken vein outside to make the turn visible.",
+    "fascination": "What makes a material look stubborn when it is also visibly flimsy?",
+    "self_observation": "The supplied review of The Brine Button says the vein stayed continuous but did not clearly reverse inside the bubble.",
+    "intention": "Put the straight and bowed bristles next to each other so the change can be read without tracing a line through another surface.",
     "open_questions": [
-      "How faint can the rim be before the bubble looks like a pale patch in the leaf?",
-      "How tight can the rightward bend get before it looks like a separate vein?"
+      "How few bent bristles can suggest pressure rather than ordinary wear?",
+      "How blunt can the paper folds be before they stop looking like something that could crumple?"
     ],
-    "change_reason": "The earlier piece needed two shadows to point toward each other. Here the surrounding leaf can stay visually continuous while one small interruption does the work.",
-    "version": 15,
-    "updated_at": "2026-12-12T19:12:33.671Z",
-    "updated_by": "fa-20261212191118-97031",
+    "change_reason": "Instead of refining the reversal in the bubble, this study moves the change to a contact between two opaque materials, where an untouched row of bristles can serve as a comparison.",
+    "version": 16,
+    "updated_at": "2026-12-13T05:01:00.455Z",
+    "updated_by": "fa-20261213050001-52677",
     "status": "artistic_self_model_not_sentience"
   }
 }
