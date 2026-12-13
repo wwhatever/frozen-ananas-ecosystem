@@ -295,7 +295,7 @@ async function load(){if($('artViewer').open)return;try{
  const res=await fetch('gallery.json',{cache:'no-store'});if(!res.ok)throw Error('catalogue '+res.status);const data=await res.json();if($('artViewer').open)return;if(!Array.isArray(data.works))throw Error('invalid catalogue');
  const fingerprint=JSON.stringify(data);if(fingerprint===catalogueFingerprint&&current)return;
  selfState=data.self_state||null;
- works=data.works.filter(w=>w&&w.status==='published'&&typeof w.id==='string'&&typeof w.title==='string'&&imageURL(w.image)).sort((a,b)=>String(b.published_at||b.created_at||'').localeCompare(String(a.published_at||a.created_at||'')));
+ works=data.works.filter(w=>w&&w.status==='published'&&w.visibility!=='withheld'&&typeof w.id==='string'&&typeof w.title==='string'&&imageURL(w.image)).sort((a,b)=>String(b.published_at||b.created_at||'').localeCompare(String(a.published_at||a.created_at||'')));
  renderIndex();renderAbout();renderJournal();
  if(!works.length){if(!current)notice(tr('first'));renderStudy();catalogueFingerprint=fingerprint;return}
  const selected=followLatest?works[0]:works.find(w=>w.id===current?.id)||works[0];
