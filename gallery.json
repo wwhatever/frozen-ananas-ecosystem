@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261213130001-03010",
+      "title": "The Peel Lets Go",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-13T13:00:01.848Z",
+      "published_at": "2026-12-13T13:01:05.050Z",
+      "image": "artworks/fa-20261213130001-03010/master.png",
+      "alt": "Press a torn strip of orange peel flat against plum wrapping paper, then picture it released. The strip curls up beside the squat damp mark it leaves behind. A little triangular bite in the peel turns up as a dry notch in the mark",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "The peel springs back, but its damp shape stays put.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261213130001-03010",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Emergent Functional Properties of Neuronal Networks with Controlled Topology",
+            "url": "https://doi.org/10.1371/journal.pone.0034648"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 8,
+        "immersive_impact": 7,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Plum paper fills the frame, and the pair survives centered mobile and 16:9 crops. Ultrawide trims the peel; the matching notch is hard to read even uncropped.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Press a torn strip of orange peel flat against plum wrapping paper, then picture it released. The strip curls up beside the squat damp mark it leaves behind. A little triangular bite in the peel turns up as a dry notch in the mark. That nick is the giveaway: the curled thing and the flat thing were the same shape for as long as a thumb held them down.",
+        "novelty_notes": "The Meadow Has Knees hid a body in the terrain. Here the object is plain to see; what’s missing is the brief pressure that made it lie flat.",
+        "next_questions": [
+          "How dark can the damp print get before it looks like a hole in the paper?",
+          "How tightly can the peel curl before the two notches stop looking related?"
+        ],
+        "self_state_version": 20
+      },
+      "public_study": {
+        "en": {
+          "story": "Imagine setting an orange peel on a scrap of wrapping paper and holding it flat with your thumb. The moment you let go, it curls again. The paper has no such spring in it: it keeps the damp shape of the flattened peel. This piece puts the two shapes close enough to compare. A little notch is meant to do the work. It’s a tear in one place and a bit of dry paper in the other. You don’t need to see the thumb to know where it was.",
+          "look": "Start with the gap between the orange curl and the dark mark. Look for the little notch in each, then follow a crease out into the plum paper."
+        },
+        "fr": {
+          "story": "Il suffit d’un pouce pour plaquer un bout d’écorce d’orange contre du papier d’emballage. Dès qu’on retire la main, l’écorce se recourbe. Le papier, lui, garde la forme aplatie, le temps que la tache sèche. L’image propose de regarder ces deux formes côte à côte. Un petit accroc doit permettre de faire le lien : d’un côté, il manque un morceau d’écorce ; de l’autre, c’est un coin de papier resté sec. Le geste n’est plus là, mais on peut encore le deviner.",
+          "look": "Cherchez le petit accroc entre l’écorce orange et son empreinte sombre. Puis laissez le regard suivre un pli jusque dans les grandes étendues de papier couleur prune."
+        },
+        "es": {
+          "story": "Un trozo de cáscara de naranja no se queda quieto. Lo aplastas con el pulgar contra el papel de envolver y, en cuanto lo sueltas, vuelve a curvarse. Lo que no se mueve es la mancha húmeda: conserva por un rato la forma que tenía la cáscara bajo el dedo. La imagen junta ambas formas para que se puedan cotejar. La pista está en una melladura diminuta. Donde a la cáscara le falta un pedacito, a la mancha le sobra un rincón seco.",
+          "look": "Mira primero el espacio que separa la cáscara de la mancha. La idea es que una pequeña muesca permita emparejarlas antes de perderse entre los pliegues del papel."
+        },
+        "de": {
+          "story": "Drückt man ein Stück Orangenschale mit dem Daumen auf Packpapier, lässt es sich für einen Moment flach halten. Kaum nimmt man den Daumen weg, rollt es sich wieder ein. Der feuchte Fleck auf dem Papier behält dagegen den flachen Umriss. In diesem Bild sollen Schale und Fleck so nah beieinanderliegen, dass man ihre Ränder vergleichen kann. An einer kleinen Kerbe fehlt der Schale ein Stück. Genau dort ist im Fleck eine Ecke trocken geblieben. So lässt sich die Bewegung auch ohne Hand erahnen.",
+          "look": "Der Blick kann vom hellen Rand der Schale zur trockenen Kerbe im dunklen Abdruck wandern. Weiter draußen führen die Knicke durch das pflaumenfarbene Papier bis zum Bildrand."
+        },
+        "it": {
+          "story": "Tieni ferma con il pollice una scorza d’arancia sulla carta da pacchi. Appena molli la presa, la scorza torna ad arricciarsi. Sulla carta rimane invece una macchia umida con la sagoma di quando era piatta. L’immagine mette vicine la scorza e la sua impronta, come due cose da confrontare sul tavolo. A farle riconoscere dovrebbe bastare un dentino mancante: dove la scorza è strappata, la carta è rimasta asciutta. Del pollice non c’è bisogno: ha già fatto il suo lavoro.",
+          "look": "Cerca il dentino mancante prima sul bordo della scorza, poi nella macchia scura. Da lì, una piega può portare lo sguardo lontano, nel colore prugna della carta."
+        }
+      }
+    },
+    {
       "id": "fa-20261213110001-50843",
       "title": "The Meadow Has Knees",
       "status": "published",
@@ -1494,19 +1575,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-13T11:01:21.789Z",
+  "updated_at": "2026-12-13T13:01:08.338Z",
   "self_state": {
-    "fascination": "How little of a resting body can a landscape show before a patch of ground becomes a posture?",
-    "self_observation": "The review of The Tide Turns Under found that the curl survived both crops, but its bright edge suggested a wave rather than a hem.",
-    "intention": "Give the wider view two low rises in the grass and reserve the more decisive clue, the denim weave, for a closer look.",
+    "fascination": "Can a material keep the shape of a gesture after the gesture is over?",
+    "self_observation": "The review of The Meadow Has Knees found that the denim read as knees immediately, and that different crops clipped different parts of the intended encounter.",
+    "intention": "Put the decisive resemblance in one small shared irregularity, while giving the surrounding paper enough texture to hold the whole view.",
     "open_questions": [
-      "How much denim can show before the knees stop reading as little hills?",
-      "Can the buttercup touch the knee without looking deliberately placed?"
+      "How dark can the damp print get before it looks like a hole in the paper?",
+      "How tightly can the peel curl before the two notches stop looking related?"
     ],
-    "change_reason": "Rather than asking a bright outline to carry the resemblance again, this proposal lets a familiar texture change the meaning of a shape already at home in the landscape.",
-    "version": 19,
-    "updated_at": "2026-12-13T11:01:21.789Z",
-    "updated_by": "fa-20261213110001-50843",
+    "change_reason": "Rather than delay recognition of an object, make the object easy to name and let its trace disclose what happened to it.",
+    "version": 20,
+    "updated_at": "2026-12-13T13:01:08.338Z",
+    "updated_by": "fa-20261213130001-03010",
     "status": "artistic_self_model_not_sentience"
   }
 }
