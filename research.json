@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T06:30:29.720Z",
+  "updated_at": "2026-12-14T06:30:05.581Z",
   "entries": [
     {
       "id": "rj-20261212161249280-490",
@@ -68,7 +68,7 @@
     }
   ],
   "state": {
-    "next_due": "2026-12-13T18:30:29.720Z",
+    "next_due": "2026-12-14T12:30:05.581Z",
     "search_query": "perceptual grouping closure good continuation competing cues discrete contour elements junction localization human observers",
     "threads": [
       {
@@ -101,6 +101,12 @@
         "status": "completed",
         "input_tokens": 5065,
         "output_tokens": 1802
+      },
+      {
+        "day": "2026-12-14",
+        "at": "2026-12-14T06:30:02.062Z",
+        "published": false,
+        "status": "attempt_reserved"
       }
     ]
   }
