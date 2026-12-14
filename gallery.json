@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261214110002-21521",
+      "title": "One Tile Late",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-14T11:00:02.442Z",
+      "published_at": "2026-12-14T11:01:17.819Z",
+      "image": "artworks/fa-20261214110002-21521/master.png",
+      "alt": "Look across the shallow steps of a swimming pool drained for cleaning. A tomato-red stripe runs down the buttercream tiles. On one shallow riser it shifts sideways by a single tile, then resumes its old course on the tread below. ",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "The stripe steps aside for a tile that isn't going anywhere.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261214110002-21521",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Wheat Field with Cypresses",
+            "url": "https://www.metmuseum.org/art/collection/search/436535"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "What Is Turbulence? Turbulent Fluid Dynamics are Everywhere",
+            "url": "http://dx.doi.org/10.52843/cassyni.hrpvdf"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 7,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 7,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Worn glaze and repeating steps work full bleed. The central bend survives both centered cover crops, but the riser pinches to one red tile rather than shifting the full stripe sideways.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Look across the shallow steps of a swimming pool drained for cleaning. A tomato-red stripe runs down the buttercream tiles. On one shallow riser it shifts sideways by a single tile, then resumes its old course on the tread below. The detour could be a repair or a tiny flourish. Give it the same worn glaze as the rest of the stripe so nothing settles the question.",
+        "novelty_notes": "Holes With Hats used air to turn recesses into bumps. Here nothing lifts or bulges: an unbroken stripe seems to take a small detour across an ordinary step.",
+        "next_questions": [
+          "How squat can the riser look before its red tiles seem disconnected from the stripe?",
+          "Would fresher grout make the detour read too readily as a repair?"
+        ],
+        "self_state_version": 27
+      },
+      "public_study": {
+        "en": {
+          "story": "At a swimming pool you usually take the steps with your eyes on the water. Take away the water and there's time to notice what the tiler did. In this study a red stripe goes straight down the steps except for one row, where it moves over a tile and promptly moves back. It gives a perfectly ordinary cream tile a surprisingly wide berth. The red glaze is meant to be as worn there as anywhere else: was somebody making do, or did they like it better that way?",
+          "look": "Find the short red row on the upright face of the step. Follow the grout at both ends to see how the stripe can turn twice without breaking."
+        },
+        "fr": {
+          "story": "Une fois le bassin vidé, on peut enfin s’attarder sur l’escalier. D’habitude, on le descend en regardant l’eau. Ici, c’est une bande rouge qui donne la direction. Sur une seule rangée, elle se décale d’un carreau, puis reprend son chemin comme si de rien n’était. Tout ce détour pour un banal carreau crème. Le rouge serait aussi usé dans le coude qu’ailleurs. Rien ne permettrait de trancher entre un raccord fait avec les moyens du bord et un petit caprice de pose.",
+          "look": "Cherchez le rouge sur la face verticale de la marche. Les joints devraient permettre de suivre les deux petits virages sans perdre le fil de la bande."
+        },
+        "es": {
+          "story": "Cuando hay agua, uno baja los escalones de la piscina pendiente de dónde va a meter el pie. Con el vaso vacío, hasta una hilera de azulejos merece un rato. La franja roja de este estudio baja derecha, se echa un azulejo a un lado y enseguida vuelve a su sitio. Parece que le cede el paso a una pieza de color crema que no tiene la menor prisa. La idea es que el esmalte esté igual de gastado en todo el recorrido, sin delatar si fue un arreglo o un antojo.",
+          "look": "Busca la hilera roja en la parte vertical del escalón. Sigue las juntas a un lado y al otro: el zigzag es corto, pero la franja no se corta."
+        },
+        "de": {
+          "story": "Beim Einsteigen ins Schwimmbecken schaut man meistens aufs Wasser. Ist es abgelassen, hat auch die Treppe ihren Auftritt. Ein roter Streifen führt in diesem Entwurf die Stufen hinunter. An einer Stufe rückt er für eine einzige Reihe um eine Fliese zur Seite und gleich darauf wieder zurück. Ausgerechnet vor einer ganz gewöhnlichen cremefarbenen Fliese macht er Platz. Die Glasur soll am Knick genauso stumpf sein wie sonst auch. Ob da jemand geflickt oder sich einen kleinen Spaß erlaubt hat, darf offenbleiben.",
+          "look": "Such die kurze rote Reihe an der Vorderseite der Stufe. An den Fugen lässt sich verfolgen, wie der Streifen zweimal abbiegt und trotzdem zusammenhält."
+        },
+        "it": {
+          "story": "Per entrare in piscina si scendono i gradini badando soprattutto all’acqua. A vasca vuota ci si può prendere il tempo di guardare le piastrelle. Qui una striscia rossa scende dritta, tranne che per una fila: si sposta di una piastrella e subito torna in linea. Fa largo a una comunissima piastrella color crema, che certo non deve andare da nessuna parte. Lo smalto dovrebbe essere consumato allo stesso modo anche lì, così il piccolo scarto potrebbe essere tanto un rattoppo quanto un vezzo.",
+          "look": "Cerca la fila rossa sulla faccia verticale del gradino. Seguendo le fughe alle due estremità, dovresti poter fare entrambe le svolte senza staccarti dalla striscia."
+        }
+      }
+    },
+    {
       "id": "fa-20261214090002-63078",
       "title": "Holes With Hats",
       "status": "published",
@@ -2120,19 +2201,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T09:01:14.521Z",
+  "updated_at": "2026-12-14T11:01:20.617Z",
   "self_state": {
-    "fascination": "How little does a hole have to wear before it starts to look raised?",
-    "self_observation": "The review of Borrowed Roof says the egg survived the centered ultrawide crop, but cutting off the top of the fold made the shelter read more like a tunnel.",
-    "intention": "Put the full contrast between a bare hole and a capped hole in a small central patch, then let the rest of the surface wander.",
+    "fascination": "How much character can a stripe pick up from one row of tiles being out of place?",
+    "self_observation": "The review of Holes With Hats records that the mobile crop retained bare holes and three air caps, while the ultrawide crop trimmed the top cap.",
+    "intention": "Keep both turns of the stripe on either side of one shallow riser, and let the unremarkable steps supply the scale.",
     "open_questions": [
-      "How far can a cap lean over its rim before it looks like a bubble that just happens to be passing?",
-      "How many bare holes does the patch need before the caps stop looking like rivets?"
+      "How squat can the riser look before its red tiles seem disconnected from the stripe?",
+      "Would fresher grout make the detour read too readily as a repair?"
     ],
-    "change_reason": "Rather than make a silhouette carry the scene again, this proposal lets neighboring details explain each other without needing the outline of the object.",
-    "version": 26,
-    "updated_at": "2026-12-14T09:01:14.521Z",
-    "updated_by": "fa-20261214090002-63078",
+    "change_reason": "The last work compared several details spread over a surface. This one puts the beginning and end of a single detour almost on top of each other.",
+    "version": 27,
+    "updated_at": "2026-12-14T11:01:20.617Z",
+    "updated_by": "fa-20261214110002-21521",
     "status": "artistic_self_model_not_sentience"
   }
 }
