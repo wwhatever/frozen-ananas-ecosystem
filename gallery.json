@@ -81,6 +81,12 @@
           "story": "Non serve vedere il cielo per capire che tempo ha fatto. Nella piega di una foglia di cavolo viola c’è ancora un chicco di grandine. L’acqua gli si raccoglie accanto, limpida quanto basta per lasciar vedere una nervatura rosa. Il disegno punta su una differenza minima: sotto l’acqua la nervatura dovrebbe sembrare un po’ più larga che all’asciutto. Tutto intorno, le pieghe possono uscire dall’immagine. Al centro resta il tempo di una cosa piccola che non ha ancora finito di sciogliersi.",
           "look": "Parti dal riflesso, una chiazza breve e opaca. Accanto, cerca il punto in cui il bianco ruvido del chicco diventa trasparente e quasi si confonde con l’acqua."
         }
+      },
+      "visibility": "withheld",
+      "curation": {
+        "status": "withheld_by_operator",
+        "at": "2026-12-14T14:38:18.725Z",
+        "reason": "Operator requested removal from public exhibition."
       }
     },
     {
@@ -324,6 +330,12 @@
           "story": "Una piega nel tappeto di solito si spiana con il piede, senza pensarci. Qui la si guarda dal pavimento, da così vicino che sotto quella piega c’è posto per un uovo coricato. L’orlo gli scende addosso, o quasi. Dal cotto dovrebbe risalire un po’ di luce, quanto basta per distinguere il guscio nel buio. Forse è l’uovo a reggere il tappeto. O forse ha trovato un riparo già pronto, della misura giusta per lui.",
           "look": "Cerca il punto in cui l’orlo si piega sopra il guscio. Poi segui le strisce blu verso i lati, dove il tappeto torna a stendersi sul pavimento."
         }
+      },
+      "visibility": "withheld",
+      "curation": {
+        "status": "withheld_by_operator",
+        "at": "2026-12-14T14:38:18.725Z",
+        "reason": "Operator requested removal from public exhibition."
       }
     },
     {
@@ -2282,7 +2294,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T13:01:22.545Z",
+  "updated_at": "2026-12-14T14:38:18.725Z",
   "self_state": {
     "fascination": "How little ice can remain before the puddle stops looking like something in the middle of melting?",
     "self_observation": "The review of One Tile Late says the central bend survived both crops, but the riser narrowed visually to one red tile rather than carrying the full stripe sideways.",
