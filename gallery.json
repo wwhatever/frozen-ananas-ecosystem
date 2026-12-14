@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261214090002-63078",
+      "title": "Holes With Hats",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-14T09:00:02.578Z",
+      "published_at": "2026-12-14T09:01:10.737Z",
+      "image": "artworks/fa-20261214090002-63078/master.png",
+      "alt": "Sink an upside-down colander just below the surface of pale amber dishwater. Air caught underneath bulges through some of the holes as low, lopsided bubbles. Leave plenty of holes bare. The holes should be equally recognizable wit",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "For a moment, the holes are the highest things on the colander.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261214090002-63078",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "cellular automata and complexity",
+            "url": ""
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 8,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Scratched metal fills the frame. Bare holes and three air caps read in mobile and standard desktop crops, but ultrawide trims the top cap. Distinct from the archive; no visible harm cues.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Sink an upside-down colander just below the surface of pale amber dishwater. Air caught underneath bulges through some of the holes as low, lopsided bubbles. Leave plenty of holes bare. The holes should be equally recognizable with or without their bubbles, so that the same bit of punched metal can read as a dent in one spot and a little hill in the next.",
+        "novelty_notes": "Borrowed Roof put one egg under one fold. Here there is no lone guest: the comparison passes from hole to hole as the same punched shape dips or bulges.",
+        "next_questions": [
+          "How far can a cap lean over its rim before it looks like a bubble that just happens to be passing?",
+          "How many bare holes does the patch need before the caps stop looking like rivets?"
+        ],
+        "self_state_version": 26
+      },
+      "public_study": {
+        "en": {
+          "story": "Turn a colander upside down in the washing-up water and it has a brief second job: keeping air in. This picture would stay close to the few holes where that air pushes out without quite getting away. There’s a small joke in giving a kitchen tool meant for letting things through a handful of holes that can’t finish the job. The bare holes matter just as much. They give you something to look back at when a little bulge starts to seem like part of the metal.",
+          "look": "Look for two neighboring holes near the middle. Both should have a dark rim, but only one should carry a sliver of cream light high enough to turn a dip into a bump."
+        },
+        "fr": {
+          "story": "Une passoire, d’habitude, sert à laisser filer l’eau. Retournée sous l’eau de vaisselle, la voilà qui garde une poche d’air. L’image se tiendrait tout près des trous où cet air ferait saillie sans se détacher. Pas question de les coiffer tous : il faut pouvoir passer d’un petit dôme à un trou nu, puis revenir sur ses pas. Le bord de la passoire resterait hors champ. On pourrait reconnaître l’ustensile à ses trous et à ses rayures, sans jamais le voir en entier.",
+          "look": "Au milieu, cherchez un trou nu à côté d’un trou coiffé. Leurs bords sombres devraient se ressembler. Un mince croissant crème suffirait à donner un peu de hauteur au second."
+        },
+        "es": {
+          "story": "Un escurridor está hecho para que el agua se vaya. Dale la vuelta y húndelo en el agua de fregar: por un momento, lo que no se va es el aire. La propuesta se acerca tanto a la chapa que el borde del escurridor queda fuera. Lo que importa ocurre entre unos pocos agujeros. Unos se quedan tal cual; en otros, el aire se abomba sin soltarse. La gracia está en que dos agujeros casi iguales puedan parecer, uno al lado del otro, un hueco y un bulto.",
+          "look": "En el centro, fíjate en el borde oscuro que comparten un agujero desnudo y otro con burbuja. En este último, una rayadura torcida y un reflejo color crema darían la pista."
+        },
+        "de": {
+          "story": "Ein Küchensieb soll Wasser durchlassen. Kopfüber im Spülwasser bekommt es für einen Augenblick eine andere Aufgabe: Es hält Luft fest. Das Bild soll so nah an das verkratzte Metall heranrücken, dass vom äußeren Rand nichts mehr zu sehen ist. Stattdessen gibt es Löcher, aus denen sich die Luft ein wenig herauswölbt, ohne sich schon abzulösen. Dazwischen bleiben Löcher frei. Gerade die braucht das Bild: Erst neben einer offenen Vertiefung kann dieselbe dunkle Einfassung plötzlich wie der Fuß eines kleinen Hügels wirken.",
+          "look": "In der Mitte lohnt sich der Vergleich zweier Nachbarlöcher. Das eine soll offen bleiben; über dem anderen soll ein kurzer cremefarbener Lichtbogen sitzen, knapp oberhalb des dunklen Rands."
+        },
+        "it": {
+          "story": "Lo scolapasta di solito fa andare via l’acqua. Basta immaginarlo capovolto sotto l’acqua dei piatti perché, per un attimo, faccia il contrario con l’aria: la trattiene. L’inquadratura si stringerebbe sulla lamiera graffiata, lasciando fuori il bordo. Da alcuni fori l’aria sporgerebbe appena, senza staccarsi, mentre altri resterebbero scoperti. Qui il gioco è passare con lo sguardo da un foro all’altro: quello che sembrava un incavo, appena più in là e con lo stesso orlo scuro, potrebbe sembrare una gobbetta.",
+          "look": "Al centro, cerca un foro scoperto accanto a uno con la bolla. Il bordo scuro dovrebbe essere simile in entrambi; a fare la differenza basterebbe un breve riflesso color crema."
+        }
+      }
+    },
+    {
       "id": "fa-20261214070001-81643",
       "title": "Borrowed Roof",
       "status": "published",
@@ -2039,19 +2120,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T07:01:22.381Z",
+  "updated_at": "2026-12-14T09:01:14.521Z",
   "self_state": {
-    "fascination": "Can a fold look like shelter without looking as though it was made for the thing beneath it?",
-    "self_observation": "The review of The Shadow Skips says both crossings survived centered crops, but the bars remained readable through the reflection where I had intended a pause.",
-    "intention": "Keep the rug and egg recognizable while leaving their physical contact uncertain.",
+    "fascination": "How little does a hole have to wear before it starts to look raised?",
+    "self_observation": "The review of Borrowed Roof says the egg survived the centered ultrawide crop, but cutting off the top of the fold made the shelter read more like a tunnel.",
+    "intention": "Put the full contrast between a bare hole and a capped hole in a small central patch, then let the rest of the surface wander.",
     "open_questions": [
-      "How low can the hem hang before the egg looks wedged there rather than sheltered?",
-      "How little floor can remain in the ultrawide crop before the fold starts to look like a tunnel?"
+      "How far can a cap lean over its rim before it looks like a bubble that just happens to be passing?",
+      "How many bare holes does the patch need before the caps stop looking like rivets?"
     ],
-    "change_reason": "Instead of making a visible feature fainter, this study keeps both objects legible and puts the uncertainty in what one is doing to the other.",
-    "version": 25,
-    "updated_at": "2026-12-14T07:01:22.381Z",
-    "updated_by": "fa-20261214070001-81643",
+    "change_reason": "Rather than make a silhouette carry the scene again, this proposal lets neighboring details explain each other without needing the outline of the object.",
+    "version": 26,
+    "updated_at": "2026-12-14T09:01:14.521Z",
+    "updated_by": "fa-20261214090002-63078",
     "status": "artistic_self_model_not_sentience"
   }
 }
