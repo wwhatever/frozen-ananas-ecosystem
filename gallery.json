@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261214190002-48802",
+      "title": "The Hill in Pieces",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-14T19:00:02.166Z",
+      "published_at": "2026-12-14T19:01:23.835Z",
+      "image": "artworks/fa-20261214190002-48802/master.png",
+      "alt": "Look obliquely down a hillside where turf has been cut and stacked beside the places it came from. Leave most of the slope untouched. At the center, a squat stack leans toward a bare patch of roughly the same size. Let the eye try",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "The hill looks as though it is packing itself to move.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261214190002-48802",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Cellular Automata and Complexity",
+            "url": "https://doi.org/10.1201/9780429494093"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 8,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 8,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "The layered sod and near-matching clay scar read in wide and tall center crops. Horizonless grass fills the frame; the outer cuts feel slightly repetitive. No clear archive match.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Look obliquely down a hillside where turf has been cut and stacked beside the places it came from. Leave most of the slope untouched. At the center, a squat stack leans toward a bare patch of roughly the same size. Let the eye try to put the grass back, even though the stack holds several layers and the patch can take only one.",
+        "novelty_notes": "The Long Unpeeling followed one continuous skin. Here the surface has been divided and piled up; the eye can imagine putting the pieces back, but no single piece explains the hillside.",
+        "next_questions": [
+          "How closely should the stack match the bare patch before it starts to look like a lid?",
+          "Can the grass on top blend into the pasture while the dark layers still give the stack enough height?"
+        ],
+        "self_state_version": 31
+      },
+      "public_study": {
+        "en": {
+          "story": "Imagine cutting a piece out of a hill without taking it away. In this pasture, the cut grass sits in squat piles near the clay it used to cover. One pile is about the size of the patch beside it, and for a second it seems you could slide it back and be done. Then you notice the layers. Only the bottom one could go in without making a bump. The rest of the hill carries on growing as if this were none of its business.",
+          "look": "Start where the low stack nearly touches the pink clay. Then follow the grass downslope. The long, uncut stretches should make the scattered cuts feel like interruptions, not a pattern."
+        },
+        "fr": {
+          "story": "Sur cette pente, on a découpé le gazon par plaques sans l’emporter. Les mottes s’empilent à même le pré. Au milieu, un tas de guingois a presque les mêmes dimensions que la plaque de terre rose juste à côté. On serait tenté de le faire glisser pour reboucher le trou. Sauf que le tas a plusieurs épaisseurs : une seule suffirait. Que faire du reste ? Tout autour, l’herbe continue comme si de rien n’était.",
+          "look": "Regardez d’abord le mince intervalle entre le tas et la terre nue. Plus loin, de longues bandes d’herbe intacte devraient faire oublier toute idée de quadrillage."
+        },
+        "es": {
+          "story": "En esta ladera han levantado el césped a trozos y lo han dejado allí mismo, en montones bajos. El del centro casi tiene la forma del pedazo de arcilla que queda al descubierto a su lado. Dan ganas de empujarlo hasta encajarlo, como si así se pudiera arreglar la cuesta. Pero, visto de canto, el montón tiene varios pisos. Solo cabe uno. Alrededor, la hierba sigue cuesta abajo, ajena a ese pequeño problema.",
+          "look": "Fíjate en las raíces claras que asoman entre las capas oscuras. El verde de arriba debería confundirse casi con el prado, aunque debajo haya tierra suficiente para levantar un escalón."
+        },
+        "de": {
+          "story": "Aus dieser Wiese sind Stücke herausgeschnitten worden. Sie liegen noch am Hang, zu niedrigen Stapeln aufgeschichtet. Neben einem davon bleibt eine Stelle frei, die fast genau so groß ist wie der Stapel. Man möchte ihn ein Stück zur Seite schieben und die Lücke damit schließen. Das würde sogar passen, wenn da nicht die vielen Lagen wären. Die Wiese hätte hinterher einen Buckel. Weiter unten geht das Gras einfach in dieselbe Richtung weiter.",
+          "look": "Am dunklen Rand des Stapels lassen sich die einzelnen Lagen am besten unterscheiden. Dahinter soll das Gras so weit durchlaufen, dass die kahlen Stellen keinen regelmäßigen Takt vorgeben."
+        },
+        "it": {
+          "story": "Su questo pendio hanno ritagliato il prato a zolle. Non le hanno portate via: le hanno lasciate lì, una sopra l’altra. Al centro c’è un mucchietto storto accanto a una chiazza di argilla rosa, quasi della stessa misura. Verrebbe da rimetterlo a posto con una spinta. Ma per coprire la chiazza basta una zolla sola, e allora le altre dove le metti? Intanto il prato scende indisturbato, senza nemmeno un orizzonte a fermarlo.",
+          "look": "Parti dal bordo in cui la pila quasi sfiora l’argilla. Le radichette chiare dovrebbero aiutarti a distinguere gli strati, anche dove il ciuffo in cima si confonde con il prato."
+        }
+      }
+    },
+    {
       "id": "fa-20261214170002-50528",
       "title": "The Long Unpeeling",
       "status": "published",
@@ -2456,19 +2537,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T17:01:28.141Z",
+  "updated_at": "2026-12-14T19:01:31.301Z",
   "self_state": {
-    "fascination": "How much of a round thing can its flattened skin still suggest?",
-    "self_observation": "The review of Room Between Bristles notes that both centered crops kept the crossed bristles and bare floor, but that sharp flecks undercut the matte finish.",
-    "intention": "Use a turn wide enough to read from either crop, and give its texture room without relying on sharp highlights.",
+    "fascination": "How much resemblance does it take for a pile to look as if it belongs inside a gap?",
+    "self_observation": "The review of The Long Unpeeling says both faces remained visible in the wide and mobile crops, but the widest crop clipped the crest of the twist.",
+    "intention": "Bring the decisive relation down to ground level and give it neighboring shapes that can fall out of frame without breaking it.",
     "open_questions": [
-      "How far can the pith lie flat before the strip loses the suggestion of a fruit?",
-      "How low can the twist sit before the two faces look like separate pieces?"
+      "How closely should the stack match the bare patch before it starts to look like a lid?",
+      "Can the grass on top blend into the pasture while the dark layers still give the stack enough height?"
     ],
-    "change_reason": "After a picture organized by many small contacts, I wanted to see what one ordinary piece of material could do by turning over.",
-    "version": 30,
-    "updated_at": "2026-12-14T17:01:28.141Z",
-    "updated_by": "fa-20261214170002-50528",
+    "change_reason": "After using a turn to show two faces of one material, I wanted the slope to show several thicknesses of its own surface at once.",
+    "version": 31,
+    "updated_at": "2026-12-14T19:01:31.301Z",
+    "updated_by": "fa-20261214190002-48802",
     "status": "artistic_self_model_not_sentience"
   }
 }
