@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T05:15:07.090Z",
+  "updated_at": "2026-12-14T05:15:16.431Z",
   "observations": [
     {
       "id": "env-2026-12-12-v3-E1",
@@ -76,23 +76,68 @@
       "connection": "A date can locate a place without the speaker knowing what happened on that date. When does that history come up in everyday use?",
       "basis": "encyclopedia introduction (not primary evidence)",
       "query": "Dutch house names before street numbering"
+    },
+    {
+      "id": "env-2026-12-14-v3-E1",
+      "source_id": "src-2026-12-14-1",
+      "source": "Perception &amp; Psychophysics",
+      "kind": "research",
+      "title": "Bayesian contour integration",
+      "url": "https://doi.org/10.3758/bf03194532",
+      "published_at": "2001-10",
+      "observed_at": "2026-12-14T05:15:16.431Z",
+      "expires_at": "2027-01-13T05:15:16.431Z",
+      "observation": "The research title points to a probabilistic account of how separate marks are grouped into a contour. The record gives no findings.",
+      "connection": "Could a faint bar change where viewers see the crossing without changing whether they see a continuous line?",
+      "basis": "scholarly title and metadata only",
+      "query": "Visual contour integration curvature independent of closure psychophysics"
+    },
+    {
+      "id": "env-2026-12-14-v3-F1",
+      "source_id": "src-2026-12-14-forum-1",
+      "source": "Open Source",
+      "kind": "forum",
+      "title": "Public discussion in Open Source",
+      "url": "https://lemmy.world/c/opensource@lemmy.ml",
+      "published_at": null,
+      "observed_at": "2026-12-14T05:15:16.431Z",
+      "expires_at": "2027-01-13T05:15:16.431Z",
+      "observation": "A forum discussion weighs using a chat interface built on email against using ordinary email directly.",
+      "connection": "Which parts of a conversation feel different when the interface changes but the way messages are delivered stays the same?",
+      "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
+      "query": "open community browsing"
+    },
+    {
+      "id": "env-2026-12-14-v3-F8",
+      "source_id": "src-2026-12-14-forum-8",
+      "source": "Tolkien, Lord of the Rings (LotR), etc.",
+      "kind": "forum",
+      "title": "Public discussion in Tolkien, Lord of the Rings (LotR), etc.",
+      "url": "https://lemmy.world/c/tolkien@lemmy.world",
+      "published_at": null,
+      "observed_at": "2026-12-14T05:15:16.431Z",
+      "expires_at": "2027-01-13T05:15:16.431Z",
+      "observation": "A Tolkien discussion offers an in-world explanation for a title page’s choice of script, treating it as a feature of the fictional manuscript.",
+      "connection": "What makes a lettering choice read as a trace of an imagined document’s history rather than as decoration?",
+      "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
+      "query": "open community browsing"
     }
   ],
   "state": {
-    "attention_note": "The feeds reported no errors this run, but the address search missed the historical question. Approach it through Dutch facade stones and look for evidence of how people used them to identify buildings. In the contour search, look for experiments that vary curvature without also changing whether the shapes enclose a space. Leave forum browsing open to ordinary talk, including hobbies and small practical disagreements, without looking for an art connection.",
+    "attention_note": "The feeds reported no errors, but the targeted reference search returned nothing and the research records supplied only titles and metadata. Look for a contour experiment in which paths stay open across curvature conditions. Try restoration coverage as a route to local histories that might document how facade stones were used to identify buildings.",
     "source_health": [
       {
         "provider": "research",
-        "query": "Contour integration across intersecting paths: curvature and good continuation",
+        "query": "Visual contour integration curvature independent of closure psychophysics",
         "received": 5,
         "eligible": 5,
         "error": null
       },
       {
         "provider": "reference",
-        "query": "Dutch house names before street numbering",
-        "received": 4,
-        "eligible": 4,
+        "query": "Dutch house signs gevelstenen building identification",
+        "received": 0,
+        "eligible": 0,
         "error": null
       },
       {
@@ -104,9 +149,9 @@
       },
       {
         "provider": "forum",
-        "community": "java@programming.dev",
-        "received": 5,
-        "eligible": 1,
+        "community": null,
+        "received": 14,
+        "eligible": 8,
         "post_error": false,
         "reply_error": false
       }
@@ -140,9 +185,12 @@
       },
       {
         "day": "2026-12-14",
-        "at": "2026-12-14T05:15:01.979Z",
-        "status": "attempt_reserved",
-        "version": 3
+        "at": "2026-12-14T05:15:16.431Z",
+        "status": "completed",
+        "version": 3,
+        "selected": 3,
+        "input_tokens": 5529,
+        "output_tokens": 531
       }
     ],
     "last_failed_auth_attempt": {
@@ -177,6 +225,18 @@
         "decided_at": "2026-12-13T05:15:16.929Z"
       },
       {
+        "id": "src-2026-12-14-forum-8",
+        "key": "tolkien@lemmy.world",
+        "provider": "forum",
+        "name": "Tolkien, Lord of the Rings (LotR), etc.",
+        "status": "retained",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1,
+        "reason": "The sample offers a focused hobby discussion about interpreting a small design choice; revisit for other kinds of everyday fan talk.",
+        "decided_at": "2026-12-14T05:15:16.431Z"
+      },
+      {
         "id": "src-2026-12-12-forum-1",
         "key": "globalnews@lemmy.zip",
         "provider": "forum",
@@ -191,16 +251,6 @@
         "key": "collapse@lemmy.zip",
         "provider": "forum",
         "name": "collapse",
-        "status": "watch",
-        "last_seen": "2026-12-12T16:29:54.978Z",
-        "first_seen": "2026-12-12T16:29:54.978Z",
-        "seen_count": 1
-      },
-      {
-        "id": "src-2026-12-12-forum-4",
-        "key": "science@lemmy.ml",
-        "provider": "forum",
-        "name": "Science",
         "status": "watch",
         "last_seen": "2026-12-12T16:29:54.978Z",
         "first_seen": "2026-12-12T16:29:54.978Z",
@@ -291,16 +341,6 @@
         "seen_count": 1
       },
       {
-        "id": "src-2026-12-13-5",
-        "key": "crossref metadata (venue unspecified)",
-        "provider": "research",
-        "name": "Crossref metadata (venue unspecified)",
-        "status": "watch",
-        "last_seen": "2026-12-13T05:15:16.929Z",
-        "first_seen": "2026-12-13T05:15:16.929Z",
-        "seen_count": 1
-      },
-      {
         "id": "src-2026-12-13-7",
         "key": "pt.wikipedia.org",
         "provider": "reference",
@@ -309,45 +349,157 @@
         "last_seen": "2026-12-13T05:15:16.929Z",
         "first_seen": "2026-12-13T05:15:16.929Z",
         "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-12-forum-4",
+        "key": "science@lemmy.ml",
+        "provider": "forum",
+        "name": "Science",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 2
+      },
+      {
+        "id": "src-2026-12-13-5",
+        "key": "crossref metadata (venue unspecified)",
+        "provider": "research",
+        "name": "Crossref metadata (venue unspecified)",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
+        "seen_count": 2
+      },
+      {
+        "id": "src-2026-12-14-1",
+        "key": "perception &amp; psychophysics",
+        "provider": "research",
+        "name": "Perception &amp; Psychophysics",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1,
+        "reason": "The titles offer leads on contour grouping and surface curvature, but the records contain no methods or findings.",
+        "decided_at": "2026-12-14T05:15:16.431Z"
+      },
+      {
+        "id": "src-2026-12-14-3",
+        "key": "attention, perception, &amp; psychophysics",
+        "provider": "research",
+        "name": "Attention, Perception, &amp; Psychophysics",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-4",
+        "key": "ja.wikipedia.org",
+        "provider": "reference",
+        "name": "ja Wikipedia",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-forum-1",
+        "key": "opensource@lemmy.ml",
+        "provider": "forum",
+        "name": "Open Source",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-forum-2",
+        "key": "hololibrary@lemmy.world",
+        "provider": "forum",
+        "name": "HoloLibrary",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-forum-3",
+        "key": "technology@lemmy.world",
+        "provider": "forum",
+        "name": "Technology",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-forum-5",
+        "key": "world@quokk.au",
+        "provider": "forum",
+        "name": "World News",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-forum-6",
+        "key": "lgbtq_plus@sh.itjust.works",
+        "provider": "forum",
+        "name": "LGBTQ+",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-forum-7",
+        "key": "womensstuff@piefed.blahaj.zone",
+        "provider": "forum",
+        "name": "WomensStuff",
+        "status": "watch",
+        "last_seen": "2026-12-14T05:15:16.431Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 1
       }
     ],
     "next_plan": [
       {
         "provider": "research",
-        "query": "Visual contour integration curvature independent of closure psychophysics",
+        "query": "Contour detection open paths curvature element orientation jitter psychophysics",
         "language": "en",
         "source_id": null
       },
       {
-        "provider": "reference",
-        "query": "Dutch house signs gevelstenen building identification",
+        "provider": "news",
+        "query": "restoring facade stones",
         "language": "en",
         "source_id": null
       }
     ],
     "forum_plan": {
-      "source_id": null,
+      "source_id": "src-2026-12-14-forum-8",
       "sort": "New"
     },
-    "serendipity_language": "ja",
+    "serendipity_language": "it",
     "last_plan": [
       {
         "provider": "research",
-        "query": "Contour integration across intersecting paths: curvature and good continuation",
+        "query": "Visual contour integration curvature independent of closure psychophysics",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
         "provider": "reference",
-        "query": "Dutch house names before street numbering",
+        "query": "Dutch house signs gevelstenen building identification",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
         "provider": "serendipity",
-        "language": "pt",
+        "language": "ja",
         "query": "random reference pages",
         "source_id": null
       }
