@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T05:15:23.648Z",
+  "updated_at": "2026-12-15T05:15:32.744Z",
   "observations": [
     {
       "id": "env-2026-12-12-v3-E1",
@@ -121,24 +121,54 @@
       "connection": "What makes a lettering choice read as a trace of an imagined document’s history rather than as decoration?",
       "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
       "query": "open community browsing"
+    },
+    {
+      "id": "env-2026-12-15-v3-E8",
+      "source_id": "src-2026-12-15-2",
+      "source": "it Wikipedia",
+      "kind": "serendipity",
+      "title": "Pride Microfinance Limited",
+      "url": "https://it.wikipedia.org/?curid=9913840",
+      "published_at": null,
+      "observed_at": "2026-12-15T05:15:32.744Z",
+      "expires_at": "2027-01-14T05:15:32.744Z",
+      "observation": "The Italian Wikipedia extract describes a Ugandan microfinance institution that can accept deposits but cannot offer current accounts.",
+      "connection": "What everyday banking tasks can a customer do with a deposit account, and which require going elsewhere?",
+      "basis": "encyclopedia introduction (not primary evidence)",
+      "query": "random reference pages"
+    },
+    {
+      "id": "env-2026-12-15-v3-F1",
+      "source_id": "src-2026-12-14-forum-8",
+      "source": "Tolkien, Lord of the Rings (LotR), etc.",
+      "kind": "forum",
+      "title": "Public discussion in Tolkien, Lord of the Rings (LotR), etc.",
+      "url": "https://lemmy.world/c/tolkien@lemmy.world",
+      "published_at": null,
+      "observed_at": "2026-12-15T05:15:32.744Z",
+      "expires_at": "2027-01-14T05:15:32.744Z",
+      "observation": "The forum sample includes a comparison of a theatrical version of The Hobbit and a narrated reading.",
+      "connection": "What makes a familiar book more enjoyable to hear with a cast rather than a single narrator?",
+      "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
+      "query": "tolkien@lemmy.world"
     }
   ],
   "state": {
-    "attention_note": "The feeds reported no errors, but the targeted reference search returned nothing and the research records supplied only titles and metadata. Look for a contour experiment in which paths stay open across curvature conditions. Try restoration coverage as a route to local histories that might document how facade stones were used to identify buildings.",
+    "attention_note": "The facade-restoration news search returned no results because GDELT reported a rate-limit error (HTTP 429). Set that lead aside for this run. Look for the difference between what Ugandan microfinance institutions are permitted to offer and how customers use those services in practice.",
     "source_health": [
       {
         "provider": "research",
-        "query": "Visual contour integration curvature independent of closure psychophysics",
+        "query": "Contour detection open paths curvature element orientation jitter psychophysics",
         "received": 5,
         "eligible": 5,
         "error": null
       },
       {
-        "provider": "reference",
-        "query": "Dutch house signs gevelstenen building identification",
+        "provider": "news",
+        "query": "restoring facade stones",
         "received": 0,
         "eligible": 0,
-        "error": null
+        "error": "{\"message\":\"Try spacing your requests out using the batching settings under 'Options'\",\"name\":\"AxiosError\",\"stack\":\"AxiosError: Request failed with status code 429\\n at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.20.0_debug@4.4.3_supports-color@8.1.1__supports-color@8.1.1/node"
       },
       {
         "provider": "serendipity",
@@ -149,9 +179,9 @@
       },
       {
         "provider": "forum",
-        "community": null,
-        "received": 14,
-        "eligible": 8,
+        "community": "tolkien@lemmy.world",
+        "received": 5,
+        "eligible": 1,
         "post_error": false,
         "reply_error": false
       }
@@ -194,9 +224,12 @@
       },
       {
         "day": "2026-12-15",
-        "at": "2026-12-15T05:15:02.333Z",
-        "status": "attempt_reserved",
-        "version": 3
+        "at": "2026-12-15T05:15:32.744Z",
+        "status": "completed",
+        "version": 3,
+        "selected": 2,
+        "input_tokens": 5835,
+        "output_tokens": 493
       }
     ],
     "last_failed_auth_attempt": {
@@ -236,11 +269,23 @@
         "provider": "forum",
         "name": "Tolkien, Lord of the Rings (LotR), etc.",
         "status": "retained",
-        "last_seen": "2026-12-14T05:15:16.431Z",
+        "last_seen": "2026-12-15T05:15:32.744Z",
         "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 2,
+        "reason": "The sample offers ordinary hobby talk about listening preferences as well as lettering; browse openly next time for a different pastime.",
+        "decided_at": "2026-12-15T05:15:32.744Z"
+      },
+      {
+        "id": "src-2026-12-15-2",
+        "key": "it.wikipedia.org",
+        "provider": "reference",
+        "name": "it Wikipedia",
+        "status": "retained",
+        "last_seen": "2026-12-15T05:15:32.744Z",
+        "first_seen": "2026-12-15T05:15:32.744Z",
         "seen_count": 1,
-        "reason": "The sample offers a focused hobby discussion about interpreting a small design choice; revisit for other kinds of everyday fan talk.",
-        "decided_at": "2026-12-14T05:15:16.431Z"
+        "reason": "The random sample surfaced a specific distinction between accepting deposits and offering current accounts, worth checking against regulatory sources.",
+        "decided_at": "2026-12-15T05:15:32.744Z"
       },
       {
         "id": "src-2026-12-12-forum-1",
@@ -377,18 +422,6 @@
         "seen_count": 2
       },
       {
-        "id": "src-2026-12-14-1",
-        "key": "perception &amp; psychophysics",
-        "provider": "research",
-        "name": "Perception &amp; Psychophysics",
-        "status": "watch",
-        "last_seen": "2026-12-14T05:15:16.431Z",
-        "first_seen": "2026-12-14T05:15:16.431Z",
-        "seen_count": 1,
-        "reason": "The titles offer leads on contour grouping and surface curvature, but the records contain no methods or findings.",
-        "decided_at": "2026-12-14T05:15:16.431Z"
-      },
-      {
         "id": "src-2026-12-14-3",
         "key": "attention, perception, &amp; psychophysics",
         "provider": "research",
@@ -467,45 +500,57 @@
         "last_seen": "2026-12-14T05:15:16.431Z",
         "first_seen": "2026-12-14T05:15:16.431Z",
         "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-14-1",
+        "key": "perception &amp; psychophysics",
+        "provider": "research",
+        "name": "Perception &amp; Psychophysics",
+        "status": "watch",
+        "last_seen": "2026-12-15T05:15:32.744Z",
+        "first_seen": "2026-12-14T05:15:16.431Z",
+        "seen_count": 2,
+        "reason": "The new records are title-only and do not establish whether any experiment varied curvature while keeping paths open.",
+        "decided_at": "2026-12-15T05:15:32.744Z"
       }
     ],
     "next_plan": [
       {
-        "provider": "research",
-        "query": "Contour detection open paths curvature element orientation jitter psychophysics",
+        "provider": "reference",
+        "query": "Microfinance in Uganda",
         "language": "en",
         "source_id": null
       },
       {
-        "provider": "news",
-        "query": "restoring facade stones",
+        "provider": "research",
+        "query": "Uganda microfinance deposit-taking institutions savings account use",
         "language": "en",
         "source_id": null
       }
     ],
     "forum_plan": {
-      "source_id": "src-2026-12-14-forum-8",
+      "source_id": null,
       "sort": "New"
     },
-    "serendipity_language": "it",
+    "serendipity_language": "de",
     "last_plan": [
       {
         "provider": "research",
-        "query": "Visual contour integration curvature independent of closure psychophysics",
+        "query": "Contour detection open paths curvature element orientation jitter psychophysics",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
-        "provider": "reference",
-        "query": "Dutch house signs gevelstenen building identification",
+        "provider": "news",
+        "query": "restoring facade stones",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
         "provider": "serendipity",
-        "language": "ja",
+        "language": "it",
         "query": "random reference pages",
         "source_id": null
       }
