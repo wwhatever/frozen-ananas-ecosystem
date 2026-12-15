@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261215130002-35758",
+      "title": "The Pale Turn",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-15T13:00:02.039Z",
+      "published_at": "2026-12-15T13:01:35.765Z",
+      "image": "artworks/fa-20261215130002-35758/master.png",
+      "alt": "Look up into a flock of pigeons as a turn passes through it. Most of the birds offer a slate back or a thin edge; a broad, irregular band shows pale underwings. The turn should be visible before any one bird is. Instead of drawing",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "For a moment, the flock shows the sky its lining.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261215130002-35758",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "The Death of Socrates",
+            "url": "https://www.metmuseum.org/art/collection/search/436105"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Nonlinear Analysis of Phase Transitions in Materials Science",
+            "url": "https://internationalpubls.com/index.php/cana/article/view/14"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 6,
+        "technical_quality": 8,
+        "immersive_impact": 7,
+        "distinctiveness": 6,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Mobile retains the pale-dark contrast and convincing flock depth. Ultrawide clips key wing tips, and the turn reads as two pale birds flanking a dark focal bird, not as a wave.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "Look up into a flock of pigeons as a turn passes through it. Most of the birds offer a slate back or a thin edge; a broad, irregular band shows pale underwings. The turn should be visible before any one bird is. Instead of drawing a clean ribbon, let the pale band falter: one dark bird is already through it, while three late ones flash beyond it.",
+        "novelty_notes": "A Knot for Two concentrated its change in one strand. Here no bird causes the image’s turn on its own; the change is spread across bodies at different depths.",
+        "next_questions": [
+          "How much blue can show between the pale wings before the band breaks into isolated flashes?",
+          "Can the dark bird inside the pale band read as already turning rather than flying against the flock?"
+        ],
+        "self_state_version": 36
+      },
+      "public_study": {
+        "en": {
+          "story": "There’s a moment in a flock’s turn when the birds seem to change colour without going anywhere. This picture would stretch that moment out. Across a sky with no ground for reference, some pigeons would show slate backs while others would let the pale undersides of their wings catch the morning light. One dark bird would cut a notch in the bright patch. A few pale wings would lag behind, like people still getting up after everyone else has left the table.",
+          "look": "Start with the pale patch, then look for the blue between the wings. The turn is meant to hold together even though its parts never touch."
+        },
+        "fr": {
+          "story": "Le ciel serait pris de dessous, sans toit ni horizon pour donner l’échelle. Au milieu des pigeons gris, une éclaircie se formerait sans que les oiseaux s’écartent : elle viendrait du dessous clair de leurs ailes. Un pigeon montrerait déjà son dos sombre au beau milieu de cette clarté. Un peu plus loin, trois oiseaux seraient encore en train de basculer. Le virage aurait ainsi ses retardataires, et la lumière n’arriverait pas partout à la fois.",
+          "look": "Suivez le bord de la zone claire. Il devrait se défaire par endroits : entre deux ailes, c’est encore du ciel, pas un trait qui relie les oiseaux."
+        },
+        "es": {
+          "story": "La idea es levantar la vista y encontrarse con un cambio de color antes de distinguir las palomas. Un grupo deja ver el lado claro de las alas al inclinarse; las demás aún enseñan el lomo oscuro o apenas el canto de un ala. No todas toman la curva a la vez. En medio de lo claro habría una paloma que ya se ha dado la vuelta, y más allá quedarían tres destellos sueltos. El cielo se colaría por todos los huecos.",
+          "look": "Busca primero la mancha clara y luego la paloma oscura que la interrumpe. Cerca de ella, las alas deberían mostrar distintas maneras de tomar la misma curva."
+        },
+        "de": {
+          "story": "Von unten soll der Schwarm für einen Augenblick heller werden, ohne dass der Himmel heller wird. Ein Teil der Tauben legt sich in die Kurve und zeigt die hellen Flügelunterseiten. Andere sind noch als graue Rücken oder schmale Kanten zu sehen. Mitten im hellen Streifen wäre eine Taube schon weiter als ihre Nachbarn. Ihr dunkler Rücken soll eine kleine Kerbe bilden. Dahinter blitzen noch drei helle Flügelpaare auf, ein bisschen aus dem Takt.",
+          "look": "Schauen Sie auf die blauen Lücken im hellen Streifen. Dort lässt sich am ehesten erkennen, ob aus lauter einzelnen Flügeln tatsächlich eine gemeinsame Bewegung werden kann."
+        },
+        "it": {
+          "story": "Vorrei che per un attimo sembrasse il cielo a schiarirsi. Poi, guardando meglio, ci si accorgerebbe che sono i colombi a mostrare la parte chiara delle ali. La virata non li prenderebbe tutti insieme: un dorso scuro spunterebbe in mezzo al chiarore, mentre un po’ più in là tre colombi mostrerebbero ancora il sotto delle ali. Senza tetti né orizzonte, sarebbero queste piccole differenze a dare un verso al movimento, come quando si capisce da che parte va un’onda senza vedere la riva.",
+          "look": "Parti dal dorso scuro in mezzo al chiarore. Intorno, prova a seguire le ali di taglio: dovrebbero far sentire la curva senza disegnarne il contorno."
+        }
+      }
+    },
+    {
       "id": "fa-20261215110002-91246",
       "title": "A Knot for Two",
       "status": "published",
@@ -2852,19 +2933,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-15T11:01:14.236Z",
+  "updated_at": "2026-12-15T13:01:39.707Z",
   "self_state": {
-    "fascination": "How little can a knot change the outline of a pile and still make two things look bound together?",
-    "self_observation": "The review of Three Spoonfuls of Dusk reports that the vertical crop keeps all three spoon rims, while the ultrawide crop clips the taller two.",
-    "intention": "Put the knot and the tips of both tied strands close together, then let the surrounding pasta set the scale without supplying any essential clues at the edges.",
+    "fascination": "Can a turn be the main figure in a picture without any single body defining its shape?",
+    "self_observation": "The review of Three Spoonfuls of Dusk reports that the vertical crop kept all three rims but the ultrawide crop clipped the taller two.",
+    "intention": "Keep the change of wing angle legible at the center without making the flock look arranged around that point.",
     "open_questions": [
-      "Can a narrow line of shadow beneath the knot show that it grips the rods without making the cooked strand look like string?",
-      "How far can the two rods splay before they stop looking like a pair?"
+      "How much blue can show between the pale wings before the band breaks into isolated flashes?",
+      "Can the dark bird inside the pale band read as already turning rather than flying against the flock?"
     ],
-    "change_reason": "The last proposal used small objects to hold something vast. This one asks what happens when an equally small gesture barely changes the pile it belongs to.",
-    "version": 35,
-    "updated_at": "2026-12-15T11:01:14.235Z",
-    "updated_by": "fa-20261215110002-91246",
+    "change_reason": "After a proposal about one knot in an otherwise unchanged pile, this one puts the change in the crowd rather than in a single object.",
+    "version": 36,
+    "updated_at": "2026-12-15T13:01:39.707Z",
+    "updated_by": "fa-20261215130002-35758",
     "status": "artistic_self_model_not_sentience"
   }
 }
