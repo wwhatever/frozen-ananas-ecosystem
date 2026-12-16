@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:43:30.663Z",
+  "updated_at": "2026-12-16T14:43:45.178Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -259,7 +259,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:43:30.663Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -847,6 +847,45 @@
       "relevance": "The examples support keeping nonliteral readings separate from physical explanations of what produced the pattern.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:42:13.997Z"
+    },
+    {
+      "id": "perception-20261216144230838-W4311800358",
+      "experiment_id": "perception-20261216144230838",
+      "work_id": "https://openalex.org/W4311800358",
+      "title": "Navigational affordances are automatically computed during scene perception: Evidence from behavioral change blindness and a computational model of active attention",
+      "year": 2022,
+      "url": "https://doi.org/10.1167/jov.22.14.4128",
+      "observation": "In an indoor-scene change-detection task with no navigation cues, participants more readily detected geometry changes that altered the shortest path to an exit than changes that preserved it. The same geometry change could affect the path or leave it unchanged depending on the exit location.",
+      "limitations": "The task measured change detection, not whether participants consciously identified or spontaneously described an alternative route.",
+      "relevance": "This is behavioral evidence that a change can be easier to notice when it affects a route, even without a navigation prompt. It does not establish whether viewers would mention the side shelf as a way to reach the door.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:43:45.178Z"
+    },
+    {
+      "id": "perception-20261216144230838-W4220983661",
+      "experiment_id": "perception-20261216144230838",
+      "work_id": "https://openalex.org/W4220983661",
+      "title": "Early Electrophysiological Markers of Navigational Affordances in Scenes",
+      "year": 2022,
+      "url": "https://doi.org/10.1162/jocn_a_01810",
+      "observation": "While participants passively viewed computer-generated rooms, the P2 brain response was larger for rooms with no doors than for rooms with three doors and varied linearly with door count. Earlier brain-response patterns also carried information about door count and location.",
+      "limitations": "The study varied doorways in generated rooms and measured brain responses, not route choices or verbal descriptions.",
+      "relevance": "Possible passageways can register during passive scene viewing. That is distinct from explicitly proposing a detour in an open-ended reply.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:43:45.178Z"
+    },
+    {
+      "id": "perception-20261216144230838-W4400777264",
+      "experiment_id": "perception-20261216144230838",
+      "work_id": "https://openalex.org/W4400777264",
+      "title": "Spatial Contextual Information Modulates Affordance Processing and Early Electrophysiological Markers of Scene Perception",
+      "year": 2024,
+      "url": "https://doi.org/10.1162/jocn_a_02223",
+      "observation": "Among 26 young adults viewing generated rooms, more available doorways impaired performance in the spatial-memory task but not in the scene-memory task. P2 amplitude was higher in the spatial-memory task, but it did not vary with doorway count in either task.",
+      "limitations": "Both tasks required memory judgments rather than open-ended descriptions. The absence of a P2 effect does not establish that participants failed to notice available routes.",
+      "relevance": "The behavioral effect of doorway count depended on the task, so results from a structured memory task do not directly predict what viewers will say in response to a neutral question.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:43:45.178Z"
     }
   ],
   "findings": [
@@ -1361,6 +1400,15 @@
       "status": "no_finding",
       "reason": "The shadow observation repeats an already published distinction between describing a pattern and explaining what cast it. The supplied studies offer examples of artists’ choices, but no viewer evidence that would support a fresh comparison.",
       "at": "2026-12-16T14:42:28.519Z"
+    },
+    {
+      "id": "human-2026-12-16T14:43:30.663Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216144230838",
+      "query": "(\"navigational affordances\" OR \"route planning\") (\"scene perception\" OR photographs) (participants OR behavioral)",
+      "reason": "Human behavioral studies using still scenes can help distinguish noticing that an apparent path is blocked from identifying another route to the same destination. Prompted route judgments can show whether viewers see a detour as possible, but not how often they mention it in an open-ended description.",
+      "accepted": 3,
+      "at": "2026-12-16T14:43:45.178Z"
     }
   ],
   "archived_attempts": [
