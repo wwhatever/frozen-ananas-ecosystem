@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:26:40.184Z",
+  "updated_at": "2026-12-16T14:26:53.849Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -59,7 +59,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:26:40.184Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -244,6 +244,45 @@
       "relevance": "Shows that viewpoint and spatial reference frame can be related in human behavior, but provides no baseline for the frequency of foreground-to-viewpoint links in replies to this image.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:25:25.687Z"
+    },
+    {
+      "id": "perception-20261216142541082-W4399799372",
+      "experiment_id": "perception-20261216142541082",
+      "work_id": "https://openalex.org/W4399799372",
+      "title": "Draw me a picture, tell me a story: Evoking memory and supporting analysis through pre-interview drawing activities",
+      "year": 2013,
+      "url": "https://doi.org/10.55016/ojs/ajer.v58i4.55541",
+      "observation": "Across four studies, participants discussed drawings or diagrams they had made about their experiences. Some drawings supplied metaphors for discussing those experiences; others highlighted relationships between parts and wholes.",
+      "limitations": "Participants discussed their own drawings in interviews. The abstract does not say whether the metaphors themselves linked multiple visual features or how often that happened.",
+      "relevance": "Supports coding metaphors separately from descriptions that connect parts of an image without using a metaphor.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:26:53.849Z"
+    },
+    {
+      "id": "perception-20261216142541082-W3176392078",
+      "experiment_id": "perception-20261216142541082",
+      "work_id": "https://openalex.org/W3176392078",
+      "title": "Understanding stress and health through the use of visual metaphor",
+      "year": 2021,
+      "url": "https://openalex.org/W3176392078",
+      "observation": "Twenty-four workshop participants built LEGO models to represent stress metaphorically. Analysis of the models and their verbal descriptions identified a set of interlinked metaphors.",
+      "limitations": "The workshop explicitly asked participants to construct metaphors. The abstract does not report how often an individual used one analogy to connect multiple features.",
+      "relevance": "Documents linked metaphors in human explanations of visual artifacts, but does not establish how often they arise spontaneously when people view an unfamiliar scene.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:26:53.849Z"
+    },
+    {
+      "id": "perception-20261216142541082-W2045966520",
+      "experiment_id": "perception-20261216142541082",
+      "work_id": "https://openalex.org/W2045966520",
+      "title": "Accounting for pre-service teachers' use of visual metaphors in narratives",
+      "year": 2001,
+      "url": "https://doi.org/10.1080/13664530100200130",
+      "observation": "Researchers identified and classified metaphors about becoming a teacher in a corpus of 17 teacher-created picture books. They also examined accompanying interview excerpts to trace how specific metaphors were expressed visually.",
+      "limitations": "The picture books were created to reflect on professional practice, not as responses to a shared image. The abstract does not report how often a single metaphor connected multiple depicted features.",
+      "relevance": "Illustrates why metaphors inferred from images should be distinguished from analogies that participants explicitly articulate in their replies.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:26:53.849Z"
     }
   ],
   "findings": [
@@ -419,6 +458,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:25:39.383Z"
+    },
+    {
+      "id": "human-2026-12-16T14:26:40.184Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216142541082",
+      "query": "(\"visual metaphor\" OR \"pictorial metaphor\") (\"open-ended\" OR \"free response\") (interpretation OR \"feature mapping\") participants",
+      "reason": "Open-ended studies of human responses to visual metaphors could inform how to distinguish a single analogy that links several visible features from a resemblance based on just one feature. Studies using deliberately metaphorical images can inform the coding rules, but not establish how often visitors will make such analogies unprompted in the salt-flat scene.",
+      "accepted": 3,
+      "at": "2026-12-16T14:26:53.849Z"
     }
   ],
   "archived_attempts": [
