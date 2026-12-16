@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T06:30:40.140Z",
+  "updated_at": "2026-12-16T06:30:06.227Z",
   "entries": [
     {
       "id": "rj-20261212161249280-490",
@@ -130,7 +130,7 @@
     }
   ],
   "state": {
-    "next_due": "2026-12-15T18:30:40.140Z",
+    "next_due": "2026-12-16T12:30:06.227Z",
     "search_query": "visual perception shape from texture deformation shading fabric sag perceived weight causal inference psychophysics",
     "threads": [
       {
@@ -195,6 +195,12 @@
         "status": "completed",
         "input_tokens": 6632,
         "output_tokens": 2071
+      },
+      {
+        "day": "2026-12-16",
+        "at": "2026-12-16T06:30:02.291Z",
+        "published": false,
+        "status": "attempt_reserved"
       }
     ]
   }
