@@ -1,16 +1,66 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:28:39.830Z",
+  "updated_at": "2026-12-16T13:28:54.534Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:28:39.830Z",
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T13:28:39.830Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "id": "perception-20261216131909483-W2790967667",
+      "experiment_id": "perception-20261216131909483",
+      "work_id": "https://openalex.org/W2790967667",
+      "title": "The role of contour polarity, objectness, and regularities in haptic and visual perception",
+      "year": 2018,
+      "url": "https://doi.org/10.3758/s13414-018-1499-6",
+      "observation": "In a speeded visual task with planar shapes, mismatched contour polarity impaired symmetry detection more than placing the matching contours on facing sides of two objects rather than on the outer sides of one object. For repetition detection, the two-object arrangement instead helped, and contour polarity mattered less.",
+      "limitations": "Observers were asked to detect specific regularities in simplified shapes, not to describe a scene freely. The study did not test a water reflection.",
+      "relevance": "Contour cues and whether contours belong to one or two objects can affect how observers detect visual regularities. This provides context for the form–reflection boundary, but does not show whether observers would mention it spontaneously.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:28:54.534Z"
+    },
+    {
+      "id": "perception-20261216131909483-W3205409305",
+      "experiment_id": "perception-20261216131909483",
+      "work_id": "https://openalex.org/W3205409305",
+      "title": "Neural responses to reflection symmetry for shapes defined by binocular disparity, and for shapes perceived as regions of background",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.neuropsychologia.2021.108064",
+      "observation": "In random-dot stereograms with unambiguous figure–ground assignments, the symmetry-related brain response began later when the symmetric region was perceived as background rather than foreground.",
+      "limitations": "The study measured the timing of a neural response, not verbal reports. It explicitly used unambiguous figure–ground arrangements.",
+      "relevance": "The finding shows that figure–ground assignment can affect the timing of symmetry processing, but it does not establish how observers describe an uncertain boundary.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:28:54.534Z"
+    },
+    {
+      "id": "perception-20261216131909483-W2800551278",
+      "experiment_id": "perception-20261216131909483",
+      "work_id": "https://openalex.org/W2800551278",
+      "title": "Material and shape perception based on two types of intensity gradient information",
+      "year": 2018,
+      "url": "https://doi.org/10.1371/journal.pcbi.1006061",
+      "observation": "In human psychophysical experiments, perceived surface shape remained stable under intensity manipulations that preserved the relative ordering of image intensities.",
+      "limitations": "The experiments tested surface-shape perception under controlled image manipulations, not boundary judgments or open-ended descriptions of a reflective scene.",
+      "relevance": "The finding helps distinguish perceiving a coherent surface shape from deciding where that surface ends. Only explicitly expressed uncertainty about the latter qualifies under the proposed coding rule.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:28:54.534Z"
+    }
+  ],
   "findings": [],
-  "research_notes": []
+  "research_notes": [
+    {
+      "id": "human-2026-12-16T13:28:39.830Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216131909483",
+      "query": "human visual perception (\"water reflections\" OR \"mirror reflections\") (\"figure-ground\" OR \"border ownership\" OR \"perceptual ambiguity\") psychophysics",
+      "reason": "Human studies of how viewers separate objects from their reflections can help interpret the waterline ambiguity without assuming that viewers who notice it will mention it in an open-ended response.",
+      "accepted": 3,
+      "at": "2026-12-16T13:28:54.534Z"
+    }
+  ]
 }
