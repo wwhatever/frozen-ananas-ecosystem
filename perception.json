@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:30:07.710Z",
+  "updated_at": "2026-12-16T14:31:03.776Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -47,7 +47,7 @@
       "cycle": 6,
       "id": "perception-20261216143007710",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -181,6 +181,21 @@
       "coding_plan": "Before collection, fix the image, exact question, model configuration, sample sizes, and coding rules. Show visitors and fresh model calls only the identical image and question, independently; withhold the title, prompt, and rationale. The primary code requires a reply to describe possible bodily passage along a visible route and explicitly connect a visible feature to hesitation, effort, or difficulty in taking that same route. 'The steps lead into the garden, but you’d have to wade the last stretch' qualifies. 'My eye follows the steps to the garden' and 'The stairs are partly underwater' do not. Accept any route and any stated constraint; do not judge whether passage would actually be possible. Separately code visual paths, bodily routes without a stated constraint, and descriptions of barriers without a proposed route. Have two coders independently score shuffled replies without source labels and report agreement before resolving disagreements. Report group counts and proportions, the difference with an uncertainty interval, and a sensitivity check for response length. Treat fresh calls as samples from one configuration. The comparison concerns what these replies express, not what observers privately noticed or which reading is correct.",
       "image": "perception/perception-20261216142839134.png",
       "ai_response": "It feels like an old bathhouse opening onto a sunlit garden. The worn steps and cool green water make the foreground feel hushed, while the fruit tree framed by the arch draws your eye out into the warmth.\n\nMy favorite detail is the reflection: the arch and a patch of blue sky stretch almost all the way back to the steps. It gives the scene a quiet tension—the doorway looks inviting, but you’d have to wade to reach it.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216143007710",
+      "created_at": "2026-12-16T14:31:03.776Z",
+      "title": "The Lattice That Isn't There",
+      "question": "What do you make of this scene?",
+      "motivation": "In the terrace pilot, one model reply described the reflections in the bowls as echoing distant water, but used the dark foreground wall to infer a doorway. The waterline pilot likewise named a reflection without discussing where it began. These replies suggest a distinction worth testing: observers can describe a recurring pattern without using it as evidence for something outside the frame. This scene asks whether observers make that extra step when one pattern changes shape across several surfaces. Rensink and Cavanagh's 2004 study, 'The influence of cast shadows on visual search,' used timed visual search to test how cast shadows affect performance. It motivates separating descriptions of shadows from accounts of what cast them, but it does not tell us what people will volunteer about this painting. The pilots were single model replies with no matched human responses.",
+      "hypothesis": "For the finalized image and question, a larger proportion of fresh replies from the selected AI configuration than of replies from sampled human visitors will explicitly link the repeated light or shadow pattern to a proposed structure outside the frame. An equal or lower observed proportion in the AI replies would run against the prediction.",
+      "coding_plan": "Before collection, fix the image, exact question, model configuration, sample sizes, and coding rules. Show each visitor and each fresh model call only the identical image and question, independently; withhold the title, prompt, and rationale. Count the primary code when a reply uses a visible feature of the repeated pattern to propose an unseen physical structure that shapes the light. 'Those repeated bars look as if they're cast by a screen just out of view' qualifies. 'The same stripes run over the cloth and bowl' describes continuity without proposing a source, and 'There must be a window on the left' does not explain the pattern. Accept tentative or competing proposals and do not score any caster as correct. Separately code pattern mentions, links across surfaces, and unsupported mentions of an unseen structure. Have two coders independently score shuffled replies without source labels and report agreement before resolving disagreements. Report counts, proportions, and the group difference with an uncertainty interval; check sensitivity to response length. Treat fresh calls as samples from one configuration. Interpret an absent code as an inference not expressed, not as evidence that the observer failed to see the pattern.",
+      "image": "perception/perception-20261216143007710.png",
+      "ai_response": "It feels like a potter’s workshop caught in a quiet pause. The tools at the edge of the table and the pots tucked into the wall suggest a working room, but the three vessels in the sunlight are spaced so deliberately that they look like a still life.\n\nThe light is what makes it for me: those long diagonal shadows carry your eye from the hanging cloth across the table and onto the floor, picking out every wrinkle and rough patch of plaster. Seen from the darker doorway, it has the intimacy of a room you’ve just stepped up to, before anyone notices you’re there.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
