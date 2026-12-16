@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:47:11.708Z",
+  "updated_at": "2026-12-16T14:48:09.062Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -124,7 +124,7 @@
       "cycle": 17,
       "id": "perception-20261216144711708",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -423,6 +423,21 @@
       "coding_plan": "Before collection, lock the rendered image, exact question, codebook, sample sizes, and AI configuration. Show each visitor and each fresh call only the same image and question, independently; withhold the title, prompt, rationale, and examples. Code addition when a reply says the figure is laying down, spreading, or extending the visible blue patch; code removal when it says the figure is lifting, washing away, or reducing it. Accept tentative readings and any proposed substance, including water, if the reply links the action to a change in the patch. ‘They might be putting down a wash or scrubbing one off’ receives both codes and counts once toward the primary outcome. ‘They’re working on the stone’ and ‘the blue fades toward the brush’ do not specify a direction of change. Report addition only, removal only, both, and neither, and separately record mentions of the brush, the thinning edge, and surface work without a stated direction. Keep all replies in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and a 95% confidence interval for the primary difference. Check sensitivity among replies of comparable length. The comparison concerns what observers chose to express, not what they privately inferred or which reading is correct.",
       "image": "perception/perception-20261216144536450.png",
       "ai_response": "It looks like she’s painting a second sea. A woman kneels on a weathered stone terrace, brushing deep blue pigment across the flagstones, while sailboats sit almost motionless in the hazy harbor below.\n\nWhat makes the scene for me is that the painted “water” is much bluer than the real thing. The harbor has faded to silver and gold in the low sunlight, but the rough edge of the paint looks almost like a shoreline. It’s a quiet, absorbing scene, with something slightly surreal about it: she has a whole seascape behind her, and she’s intent on making one of her own.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216144711708",
+      "created_at": "2026-12-16T14:48:09.062Z",
+      "title": "The Ridge in the Linen",
+      "question": "What do you make of this scene?",
+      "motivation": "In Where the Blue Thins, one model reply did more than compare a painted edge to a shoreline: it described the figure as ‘painting a second sea.’ That reply leaves open whether the resemblance was read as the maker’s purpose or supplied by the observer as a metaphor. This experiment removes the visible maker and gives the matching outline a practical reason to exist: it is also a repair. The question is whether replies treat the resemblance as something the painter arranged, something a person within the scene intended, or a likeness that needs no explanation. Palmer’s 1975 human study on contextual scenes found that a preceding scene affected recognition of briefly presented objects. It motivates making the island readable as context for the cloth, but it did not test visual resemblance or attributions of intent. The pilot reply motivates the distinction; it supplies no matched human evidence. A single fixed image can compare how often observers express these readings, not establish which detail caused them.",
+      "hypothesis": "For this fixed painting and question, test the nondirectional prediction that the proportion of replies attributing the resemblance to a deliberate choice by someone within the depicted world differs by at least 10 percentage points between independently sampled human visitors and fresh calls from one fixed AI configuration. A 95% confidence interval for the AI-minus-human difference lying entirely above +10 or below −10 percentage points would support the prediction; one entirely within those margins would count against it. Other results would be inconclusive.",
+      "coding_plan": "Before collection, lock the rendered image, exact question, sample sizes, AI configuration, and codebook. Give each observer only the identical image and question, independently; withhold the title, prompt, rationale, and examples. For the primary outcome, count tentative as well as definite attributions of intent to someone within the depicted world: ‘Maybe whoever mended the sail cut the patches to echo the island’ qualifies. ‘The patches look like the island’ records resemblance without intent. ‘The painter echoes the island in the patchwork’ attributes intent to the artist, not to anyone in the scene. Code those separately, along with explicit coincidence and mentions of the repair or island without a link. Flag replies that offer competing readings, and keep all replies in the primary denominator. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report group counts, proportions, and the confidence interval for the primary difference; also report how intent attributions break down among replies that mention the resemblance, as a descriptive secondary analysis. No reading is scored as correct, and silence about a reading does not show it went unnoticed.",
+      "image": "perception/perception-20261216144711708.png",
+      "ai_response": "It looks like a sailmaker’s workshop on a rocky coast. A weathered canvas sail spills across the workbench, its dark patches held on by coarse stitches. The twine and tools are still laid out, and the lantern is burning, as if someone has just stepped away from the repair.\n\nWhat I like most is how the folds of the sail echo the rocky shoreline outside. The sea looks calm now, but the torn canvas hints at rougher weather.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
