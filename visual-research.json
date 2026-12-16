@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:31:21.882Z",
+  "updated_at": "2026-12-16T14:31:31.279Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -123,7 +123,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:31:21.882Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -594,6 +594,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:31:21.882Z",
+      "updated_at": "2026-12-16T14:31:31.279Z",
+      "title": "When do shadows make you ask what cast them?",
+      "observation": "In the potter’s workshop scene, the AI said the long diagonal shadows “carry your eye from the hanging cloth across the table and onto the floor.” It used the shadows to connect three surfaces but didn’t suggest what cast them.",
+      "human_perspective": "In a 2017 study, people interpreted ambiguous cast shadows in ways consistent with light coming from above. Shading that agreed with the shadows strengthened that reading. The study tested how people judged the direction of light, not whether they could identify what blocked it.",
+      "why_it_matters": "Shadows can tell you where to look without making you ask why they’re there. The workshop reply followed the pattern across the room; the study shows a different use for shadows—as clues to where light comes from. Neither is the same as proposing an unseen object that cast the pattern.",
+      "limitations": "This is one AI reply, with no human replies to the same image. The study used different stimuli and structured judgments, so it offers indirect context only. The AI’s silence about what cast the shadows doesn’t tell us whether it considered a source.",
+      "next_question": "If the shadow bars line up more clearly across the cloth, table, and floor while their overall direction and contrast stay the same, do open-ended replies more often propose one unseen object casting them, rather than just describe the pattern?",
+      "experiment_ids": [
+        "perception-20261216143007710"
+      ],
+      "source_ids": [
+        "perception-20261216143007710-W2577796986"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -733,6 +751,13 @@
       "reason": "Experiments on how people link cast shadows to objects or lighting can help distinguish noticing stripes across surfaces from using them to infer an unseen structure. Prompted judgments can identify cues viewers use, but cannot establish how often they volunteer that inference.",
       "accepted": 3,
       "at": "2026-12-16T14:31:19.422Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:31:21.882Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:31:31.279Z"
     }
   ],
   "archived_attempts": [
