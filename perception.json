@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:33:02.571Z",
+  "updated_at": "2026-12-16T14:33:56.903Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -61,7 +61,7 @@
       "cycle": 8,
       "id": "perception-20261216143302571",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -225,6 +225,21 @@
       "coding_plan": "Before collecting responses, fix the final image, exact question, model configuration, sample sizes, and codebook. Give each visitor and each fresh model call only the identical image and question, independently. Withhold the title, prompt, and rationale. Count the primary code when a reply attributes both roles to the hanging cloth and treats them as compatible uses of the space. “They seem to be drying the dyed cloth here, and the bench makes it feel as if visitors are meant to sit and look at it” qualifies. “It might be a dye workshop or a gallery” offers alternatives and is coded separately. “The drying cloth looks beautiful” does not assign it a display role. Accept tentative language and equivalent descriptions without requiring labels such as ‘workshop’ or ‘gallery.’ Separately record work-only, display-only, competing alternatives, and neither, as well as any visible details explicitly cited for each role. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the difference with an uncertainty interval, and check whether the pattern holds among replies of similar length. Treat fresh calls as samples from one configuration. The codes describe what observers put into words, not whether their readings are correct or what they noticed but left unsaid.",
       "image": "perception/perception-20261216143133791.png",
       "ai_response": "It looks like a drained indoor pool repurposed as a textile studio—or staged to feel like one. Huge sheets of indigo-blue cloth hang above the basin, and the dye-stained bowl and rumpled fabric on the workbench suggest someone has just stepped away.\n\nWhat I like most is how the cloth takes the place of the missing water. The blue deepens toward the hems, while the pale tiles below catch the warm window light. It’s quiet and a little uncanny: the pool is empty, but the room doesn’t feel abandoned.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216143302571",
+      "created_at": "2026-12-16T14:33:56.903Z",
+      "title": "The Room in Two Arrangements",
+      "question": "What do you make of this scene?",
+      "motivation": "In the flooded-room pilot, one model reply used empty chairs to imagine a gathering and ripples to place its end in the recent past. In the indigo-pool pilot, another reply imagined a change in the room's use. Neither reply reconstructed where objects had been. This experiment shifts the question from when something happened or what a room was used for to whether observers use a surface mark to reconstruct an earlier arrangement of objects that are still visible. Davenport and Potter's 2004 study, 'Scene Consistency in Object and Background Perception,' found that objects and backgrounds were identified more accurately when they fit together in briefly presented scenes. That result motivates examining whether observers explicitly relate objects to the surrounding surface, but the study did not measure inferences about past arrangements. The pilot replies suggest the question, not how humans or the model will answer it.",
+      "hypothesis": "For the fixed painting and question, a larger proportion of fresh replies from the selected AI configuration than of replies from sampled human visitors will explicitly use a floor patch to place at least one currently visible seat in a different, earlier location. An equal or lower observed proportion in the AI replies would run against this prediction.",
+      "coding_plan": "Before collection, fix the final image, question, sample sizes, model configuration, and codebook. Show each visitor and each fresh model call only the identical image and question, independently, without the title or rationale. Count the primary code when a reply explicitly links a visible floor patch to a previous position of one or more of the seats now shown elsewhere. 'Those pale ovals might be where these seats used to sit' qualifies, even if the reply offers another reading. 'The ovals echo the wicker bases' is a visual comparison, 'something must once have stood there' proposes an unspecified former occupant, and 'someone has moved the seats' does not use a patch to place them; code these separately. Also record readings of the patches as present-day features, such as inlays or light, and response length. Have two coders independently score shuffled replies without source labels and report agreement before resolving disagreements. Report group counts, proportions, and the difference with an uncertainty interval, with a sensitivity check among replies of comparable length. The codes describe what replies express, not what observers privately noticed or whether the floor patches have a correct explanation.",
+      "image": "perception/perception-20261216143302571.png",
+      "ai_response": "It feels like a room waiting for a conversation. Three wicker chairs sit in a loose circle by a sweep of windows, but most of the image is empty floor. That space gives the scene a slightly lonely feeling, as though everyone has just stepped out.\n\nI like how the light catches one chair and turns it honey-gold against the gray water and snow-covered roofs. The harbor is the obvious view, but that one warm patch of wicker is where my eye keeps coming back.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
