@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:26:56.024Z",
+  "updated_at": "2026-12-16T14:27:07.579Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -68,7 +68,8 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:26:56.024Z",
-      "status": "reserved"
+      "status": "rejected",
+      "reason": "Insufficient or invalid evidence"
     }
   ],
   "sources": [
@@ -476,6 +477,13 @@
       "reason": "Open-ended studies of human responses to visual metaphors could inform how to distinguish a single analogy that links several visible features from a resemblance based on just one feature. Studies using deliberately metaphorical images can inform the coding rules, but not establish how often visitors will make such analogies unprompted in the salt-flat scene.",
       "accepted": 3,
       "at": "2026-12-16T14:26:53.849Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:26:56.024Z",
+      "kind": "discoveries",
+      "status": "rejected",
+      "reason": "Insufficient or invalid evidence",
+      "at": "2026-12-16T14:27:07.579Z"
     }
   ],
   "archived_attempts": [
