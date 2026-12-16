@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:23:55.269Z",
+  "updated_at": "2026-12-16T14:24:06.897Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -32,7 +32,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:23:55.269Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -235,6 +235,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:23:55.269Z",
+      "updated_at": "2026-12-16T14:24:06.897Z",
+      "title": "Can a picture suggest a pause without telling you what happens next?",
+      "observation": "The AI called the scene a lantern maker’s workshop. It took the cut paper, shallow bowl, and spool of twine as signs that someone had just stepped away and called the scene “a pause at the end of a day’s work.” It didn’t say whether the lantern was being put together or taken apart.",
+      "human_perspective": "In a 2010 study, people viewed still pictures of hands at different stages of grasping or flicking. Early and middle stages produced a stronger response in the motor system than final poses. Viewers’ ratings linked that difference to how strongly a pose pointed toward the next stage of the action, rather than simply how much motion it suggested.",
+      "why_it_matters": "The workshop reply gives the scene a place in time without giving the lantern a direction of change. The tools suggest that work has paused, but the reply leaves open what the maker was doing. The hand study offers a useful contrast: a still image can also show an action at a point where the next step seems clear.",
+      "limitations": "There was one AI reply and no human replies to the lantern image. The published study used pictures of bodily actions and measured motor responses and ratings, not open-ended descriptions. It offers indirect context, not a human–AI comparison.",
+      "next_question": "If the same workshop scene shows a hand fitting a sheet of paper over the lantern ribs, do independent viewers mention assembly more often in open-ended descriptions than when the sheet lies on the bench?",
+      "experiment_ids": [
+        "perception-20261216142251000"
+      ],
+      "source_ids": [
+        "perception-20261216142251000-W2120868124"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -294,6 +312,13 @@
       "reason": "Human studies using verbal reports can help distinguish viewers who infer a specific process from visual clues from those who describe the scene without committing to what happened before or what comes next.",
       "accepted": 2,
       "at": "2026-12-16T14:23:53.150Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:23:55.269Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:24:06.897Z"
     }
   ],
   "archived_attempts": [
