@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:45:36.450Z",
+  "updated_at": "2026-12-16T14:46:42.647Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -117,7 +117,7 @@
       "cycle": 16,
       "id": "perception-20261216144536450",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -401,6 +401,21 @@
       "coding_plan": "Before collection, lock the rendered image, exact question, model configuration, sample sizes, and codebook. Give each visitor and each fresh model call only the identical image and question, independently. Withhold the title, prompt, rationale, and examples. Count a change of use when the reply explicitly or unambiguously puts performance in the past and plant care in the present, even tentatively: 'Maybe they turned an old theater into a nursery' qualifies. 'A theater full of pear trees' names both elements without giving them a history, and 'they could be keeping the trees alive until the next show' gives both elements a single current purpose. Separately code current performance use, explicit simultaneous use for distinct purposes, juxtaposition without a stated relationship, and other scene readings. Allow overlapping codes and flag replies that offer conversion and continued performance use as alternatives. Keep all replies in the primary denominator, including those that mention neither use. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report counts, proportions, and a 95% confidence interval for the primary difference. Check whether the comparison holds among replies of comparable length. No reading is scored as correct, and silence about a reading does not establish that the observer missed it.",
       "image": "perception/perception-20261216144401178.png",
       "ai_response": "It looks like an old theater whose stage has become a makeshift greenhouse. The empty wooden seats, faded velvet curtains, and ornate arch still frame the stage as if a performance is about to begin—but the only things in the light are potted trees.\n\nThe coiled hose and watering can make it feel less abandoned than quietly repurposed. Someone still comes here, just not to put on a show. I like how the gilded leaves on the arch echo the living ones below, and how the tall windows give the trees a kind of natural stage lighting. It’s a little melancholy, but not bleak: the room has lost its audience and found another use.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216144536450",
+      "created_at": "2026-12-16T14:46:42.647Z",
+      "title": "Where the Blue Thins",
+      "question": "What do you make of this scene?",
+      "motivation": "In the reported wicker-chair pilot, one model reply imagined that people had just left without reconstructing where the chairs had stood. In The Green Interval, a single model reply used the hose and watering can to support a history of the theater. This painting shifts the question from what happened before to what is changing now: a reply can recognize someone working on a surface without saying whether the blue area is growing or shrinking. The thinning edge can be read as a wash being laid down or as residue being lifted. Freyd’s 1983 human research on implied motion found that memory judgments for still photographs were biased in the direction of the depicted motion. That work motivates asking how a still image can suggest a direction of change, but it did not test whether viewers put that direction into words when the evidence supports opposing readings. The pilot replies motivate the design; neither has matched human responses.",
+      "hypothesis": "For this fixed painting and question, the proportion of replies that explicitly describe the figure as adding to or removing from the blue patch will differ by at least 10 percentage points between independently sampled human visitors and fresh calls from one fixed AI configuration. No group direction is predicted. A 95% confidence interval for the difference wholly beyond either margin would support the hypothesis; one wholly within ±10 percentage points would count against it. An interval crossing either margin would be inconclusive.",
+      "coding_plan": "Before collection, lock the rendered image, exact question, codebook, sample sizes, and AI configuration. Show each visitor and each fresh call only the same image and question, independently; withhold the title, prompt, rationale, and examples. Code addition when a reply says the figure is laying down, spreading, or extending the visible blue patch; code removal when it says the figure is lifting, washing away, or reducing it. Accept tentative readings and any proposed substance, including water, if the reply links the action to a change in the patch. ‘They might be putting down a wash or scrubbing one off’ receives both codes and counts once toward the primary outcome. ‘They’re working on the stone’ and ‘the blue fades toward the brush’ do not specify a direction of change. Report addition only, removal only, both, and neither, and separately record mentions of the brush, the thinning edge, and surface work without a stated direction. Keep all replies in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and a 95% confidence interval for the primary difference. Check sensitivity among replies of comparable length. The comparison concerns what observers chose to express, not what they privately inferred or which reading is correct.",
+      "image": "perception/perception-20261216144536450.png",
+      "ai_response": "It looks like she’s painting a second sea. A woman kneels on a weathered stone terrace, brushing deep blue pigment across the flagstones, while sailboats sit almost motionless in the hazy harbor below.\n\nWhat makes the scene for me is that the painted “water” is much bluer than the real thing. The harbor has faded to silver and gold in the low sunlight, but the rough edge of the paint looks almost like a shoreline. It’s a quiet, absorbing scene, with something slightly surreal about it: she has a whole seascape behind her, and she’s intent on making one of her own.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
