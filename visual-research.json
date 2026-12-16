@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:22:05.010Z",
+  "updated_at": "2026-12-16T16:22:17.047Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -367,7 +367,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T16:22:05.010Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1137,6 +1137,32 @@
       "relevance": "It supports distinguishing a reply that recognizes a social interaction from one that explicitly links both actions to the same task.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T16:20:25.835Z"
+    },
+    {
+      "id": "perception-20261216162102899-W4404604903",
+      "experiment_id": "perception-20261216162102899",
+      "work_id": "https://openalex.org/W4404604903",
+      "title": "Online level-2 perspective taking for newly learnt symbols",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s10339-024-01244-7",
+      "observation": "In a verification task, participants showed interference from a partner’s conflicting view for both Arabic numerals and newly learned symbols. The effect remained stable for numerals, weakened over time for the newly learned symbols, and was not observed in follow-up experiments using more complex symbols.",
+      "limitations": "The task measured interference during symbol verification, not whether viewers spontaneously describe differences in awareness in a painting. The abstract does not report sample sizes or effect magnitudes.",
+      "relevance": "Shows that another person’s view can affect a participant’s judgment in a structured task, but does not establish whether viewers will say what either figure noticed or knew.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T16:22:17.047Z"
+    },
+    {
+      "id": "perception-20261216162102899-W2921034359",
+      "experiment_id": "perception-20261216162102899",
+      "work_id": "https://openalex.org/W2921034359",
+      "title": "Assessing the Comprehension of Spatial Perspectives in ASL Classifier Constructions",
+      "year": 2019,
+      "url": "https://doi.org/10.1093/deafed/enz005",
+      "observation": "Among 38 deaf signers, comprehension of ASL spatial expressions was better for physically present objects in shared space than for absent objects described from the signer’s perspective. A 90° offset improved comprehension relative to face-to-face viewing only in the signer-perspective condition.",
+      "limitations": "The test measured comprehension of signed spatial descriptions, not spontaneous judgments about what another person sees or knows.",
+      "relevance": "Shows that viewing angle can matter when people interpret a spatial description from someone else’s perspective. It offers indirect context for coding visual access separately from inferred awareness.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T16:22:17.047Z"
     }
   ],
   "findings": [
@@ -1856,6 +1882,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T16:20:40.858Z"
+    },
+    {
+      "id": "human-2026-12-16T16:22:05.010Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216162102899",
+      "query": "(\"visual perspective taking\" OR \"knowledge attribution\") (occlusion OR \"visual access\") (\"scene description\" OR \"verbal reports\")",
+      "reason": "Open-ended reports from human viewers are the closest match for testing whether people spontaneously contrast what two figures know about the same objects, rather than merely noting what each figure can see.",
+      "accepted": 2,
+      "at": "2026-12-16T16:22:17.047Z"
     }
   ],
   "archived_attempts": [
