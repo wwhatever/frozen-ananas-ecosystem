@@ -6,10 +6,39 @@
 <style>
 :root{color-scheme:light;--ink:#303c36;--muted:#777d70;--paper:#f5f0e6;--line:#d6cdbb;--green:#566e5c}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #58775f;outline-offset:4px}header,main,footer{max-width:1440px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:19px clamp(16px,4vw,54px)}.brand{font:26px Georgia,serif;letter-spacing:-.07em;text-decoration:none}.brand small{font:10px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:3px;color:var(--muted)}nav{display:flex;gap:20px;font-size:12px;align-items:center}nav a{text-decoration:none}main{padding:0 clamp(12px,3vw,40px) 30px}.scene{position:relative;overflow:hidden;background:#ded2bd;border:1px solid #cbc0ac;border-radius:4px;isolation:isolate}.room{display:block;width:100%;height:auto}.stamp{position:absolute;top:13px;left:13px;background:#fbf6e9e8;color:#4e5b4b;border:1px solid #d9cfb9;padding:6px 10px;font-size:10px;letter-spacing:.09em;text-transform:uppercase}.scene-label{position:absolute;bottom:12px;left:13px;padding:6px 10px;background:#fbf6e9e8;font-size:11px;max-width:calc(100% - 26px)}.character{display:none}.scene[data-pose=reading] .reading,.scene[data-pose=drawing] .drawing,.scene[data-pose=window] .window-person,.scene[data-pose=resting] .resting{display:inline}.breathe{animation:breathe 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}.hand{animation:hand 2.5s ease-in-out infinite;transform-box:fill-box;transform-origin:top left}.leaf{animation:sway 5s ease-in-out infinite;transform-origin:bottom center;transform-box:fill-box}.curtain{animation:sway 8s ease-in-out infinite;transform-origin:top center;transform-box:fill-box}.steam{animation:steam 3s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom center}.tail{animation:sway 5s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}.cloud{animation:cloud 45s linear infinite alternate}.nightTint,.lamplight,.nightSky{opacity:0;transition:opacity 1s}.scene[data-night=true] .nightTint{opacity:.37}.scene[data-night=true] .lamplight{opacity:.8}.scene[data-night=true] .nightSky{opacity:1}.scene[data-night=true] .daySky{opacity:0}.scene[data-night=true] .daySun{opacity:0}@keyframes breathe{50%{transform:translateY(-1.8px) scaleY(1.012)}}@keyframes hand{50%{transform:rotate(7deg)}}@keyframes sway{50%{transform:rotate(2deg)}}@keyframes steam{0%{opacity:.05;transform:translateY(3px)}60%{opacity:.65}100%{opacity:0;transform:translateY(-7px)}}@keyframes cloud{to{transform:translateX(35px)}}.below{display:grid;grid-template-columns:1.35fr 1fr;gap:36px;padding:25px 2px}.eyebrow{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.13em;margin:0 0 8px}.status{display:flex;gap:7px;align-items:center}.dot{width:7px;height:7px;border-radius:50%;background:#8c967c;display:inline-block}.dot.error{background:#b28261}h1,h2{font-family:Georgia,serif;font-weight:400;margin:0 0 10px}h1{font-size:clamp(24px,3vw,39px);line-height:1.18;letter-spacing:-.035em}h2{font-size:23px}p{margin:0 0 10px}.quiet{color:var(--muted);font-size:12px}.intent{font-size:14px;max-width:66ch}.question{font:italic 18px/1.45 Georgia,serif;max-width:55ch;margin:13px 0 9px}.events{border-top:1px solid var(--line)}.event{display:grid;grid-template-columns:58px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.event time{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}.event b{font-weight:600}.event small{display:block;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}.artlink{display:inline-flex;gap:10px;align-items:center;margin-top:11px;font-size:13px}.artlink img{width:48px;height:58px;object-fit:cover;border:1px solid var(--line)}.preview{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:10px 0 0}.preview button{border:1px solid var(--line);border-radius:20px;padding:5px 11px;background:transparent;font-size:11px}.preview button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}details{margin:12px 0;border-top:1px solid var(--line);padding-top:10px;font-size:13px}summary{cursor:pointer}footer{border-top:1px solid var(--line);padding:18px clamp(16px,4vw,54px);font-size:12px;color:var(--muted)}@media(max-width:720px){header{padding:14px 16px}nav{gap:10px;font-size:11px}.brand{font-size:23px}.below{grid-template-columns:1fr;gap:20px;padding-top:18px}.stamp{top:6px;left:6px;font-size:8px;padding:4px 6px}.scene-label{bottom:6px;left:6px;font-size:9px;padding:3px 6px}.preview button{padding:7px 12px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Continuous illustrated camera: no video files, no rendering server. */
+.scene{aspect-ratio:1100/590;background:#d9cdb8}
+.scene>.room,.scene>.outdoors{position:absolute;inset:0;width:100%;height:100%;display:block;transition:opacity 2s ease;pointer-events:none}
+.scene>.room{opacity:1}.scene>.outdoors{opacity:0}
+.scene[data-view=garden]>.room,.scene[data-view=desert]>.room{opacity:0}
+.scene[data-view=garden]>.outdoors,.scene[data-view=desert]>.outdoors{opacity:1}
+.garden-world,.desert-world{opacity:0;transition:opacity 2s ease}
+.scene[data-view=garden] .garden-world,.scene[data-view=desert] .desert-world{opacity:1}
+.camera-drift{animation:cameraDrift 32s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 55%}
+.traveller{animation:travel 32s linear infinite alternate}
+.walk-body{animation:walkingBob 1.25s ease-in-out infinite}
+.leg-a,.leg-b{transform-box:fill-box;transform-origin:top center;animation:stride 1.25s ease-in-out infinite alternate}
+.leg-b{animation-delay:-1.25s}.arm-walk{transform-box:fill-box;transform-origin:top center;animation:stride 1.25s ease-in-out infinite alternate-reverse}
+.bird{animation:birdFlight 23s linear infinite;transform-box:fill-box;transform-origin:center}.bird.b2{animation-delay:-9s}.bird.b3{animation-delay:-15s}
+.grass{animation:sway 6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+@keyframes cameraDrift{from{transform:scale(1.015) translateX(-4px)}to{transform:scale(1.055) translateX(5px)}}
+@keyframes travel{from{transform:translate(80px,0)}to{transform:translate(410px,-9px)}}
+@keyframes walkingBob{50%{transform:translateY(-2px)}}
+@keyframes stride{from{transform:rotate(-17deg)}to{transform:rotate(17deg)}}
+@keyframes birdFlight{from{transform:translateX(-140px)}to{transform:translateX(1080px)}}
+.outnight{opacity:0;transition:opacity 3s}.scene[data-night=true] .outnight{opacity:.42}
+.camera-controls{position:absolute;right:12px;top:12px;display:flex;gap:5px;z-index:4;flex-wrap:wrap;justify-content:flex-end;max-width:70%}
+.camera-controls button{border:1px solid #d9cfb9;background:#fbf6e9eb;color:#475548;padding:6px 10px;font-size:11px;border-radius:2px}
+.camera-controls button[aria-pressed=true]{background:#536e5c;color:#fff;border-color:#536e5c}
+.scene[data-paused=true] *{animation-play-state:paused!important;transition:none!important}
+.scene:fullscreen{width:100%;height:100%;background:#222;aspect-ratio:auto;border:0;border-radius:0}.scene:fullscreen>.room,.scene:fullscreen>.outdoors{object-fit:contain}
+@media(max-width:720px){.camera-controls{right:6px;top:6px;gap:3px}.camera-controls button{padding:4px 6px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){.scene>.room,.scene>.outdoors,.garden-world,.desert-world{transition:none!important}}
 </style></head>
-<body><header><a class="brand" href="../">frozen ananas.<small>The residence · Prototype 01</small></a><nav><a href="../">Gallery</a><a href="#history">Activity</a><a href="#about">About</a></nav></header>
+<body><header><a class="brand" href="../">frozen ananas.<small>The residence · Prototype 02</small></a><nav><a href="../">Gallery</a><a href="#history">Activity</a><a href="#about">About</a></nav></header>
 <main>
-<div class="scene" id="scene" data-pose="resting" data-night="false">
+<div class="scene" id="scene" data-pose="resting" data-night="false" data-view="home" data-paused="false">
 <svg class="room" viewBox="0 0 1100 590" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="roomTitle roomDesc">
 <title id="roomTitle">An illustrated apartment for Frozen Ananas</title><desc id="roomDesc">A calm home with a sofa, books, an art desk, plants, a balcony and a cat. The character's pose is an illustration of the selected activity, not a live camera.</desc>
 <defs>
@@ -70,6 +99,58 @@
 <g class="character resting" transform="translate(226 302)"><g class="breathe"><path d="M4-4Q32-18 80 7L113 26 98 50H26L-9 25Z" fill="#b99568" stroke="#846b50" stroke-width="1.5"/><g transform="translate(-9 7) rotate(-70)"><use href="#head"/></g><path d="M75 10Q105-4 132 16L172 37 163 52 117 37 86 45Z" fill="#687b86" stroke="#52636b" stroke-width="1.5"/><path d="M161 50l21 1 7-7-17-9" fill="#80664e" stroke="#655344"/><path d="M13 17q17 15 39 10" stroke="#a17b55" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M51 27l14 2" stroke="#d8aa88" stroke-width="8" stroke-linecap="round"/><path d="M76 27q30 5 48 16l-14 18-40-8Z" fill="#c5a38e" stroke="#a17e6e"/></g></g>
 <rect class="nightTint" width="1100" height="590" fill="#36415a" pointer-events="none"/><ellipse class="lamplight" cx="263" cy="238" rx="170" ry="155" fill="url(#glow)" pointer-events="none"/><rect width="1100" height="590" fill="url(#paper)" pointer-events="none"/>
 </svg>
+<svg class="outdoors" viewBox="0 0 1100 590" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="outTitle"><title id="outTitle">Illustrated garden and distant desert, animated camera</title>
+<defs>
+<linearGradient id="outSky" x2="0" y2="1"><stop stop-color="#c0d7d7"/><stop offset="1" stop-color="#f7e1c5"/></linearGradient>
+<linearGradient id="desSky" x2="0" y2="1"><stop stop-color="#c8d3d9"/><stop offset="1" stop-color="#f1cdb5"/></linearGradient>
+<pattern id="outGrain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 1h1m3 4h1" stroke="#4b483d" opacity=".1"/></pattern>
+<g id="fern" stroke="#526d60" stroke-width="1.4" stroke-linejoin="round"><path d="M0 0Q-6-25 0-67M0 0Q-18-30-39-43M0 0Q21-34 43-37" fill="none"/><g fill="#8ca18a"><path d="M-1-12Q-30-22-39-43Q-15-41-1-12ZM1-20Q18-44 43-37Q31-22 1-20ZM-1-37Q-16-57 0-67Q13-52-1-37Z"/></g></g>
+<g id="desPlant" stroke="#807f70" stroke-width="1.4"><path d="M0 0Q-4-19 0-49M0-7Q-10-25-22-29M0-9Q16-21 23-35" fill="none"/><path d="M0-32Q-13-48 0-58Q10-47 0-32M-8-20Q-24-38-31-30Q-29-16-8-20M9-17Q20-38 29-35Q29-22 9-17" fill="#9a9e84"/></g>
+<g id="walker" stroke="#5d514a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<g class="leg-a"><path d="M-9 6L-12 35L-9 61H1L3 35 1 6Z" fill="#71858c"/><path d="M-10 60h12l7 6h-22z" fill="#806b55"/></g>
+<g class="leg-b"><path d="M3 6L5 35 10 61H20L17 35 15 6Z" fill="#647983"/><path d="M9 60h12l7 6h-21z" fill="#806b55"/></g>
+<g class="walk-body"><path d="M-16-44Q-26-20-20 13L22 14Q22-15 13-44Z" fill="#bc9b71"/><path d="M-4-42l10 2 7 45H-4Z" fill="#eadbc4"/><g class="arm-walk"><path d="M-16-35Q-27-11-13 0" fill="none" stroke="#a98460" stroke-width="11"/><path d="M-13 0l7 6" stroke="#d8aa88" stroke-width="7"/></g><path d="M14-33Q28-18 23-8" fill="none" stroke="#a98460" stroke-width="10"/><path d="M23-8l-3 8" stroke="#d8aa88" stroke-width="7"/><use href="#head" x="0" y="-64"/><path d="M-20-35q-15 0-15 20l4 19h13" fill="#907a6a" stroke="#665e54"/><path d="M-21-33l6 29" fill="none" stroke="#6d6257"/></g></g>
+</defs>
+<g class="garden-world"><g class="camera-drift">
+<rect width="1100" height="590" fill="url(#outSky)"/><circle cx="855" cy="117" r="49" fill="#fff1d4" opacity=".9"/>
+<g class="cloud" fill="#f9f1e1" stroke="#a7b9b5" stroke-width=".7"><path d="M-30 111q44-39 77-22q27-46 67-14q30-10 76 36z"/><path d="M478 100q37-27 68-9q31-26 57 9z"/></g>
+<path d="M-20 271Q160 107 325 230T615 218T1120 201V600H-20Z" fill="#aabcb0" stroke="#889c91" stroke-width="1"/>
+<path d="M-20 319Q100 228 262 284T539 254T842 275T1120 253V600H-20Z" fill="#b9c5a9" stroke="#92a68f"/>
+<path d="M0 340Q290 275 560 334T1100 310V590H0Z" fill="#b2b99c" stroke="#9ba88c"/>
+<path d="M0 425Q295 364 431 390T1100 382L1100 590H0Z" fill="#c8bd96"/>
+<path d="M-30 559Q220 425 420 447T790 403T1130 393" fill="none" stroke="#e8d4b2" stroke-width="65"/>
+<path d="M-30 559Q220 425 420 447T790 403T1130 393" fill="none" stroke="#ac9e80" stroke-width="1.6" stroke-dasharray="4 10"/>
+<g stroke="#7d8d77" stroke-width="1.6" fill="none"><path d="M0 393Q111 341 234 371M773 345Q945 314 1100 338M490 392q20-16 50-11"/></g>
+<!-- A small home in the distance -->
+<path d="M61 277L146 214 231 277V366H61Z" fill="#e2d5ba" stroke="#8c8271" stroke-width="2"/><path d="M47 278L146 201 244 278" fill="none" stroke="#8b806d" stroke-width="7" stroke-linejoin="round"/><rect x="86" y="295" width="47" height="44" fill="#aec2bd" stroke="#8a9382" stroke-width="3"/><path d="M109 295v44m-23-22h47" stroke="#8a9382" stroke-width="2"/><rect x="166" y="294" width="39" height="72" fill="#9b9e87" stroke="#827b68" stroke-width="2"/>
+<!-- Slender trees and cultivated garden -->
+<g stroke="#716f5d" stroke-width="2"><path d="M339 343Q350 256 344 181" fill="none" stroke-width="8"/><path d="M344 235Q309 192 274 175M345 220Q384 166 416 155" fill="none" stroke-width="3"/><path d="M267 185Q238 157 269 122Q299 96 333 124Q348 88 386 104Q440 102 448 149Q457 184 417 204Q379 218 344 192Q306 209 267 185Z" fill="#9aaf91"/><path d="M930 357Q916 267 940 195" fill="none" stroke-width="7"/><path d="M940 217Q900 203 873 167M940 212Q982 166 1007 170" fill="none" stroke-width="3"/><path d="M867 176Q839 153 864 120Q889 96 917 121Q943 90 974 119Q1028 107 1045 154Q1037 194 997 201Q969 217 941 195Q903 215 867 176Z" fill="#a6b599"/></g>
+<g stroke="#6c7b66" stroke-width="1.2" fill="none"><path d="M269 403l103-37 102 38-102 38Z" fill="#d2bf9e"/><path d="M283 403l89-29 88 29-88 31Z" fill="#b2a185"/><path d="M308 402l64-19 65 19M330 410l42-13 42 13"/></g>
+<g class="grass"><use href="#fern" x="324" y="407"/><use href="#fern" x="373" y="398" transform="translate(373 398) scale(.8) translate(-373 -398)"/><use href="#fern" x="413" y="412"/><use href="#fern" x="105" y="491"/><use href="#fern" x="980" y="475"/><use href="#fern" x="1023" y="510"/><use href="#fern" x="64" y="537"/></g>
+<g fill="#d6a398" stroke="#947d71" stroke-width=".8"><circle cx="111" cy="440" r="6"/><circle cx="91" cy="454" r="5"/><circle cx="1008" cy="459" r="6"/><circle cx="1031" cy="467" r="4"/></g>
+<g stroke="#6d7d71" stroke-width="1.2" fill="none"><path d="M17 507q41-9 70 5m-41 9 26-4M908 482q32-12 65-8m-28 17 28-6"/><path d="M548 372q36-4 67 4m-51 9 24-3"/></g>
+<g transform="translate(0 430)"><g class="traveller"><ellipse cx="0" cy="65" rx="30" ry="7" fill="#766e59" opacity=".2"/><use href="#walker"/></g></g>
+<g transform="translate(90 153)" stroke="#6b7a77" stroke-width="1.7" fill="none"><path class="bird" d="M0 0q8-10 16 0q8-10 16 0"/><path class="bird b2" d="M0 14q6-8 12 0q6-8 12 0"/><path class="bird b3" d="M0 29q7-8 14 0q7-8 14 0"/></g>
+</g></g>
+<g class="desert-world"><g class="camera-drift">
+<rect width="1100" height="590" fill="url(#desSky)"/><circle cx="867" cy="116" r="64" fill="#f8e2c7" stroke="#d5b8a9" stroke-width="1"/><circle cx="192" cy="93" r="25" fill="#f7e7d3" opacity=".65"/>
+<g fill="#bcb0aa" stroke="#948d89" stroke-width="1.2"><path d="M0 309L63 258 124 274 191 190 229 195 287 289 370 264 445 318Z"/><path d="M615 311L685 246 749 256 804 196 865 205 938 275 1100 239V338Z"/></g>
+<path d="M0 306Q249 268 445 310T1100 289V590H0Z" fill="#dfc2a6" stroke="#bca28f"/>
+<path d="M0 391Q230 315 438 368T810 342T1100 366V590H0Z" fill="#d5b497" stroke="#b69b86"/>
+<path d="M0 490Q259 397 530 443T1100 410V590H0Z" fill="#e5c6a7"/>
+<!-- Strange distant eroded stone towers -->
+<g stroke="#826f67" stroke-width="1.6" stroke-linejoin="round"><path d="M680 344Q724 305 732 265L742 170 766 104 789 101 816 135 806 230 831 290 868 340Z" fill="#c99785"/><path d="M766 104L762 176 778 240 767 314M789 105L784 165 800 212M742 172L766 178M732 265L767 278 831 290M698 324L788 316 850 332" fill="none" stroke="#a47e73"/><path d="M855 342L892 280 902 190 923 160 945 168 956 245 983 329Z" fill="#d5ab91"/><path d="M923 160L920 237 934 292M894 280L934 292 965 282" fill="none" stroke="#aa8a78"/><path d="M86 360L120 328 136 258 165 221 185 223 209 273 231 351Z" fill="#c9a290"/><path d="M165 221L161 282 174 322M136 258L161 282 207 275" fill="none" stroke="#a98779"/></g>
+<!-- Fine engraved contours and long winding path -->
+<path d="M-10 574Q185 493 400 505T676 451T874 385T1110 350" fill="none" stroke="#f0dbc1" stroke-width="43" opacity=".86"/>
+<g stroke="#ad8e7d" stroke-width="1" fill="none" opacity=".8"><path d="M0 430q95-49 197-55m-171 69q98-43 178-50M324 360q76-13 161 2m-126 10q59-5 112 2M878 446q89-29 222-22M856 459q119-32 244-21M80 550q80-24 151-30m-141 42q68-19 125-22"/></g>
+<g fill="#bfa38e" stroke="#8e7c6e" stroke-width="1"><path d="M51 487l11-8 22 6 6 8H51Z"/><path d="M1012 483l14-10 23 8 3 7h-40Z"/><path d="M556 414l12-8 15 6 4 5h-31Z"/><path d="M313 544l17-13 24 8 8 10h-48Z"/></g>
+<g class="grass"><use href="#desPlant" x="112" y="496"/><use href="#desPlant" x="1041" y="543"/><use href="#desPlant" x="979" y="495"/><use href="#desPlant" x="36" y="557"/></g>
+<g transform="translate(80 430) scale(.85)"><g class="traveller"><ellipse cx="0" cy="65" rx="29" ry="6" fill="#806e5d" opacity=".22"/><use href="#walker"/></g></g>
+<g transform="translate(30 180)" stroke="#887e80" stroke-width="1.4" fill="none"><path class="bird" d="M0 0q8-10 16 0q8-10 16 0"/><path class="bird b2" d="M0 22q7-8 14 0q7-8 14 0"/></g>
+</g></g>
+<rect class="outnight" width="1100" height="590" fill="#3a4563"/><rect width="1100" height="590" fill="url(#outGrain)"/>
+</svg>
+<div class="camera-controls" role="group" aria-label="Camera controls"><button id="tour" aria-pressed="true">Tour</button><button id="pause" aria-pressed="false">Pause</button><button id="fullscreen">Full screen</button></div>
 <div class="stamp" id="clock">Geneva · —</div><div class="scene-label" id="sceneLabel">Illustrated residence · waiting for records</div>
 </div>
 <div class="below"><section aria-labelledby="headline">
@@ -78,14 +159,14 @@
 <p class="question" id="question" hidden></p><p class="quiet" id="questionLabel" hidden>Current question in FA's saved artistic memory.</p>
 <p class="quiet" id="sync">Waiting for data…</p>
 <a class="artlink" id="artLink" hidden><img id="artThumb" alt="" loading="lazy"><span id="artTitle"></span></a>
-<div class="preview" role="group" aria-label="Preview the illustrated activities"><span class="quiet">Scene:</span><button data-preview="auto" aria-pressed="true">Auto</button><button data-preview="reading" aria-pressed="false">Reading</button><button data-preview="drawing" aria-pressed="false">Drawing</button><button data-preview="window" aria-pressed="false">Looking out</button><button data-preview="resting" aria-pressed="false">Resting</button></div>
+<div class="preview" role="group" aria-label="Preview the illustrated activities"><span class="quiet">Scene:</span><button data-preview="auto" aria-pressed="true">Auto</button><button data-preview="reading" aria-pressed="false">Reading</button><button data-preview="drawing" aria-pressed="false">Drawing</button><button data-preview="window" aria-pressed="false">Garden</button><button data-preview="desert" aria-pressed="false">Distant landscape</button><button data-preview="resting" aria-pressed="false">Resting</button></div>
 </section><section id="history"><p class="eyebrow">From the archive</p><h2>Recent activity</h2><div class="events" id="events"><p class="quiet">Loading records…</p></div></section></div>
-<details id="about"><summary>About this residence</summary><p>This is a read-only presentation of the current Frozen Ananas experiment. The illustrated resident and her movements are metaphors, not evidence of consciousness, a physical body or actual sleeping or drinking. The website reads the existing gallery, research and environmental records every minute. It cannot see running n8n executions; the automatic scene represents recent completed activity or a quiet interval, not a verified live state. Preview buttons change the illustration only. They do not send instructions to FA. Local Geneva time controls the lighting. No additional AI calls are made.</p><p>Research question: Can AI develop ways of exploring and creating that are fundamentally different from ours? If so, how do they differ, under what conditions do they emerge, and what can we learn from them?</p><p><a href="../gallery.json">Gallery data</a> · <a href="../research.json">Research data</a> · <a href="../environment.json">Environmental data</a></p></details>
+<details id="about"><summary>About this residence</summary><p>This is a read-only presentation of the current Frozen Ananas experiment. The continuous animated camera tour, illustrated resident and her movements are metaphors, not evidence of consciousness, a physical body or actual sleeping or drinking. The website reads the existing gallery, research and environmental records every minute. It cannot see running n8n executions; the automatic scene represents recent completed activity or a quiet interval, not a verified live state. The camera tour cycles through home, garden and distant landscape when there is no recent recorded activity. The movements and landscapes are presentation-layer choices, not autonomous travel decisions. Preview buttons change the illustration only. They do not send instructions to FA. Local Geneva time controls the lighting. No additional AI calls are made.</p><p>Research question: Can AI develop ways of exploring and creating that are fundamentally different from ours? If so, how do they differ, under what conditions do they emerge, and what can we learn from them?</p><p><a href="../gallery.json">Gallery data</a> · <a href="../research.json">Research data</a> · <a href="../environment.json">Environmental data</a></p></details>
 </main><footer>Frozen Ananas · The residence · An observation interface, not a live camera.</footer>
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const state={gallery:null,research:null,environment:null,preview:'auto',lastSync:null,errors:[],busy:false};
+const state={gallery:null,research:null,environment:null,tour:true,paused:false,started:Date.now(),preview:'auto',lastSync:null,errors:[],busy:false};
 const zone='Europe/Zurich';
 const dateFormat=new Intl.DateTimeFormat('en-GB',{timeZone:zone,day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 const timeFormat=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
@@ -103,10 +184,14 @@ function eventsFrom(s){
 function currentPose(latest,now=Date.now()){return latest&&now-asTime(latest.at)>=0&&now-asTime(latest.at)<20*60000?latest.kind:'resting';}
 function tick(){
  const d=new Date(),t=timeFormat.format(d),hour=Number(t.split(':')[0]);$('clock').textContent='Geneva · '+t;$('scene').dataset.night=String(hour>=19||hour<7);
- const e=eventsFrom(state)[0],p=state.preview==='auto'?currentPose(e):state.preview;
- $('scene').dataset.pose=p;
- const words={drawing:'Drawing',reading:'Reading',window:'Looking out',resting:'Resting'};
- $('sceneLabel').textContent=state.preview==='auto'?(p==='resting'?'Quiet interval · illustrative pose':words[p]+' · recent activity replay'):'Visual preview · '+words[p]+' (not actual activity)';
+ if(state.paused)return;
+ const e=eventsFrom(state)[0],recent=currentPose(e),p=state.preview==='auto'?recent:state.preview;
+ let view=p==='window'?'garden':p==='desert'?'desert':'home',pose=p==='desert'?'window':p;
+ const quiet=state.preview==='auto'&&recent==='resting';
+ if(quiet&&state.tour){view=['home','garden','desert'][Math.floor((Date.now()-state.started)/24000)%3];}
+ $('scene').dataset.pose=pose;$('scene').dataset.view=view;
+ const names={home:'Home',garden:'Garden',desert:'Distant landscape'},words={drawing:'Drawing',reading:'Reading',window:'Exploring',resting:'Resting',desert:'Walking'};
+ $('sceneLabel').textContent=state.preview!=='auto'?names[view]+' · visual preview':quiet?names[view]+' · '+(state.tour?'illustrative camera tour':'quiet interval'):names[view]+' · '+words[p]+' · recent activity replay';
 }
 function render(){
  const events=eventsFrom(state),latest=events[0],g=state.gallery,art=(g?.works||[]).filter(w=>!w.demo&&w.status==='published'&&validImage(w.image)).sort((a,b)=>asTime(b.published_at||b.created_at)-asTime(a.published_at||a.created_at))[0];
@@ -132,6 +217,10 @@ async function refresh(){
  }catch(e){state.errors=names;render();}finally{state.busy=false;}
 }
 document.querySelectorAll('[data-preview]').forEach(button=>button.addEventListener('click',()=>{state.preview=button.dataset.preview;document.querySelectorAll('[data-preview]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));tick();}));
-tick();refresh();setInterval(tick,15000);setInterval(refresh,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();refresh();}});
+$('tour').addEventListener('click',()=>{state.tour=!state.tour;state.started=Date.now();$('tour').setAttribute('aria-pressed',String(state.tour));if(state.tour){state.preview='auto';document.querySelectorAll('[data-preview]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.preview==='auto')));}tick();});
+$('pause').addEventListener('click',()=>{state.paused=!state.paused;$('scene').dataset.paused=String(state.paused);$('pause').setAttribute('aria-pressed',String(state.paused));$('pause').textContent=state.paused?'Resume':'Pause';if(!state.paused)tick();});
+$('fullscreen').addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if($('scene').requestFullscreen)await $('scene').requestFullscreen();else $('fullscreen').textContent='Unavailable';}catch(e){$('fullscreen').textContent='Unavailable';}});
+document.addEventListener('fullscreenchange',()=>{$('fullscreen').textContent=document.fullscreenElement?'Exit full screen':'Full screen';});
+tick();refresh();setInterval(tick,1000);setInterval(refresh,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();refresh();}});
 </script>
 </body></html>
