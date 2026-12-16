@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:39:13.401Z",
+  "updated_at": "2026-12-16T14:39:24.998Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -213,7 +213,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:39:13.401Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -956,6 +956,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:39:13.401Z",
+      "updated_at": "2026-12-16T14:39:24.998Z",
+      "title": "What catches your eye, and what is she looking at?",
+      "observation": "The AI said the woman was “looking up toward a glowing paper lantern,” but named the little moth by the chimney as its favorite detail. It linked the woman and the moth by saying both seemed “drawn toward the same light,” not by suggesting she was watching the moth.",
+      "human_perspective": "In a 2018 eye-tracking study, children aged 7–10 viewed images of people. Children with developmental coordination disorder followed the depicted gaze less than children with autism spectrum disorder. The study measured where the children looked, not what they thought the person in the image was looking at.",
+      "why_it_matters": "The moth can stand out in a description without becoming the object of the woman’s attention. The reply gives it a third role: it echoes her attraction to the lantern. Following someone’s gaze, naming what they’re looking at, and picking a favorite detail are three different responses to a picture.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used different images and eye tracking, so it offers only indirect context. It does not tell us whether viewers would name the lantern or the moth, and the AI’s choice of a favorite detail does not tell us where it looked first.",
+      "next_question": "If the woman’s gaze is tilted toward the moth while the lantern and moth stay in place, do open-ended replies more often name the moth as what she’s watching, or do they still describe both as drawn to the lantern?",
+      "experiment_ids": [
+        "perception-20261216143723067"
+      ],
+      "source_ids": [
+        "perception-20261216143723067-W2784067181"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1175,6 +1193,13 @@
       "reason": "Human experiments on gaze-target judgments can test whether a visually prominent object is more likely to be read as the target when two objects lie in the same general gaze direction. Prompted judgments can reveal which cues influence that choice, but not how often viewers spontaneously name the moth or leave the gaze unresolved.",
       "accepted": 3,
       "at": "2026-12-16T14:39:11.302Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:39:13.401Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:39:24.998Z"
     }
   ],
   "archived_attempts": [
