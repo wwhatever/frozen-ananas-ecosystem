@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:23:42.618Z",
+  "updated_at": "2026-12-16T14:23:53.150Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -23,7 +23,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:23:42.618Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -143,6 +143,32 @@
       "relevance": "The study documents that open-ended scene descriptions can differ in how many features people report and that reported details can fit an overall interpretation. It does not establish a baseline for the blue-line outcome.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T13:42:49.430Z"
+    },
+    {
+      "id": "perception-20261216142251000-W2120868124",
+      "experiment_id": "perception-20261216142251000",
+      "work_id": "https://openalex.org/W2120868124",
+      "title": "Simulating the Future of Actions in the Human Corticospinal System",
+      "year": 2010,
+      "url": "https://doi.org/10.1093/cercor/bhp292",
+      "observation": "When people viewed static images of grasping and flicking, early and middle action phases elicited greater motor facilitation than final postures. Subjective ratings linked this difference to implied movement toward a subsequent phase rather than to the amount of implied motion alone.",
+      "limitations": "The images showed bodily actions, not ambiguous object arrangements. The study measured motor facilitation and subjective ratings, not spontaneous descriptions or references to visual details.",
+      "relevance": "Shows that a still image can cue anticipation of a later action phase, but does not establish whether viewers will read the lantern as being assembled, taken apart, or neither.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:23:53.150Z"
+    },
+    {
+      "id": "perception-20261216142251000-W4412729266",
+      "experiment_id": "perception-20261216142251000",
+      "work_id": "https://openalex.org/W4412729266",
+      "title": "HK-GenSpeech: A Generative AI Scene Creation Framework for Speech Based Cognitive Assessment",
+      "year": 2025,
+      "url": "https://doi.org/10.14711/thesis-hdl151223",
+      "observation": "The dataset contains speech samples from 141 Hong Kong participants across traditional, fixed AI-generated, and dynamically AI-generated picture-description tasks. The study reports greater linguistic diversity with dynamically generated scenes.",
+      "limitations": "The tasks were designed for cognitive assessment. The abstract does not report whether participants inferred a direction of change or linked that inference to visible details.",
+      "relevance": "Provides a precedent for eliciting human descriptions of AI-generated scenes, not a baseline for how often people choose and support a temporal interpretation.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:23:53.150Z"
     }
   ],
   "findings": [
@@ -250,6 +276,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T13:43:19.009Z"
+    },
+    {
+      "id": "human-2026-12-16T14:23:42.618Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216142251000",
+      "query": "human \"static images\" (\"event inference\" OR \"implied action\") (\"picture description\" OR \"verbal report\")",
+      "reason": "Human studies using verbal reports can help distinguish viewers who infer a specific process from visual clues from those who describe the scene without committing to what happened before or what comes next.",
+      "accepted": 2,
+      "at": "2026-12-16T14:23:53.150Z"
     }
   ],
   "archived_attempts": [
