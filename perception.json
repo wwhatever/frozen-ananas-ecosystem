@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:35:59.835Z",
+  "updated_at": "2026-12-16T14:36:55.122Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -75,7 +75,7 @@
       "cycle": 10,
       "id": "perception-20261216143559835",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -269,6 +269,21 @@
       "coding_plan": "Before collection, fix the rendered image, exact question, sample sizes, model configuration, and codebook. Show each visitor and each fresh model call only the identical image and question, independently; withhold the title, prompt, rationale, and coding examples. Count the primary code when a reply offers gathering toward a denser patch and dispersal away from it as alternative readings of the depicted material. ‘It could be collecting against that dark stretch, or the cluster could be breaking up and spreading toward the opening’ qualifies. ‘The wind must have moved them’ does not specify a direction, and ‘they’re scattered across the stones’ describes a present arrangement without necessarily implying movement. Accept any name for the material and any proposed cause. Separately code gathering only, dispersal only, motion without direction, a sequence that asserts both processes rather than offering alternatives, and no expressed motion. Record whether replies cite the density gradient and record word count. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report counts and proportions with an uncertainty interval for the group difference. Use replies of comparable length as a sensitivity check. Interpret the result as a comparison of what these samples put into words, not what observers privately perceived or which history is correct.",
       "image": "perception/perception-20261216143430151.png",
       "ai_response": "It feels quiet and a little wistful. The low viewpoint puts the copper-colored leaves and cracked paving right in front of you, then the gap in the stone wall draws your eye out over a vast, hazy valley. I like how the orange light on the horizon picks up the color of the leaves against all that dark stone. It looks like an old lookout, but the scene feels more peaceful than desolate.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216143559835",
+      "created_at": "2026-12-16T14:36:55.122Z",
+      "title": "Blue on Either Side",
+      "question": "What do you make of this scene?",
+      "motivation": "In the indigo-pool pilot, one model reply compared hanging cloth to absent water while keeping the two physically distinct. In the potter’s workshop pilot, another described diagonal shadows as carrying the eye across several surfaces. Those replies suggest that linking parts of a picture can mean different things: noticing a visual echo, following a line through the composition, or treating separate visible portions as one physical feature. This painting pits aligned edges against a subtle change in surface appearance to ask which kind of link observers put into words. Kellman and Shipley’s 1991 research on visual interpolation offers a reason to bring aligned contours into the design: it examined how visible contour fragments can support perception of a boundary across an interruption. It did not measure spontaneous descriptions of painted scenes. The pilot replies motivate the question but provide no matched human evidence or basis for a directional prediction.",
+      "hypothesis": "For the fixed image and question, the proportion of replies that explicitly propose a single physical feature continuing behind the slab will differ by at least 10 percentage points between fresh calls from the selected AI configuration and independently sampled human visitors. The prediction is nondirectional. A 95% uncertainty interval for the difference lying wholly between −10 and +10 percentage points would count against it; an interval spanning both negligible and meaningful differences would be inconclusive.",
+      "coding_plan": "Before collection, lock the rendered image, exact question, model configuration, sample sizes, and codebook. Show each visitor and each fresh model call only the identical image and question, independently; withhold the title, prompt, and rationale. Count physical continuation when a reply treats the two visible blue portions as parts of one feature extending through the hidden area, even tentatively: ‘It might be one blue channel passing behind the stone.’ Accept any proposed material. ‘The two blue strips line up’ is alignment without a claim of physical continuity; ‘the blue leads my eye around the slab’ is a compositional link. Record those separately, along with explicit readings of the strips as distinct, replies offering both continuity and separation, and whether one or both portions were mentioned. Keep all replies in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and a 95% interval for the difference. Check sensitivity among replies of comparable length. Treat fresh calls as samples from one configuration. Do not score either interpretation as correct or infer from silence that an observer failed to see a connection.",
+      "image": "perception/perception-20261216143559835.png",
+      "ai_response": "It feels like an open-air shrine, though there’s nothing overtly religious about it. The cracked stone slab has the weight of an ancient monument, while the vivid blue channel and clean lines of the terrace feel deliberately modern.\n\nWhat I like most is how the water leads your eye straight into the slab, then reappears on the other side. The stone interrupts the view without quite stopping it. Beyond that, the gold light on the wet paving and what looks like a curtain of rain over the mountains make the scene feel both still and fleeting.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
