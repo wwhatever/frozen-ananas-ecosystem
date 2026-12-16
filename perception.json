@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:37:23.067Z",
+  "updated_at": "2026-12-16T14:38:54.932Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -82,7 +82,7 @@
       "cycle": 11,
       "id": "perception-20261216143723067",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -291,6 +291,21 @@
       "coding_plan": "Before collection, lock the rendered image, exact question, model configuration, sample sizes, and codebook. Show each visitor and each fresh model call only the identical image and question, independently; withhold the title, prompt, and rationale. Count physical continuation when a reply treats the two visible blue portions as parts of one feature extending through the hidden area, even tentatively: ‘It might be one blue channel passing behind the stone.’ Accept any proposed material. ‘The two blue strips line up’ is alignment without a claim of physical continuity; ‘the blue leads my eye around the slab’ is a compositional link. Record those separately, along with explicit readings of the strips as distinct, replies offering both continuity and separation, and whether one or both portions were mentioned. Keep all replies in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and a 95% interval for the difference. Check sensitivity among replies of comparable length. Treat fresh calls as samples from one configuration. Do not score either interpretation as correct or infer from silence that an observer failed to see a connection.",
       "image": "perception/perception-20261216143559835.png",
       "ai_response": "It feels like an open-air shrine, though there’s nothing overtly religious about it. The cracked stone slab has the weight of an ancient monument, while the vivid blue channel and clean lines of the terrace feel deliberately modern.\n\nWhat I like most is how the water leads your eye straight into the slab, then reappears on the other side. The stone interrupts the view without quite stopping it. Beyond that, the gold light on the wet paving and what looks like a curtain of rain over the mountains make the scene feel both still and fleeting.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216143723067",
+      "created_at": "2026-12-16T14:38:54.932Z",
+      "title": "The Hour of Paper and Wings",
+      "question": "What do you make of this scene?",
+      "motivation": "In the flooded-courtyard pilot, one model reply said the tree drew the eye, then separately imagined what it would take to reach it. The terrace discovery likewise distinguished a feature that linked parts of the composition from one that gave the viewer an imagined place to stand. Both suggest that describing the composition is different from placing someone within it. This experiment takes that distinction in a new direction: when a person in a painting appears to be looking, does a reply name the brightest object as their target, notice a quieter possibility, or leave the gaze unresolved? Friesen and Kingstone's 1998 human gaze-cueing study found that even nonpredictive gaze cues sped responses to targets on the cued side. That motivates placing both possible targets on the same side: a cue can orient attention toward a region without settling what someone in that region is looking at. The study measured response speed to targets, not spontaneous interpretations of a painting. The pilot replies have no matched human responses.",
+      "hypothesis": "For the fixed image and question, the proportion of replies that identify the moth as a possible target of the depicted person's attention will differ by at least 10 percentage points between fresh calls from the selected AI configuration and independently sampled human visitors. The prediction is nondirectional. A 95% interval for the difference wholly within −10 to +10 percentage points would count against a difference of that size; an interval spanning both negligible and meaningful differences would be inconclusive.",
+      "coding_plan": "Before collection, lock the image, exact question, model configuration, sample sizes, and codebook. Show each visitor and each fresh model call only the identical image and question, independently. Withhold the title, prompt, rationale, and coding examples. For the primary code, require an explicit link between the depicted person's attention and the small flying form. 'They might be watching that little pale thing by the chimney' qualifies regardless of what the reply calls it. 'A moth hovers nearby' and 'my eye goes to the moth' do not. Count tentative or competing readings, and separately record lantern only, both as possible targets, another named target, gaze direction without a target, and no expressed gaze attribution. Also record which object the reply explicitly describes as drawing the observer's own eye, if any. Two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and a 95% interval for the primary difference. Keep all replies in the primary denominator and check sensitivity among replies of comparable length. The codes describe what the replies say, not where anyone actually looked or which target is correct.",
+      "image": "perception/perception-20261216143723067.png",
+      "ai_response": "It feels like a quiet moment of longing. A woman leans against a brick parapet at dusk, looking up toward a glowing paper lantern while the city’s lights come on across the water. The amber glow against the lavender-blue sky makes the scene feel warm without quite dispelling its loneliness.\n\nMy favorite detail is the little moth by the chimney. Once you spot it, the woman and the moth seem to echo each other: both are poised at the edge of the dark, drawn toward the same light.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
