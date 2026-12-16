@@ -1,13 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:19:50.589Z",
-  "attempts": [
-    {
-      "id": "perception-20261216131909483",
-      "day": "2026-12-16",
-      "status": "completed"
-    }
-  ],
+  "updated_at": "2026-12-16T13:38:17.153Z",
+  "attempts": [],
   "experiments": [
     {
       "id": "perception-20261216124528519",
@@ -46,6 +40,12 @@
       "day": "2026-12-16",
       "status": "completed",
       "archive_reason": "User requested one additional perception experiment test"
+    },
+    {
+      "id": "perception-20261216131909483",
+      "day": "2026-12-16",
+      "status": "completed",
+      "archive_reason": "User authorized additional complete research cycle"
     }
   ]
 }
