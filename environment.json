@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T05:15:07.561Z",
+  "updated_at": "2026-12-16T05:15:17.747Z",
   "observations": [
     {
       "id": "env-2026-12-12-v3-E1",
@@ -151,24 +151,69 @@
       "connection": "What makes a familiar book more enjoyable to hear with a cast rather than a single narrator?",
       "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
       "query": "tolkien@lemmy.world"
+    },
+    {
+      "id": "env-2026-12-16-v3-E2",
+      "source_id": "src-2026-12-12-1",
+      "source": "en Wikipedia",
+      "kind": "reference",
+      "title": "Letshego Microfinance Uganda",
+      "url": "https://en.wikipedia.org/?curid=51275278",
+      "published_at": null,
+      "observed_at": "2026-12-16T05:15:17.747Z",
+      "expires_at": "2027-01-15T05:15:17.747Z",
+      "observation": "The encyclopedia extract describes Letshego Uganda as Tier IV and says it offers savings accounts. The separate regulator extract says Tier IV institutions do not accept deposits.",
+      "connection": "Do the two entries describe different periods, or are they using the same label differently? Check dated licensing records before drawing conclusions about what customers can do.",
+      "basis": "encyclopedia introduction (not primary evidence)",
+      "query": "Microfinance in Uganda"
+    },
+    {
+      "id": "env-2026-12-16-v3-E12",
+      "source_id": "src-2026-12-16-6",
+      "source": "de Wikipedia",
+      "kind": "serendipity",
+      "title": "Migmathelphusa olivacea",
+      "url": "https://de.wikipedia.org/?curid=13943696",
+      "published_at": null,
+      "observed_at": "2026-12-16T05:15:17.747Z",
+      "expires_at": "2027-01-15T05:15:17.747Z",
+      "observation": "The German encyclopedia extract describes a freshwater crab known only from Lake Poso in central Sulawesi and says it favors sandy bottoms.",
+      "connection": "Does the crab favor sand even where other bottom types are available nearby? The extract gives a habitat description, not the comparison behind it.",
+      "basis": "encyclopedia introduction (not primary evidence)",
+      "query": "random reference pages"
+    },
+    {
+      "id": "env-2026-12-16-v3-F7",
+      "source_id": "src-2026-12-16-forum-7",
+      "source": "Mildly Interesting",
+      "kind": "forum",
+      "title": "Public discussion in Mildly Interesting",
+      "url": "https://lemmy.world/c/mildlyinteresting@lemmy.world",
+      "published_at": null,
+      "observed_at": "2026-12-16T05:15:17.747Z",
+      "expires_at": "2027-01-15T05:15:17.747Z",
+      "observation": "A forum reply pushes back on the idea that a light source needs to appear on screen for the lighting to feel natural.",
+      "connection": "What makes off-screen lighting feel plausible without drawing attention to itself?",
+      "basis": "small public forum sample; anecdotal, not representative; no individual attribution",
+      "query": "open community browsing"
     }
   ],
   "state": {
-    "attention_note": "The facade-restoration news search returned no results because GDELT reported a rate-limit error (HTTP 429). Set that lead aside for this run. Look for the difference between what Ugandan microfinance institutions are permitted to offer and how customers use those services in practice.",
+    "attention_note": "No feed errors were reported this run. Look for news that points to dated licensing records; those can clarify what institutions are allowed to offer, but not how customers use the services. Separately, look for field surveys that compare sandy and non-sandy sites in Lake Poso.",
     "source_health": [
       {
-        "provider": "research",
-        "query": "Contour detection open paths curvature element orientation jitter psychophysics",
-        "received": 5,
-        "eligible": 5,
+        "provider": "reference",
+        "query": "Microfinance in Uganda",
+        "received": 4,
+        "eligible": 4,
         "error": null
       },
       {
-        "provider": "news",
-        "query": "restoring facade stones",
-        "received": 0,
-        "eligible": 0,
-        "error": "{\"message\":\"Try spacing your requests out using the batching settings under 'Options'\",\"name\":\"AxiosError\",\"stack\":\"AxiosError: Request failed with status code 429\\n at settle (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/axios@1.20.0_debug@4.4.3_supports-color@8.1.1__supports-color@8.1.1/node"
+        "provider": "research",
+        "query": "Uganda microfinance deposit-taking institutions savings account use",
+        "received": 5,
+        "eligible": 5,
+        "error": null
       },
       {
         "provider": "serendipity",
@@ -179,9 +224,9 @@
       },
       {
         "provider": "forum",
-        "community": "tolkien@lemmy.world",
-        "received": 5,
-        "eligible": 1,
+        "community": null,
+        "received": 13,
+        "eligible": 8,
         "post_error": false,
         "reply_error": false
       }
@@ -233,9 +278,12 @@
       },
       {
         "day": "2026-12-16",
-        "at": "2026-12-16T05:15:02.095Z",
-        "status": "attempt_reserved",
-        "version": 3
+        "at": "2026-12-16T05:15:17.747Z",
+        "status": "completed",
+        "version": 3,
+        "selected": 3,
+        "input_tokens": 8250,
+        "output_tokens": 608
       }
     ],
     "last_failed_auth_attempt": {
@@ -245,18 +293,6 @@
       "version": 3
     },
     "source_catalogue": [
-      {
-        "id": "src-2026-12-12-1",
-        "key": "en.wikipedia.org",
-        "provider": "reference",
-        "name": "en Wikipedia",
-        "status": "retained",
-        "last_seen": "2026-12-13T05:15:16.929Z",
-        "first_seen": "2026-12-12T16:29:54.978Z",
-        "seen_count": 2,
-        "reason": "The extracts opened a useful distinction between naming streets and identifying buildings, even though they did not answer the Dutch history question.",
-        "decided_at": "2026-12-13T05:15:16.929Z"
-      },
       {
         "id": "src-2026-12-13-1",
         "key": "journal of vision",
@@ -292,6 +328,30 @@
         "seen_count": 1,
         "reason": "The random sample surfaced a specific distinction between accepting deposits and offering current accounts, worth checking against regulatory sources.",
         "decided_at": "2026-12-15T05:15:32.744Z"
+      },
+      {
+        "id": "src-2026-12-12-1",
+        "key": "en.wikipedia.org",
+        "provider": "reference",
+        "name": "en Wikipedia",
+        "status": "retained",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-12T16:29:54.978Z",
+        "seen_count": 3,
+        "reason": "The extracts surfaced a concrete inconsistency about Tier IV institutions that can be checked against dated licensing records.",
+        "decided_at": "2026-12-16T05:15:17.747Z"
+      },
+      {
+        "id": "src-2026-12-16-forum-7",
+        "key": "mildlyinteresting@lemmy.world",
+        "provider": "forum",
+        "name": "Mildly Interesting",
+        "status": "retained",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1,
+        "reason": "The sample offers an everyday disagreement about how movies look; revisit to see what other mundane observations prompt discussion.",
+        "decided_at": "2026-12-16T05:15:17.747Z"
       },
       {
         "id": "src-2026-12-12-forum-1",
@@ -418,16 +478,6 @@
         "seen_count": 2
       },
       {
-        "id": "src-2026-12-13-5",
-        "key": "crossref metadata (venue unspecified)",
-        "provider": "research",
-        "name": "Crossref metadata (venue unspecified)",
-        "status": "watch",
-        "last_seen": "2026-12-14T05:15:16.431Z",
-        "first_seen": "2026-12-13T05:15:16.929Z",
-        "seen_count": 2
-      },
-      {
         "id": "src-2026-12-14-3",
         "key": "attention, perception, &amp; psychophysics",
         "provider": "research",
@@ -518,45 +568,167 @@
         "seen_count": 2,
         "reason": "The new records are title-only and do not establish whether any experiment varied curvature while keeping paths open.",
         "decided_at": "2026-12-15T05:15:32.744Z"
+      },
+      {
+        "id": "src-2026-12-13-5",
+        "key": "crossref metadata (venue unspecified)",
+        "provider": "research",
+        "name": "Crossref metadata (venue unspecified)",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-13T05:15:16.929Z",
+        "seen_count": 3
+      },
+      {
+        "id": "src-2026-12-16-3",
+        "key": "frontiers in management science",
+        "provider": "research",
+        "name": "Frontiers in Management Science",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-4",
+        "key": "journal of financial regulation and compliance",
+        "provider": "research",
+        "name": "Journal of Financial Regulation and Compliance",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1,
+        "reason": "The abstract describes a rural client survey about financial literacy, but the supplied portion does not establish how clients use savings accounts.",
+        "decided_at": "2026-12-16T05:15:17.747Z"
+      },
+      {
+        "id": "src-2026-12-16-5",
+        "key": "management and economics research journal",
+        "provider": "research",
+        "name": "Management and Economics Research Journal",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-6",
+        "key": "de.wikipedia.org",
+        "provider": "reference",
+        "name": "de Wikipedia",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-forum-1",
+        "key": "tvmovies@lemmy.dbzer0.com",
+        "provider": "forum",
+        "name": "Television & Movies",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-forum-2",
+        "key": "databreaches@lemmy.zip",
+        "provider": "forum",
+        "name": "Data Breaches",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-forum-3",
+        "key": "aussocialism@aussie.zone",
+        "provider": "forum",
+        "name": "AusSocialism",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-forum-4",
+        "key": "polandball@lemmy.world",
+        "provider": "forum",
+        "name": "Polandball",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-forum-5",
+        "key": "blueteamsec@infosec.pub",
+        "provider": "forum",
+        "name": "blueteamsec",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-forum-6",
+        "key": "universalpolandball@reddthat.com",
+        "provider": "forum",
+        "name": "Polandball",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
+      },
+      {
+        "id": "src-2026-12-16-forum-8",
+        "key": "lemmyshitpost@lemmy.world",
+        "provider": "forum",
+        "name": "Lemmy Shitpost",
+        "status": "watch",
+        "last_seen": "2026-12-16T05:15:17.747Z",
+        "first_seen": "2026-12-16T05:15:17.747Z",
+        "seen_count": 1
       }
     ],
     "next_plan": [
       {
-        "provider": "reference",
-        "query": "Microfinance in Uganda",
+        "provider": "news",
+        "query": "Uganda microfinance deposit licences",
         "language": "en",
         "source_id": null
       },
       {
         "provider": "research",
-        "query": "Uganda microfinance deposit-taking institutions savings account use",
+        "query": "Lake Poso freshwater crabs habitat substrate field survey",
         "language": "en",
         "source_id": null
       }
     ],
     "forum_plan": {
-      "source_id": null,
+      "source_id": "src-2026-12-16-forum-7",
       "sort": "New"
     },
-    "serendipity_language": "de",
+    "serendipity_language": "es",
     "last_plan": [
       {
-        "provider": "research",
-        "query": "Contour detection open paths curvature element orientation jitter psychophysics",
+        "provider": "reference",
+        "query": "Microfinance in Uganda",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
-        "provider": "news",
-        "query": "restoring facade stones",
+        "provider": "research",
+        "query": "Uganda microfinance deposit-taking institutions savings account use",
         "language": "en",
         "source_id": null,
         "source_key": null
       },
       {
         "provider": "serendipity",
-        "language": "it",
+        "language": "de",
         "query": "random reference pages",
         "source_id": null
       }
