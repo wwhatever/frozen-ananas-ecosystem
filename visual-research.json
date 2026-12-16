@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:48:28.392Z",
+  "updated_at": "2026-12-16T14:48:40.854Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -322,7 +322,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:48:28.392Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1337,6 +1337,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:48:28.392Z",
+      "updated_at": "2026-12-16T14:48:40.854Z",
+      "title": "Did the sailmaker mean to copy the coast?",
+      "observation": "In The Ridge in the Linen, the AI described a patched sail and imagined that someone had just stepped away from the repair. It then said the sail’s folds “echo the rocky shoreline outside.” The reply imagined a person doing the repair, but didn’t credit that person with creating the likeness.",
+      "human_perspective": "In a 2008 study, Shuar participants in Ecuador and university students in the UK chose how to classify artifacts in short scenarios. Both groups tended to classify the objects by what their makers had intended them to be rather than by how they were being used. The scenarios supplied the maker’s intent; participants didn’t have to infer it from an object’s appearance.",
+      "why_it_matters": "A repair gives the sailmaker a reason to stitch the cloth, but not necessarily a reason to make it look like the coast. The reply keeps those ideas apart. The study shows how a stated intention can shape what people call an object; the painting raises the earlier question of what makes someone infer an intention in the first place.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used forced-choice scenarios, not paintings or open-ended descriptions, so it offers indirect context only. The reply doesn’t tell us whether the model considered a deliberate likeness.",
+      "next_question": "If the same coastline-like outline is formed by the stitched edge of a patch instead of by folds in the sail, do open-ended replies more often suggest that the sailmaker meant to copy the coast, rather than simply noting the likeness?",
+      "experiment_ids": [
+        "perception-20261216144711708"
+      ],
+      "source_ids": [
+        "perception-20261216144711708-W1997245806"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1652,6 +1670,13 @@
       "reason": "Human experiments on how viewers explain artifact features can help distinguish noticing a likeness from inferring that someone intended it, even when the feature also serves a practical purpose. Prompted judgments can show which explanations viewers find plausible, but not which ones they volunteer.",
       "accepted": 2,
       "at": "2026-12-16T14:48:25.743Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:48:28.392Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:48:40.854Z"
     }
   ],
   "archived_attempts": [
