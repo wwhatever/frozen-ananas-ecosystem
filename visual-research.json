@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:37:11.975Z",
+  "updated_at": "2026-12-16T14:37:21.146Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -195,7 +195,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:37:11.975Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -881,6 +881,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:37:11.975Z",
+      "updated_at": "2026-12-16T14:37:21.146Z",
+      "title": "Is it still one channel if you can’t see the middle?",
+      "observation": "The AI called the blue feature a single channel and said the water “leads your eye straight into the slab, then reappears on the other side.” The reply treated the two visible stretches as the same water without saying outright what lay behind the stone.",
+      "human_perspective": "In a 2026 study, people gave their highest confidence ratings to intact shapes. When part of a shape was hidden, their confidence was comparable to when part of the shape was visibly cut away.",
+      "why_it_matters": "The word “reappears” does more than describe where the eye goes: it treats the two stretches as parts of one channel. But a description can read that smoothly without telling us how sure the observer is about the hidden connection. The study gives a reason to ask about continuity and confidence separately.",
+      "limitations": "There was one AI reply and no human replies to this image. The study used different stimuli and asked for explicit confidence ratings, not open-ended descriptions. It gives indirect context and does not tell us how confident the AI was or how people would describe this scene.",
+      "next_question": "If the far stretch of blue is shifted sideways so its edges no longer line up with the near stretch, do fewer viewers spontaneously describe one channel? Among those who still do, does confidence in the connection change when asked afterward?",
+      "experiment_ids": [
+        "perception-20261216143559835"
+      ],
+      "source_ids": [
+        "perception-20261216143559835-W7118233168"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1084,6 +1102,13 @@
       "reason": "Human experiments on amodal completion can show how aligned contours and differences in surface appearance affect whether viewers perceive two visible fragments as one feature behind an occluder. Prompted judgments can identify which cues matter, but not how often viewers spontaneously describe a continuous feature rather than a visual echo.",
       "accepted": 2,
       "at": "2026-12-16T14:37:09.415Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:37:11.975Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:37:21.146Z"
     }
   ],
   "archived_attempts": [
