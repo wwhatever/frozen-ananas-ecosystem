@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:25:11.068Z",
+  "updated_at": "2026-12-16T14:25:25.687Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -41,7 +41,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:25:11.068Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -187,6 +187,45 @@
       "relevance": "Provides a precedent for eliciting human descriptions of AI-generated scenes, not a baseline for how often people choose and support a temporal interpretation.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:23:53.150Z"
+    },
+    {
+      "id": "perception-20261216142408875-W4366826902",
+      "experiment_id": "perception-20261216142408875",
+      "work_id": "https://openalex.org/W4366826902",
+      "title": "Relating visual and pictorial space: Binocular disparity for distance, motion parallax for direction",
+      "year": 2023,
+      "url": "https://doi.org/10.1080/13506285.2023.2203528",
+      "observation": "In a virtual pointing task, participants rotated a depicted character to aim at targets. Changing the participants' viewing angle relative to the screen showed that motion parallax affected how directions in the depicted space related to directions outside it.",
+      "limitations": "This was an instructed pointing task in virtual reality, not an open-ended description of a still image.",
+      "relevance": "Shows that viewing position can affect how people relate depicted space to their surroundings, but does not establish whether they spontaneously express that relationship in words.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:25:25.687Z"
+    },
+    {
+      "id": "perception-20261216142408875-W3015872432",
+      "experiment_id": "perception-20261216142408875",
+      "work_id": "https://openalex.org/W3015872432",
+      "title": "Spatial coding for memory-guided reaching in visual and pictorial spaces",
+      "year": 2020,
+      "url": "https://doi.org/10.1167/jov.20.4.1",
+      "observation": "In a virtual reality memory-guided reaching task, participants used object-relative spatial cues for targets both on a virtual table and in a picture displayed on a monitor. Those cues had a stronger influence for targets on the table.",
+      "limitations": "The outcome was reaching behavior, not a verbal report of viewpoint. The abstract does not report whether participants linked a nearby feature to their own position.",
+      "relevance": "Supports distinguishing descriptions of where scene elements are relative to one another from descriptions of where the view is situated.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:25:25.687Z"
+    },
+    {
+      "id": "perception-20261216142408875-W1979137415",
+      "experiment_id": "perception-20261216142408875",
+      "work_id": "https://openalex.org/W1979137415",
+      "title": "Reference frames in virtual spatial navigation are viewpoint dependent",
+      "year": 2014,
+      "url": "https://doi.org/10.3389/fnhum.2014.00646",
+      "observation": "In a bounded virtual navigation task without landmarks, ground-level views were associated with observer-centered reference frames, while aerial views were associated with environment-centered reference frames.",
+      "limitations": "Participants navigated an environment; they did not freely describe a photograph or use a foreground landmark to state a viewing position.",
+      "relevance": "Shows that viewpoint and spatial reference frame can be related in human behavior, but provides no baseline for the frequency of foreground-to-viewpoint links in replies to this image.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:25:25.687Z"
     }
   ],
   "findings": [
@@ -328,6 +367,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:24:06.897Z"
+    },
+    {
+      "id": "human-2026-12-16T14:25:11.068Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216142408875",
+      "query": "human visual perception (\"pictorial space\" OR \"scene perception\") (viewpoint OR \"observer position\") (\"foreground occlusion\" OR framing) experiment",
+      "reason": "Human experiments on foreground occlusion and framing could clarify when a near edge helps viewers infer where a scene is seen from. That would inform the distinction between describing a wall as a frame and using it to locate the viewpoint, without assuming that viewers will mention the inference unprompted.",
+      "accepted": 3,
+      "at": "2026-12-16T14:25:25.687Z"
     }
   ],
   "archived_attempts": [
