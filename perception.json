@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:44:01.178Z",
+  "updated_at": "2026-12-16T14:45:01.320Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -110,7 +110,7 @@
       "cycle": 15,
       "id": "perception-20261216144401178",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -379,6 +379,21 @@
       "coding_plan": "Before collection, lock the rendered image, exact question, sample sizes, model configuration, and codebook. Show each observer only the identical image and question, independently, without the title or rationale. Apply the primary code when a reply describes the side shelf as a possible physical route to the door or its landing, even tentatively: ‘You could go around along that ledge on the left to get there’ qualifies. ‘The pink ledge leads the eye toward the door’ is a compositional link, and ‘the stairs stop at a gap’ identifies an obstacle without supplying a route. Code those separately, along with shelf mentions that assign it no function and replies that explicitly describe both the blocked approach and the detour. Allow overlapping codes and keep all replies in the primary denominator, including those that never mention the door. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and a 95% interval for the difference, with a sensitivity check among replies of comparable length. Treat the codes as descriptions of what observers chose to express, not as judgments about the safest route, where anyone looked, or what they privately noticed.",
       "image": "perception/perception-20261216144230838.png",
       "ai_response": "It looks like a stone quarry reimagined as a monument. The broad staircase draws your eye down into a shadowed excavation, but the tall, bronze-colored doors sit across the gap at ledge level. That’s what makes the scene feel strange: the stairs look like the obvious way forward, yet they don’t lead to the place you most want to reach.\n\nThe low sun catches the stair treads and the doors while leaving the rubble below in cool shadow. It feels serene and a little ominous, like an entrance to somewhere important with no obvious way in.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216144401178",
+      "created_at": "2026-12-16T14:45:01.320Z",
+      "title": "The Green Interval",
+      "question": "What do you make of this scene?",
+      "motivation": "The empty-pool discovery noted that one model reply kept two readings in play: the room might have been repurposed for textile work, or it might have been staged to look that way. That suggests a more precise question than whether viewers name two uses: do they arrange those uses into a history of the place, or explain both sets of clues through a single present-day activity? In this painting, the trees could be growing stock in a former theater or living scenery being tended in a working one. Biederman, Mezzanotte, and Rabinowitz's 1982 human study, 'Scene perception: Detecting and judging objects undergoing relational violations,' used brief displays to test how objects are processed when they violate ordinary scene relationships. It motivates putting recognizable objects in an unfamiliar setting, but it did not ask viewers to explain how such a setting came to be. The pool reply is a preliminary observation from one model call, not evidence about how people will answer.",
+      "hypothesis": "For this fixed painting and question, the proportion of replies that explicitly propose a change from a performance venue to a plant-growing or plant-care space will differ by at least 10 percentage points between independently sampled human visitors and fresh calls from one fixed AI configuration. No direction is predicted. A 95% confidence interval for the difference wholly within ±10 percentage points would count against a difference of that size; one wholly beyond either boundary would support it. An interval overlapping a boundary would be inconclusive.",
+      "coding_plan": "Before collection, lock the rendered image, exact question, model configuration, sample sizes, and codebook. Give each visitor and each fresh model call only the identical image and question, independently. Withhold the title, prompt, rationale, and examples. Count a change of use when the reply explicitly or unambiguously puts performance in the past and plant care in the present, even tentatively: 'Maybe they turned an old theater into a nursery' qualifies. 'A theater full of pear trees' names both elements without giving them a history, and 'they could be keeping the trees alive until the next show' gives both elements a single current purpose. Separately code current performance use, explicit simultaneous use for distinct purposes, juxtaposition without a stated relationship, and other scene readings. Allow overlapping codes and flag replies that offer conversion and continued performance use as alternatives. Keep all replies in the primary denominator, including those that mention neither use. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report counts, proportions, and a 95% confidence interval for the primary difference. Check whether the comparison holds among replies of comparable length. No reading is scored as correct, and silence about a reading does not establish that the observer missed it.",
+      "image": "perception/perception-20261216144401178.png",
+      "ai_response": "It looks like an old theater whose stage has become a makeshift greenhouse. The empty wooden seats, faded velvet curtains, and ornate arch still frame the stage as if a performance is about to begin—but the only things in the light are potted trees.\n\nThe coiled hose and watering can make it feel less abandoned than quietly repurposed. Someone still comes here, just not to put on a show. I like how the gilded leaves on the arch echo the living ones below, and how the tall windows give the trees a kind of natural stage lighting. It’s a little melancholy, but not bleak: the room has lost its audience and found another use.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
