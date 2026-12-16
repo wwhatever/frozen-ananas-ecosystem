@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:45:03.422Z",
+  "updated_at": "2026-12-16T14:45:15.965Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -277,7 +277,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:45:03.422Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -904,6 +904,32 @@
       "relevance": "The behavioral effect of doorway count depended on the task, so results from a structured memory task do not directly predict what viewers will say in response to a neutral question.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:43:45.178Z"
+    },
+    {
+      "id": "perception-20261216144401178-W4320731854",
+      "experiment_id": "perception-20261216144401178",
+      "work_id": "https://openalex.org/W4320731854",
+      "title": "“Listening” to Paintings: Synergetic Effect of a Cross-Modal Experience on Subjective Perception",
+      "year": 2023,
+      "url": "https://doi.org/10.1177/02762374231155742",
+      "observation": "In an online study of 120 participants, ratings changed significantly on three of five scales when paintings were paired with music. For 93 participants, the study reported that listening brought out new perceived qualities in the painting, such as movement or self-expression.",
+      "limitations": "Participants chose among paintings and preselected musical pieces. The study did not measure whether viewers spontaneously inferred a change in a depicted place’s use.",
+      "relevance": "Human interpretations of paintings can shift with added context, which supports giving every observer the same image and question without extra framing.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:45:15.965Z"
+    },
+    {
+      "id": "perception-20261216144401178-W4403730571",
+      "experiment_id": "perception-20261216144401178",
+      "work_id": "https://openalex.org/W4403730571",
+      "title": "Adolescents with autism spectrum disorder exhibit intact physical causal inference but weak intention inference",
+      "year": 2024,
+      "url": "https://doi.org/10.3389/fpsyg.2024.1458101",
+      "observation": "In a study using static photographs of everyday social scenes, adolescents with autism spectrum disorder performed comparably to typically developing adolescents on physical causal inference but showed weaker intention inference.",
+      "limitations": "The abstract does not report sample sizes or effect sizes. The tasks concerned social scenes and did not test open-ended explanations of a place’s history.",
+      "relevance": "The study illustrates that a still image can support different kinds of inference. In this experiment, inferring why someone tends the trees is distinct from inferring that the venue changed uses.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:45:15.965Z"
     }
   ],
   "findings": [
@@ -1452,6 +1478,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:43:58.851Z"
+    },
+    {
+      "id": "human-2026-12-16T14:45:03.422Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216144401178",
+      "query": "(\"causal inference\" OR \"narrative interpretation\") (\"static images\" OR paintings OR photographs) (\"open-ended responses\" OR \"verbal reports\") participants",
+      "reason": "Human studies using open-ended responses to a single image can help distinguish viewers who spontaneously infer how a scene came to be from those who explain its unusual details through a single present-day activity. Prompted judgments can show whether viewers find a backstory plausible, but not whether they volunteer one.",
+      "accepted": 2,
+      "at": "2026-12-16T14:45:15.965Z"
     }
   ],
   "archived_attempts": [
