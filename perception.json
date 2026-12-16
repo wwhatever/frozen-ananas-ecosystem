@@ -1,12 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:45:28.519Z",
+  "updated_at": "2026-12-16T12:46:13.267Z",
   "attempts": [
     {
       "id": "perception-20261216124528519",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
-  "experiments": []
+  "experiments": [
+    {
+      "id": "perception-20261216124528519",
+      "created_at": "2026-12-16T12:46:13.267Z",
+      "title": "The Space Between Three Chairs",
+      "question": "What do you make of this scene?",
+      "motivation": "Rather than asking observers to resolve a visual puzzle, this experiment asks when an arrangement becomes a story. The chairs and ribbon can be read as traces of someone's actions or as a still life, while the ripples offer a separate point of attention without revealing what caused them. Show each observer only the image and the same question, independently; keep the title and study rationale private.",
+      "hypothesis": "For this image and question, independent responses from the selected AI model will more often attribute a specific intentional action to an unseen person than responses from human visitors. An equal or lower rate in the model responses would run against the prediction.",
+      "coding_plan": "Before collecting responses, define the primary code as present when a response proposes a specific intentional action by an unseen person, even tentatively. For example, 'Someone tied the chairs together' qualifies; 'It feels staged' does not. Separately record the first concrete feature mentioned and whether the response offers multiple interpretations. Two coders, not told which source produced each response, code independently and report agreement before resolving disagreements. Compare the proportions of responses with the primary code, report sample sizes and uncertainty, and limit conclusions to this image, visitor sample, and model configuration. The codes describe what observers say, not whether their readings are correct.",
+      "image": "perception/perception-20261216124528519.png",
+      "ai_response": "It feels like we’ve arrived just after everyone left. Three mismatched wooden chairs stand in shallow water, and a red ribbon drapes across two of them before trailing into the pool. The chairs are still, but ripples near the doorway make the room feel recently disturbed.\n\nI read it as a scene about absence. The chairs suggest a gathering, while the ribbon makes the connection between two of the empty seats visible. The warm light keeps it from feeling sinister; it’s more wistful than eerie.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    }
+  ]
 }
