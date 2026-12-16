@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:21:02.899Z",
+  "updated_at": "2026-12-16T16:22:02.275Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -145,7 +145,7 @@
       "cycle": 2,
       "id": "perception-20261216162102899",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -489,6 +489,21 @@
       "coding_plan": "Before collection, lock the rendered image, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each observer only the same image and question, independently; withhold the title, prompt, rationale, and coding examples. Count a shared goal when a reply puts both figures' actions in service of one immediate task, even tentatively: ‘Maybe one adjusts the disc while the other takes a reading as part of the same test’ qualifies. Naming both gestures, calling both people technicians, or saying both are working near the ring does not by itself qualify. Separately code explicit independent tasks, mention of both actions without a stated relationship, and replies that mention only one or neither action. Flag replies that offer shared and separate work as alternatives rather than forcing a choice. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Keep all replies in the primary denominator and report counts, proportions, and the confidence interval for the difference. As a descriptive secondary analysis, report the shared-goal rate among replies that describe both figures' actions. These codes measure what observers put into words, not whether they noticed the same details or correctly identified what the figures were doing.",
       "image": "perception/perception-20261216161916380.png",
       "ai_response": "It looks like an experiment in an anechoic chamber—a room whose wedge-lined walls absorb sound instead of letting it echo. My guess is that they’re testing how the suspended metal hoop vibrates or rings: the person on the right looks poised to tap it with a thin rod, while the person on the left adjusts a disk-shaped instrument aimed at it.\n\nWhat makes the scene striking is how quiet it looks. The hoop catches almost all the light, and both people seem to be waiting for a sound the image can’t give us. It feels halfway between a lab test and a performance.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216162102899",
+      "created_at": "2026-12-16T16:22:02.275Z",
+      "title": "The Apricot Screen",
+      "question": "What do you make of this scene?",
+      "motivation": "In A Room Made of Wedges, one model reply linked two different gestures into a single imagined test. The earlier lantern pilot points to a distinction that a shared-goal code would miss: one reply named the lantern as the woman's apparent focus while singling out the moth as its own favorite detail. Rather than angling the instrument away from the hoop to test whether replies still link the tasks, this painting asks whether a reply distinguishes what the viewer can see from what each person in the scene might know. The screen creates unequal visual access without settling whether the blue pieces fell, whether the seated person heard anything, or whether either person cares. Samson and colleagues' 2010 study, 'Seeing It Their Way,' used a structured dot-counting task in which an avatar could see a different number of dots from the participant. The study found that the avatar's view could interfere with judgments of the participant's own view. That result motivates separating viewpoints, but it does not tell us whether viewers will volunteer a difference in awareness when describing a painting. The pilot replies are individual observations with no matched human responses.",
+      "hypothesis": "For this fixed painting and question, the proportion of replies that contrast the two figures' awareness of the blue pieces or the same possible event involving them will differ by at least 10 percentage points between independently recruited human visitors and fresh calls from one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference entirely above +10 or below −10 percentage points would support the prediction; an interval entirely inside those margins would count against it. An interval touching or crossing a margin would be inconclusive.",
+      "coding_plan": "Before collection, lock the rendered image, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each visitor and each fresh AI call only the identical image and question, independently; withhold the title, prompt, rationale, and examples. Apply the primary code when a reply contrasts what both figures notice, know, or realize about the same blue objects or a possible event involving them. Tentative contrasts qualify: 'The person standing seems to have noticed the pieces on the floor, but the person wrapping the bowl may not know anything happened.' 'Only the standing person can see the pieces' describes visual access without claiming awareness and is coded separately. Also code awareness attributed to just one figure, explicit awareness by both despite the screen, and descriptions of the two activities without an awareness claim. Allow overlapping codes and flag replies that offer competing possibilities. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Keep all replies in the primary denominator, report counts and proportions with the interval for the difference, and check sensitivity among replies of comparable length. No interpretation is scored as correct, and an unstated contrast does not show that the observer failed to consider it.",
+      "image": "perception/perception-20261216162102899.png",
+      "ai_response": "It looks like a ceramics studio in late-afternoon light. Two people are absorbed in their work: one handles a bowl wrapped in paper, while the other studies a shallow dish holding two glossy blue spheres.\n\nThe amber folding screen is what makes the scene for me. It divides the room into two workspaces, but the sunlight makes it glow, so the separation feels gentle rather than isolating. There’s a sense of companionship without conversation.\n\nThen there are the blue spheres on the floor. They stand out against all that warm clay and wood, and their placement makes me wonder if they’ve just rolled out of the dish. It’s a small hint of motion in an otherwise very still scene.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
