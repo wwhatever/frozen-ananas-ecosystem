@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:25:27.541Z",
+  "updated_at": "2026-12-16T14:25:39.383Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -50,7 +50,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:25:27.541Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -310,6 +310,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:25:27.541Z",
+      "updated_at": "2026-12-16T14:25:39.383Z",
+      "title": "When does a wall make you feel like you’re peeking out?",
+      "observation": "In the terrace scene, the AI said the shallow bowls reflecting the sky echoed a sliver of water in the valley. It used the dark wall on the left differently: the wall made it feel as though “you’re peeking out from a doorway.” One detail linked two parts of the scene; the other gave the viewer an imagined place to stand.",
+      "human_perspective": "In a 2023 virtual pointing study, people turned a depicted character to aim at targets. When participants changed their viewing angle, the shifting view affected how they lined up directions inside the picture with directions outside it.",
+      "why_it_matters": "There’s a difference between describing where things are in a picture and describing where you seem to be in relation to them. In the study, people physically shifted their view. In the terrace reply, a dark edge in a still image was enough for the description to give the viewer a place on the near side of the scene.",
+      "limitations": "There is one AI reply and no human replies to this image. The published study used different stimuli and measured pointing in virtual reality, not what people spontaneously say about a still picture. It offers indirect context, not evidence that people would describe the wall the same way.",
+      "next_question": "If the dark wall is cropped out while the terraces, bowls, and valley stay visible, do open-ended descriptions mention looking out from a doorway or sheltered spot less often?",
+      "experiment_ids": [
+        "perception-20261216142408875"
+      ],
+      "source_ids": [
+        "perception-20261216142408875-W4366826902"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -385,6 +403,13 @@
       "reason": "Human experiments on foreground occlusion and framing could clarify when a near edge helps viewers infer where a scene is seen from. That would inform the distinction between describing a wall as a frame and using it to locate the viewpoint, without assuming that viewers will mention the inference unprompted.",
       "accepted": 3,
       "at": "2026-12-16T14:25:25.687Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:25:27.541Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:25:39.383Z"
     }
   ],
   "archived_attempts": [
