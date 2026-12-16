@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:49:50.624Z",
+  "updated_at": "2026-12-16T14:50:04.696Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -331,7 +331,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:49:50.624Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1036,6 +1036,45 @@
       "relevance": "The findings show that judgments about what an object is and what it is for need not give the same weight to the creator's intent. For the painting, identifying the cloth as repaired is distinct from inferring that someone shaped the repair to resemble the island.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:48:25.743Z"
+    },
+    {
+      "id": "perception-20261216144842957-W7196988066",
+      "experiment_id": "perception-20261216144842957",
+      "work_id": "https://openalex.org/W7196988066",
+      "title": "Social inference in an empty room: children use indirect evidence to infer an agent’s past actions",
+      "year": 2026,
+      "url": "https://doi.org/10.31234/osf.io/h2apv_v1",
+      "observation": "In the first experiment, 5- and 6-year-olds inferred which bowl an agent had lifted from whether rice or rocks had spilled. When nothing had spilled, they inferred that the agent had lifted the rock-filled bowl. In two further experiments, children used the agent's preferences to interpret ambiguous physical evidence.",
+      "limitations": "The experiments tested inferences about an agent's actions in structured tasks, not what adult viewers spontaneously report about a painting.",
+      "relevance": "The no-spill result is the closest analogue: children used the absence of an expected trace to infer a particular past action.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:50:04.696Z"
+    },
+    {
+      "id": "perception-20261216144842957-W3189382186",
+      "experiment_id": "perception-20261216144842957",
+      "work_id": "https://openalex.org/W3189382186",
+      "title": "What happened? Do preschool children and capuchin monkeys spontaneously use visual traces to locate a reward?",
+      "year": 2021,
+      "url": "https://doi.org/10.1098/rspb.2021.1101",
+      "observation": "Preschoolers used punctures in foil cup covers left by hidden events to locate a reward. Reversing the event order disrupted 3-year-olds' performance, while 4-year-olds performed above chance when the order was reversed from the first trial.",
+      "limitations": "The outcome was reward location in a structured task, not an open-ended description or an inference about where a visible object previously sat.",
+      "relevance": "The human results show that children can use visible traces to reason about an unseen event, without establishing how often viewers would volunteer that inference.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:50:04.696Z"
+    },
+    {
+      "id": "perception-20261216144842957-W2073562016",
+      "experiment_id": "perception-20261216144842957",
+      "work_id": "https://openalex.org/W2073562016",
+      "title": "Children's Reasoning About the Causal Significance of the Temporal Order of Events.",
+      "year": 2005,
+      "url": "https://doi.org/10.1037/0012-1649.41.1.54",
+      "observation": "In a mechanical-box task, 4-year-olds did not make the relevant causal inference about button-press order in the first experiment, while 5-year-olds succeeded on one version. Three-year-olds succeeded on a simplified version, and 5-year-olds succeeded when the causally relevant event was made more salient.",
+      "limitations": "Children reasoned about the order of button presses, not about an unseen prior arrangement inferred from a visual trace.",
+      "relevance": "The findings show that performance on temporal causal inference tasks can depend on task design and cue salience.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:50:04.696Z"
     }
   ],
   "findings": [
@@ -1686,6 +1725,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:48:40.854Z"
+    },
+    {
+      "id": "human-2026-12-16T14:49:50.624Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216144842957",
+      "query": "(\"causal reasoning\" OR \"causal inference\") (footprints OR \"physical traces\" OR \"causal traces\") (children OR adults) experiment",
+      "reason": "Human experiments on reasoning from physical traces can help distinguish noticing a shape match from inferring that a particular object once occupied the marked spot. Prompted judgments can show whether viewers draw that inference when asked, but not how often they volunteer it in a scene description.",
+      "accepted": 3,
+      "at": "2026-12-16T14:50:04.696Z"
     }
   ],
   "archived_attempts": [
