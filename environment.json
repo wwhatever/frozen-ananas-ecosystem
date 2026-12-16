@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T05:15:32.744Z",
+  "updated_at": "2026-12-16T05:15:07.561Z",
   "observations": [
     {
       "id": "env-2026-12-12-v3-E1",
@@ -230,6 +230,12 @@
         "selected": 2,
         "input_tokens": 5835,
         "output_tokens": 493
+      },
+      {
+        "day": "2026-12-16",
+        "at": "2026-12-16T05:15:02.095Z",
+        "status": "attempt_reserved",
+        "version": 3
       }
     ],
     "last_failed_auth_attempt": {
