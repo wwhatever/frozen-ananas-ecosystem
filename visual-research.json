@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:22:19.368Z",
+  "updated_at": "2026-12-16T16:22:28.617Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -376,7 +376,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T16:22:19.368Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1537,6 +1537,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T16:22:19.368Z",
+      "updated_at": "2026-12-16T16:22:28.617Z",
+      "title": "Who noticed the blue spheres?",
+      "observation": "In The Apricot Screen, the AI said the folding screen divided the ceramics studio into two workspaces. It wondered whether the blue spheres on the floor had rolled out of a dish, but it didn’t say whether either person had noticed them.",
+      "human_perspective": "In a 2024 study, people checked what symbols they could see while a partner had a conflicting view. The partner’s view interfered with their judgments for familiar numerals and newly learned symbols, though follow-up tests with more complex symbols did not find that interference.",
+      "why_it_matters": "The reply imagines what might have happened to the spheres without saying who in the room knows about it. The study shows that someone else’s view can affect a judgment even when people aren’t asked to describe that view. The painting brings out a further distinction: being able to see a sphere is not the same as noticing it roll.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used a structured symbol task, not an open-ended description of a scene, so it offers indirect context only. The reply doesn’t tell us whether the model considered what either person could see or knew.",
+      "next_question": "If the screen is moved just enough to give the seated person a clear view of the spheres, do viewers become less likely to say only one person noticed them, even if they still suggest the spheres rolled out of the dish?",
+      "experiment_ids": [
+        "perception-20261216162102899"
+      ],
+      "source_ids": [
+        "perception-20261216162102899-W4404604903"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1900,6 +1918,13 @@
       "reason": "Open-ended reports from human viewers are the closest match for testing whether people spontaneously contrast what two figures know about the same objects, rather than merely noting what each figure can see.",
       "accepted": 2,
       "at": "2026-12-16T16:22:17.047Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T16:22:19.368Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T16:22:28.617Z"
     }
   ],
   "archived_attempts": [
