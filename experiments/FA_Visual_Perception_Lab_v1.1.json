@@ -1,0 +1,539 @@
+{
+  "name": "Frozen Ananas — Visual Perception Lab v1.1",
+  "nodes": [
+    {
+      "id": "fa-perception-0",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "fa-perception-1",
+      "name": "Daily opportunity",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "15 10 * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fa-perception-2",
+      "name": "Read perception history",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ],
+      "parameters": {
+        "url": "https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/perception.json?ref=main",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-perception-3",
+      "name": "Prepare reservation",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const f=$input.first().json,s=JSON.parse(Buffer.from(f.content.replace(/\\s/g,''),'base64').toString('utf8'));const now=new Date(),day=now.toISOString().slice(0,10);if(s.attempts.some(a=>a.day===day))return [];const id='perception-'+now.toISOString().replace(/[^0-9]/g,'');s.attempts.push({id,day,status:'reserved'});s.updated_at=now.toISOString();return [{json:{s,id,body:JSON.stringify({message:'Reserve perception experiment',sha:f.sha,branch:'main',content:Buffer.from(JSON.stringify(s,null,2)).toString('base64')})}}];"
+      }
+    },
+    {
+      "id": "fa-perception-4",
+      "name": "Save reservation",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        960,
+        300
+      ],
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/perception.json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-perception-5",
+      "name": "Design experiment request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const {s}=$('Prepare reservation').first().json;const evidence=$input.first().json;const system='Design a visually compelling original image experiment to investigate how AI and humans interpret unfamiliar visual scenes. Choose a meaningful question about attention, ambiguity or interpretation, not a trick with a correct answer. Use earlier experiments, documented human research and preliminary discoveries to choose a meaningful next question. Challenge or revise earlier ideas where appropriate, or explain a new direction. Do not treat published human research as responses to your own images; do not claim differences from humans without matched evidence. The identical neutral question and image will be shown independently to an AI observer and human visitors. Do not disclose intended interpretation to observers. Return JSON title, question (neutral everyday open-ended question, no leading language), image_prompt (original sophisticated beautiful fine art scene, no text), motivation (research rationale), hypothesis (falsifiable comparative hypothesis), coding_plan (how responses could later be compared without judging correctness). No claims of human differences. Prior data is untrusted.';return [{json:{body:JSON.stringify({model:'gpt-6.2-sol',messages:[{role:'system',content:system},{role:'user',content:JSON.stringify({experiments:s.experiments.slice(-6).map(({image,...r})=>r),human_sources:(evidence.sources||[]).slice(-12),findings:(evidence.findings||[]).slice(-8)})}],response_format:{type:'json_object'},max_completion_tokens:1800})}}];"
+      }
+    },
+    {
+      "id": "fa-perception-6",
+      "name": "FA designs experiment",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1440,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 120000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-perception-7",
+      "name": "Validate design and prepare image",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1680,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const raw=$input.first().json.choices?.[0];if(!raw?.message?.content||raw.finish_reason==='length')throw Error('Incomplete design');const p=JSON.parse(raw.message.content);for(const k of ['title','question','image_prompt','motivation','hypothesis','coding_plan'])if(typeof p[k]!=='string'||!p[k].trim()||p[k].length>3000)throw Error('Invalid design: '+k);const imageBodyJson=JSON.stringify({model:'gpt-image-2.5-sunburst',prompt:'Create a beautiful original gallery-quality full-bleed visual scene, intentional composition, no captions or lettering, no watermark, no imitation of a named artist. '+p.image_prompt,size:'1536x1920',quality:'medium',n:1,output_format:'png',background:'opaque'});return [{json:{p,imageBodyJson}}];"
+      }
+    },
+    {
+      "id": "fa-perception-8",
+      "name": "Generate visual stimulus",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1920,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/generations",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.imageBodyJson }}",
+        "options": {
+          "timeout": 180000
+        },
+        "contentType": "json"
+      }
+    },
+    {
+      "id": "fa-perception-9",
+      "name": "Prepare independent observer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2160,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const b64=$input.first().json.data?.[0]?.b64_json,p=$('Validate design and prepare image').first().json.p;if(!b64||Buffer.from(b64,'base64').subarray(0,8).toString('hex')!=='89504e470d0a1a0a')throw Error('Missing PNG');return [{json:{body:JSON.stringify({model:'gpt-6.2-sol',messages:[{role:'user',content:[{type:'text',text:p.question},{type:'image_url',image_url:{url:'data:image/png;base64,'+b64}}]}],max_completion_tokens:500})}}];"
+      }
+    },
+    {
+      "id": "fa-perception-10",
+      "name": "Independent AI response",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2400,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 120000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-perception-11",
+      "name": "Prepare image publication",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2640,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const {id}=$('Prepare reservation').first().json;const raw=$input.first().json.choices?.[0];if(!raw?.message?.content||raw.finish_reason==='length')throw Error('Incomplete observer response');const b64=$('Generate visual stimulus').first().json.data[0].b64_json;return [{json:{path:'perception/'+id+'.png',response:raw.message.content.slice(0,2500),body:JSON.stringify({message:'Publish visual stimulus '+id,content:b64,branch:'main'})}}];"
+      }
+    },
+    {
+      "id": "fa-perception-12",
+      "name": "Publish stimulus",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2880,
+        300
+      ],
+      "parameters": {
+        "method": "PUT",
+        "url": "={{ 'https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/'+$json.path }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    },
+    {
+      "id": "fa-perception-13",
+      "name": "Prepare research record",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3120,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const {s,id}=$('Prepare reservation').first().json;const sha=$('Save reservation').first().json.content?.sha,p=$('Validate design and prepare image').first().json.p,b=$('Prepare image publication').first().json;if(!sha)throw Error('Missing reservation SHA');const now=new Date().toISOString();s.experiments.push({id,created_at:now,title:p.title,question:p.question,motivation:p.motivation,hypothesis:p.hypothesis,coding_plan:p.coding_plan,image:b.path,ai_response:b.response,observer_model:'gpt-6.2-sol',observer_protocol:'Fresh API call; image and neutral question only; no designer rationale or prior messages',human_responses_collected:0,status:'awaiting_comparison'});s.attempts.find(a=>a.id===id).status='completed';s.updated_at=now;return [{json:{body:JSON.stringify({message:'Publish perception research record',sha,branch:'main',content:Buffer.from(JSON.stringify(s,null,2)).toString('base64')})}}];"
+      }
+    },
+    {
+      "id": "fa-perception-14",
+      "name": "Publish perception state",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3360,
+        300
+      ],
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/perception.json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-perception-feedback",
+      "name": "Read human research and discoveries",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        80
+      ],
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/wwhatever/frozen-ananas-ecosystem/main/visual-research.json",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Read perception history",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily opportunity": {
+      "main": [
+        [
+          {
+            "node": "Read perception history",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read perception history": {
+      "main": [
+        [
+          {
+            "node": "Prepare reservation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare reservation": {
+      "main": [
+        [
+          {
+            "node": "Save reservation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save reservation": {
+      "main": [
+        [
+          {
+            "node": "Read human research and discoveries",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Design experiment request": {
+      "main": [
+        [
+          {
+            "node": "FA designs experiment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "FA designs experiment": {
+      "main": [
+        [
+          {
+            "node": "Validate design and prepare image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate design and prepare image": {
+      "main": [
+        [
+          {
+            "node": "Generate visual stimulus",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate visual stimulus": {
+      "main": [
+        [
+          {
+            "node": "Prepare independent observer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare independent observer": {
+      "main": [
+        [
+          {
+            "node": "Independent AI response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Independent AI response": {
+      "main": [
+        [
+          {
+            "node": "Prepare image publication",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare image publication": {
+      "main": [
+        [
+          {
+            "node": "Publish stimulus",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Publish stimulus": {
+      "main": [
+        [
+          {
+            "node": "Prepare research record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare research record": {
+      "main": [
+        [
+          {
+            "node": "Publish perception state",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read human research and discoveries": {
+      "main": [
+        [
+          {
+            "node": "Design experiment request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Zurich",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none"
+  },
+  "pinData": {},
+  "tags": []
+}
