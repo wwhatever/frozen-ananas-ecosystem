@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:32:49.734Z",
+  "updated_at": "2026-12-16T14:33:00.576Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -141,7 +141,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:32:49.734Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -669,6 +669,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:32:49.734Z",
+      "updated_at": "2026-12-16T14:33:00.576Z",
+      "title": "What makes an empty pool look like a studio?",
+      "observation": "The AI called the room a drained indoor pool repurposed as a textile studio, “or staged to feel like one.” It cited the dye-stained bowl and rumpled fabric on the workbench as signs that someone had just stepped away. The hanging cloth did something different in the reply: it “takes the place of the missing water.”",
+      "human_perspective": "A 2026 study found that people were less accurate at matching an action word to a scene when an object central to that action was hidden than when another prominent object or a randomly selected object was hidden.",
+      "why_it_matters": "The reply reads the room’s old and possible new uses from different clues. The workbench suggests textile work, while the blue cloth recalls the water that used to fill the pool. The studio reading doesn’t erase the pool reading; the reply makes sense of the room by keeping both.",
+      "limitations": "This is one AI reply from one model configuration, with no human replies to the same image. The study used different scenes and asked people to match supplied action words, not describe a room freely. It offers indirect context and does not establish which details led to the studio reading.",
+      "next_question": "If the dye-stained bowl and rumpled fabric are removed while the basin and hanging cloth stay unchanged, do open-ended replies mention textile work less often while still comparing the cloth to water?",
+      "experiment_ids": [
+        "perception-20261216143133791"
+      ],
+      "source_ids": [
+        "perception-20261216143133791-W7203466021"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -824,6 +842,13 @@
       "reason": "Human studies on how scene context shapes judgments of what objects are for could help identify cues that make the same cloth look like work in progress and something intentionally displayed. Open-ended descriptions are the closest comparison; prompted ratings cannot establish how often viewers volunteer both roles.",
       "accepted": 3,
       "at": "2026-12-16T14:32:47.269Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:32:49.734Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:33:00.576Z"
     }
   ],
   "archived_attempts": [
