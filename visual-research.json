@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:40:10.623Z",
+  "updated_at": "2026-12-16T13:40:41.455Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:39:57.272Z",
@@ -8,6 +8,13 @@
       "day": "2026-12-16",
       "at": "2026-12-16T13:39:57.272Z",
       "status": "completed"
+    },
+    {
+      "id": "discoveries-2026-12-16T13:40:41.455Z",
+      "kind": "discoveries",
+      "day": "2026-12-16",
+      "at": "2026-12-16T13:40:41.455Z",
+      "status": "reserved"
     }
   ],
   "sources": [
