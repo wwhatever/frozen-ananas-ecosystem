@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:42:30.838Z",
+  "updated_at": "2026-12-16T14:43:28.114Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -103,7 +103,7 @@
       "cycle": 14,
       "id": "perception-20261216144230838",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -357,6 +357,21 @@
       "coding_plan": "Before collection, lock the rendered image, exact question, model configuration, sample sizes, and codebook. Give each visitor and each fresh model call only the same image and question, independently; withhold the title, prompt, and rationale. Count the primary code when a reply explicitly or unambiguously attributes the ribs to a physical object that is not shown. 'Something like a screen just out of frame must be casting those bars' qualifies, as does a tentative suggestion. 'The shadows sweep up onto the ledge' describes the pattern's course without naming a cause; 'sunlight comes from the left' names the light source but not what shapes it. Separately code mentions of the pattern, cross-surface continuity, compositional effects, visible-caster attributions, and non-shadow readings such as painted stripes. Allow multiple codes so a reply can entertain more than one reading. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Keep all replies in the primary denominator; report counts, proportions, and a 95% interval for the difference, with a sensitivity check among replies of comparable length. The codes describe what these samples put into words, not what observers privately noticed or which interpretation is correct.",
       "image": "perception/perception-20261216144104559.png",
       "ai_response": "It looks like a weathered coastal workroom, possibly part of a saltworks. The shallow pools beyond the doorway, the white crust along the water channels, and the raised stone platform all suggest a place built to handle seawater, though the platform’s purpose isn’t clear from the image alone.\n\nWhat makes it striking is the light: long diagonal shadows cross the wet, reddish floor, and the peeling blue wall echoes the water outside. It feels quiet rather than desolate, as if the work has stopped but the water is still finding its way through.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216144230838",
+      "created_at": "2026-12-16T14:43:28.114Z",
+      "title": "The Long Way to the Copper Door",
+      "question": "What do you make of this scene?",
+      "motivation": "In the flooded-courtyard pilot, one model reply said the arch drew its eye and then imagined having to wade to reach it. That observation suggests a next question beyond whether an obstacle gets mentioned: when the strongest visual line stops short of a destination, do observers put another way of getting there into words? Here the stair and the shelf lead the eye differently, but both can be described in relation to the same door. Bonner and Epstein’s 2017 study, ‘Coding of navigational affordances in the human visual cortex,’ found that patterns of brain activity in human viewers carried information about possible paths through scenes. It did not measure whether viewers spontaneously describe a detour. The earlier model reply motivates the design but provides no matched evidence about how humans and AI will answer.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that explicitly propose the side shelf as a way to reach the door or its landing will differ by at least 10 percentage points between independently sampled human visitors and fresh calls from one fixed AI configuration. No direction is predicted. A 95% interval for the difference wholly within −10 to +10 percentage points would count against a difference of that size; an interval spanning both negligible and meaningful differences would be inconclusive.",
+      "coding_plan": "Before collection, lock the rendered image, exact question, sample sizes, model configuration, and codebook. Show each observer only the identical image and question, independently, without the title or rationale. Apply the primary code when a reply describes the side shelf as a possible physical route to the door or its landing, even tentatively: ‘You could go around along that ledge on the left to get there’ qualifies. ‘The pink ledge leads the eye toward the door’ is a compositional link, and ‘the stairs stop at a gap’ identifies an obstacle without supplying a route. Code those separately, along with shelf mentions that assign it no function and replies that explicitly describe both the blocked approach and the detour. Allow overlapping codes and keep all replies in the primary denominator, including those that never mention the door. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and a 95% interval for the difference, with a sensitivity check among replies of comparable length. Treat the codes as descriptions of what observers chose to express, not as judgments about the safest route, where anyone looked, or what they privately noticed.",
+      "image": "perception/perception-20261216144230838.png",
+      "ai_response": "It looks like a stone quarry reimagined as a monument. The broad staircase draws your eye down into a shadowed excavation, but the tall, bronze-colored doors sit across the gap at ledge level. That’s what makes the scene feel strange: the stairs look like the obvious way forward, yet they don’t lead to the place you most want to reach.\n\nThe low sun catches the stair treads and the doors while leaving the rubble below in cool shadow. It feels serene and a little ominous, like an entrance to somewhere important with no obvious way in.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
