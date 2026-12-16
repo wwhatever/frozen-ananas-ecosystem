@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:28:23.577Z",
+  "updated_at": "2026-12-16T14:28:37.315Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -87,7 +87,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:28:23.577Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -443,6 +443,25 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:28:23.577Z",
+      "updated_at": "2026-12-16T14:28:37.315Z",
+      "title": "Can you see the layout without knowing the size?",
+      "observation": "In the salt-flat image, the AI said the dark pools could be “puddles a few steps away or lakes seen from above.” Either way, it described them as tracing a diagonal across the scene. In the amber-arch image, it chose a landscape reading—a bridge over a ravine that you might have to decide whether to cross—without offering a smaller-scale alternative.",
+      "human_perspective": "In a 2021 study, people estimated Rubik’s cubes as larger and farther away than dice at each tested combination of actual size and distance. The pattern held even when participants viewed the objects with both eyes. What the object was mattered to judgments of how big and how far away it seemed.",
+      "why_it_matters": "The same diagonal can organize a close-up of puddles or a distant view of lakes. The salt-flat reply shows what stays put when the sense of scale changes: where the pools are in relation to one another. The human study gives a reason to test whether one familiar object could settle the scale without changing how people describe that layout.",
+      "limitations": "There was one reply per image from one model configuration and no human replies to either image. The study used familiar physical objects and prompted size and distance estimates, not open-ended descriptions of unfamiliar scenes. It provides indirect context, not evidence of a difference between people and the model.",
+      "next_question": "If a recognizable boot is added beside one pool without moving any of the pools, do independent open-ended replies offer both puddle and lake readings less often while mentioning the diagonal just as often?",
+      "experiment_ids": [
+        "perception-20261216142541082",
+        "perception-20261216142709658"
+      ],
+      "source_ids": [
+        "perception-20261216142709658-W3204376197"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -550,6 +569,13 @@
       "reason": "Controlled studies of how people judge size in pictures can help explain why viewers may agree on the arch’s layout yet disagree about its physical scale. Size judgments alone cannot show whether viewers would spontaneously describe both readings.",
       "accepted": 3,
       "at": "2026-12-16T14:28:21.108Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:28:23.577Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:28:37.315Z"
     }
   ],
   "archived_attempts": [
