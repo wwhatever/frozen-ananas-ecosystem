@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:30:19.992Z",
+  "updated_at": "2026-12-16T12:30:58.219Z",
   "runs": [
     {
       "id": "director-2026-12-16T12:16:26.242Z",
@@ -416,13 +416,6 @@
       "day": "2026-12-16",
       "at": "2026-12-16T12:29:20.879Z",
       "status": "completed"
-    },
-    {
-      "id": "synthesis-2026-12-16T12:30:19.992Z",
-      "kind": "synthesis",
-      "day": "2026-12-16",
-      "at": "2026-12-16T12:30:19.992Z",
-      "status": "reserved"
     }
   ],
   "next_due": "2026-12-16T13:29:33.052Z",
@@ -434,6 +427,14 @@
       "at": "2026-12-16T12:17:30.396Z",
       "status": "completed",
       "archive_reason": "v1 migration: allow initial v2 synthesis test"
+    },
+    {
+      "id": "synthesis-2026-12-16T12:30:19.992Z",
+      "kind": "synthesis",
+      "day": "2026-12-16",
+      "at": "2026-12-16T12:30:19.992Z",
+      "status": "failed",
+      "archive_reason": "User reported Unsupported finding; allow corrected v2.1 test"
     }
   ]
 }
