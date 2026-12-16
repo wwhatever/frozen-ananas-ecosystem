@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:43:47.482Z",
+  "updated_at": "2026-12-16T14:43:58.851Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -268,7 +268,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:43:47.482Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1151,6 +1151,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:43:47.482Z",
+      "updated_at": "2026-12-16T14:43:58.851Z",
+      "title": "When is a staircase a dead end?",
+      "observation": "In The Long Way to the Copper Door, the AI called the stairs “the obvious way forward,” then pointed out that they don’t reach the bronze-colored doors across the gap. It ended with “no obvious way in” and didn’t propose the side ledge as a detour.",
+      "human_perspective": "In a 2022 study, people looking at indoor scenes were more likely to spot a change in the layout when it altered the shortest path to an exit. The same change could affect the path or leave it unchanged depending on where the exit was.",
+      "why_it_matters": "The stairs go somewhere: down into the quarry. They become a dead end in the reply only because the doors are where it imagines wanting to go. The study offers a parallel: the same change can be easier to notice when it matters for reaching an exit. But noticing that the obvious route falls short is different from finding another way in.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used different scenes and measured whether people spotted changes, not whether they described blocked routes or detours. The reply doesn’t tell us whether the model considered the ledge.",
+      "next_question": "If the doors are moved from across the gap to the foot of the stairs while the stairs and side ledge stay unchanged, do open-ended replies describe the stairs as a route to the doors more often and mention a detour less often?",
+      "experiment_ids": [
+        "perception-20261216144230838"
+      ],
+      "source_ids": [
+        "perception-20261216144230838-W4311800358"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1418,6 +1436,13 @@
       "reason": "Human behavioral studies using still scenes can help distinguish noticing that an apparent path is blocked from identifying another route to the same destination. Prompted route judgments can show whether viewers see a detour as possible, but not how often they mention it in an open-ended description.",
       "accepted": 3,
       "at": "2026-12-16T14:43:45.178Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:43:47.482Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:43:58.851Z"
     }
   ],
   "archived_attempts": [
