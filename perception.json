@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:24:08.875Z",
+  "updated_at": "2026-12-16T14:25:08.908Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -19,7 +19,7 @@
       "cycle": 2,
       "id": "perception-20261216142408875",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -93,6 +93,21 @@
       "coding_plan": "Before collecting responses, fix the image, question, model configuration, and coding rules. Show each visitor and each fresh model call only the same image and question, independently; withhold the title and rationale. Code the direction expressed as assembly only, dismantling only, both, or neither. A tentative suggestion counts, but “unfinished” or “being repaired” alone does not specify a direction. Separately record how many distinct visible details are explicitly linked to each reading: “The bare ribs are waiting for the curved sheets on the bench” links two, while a list of features followed by an unrelated interpretation does not. The primary outcome is a single direction supported by at least two linked details. Report direction and grounding separately as secondary outcomes so a difference in elaboration is not mistaken for a difference in choosing a direction. Two coders independently score shuffled responses without source labels and report agreement before adjudication. Compare proportions with sample sizes and uncertainty intervals, and check sensitivity to response length. Treat repeated calls as samples from one configuration and interpret the codes as features of the replies, not as measures of private perception or correctness.",
       "image": "perception/perception-20261216142251000.png",
       "ai_response": "It looks like a lantern maker’s workshop at dusk. A huge paper lantern rests sideways on wooden trestles, and the cut sheets, shallow bowl, and spool of twine on the workbench make it feel as though someone has just stepped away.\n\nMy favorite detail is how the low sunlight catches the paper: the lantern looks lit even though the glow seems to come from the open doorway. Beyond it, the flowering trees and layered hills are already fading into blue. It feels like a pause at the end of a day’s work.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216142408875",
+      "created_at": "2026-12-16T14:25:08.908Z",
+      "title": "The Near Side of the Rain",
+      "question": "What do you make of this scene?",
+      "motivation": "The flooded-chair and lantern pilots asked what might have happened before the depicted moment. The courtyard reply suggested a different question: it connected the near, blurred stone to the feeling of looking in from a shaded opening. That single reply motivates separating a statement about where the scene is seen from from a story about who has just arrived or left. The 2009 study “How we focus attention in picture viewing, picture description, and during mental imagery” reported that people sometimes linked separated details through a shared idea when freely describing complex pictures. Here, the question is whether observers spontaneously use a near detail to situate their view of the space beyond it, or describe the space without placing themselves or the viewpoint within it. The published study did not test this image or provide a baseline for that response, and the pilots have no matched human replies.",
+      "hypothesis": "For this image and question, fresh responses from the selected AI configuration will more often link a specific foreground feature to a stated viewing position relative to the terraces than responses from the sampled human visitors. An equal or lower observed proportion in the AI replies would run against the prediction.",
+      "coding_plan": "Before collection, fix the image, question, model configuration, sample sizes, and coding rules. Show each visitor and each fresh model call only the same image and question, independently; withhold the title, prompt, and rationale. Mark the primary code when a reply explicitly uses a nearby visible feature to locate the view relative to the scene beyond it. “It feels like I'm looking out from behind that dark wall” qualifies, as does an equivalent description of the viewpoint without first-person language. “The dark wall frames the terraces” does not locate the view; “I've just arrived” does not tie a position to a visible feature. Code those compositional and narrative readings separately, along with response length. Have two coders independently score shuffled replies without source labels, report agreement before resolving disagreements, and compare proportions with sample sizes and uncertainty intervals. Check whether the pattern holds among replies of similar length. Treat fresh calls as samples from one model configuration. The codes describe what each reply expresses, not where the observer looked or whether a proposed viewing position is correct.",
+      "image": "perception/perception-20261216142408875.png",
+      "ai_response": "It feels like a quiet moment just after rain on a Mediterranean hillside terrace. The olive trees, tall cypresses, and weathered stone give it a Tuscan feel, but what catches my eye is the shallow bowls reflecting the sky. They echo the sliver of water way off in the valley.\n\nThe dark wall on the left makes it feel as though you’re peeking out from a doorway. Your eye goes from the wet flagstones up the ivy-lined steps and then out to those misty hills. It’s peaceful, but there’s a little drama in the way the sunlight breaks through.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
