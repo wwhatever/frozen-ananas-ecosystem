@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:41:04.559Z",
+  "updated_at": "2026-12-16T14:41:57.995Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -96,7 +96,7 @@
       "cycle": 13,
       "id": "perception-20261216144104559",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -335,6 +335,21 @@
       "coding_plan": "Lock the rendered image, exact question, sample sizes, model configuration, and codebook before collection. Show each visitor and each fresh model call only the identical image and question, independently; withhold the title, prompt, rationale, and coding examples. Code a shared task when the reply says or clearly implies that both figures are contributing to one undertaking: ‘They might be building the crescent together, each working from their own tray’ qualifies. ‘Both are sorting discs’ names similar activity but does not establish a shared task. ‘The discs tie the two figures together’ is a compositional link unless the reply also gives them a common undertaking. Accept tentative readings and any proposed purpose; flag replies that also entertain independent activity. Separately code parallel activity, explicit independence, composition-only links, and whether the reply cites the crescent, gestures, or trays. Keep all replies in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report counts, proportions, and a 95% interval for the difference, with a sensitivity check among replies of comparable length. Treat fresh calls as samples from one configuration. The codes describe what was expressed, not what observers privately inferred or what the figures are really doing.",
       "image": "perception/perception-20261216143927084.png",
       "ai_response": "It feels like a quiet ritual at the end of a workday. Two people kneel on a wet stone quay, carefully laying pale, shell-like discs in a broad curve. The baskets, fishing gear, and weathered coats make the scene feel grounded in ordinary harbor life, but the deliberate spacing makes me wonder whether they’re sorting a catch or marking something.\n\nWhat I like most is how the sunset catches on the discs and the puddles alike. The curve seems to carry a little of the sea’s light onto the quay. There’s something tender about how focused they both are, even though we’re never told what they’re doing.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216144104559",
+      "created_at": "2026-12-16T14:41:57.995Z",
+      "title": "The Fan Across the Salt House",
+      "question": "What do you make of this scene?",
+      "motivation": "In the reported potter's-workshop pilot, one model reply followed diagonal shadows across several surfaces without proposing what cast them. In Blue on Either Side, a reply treated two visible stretches as one channel. Those observations raise a distinction worth testing: following a pattern across a picture, treating it as continuous, and inferring an unseen object that produced it are three different things. The salt-house painting makes the pattern easy to follow but leaves its source open. Kersten, Mamassian, and Knill's 1997 study, 'Moving cast shadows induce apparent motion in depth,' showed that shadow motion could change how human observers interpreted an object's movement in depth. That study used moving stimuli and measured perceived motion, not whether viewers spontaneously name a shadow caster in a still scene. Neither it nor the individual pilot replies provides matched evidence or a basis for a directional prediction.",
+      "hypothesis": "For the fixed painting and question, the proportion of replies that attribute the ribbed pattern to a physical object outside the visible scene will differ by at least 10 percentage points between fresh calls from the selected AI configuration and sampled human visitors. The prediction is nondirectional. A 95% interval wholly inside −10 to +10 percentage points would count against a difference of that size; an interval spanning both negligible and meaningful differences would be inconclusive.",
+      "coding_plan": "Before collection, lock the rendered image, exact question, model configuration, sample sizes, and codebook. Give each visitor and each fresh model call only the same image and question, independently; withhold the title, prompt, and rationale. Count the primary code when a reply explicitly or unambiguously attributes the ribs to a physical object that is not shown. 'Something like a screen just out of frame must be casting those bars' qualifies, as does a tentative suggestion. 'The shadows sweep up onto the ledge' describes the pattern's course without naming a cause; 'sunlight comes from the left' names the light source but not what shapes it. Separately code mentions of the pattern, cross-surface continuity, compositional effects, visible-caster attributions, and non-shadow readings such as painted stripes. Allow multiple codes so a reply can entertain more than one reading. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Keep all replies in the primary denominator; report counts, proportions, and a 95% interval for the difference, with a sensitivity check among replies of comparable length. The codes describe what these samples put into words, not what observers privately noticed or which interpretation is correct.",
+      "image": "perception/perception-20261216144104559.png",
+      "ai_response": "It looks like a weathered coastal workroom, possibly part of a saltworks. The shallow pools beyond the doorway, the white crust along the water channels, and the raised stone platform all suggest a place built to handle seawater, though the platform’s purpose isn’t clear from the image alone.\n\nWhat makes it striking is the light: long diagonal shadows cross the wet, reddish floor, and the peeling blue wall echoes the water outside. It feels quiet rather than desolate, as if the work has stopped but the water is still finding its way through.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
