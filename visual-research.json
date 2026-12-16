@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:34:16.525Z",
+  "updated_at": "2026-12-16T14:34:28.154Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -159,7 +159,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:34:16.525Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -744,6 +744,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:34:16.525Z",
+      "updated_at": "2026-12-16T14:34:28.154Z",
+      "title": "Did the people leave, or did the chairs move?",
+      "observation": "The AI described three wicker chairs in a loose circle and said the expanse of empty floor made it feel “as though everyone has just stepped out.” It didn’t use the floor patches to suggest where any of the chairs might have stood before.",
+      "human_perspective": "In a 2016 study, people marked the lines of symmetry of simple shapes. Their marks closely followed the visible geometry for complete-looking shapes but shifted away from it when a shape looked as though a bite had removed part of it.",
+      "why_it_matters": "Imagining what happened before isn’t the same as reconstructing what the scene used to look like. The AI reply imagined people leaving without moving any furniture in its account. The shape study illustrates a different kind of reading: what seems to have happened to a shape can change how people judge its geometry now.",
+      "limitations": "There was one AI reply and no human replies to the chair image. The study used different stimuli and asked for symmetry judgments, not open-ended descriptions of a room. It offers indirect context only. The AI’s reply doesn’t tell us whether it noticed the floor patches.",
+      "next_question": "If the floor patches more closely match the outlines of the chair bases, while their positions and contrast stay the same, do open-ended replies more often describe where a chair used to stand? Do mentions of people having just left change too?",
+      "experiment_ids": [
+        "perception-20261216143302571"
+      ],
+      "source_ids": [
+        "perception-20261216143302571-W2552778560"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -915,6 +933,13 @@
       "reason": "Human experiments on inferring past events from static visual evidence can help distinguish noticing a floor patch from using it to infer where a chair previously stood. Prompted judgments can reveal which cues viewers use, but not how often they volunteer that inference.",
       "accepted": 3,
       "at": "2026-12-16T14:34:14.340Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:34:16.525Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:34:28.154Z"
     }
   ],
   "archived_attempts": [
