@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:32:33.117Z",
+  "updated_at": "2026-12-16T14:32:47.269Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -132,7 +132,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:32:33.117Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -473,6 +473,45 @@
       "relevance": "Supports distinguishing attention to a shadow pattern from an expressed explanation of its source.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:31:19.422Z"
+    },
+    {
+      "id": "perception-20261216143133791-W7203466021",
+      "experiment_id": "perception-20261216143133791",
+      "work_id": "https://openalex.org/W7203466021",
+      "title": "Anchor Objects Contribute to Scene Function Understanding",
+      "year": 2026,
+      "url": "https://doi.org/10.1177/17470218261480626",
+      "observation": "Participants matched action words to scenes less accurately when an object central to the action was masked than when an unrelated anchor object or a random object was masked. In a separate lexical decision task, responses were slower after scenes with the action-related anchor masked than after scenes with a random object masked.",
+      "limitations": "The tasks used predefined action words. They did not measure whether viewers spontaneously describe a scene as serving two compatible functions.",
+      "relevance": "Supports recording which visible objects respondents cite when they infer what the space is used for.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:32:47.269Z"
+    },
+    {
+      "id": "perception-20261216143133791-W4386725904",
+      "experiment_id": "perception-20261216143133791",
+      "work_id": "https://openalex.org/W4386725904",
+      "title": "Viewpoint dependence and scene context effects generalize to depth rotated three-dimensional objects",
+      "year": 2023,
+      "url": "https://doi.org/10.1167/jov.23.10.9",
+      "observation": "In a sequential matching task with rendered 3D objects, participants' recognition was less affected by unusual viewing angles when the background fit the object than when it did not.",
+      "limitations": "The task measured object recognition, not how participants inferred or described an object's purpose.",
+      "relevance": "Shows that the surroundings can help viewers make sense of an object when its appearance is ambiguous, without establishing what role they will assign it.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:32:47.269Z"
+    },
+    {
+      "id": "perception-20261216143133791-W2892832844",
+      "experiment_id": "perception-20261216143133791",
+      "work_id": "https://openalex.org/W2892832844",
+      "title": "The role of scene summary statistics in object recognition",
+      "year": 2018,
+      "url": "https://doi.org/10.1038/s41598-018-32991-1",
+      "observation": "Participants recognized briefly presented objects more accurately when they fit the original scene than when they did not. The accuracy advantage was only slight on textures that preserved some visual statistics of the scenes but removed their spatial layout.",
+      "limitations": "The study measured recognition after brief presentations. It did not test open-ended descriptions or whether viewers attributed more than one role to an object.",
+      "relevance": "Motivates coding references to both individual objects and their arrangement, without treating recognition results as evidence for a work-and-display interpretation.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:32:47.269Z"
     }
   ],
   "findings": [
@@ -767,6 +806,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:31:31.279Z"
+    },
+    {
+      "id": "human-2026-12-16T14:32:33.117Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216143133791",
+      "query": "\"scene context\" (\"object function\" OR \"object use\") (photographs OR \"visual scenes\") (\"free description\" OR \"open-ended\" OR ratings) participants",
+      "reason": "Human studies on how scene context shapes judgments of what objects are for could help identify cues that make the same cloth look like work in progress and something intentionally displayed. Open-ended descriptions are the closest comparison; prompted ratings cannot establish how often viewers volunteer both roles.",
+      "accepted": 3,
+      "at": "2026-12-16T14:32:47.269Z"
     }
   ],
   "archived_attempts": [
