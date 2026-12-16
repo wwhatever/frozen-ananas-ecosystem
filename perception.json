@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:27:09.658Z",
+  "updated_at": "2026-12-16T14:28:04.634Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -33,7 +33,7 @@
       "cycle": 4,
       "id": "perception-20261216142709658",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -137,6 +137,21 @@
       "coding_plan": "Before collection, fix the final image, question, model configuration, sample sizes, and coding rules. Show each visitor and each fresh model call only the identical image and question, independently, without the title or rationale. Count a reply as positive if it maps at least two distinct visible features to different parts or roles in the same comparison. For example, 'The pools are like islands, and the thin channels are routes between them on a map' qualifies. 'It looks like a map' alone does not, nor does 'The pools look like beads and the crust looks like pastry,' which makes two unrelated comparisons. Accept any comparison domain and count tentative language; do not judge whether the analogy is accurate. Separately code one-feature analogies, comparisons between features within the scene, and response length. Have two coders independently score shuffled replies without source labels and report agreement before resolving disagreements. Report sample sizes, proportions, and the difference with an uncertainty interval; check whether the pattern persists among replies of similar length. Treat fresh calls as samples from one model configuration and limit conclusions to what these replies expressed, not what observers privately saw.",
       "image": "perception/perception-20261216142541082.png",
       "ai_response": "It looks like a salt flat or a mineral-crusted shoreline, with dark pools interrupting the pale, cracked surface. The low, peach-colored light catches the brittle layers in the foreground, while the pools look almost ink-blue by contrast.\n\nWhat makes it feel otherworldly is the lack of a clear scale: the pools could be puddles a few steps away or lakes seen from above. Their diagonal trail pulls your eye through an otherwise still, quiet scene.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216142709658",
+      "created_at": "2026-12-16T14:28:04.634Z",
+      "title": "The Distance to the Amber Arch",
+      "question": "What do you make of this scene?",
+      "motivation": "The salt-flat pilot was designed to elicit an analogy connecting several features. Instead, its single model reply used the same pools to propose two scales: puddles a few steps away or lakes seen from above. This experiment follows that unplanned observation in a different setting. Can observers give a coherent account of how a space fits together while leaving its size open? The scene gives them a clear layout—an arch over a cleft with fragments below—but no familiar-size reference. The 2020 human study “Spatial coding for memory-guided reaching in visual and pictorial spaces” reported that participants used object-relative spatial cues in a pictured setting. That motivates separating descriptions of relative layout from statements about overall scale; the study measured reaching, not spontaneous descriptions, and did not test this image. The pilot had no matched human replies.",
+      "hypothesis": "For this image and question, fresh replies from the selected AI configuration will more often explicitly entertain both a small-scale and a much larger-scale reading of the same visible feature than replies from the sampled human visitors. An equal or lower observed proportion in the model replies would run against the prediction.",
+      "coding_plan": "Before collection, fix the image, question, model configuration, sample sizes, and coding rules. Show each visitor and each fresh model call only the identical image and question, independently; withhold the title, prompt, and rationale. Code the primary outcome as present when a reply explicitly describes the same feature or scene at two substantially different physical scales. “That arch could fit in my hand, or it could span a ravine” qualifies, even if the reply favors one reading. “It's hard to tell how big it is,” “amber or ice,” and “the arch is bigger than the fragments” do not qualify; record unspecified size uncertainty, material alternatives, and relative layout separately. Also record response length. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the difference with an uncertainty interval; check whether the pattern persists among replies of similar length. Treat fresh calls as samples from one configuration. Compare what the replies express, without scoring a scale reading as correct or inferring that an unmentioned reading went unnoticed.",
+      "image": "perception/perception-20261216142709658.png",
+      "ai_response": "It looks like a bridge made of amber spanning a deep, slate-gray ravine. The light catches the cracks inside the translucent arch, making it look lit from within. That’s what gives the scene its tension: the surrounding cliffs feel solid and ancient, while the one thing connecting them looks as fragile as glass. It feels like a fantasy landscape at the moment you have to decide whether to cross.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
