@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:40:32.231Z",
+  "updated_at": "2026-12-16T14:40:47.744Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -222,7 +222,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:40:32.231Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -745,6 +745,45 @@
       "relevance": "Shows that an object can attract a viewer's initial attention without holding it, a reason to keep the viewer's own attention separate from any gaze target they attribute to the depicted person.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:39:11.302Z"
+    },
+    {
+      "id": "perception-20261216143927084-W3100542460",
+      "experiment_id": "perception-20261216143927084",
+      "work_id": "https://openalex.org/W3100542460",
+      "title": "Infants understand collaboration: Neural evidence for 9-month-olds’ attribution of shared goals to coordinated joint actions",
+      "year": 2020,
+      "url": "https://doi.org/10.1080/17470919.2020.1847730",
+      "observation": "Nine-month-old infants viewed two agents coordinating their actions toward the same goal. The researchers interpreted the infants’ hemodynamic responses as evidence that they attributed a shared goal to the observed actions.",
+      "limitations": "The study used a neural measure in infants observing actions, not verbal descriptions from viewers of a still painting.",
+      "relevance": "This is the closest supplied evidence on observers attributing a shared goal to two agents, but it does not establish whether a static arrangement elicits that interpretation.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:40:47.744Z"
+    },
+    {
+      "id": "perception-20261216143927084-W2084397223",
+      "experiment_id": "perception-20261216143927084",
+      "work_id": "https://openalex.org/W2084397223",
+      "title": "Let’s Dance Together: Synchrony, Shared Intentionality and Cooperation",
+      "year": 2013,
+      "url": "https://doi.org/10.1371/journal.pone.0071182",
+      "observation": "One experiment contrasted synchrony produced by deliberately coordinating with synchrony that arose because participants heard the same beat. Across three experiments, cooperation was greatest when synchrony and shared intentionality were combined.",
+      "limitations": "The experiments measured cooperation among participants who performed rhythmic actions, not whether outside observers inferred a shared purpose.",
+      "relevance": "The same visible match in behavior can arise with or without a shared goal, supporting the distinction between describing similar actions and attributing a common undertaking.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:40:47.744Z"
+    },
+    {
+      "id": "perception-20261216143927084-W1936242326",
+      "experiment_id": "perception-20261216143927084",
+      "work_id": "https://openalex.org/W1936242326",
+      "title": "Joint attention, shared goals, and social bonding",
+      "year": 2015,
+      "url": "https://doi.org/10.1111/bjop.12144",
+      "observation": "Pairs performed the same reaction-time task while attending to either the same or opposite sides of a screen and working toward either individual or joint performance targets. Attending to the same side increased partner-bonding ratings; the shared-goal instruction did not affect those ratings.",
+      "limitations": "The study measured how coactors rated their partners, not how observers described the pair or inferred its goals.",
+      "relevance": "The design separates a common focus of attention from a common goal, a useful distinction when coding descriptions that link both figures to the crescent without saying they are making it together.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:40:47.744Z"
     }
   ],
   "findings": [
@@ -1209,6 +1248,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:39:24.998Z"
+    },
+    {
+      "id": "human-2026-12-16T14:40:32.231Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216143927084",
+      "query": "(\"joint action\" OR \"social interaction\") (\"shared goal\" OR cooperation) (perception OR recognition) (photographs OR \"static images\" OR participants)",
+      "reason": "Human observer studies can help identify which cues make two people’s actions look like contributions to a shared goal rather than similar actions performed independently. Still-image studies are the closest match, but prompted judgments cannot establish how often viewers volunteer a shared-task interpretation.",
+      "accepted": 3,
+      "at": "2026-12-16T14:40:47.744Z"
     }
   ],
   "archived_attempts": [
