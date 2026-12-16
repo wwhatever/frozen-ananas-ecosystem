@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:35:47.701Z",
+  "updated_at": "2026-12-16T14:35:57.714Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -177,7 +177,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:35:47.701Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -819,6 +819,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:35:47.701Z",
+      "updated_at": "2026-12-16T14:35:57.714Z",
+      "title": "Is the scene moving, or just your eye?",
+      "observation": "The AI called the copper-colored forms leaves and said the gap in the stone wall “draws your eye out over a vast, hazy valley.” It described a direction for the gaze, but didn’t say the leaves were gathering or scattering.",
+      "human_perspective": "In a 2021 study of figurative and abstract paintings, viewers could rate the same painting as still or dynamic, and their pupil responses varied with those interpretations.",
+      "why_it_matters": "Saying where a picture leads your eye isn’t the same as saying what’s moving in the scene. The AI reply gives the gaze a clear direction while leaving the leaves still in its account. A motion rating alone wouldn’t tell us whether a viewer was responding to the arrangement of the picture or imagining the leaves in motion.",
+      "limitations": "There was one AI reply from one model configuration and no human replies to this image. The study used different paintings, motion ratings, and pupil measurements, not open-ended descriptions. The reply’s silence about moving leaves doesn’t show whether that reading was considered.",
+      "next_question": "If the copper-colored forms are rearranged into a clearer trail from sparse to dense while the wall opening stays unchanged, do open-ended descriptions more often say the forms are gathering or scattering, rather than just describe where the eye goes?",
+      "experiment_ids": [
+        "perception-20261216143430151"
+      ],
+      "source_ids": [
+        "perception-20261216143430151-W3207625243"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1006,6 +1024,13 @@
       "reason": "Human experiments on implied motion can help distinguish seeing motion in a still image from inferring which way it goes. Direction judgments can reveal which cues favor gathering or dispersal, but open-ended descriptions are needed to estimate how often viewers spontaneously offer both readings.",
       "accepted": 3,
       "at": "2026-12-16T14:35:45.009Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:35:47.701Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:35:57.714Z"
     }
   ],
   "archived_attempts": [
