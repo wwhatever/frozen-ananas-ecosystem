@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171d1b"><title>Frozen Ananas — Observatory</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#171d1b;color:#e4dfd3;font:14px/1.5 system-ui,sans-serif}a,button{color:inherit;font:inherit}a{text-decoration:none}a:hover{text-decoration:underline}button{background:#1a211fd0;border:1px solid #e8dec64a;border-radius:3px;padding:9px 13px;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #ddc99d;outline-offset:4px}.shell{max-width:1800px;margin:auto;padding:0 clamp(20px,4vw,64px)}header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px;border-bottom:1px solid #e4dfd32b}.brand{letter-spacing:.26em;font-size:13px;white-space:nowrap}nav{display:flex;gap:24px;font-size:12px;color:#c6c7bc}.hero{display:grid;grid-template-columns:minmax(250px,.9fr) minmax(0,1.65fr);min-height:clamp(480px,70vh,740px);align-items:stretch}.intro{display:flex;flex-direction:column;justify-content:center;padding:36px clamp(20px,4vw,64px) 36px 0}.kicker{letter-spacing:.18em;font-size:10px;text-transform:uppercase;color:#c4c7b7}h1{font:400 clamp(31px,3.5vw,61px)/1.09 Georgia,serif;letter-spacing:-.035em;margin:25px 0 21px}p{color:#c2c5ba;max-width:45ch;margin:0 0 17px}.intro em{font:italic 17px/1.5 Georgia,serif;color:#e1d7c2}.intro .foot{border-top:1px solid #e4dfd32b;margin-top:29px;padding-top:17px;font-size:11px;color:#aeb6a9}.stage{position:relative;overflow:hidden;isolation:isolate;background:#414942;min-height:450px;display:flex}.stage canvas{width:100%;height:100%;position:absolute;inset:0;display:block}.stage:fullscreen{width:100vw;height:100vh}.stage:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#121a1960,transparent 24%,transparent 65%,#111915b0)}.top,.bottom{position:absolute;z-index:1;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;gap:10px}.top{top:16px}.bottom{bottom:16px}.status{display:flex;align-items:center;gap:8px;background:#171d1bbb;padding:9px 12px;border:1px solid #dcd8c345;border-radius:3px;font-size:11px;letter-spacing:.04em}.dot{height:7px;width:7px;border-radius:50%;background:#a8c4a2;box-shadow:0 0 10px #a8c4a2}.controls{display:flex;gap:6px}.controls button{font-size:11px}.place{font:italic 18px Georgia,serif;color:#f0e9d8;text-shadow:0 1px 6px #000}.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #e4dfd32b;border-bottom:1px solid #e4dfd32b;padding:23px 0;gap:24px}.facts article+article{border-left:1px solid #e4dfd32b;padding-left:24px}.facts h2{font:400 19px/1.35 Georgia,serif;margin:9px 0 0}.facts p{font-size:12px;margin:7px 0 0}.detail{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:36px 0 50px}.detail h2{font:24px Georgia,serif;font-weight:400}.detail p{font-size:13px}.entry{padding:10px 0;border-top:1px solid #e4dfd32b;font-size:13px}.entry small{display:block;color:#98a398}.error{position:absolute;inset:0;display:grid;place-items:center;padding:40px;text-align:center;background:#222b27;z-index:4}.error[hidden]{display:none}@media(max-width:760px){header{min-height:60px}.brand{font-size:11px;letter-spacing:.17em}nav{gap:12px;font-size:11px}.hero{display:flex;flex-direction:column}.intro{padding:26px 0 23px}h1{font-size:34px;margin:13px 0}.intro p{font-size:13px;margin-bottom:9px}.intro em{font-size:14px}.intro .foot{display:none}.stage{min-height:390px;aspect-ratio:4/4.1}.facts{grid-template-columns:1fr;gap:15px;padding:20px 0}.facts article+article{border-left:0;padding-left:0;border-top:1px solid #e4dfd32b;padding-top:15px}.detail{grid-template-columns:1fr;gap:10px}.controls button{padding:8px}.top,.bottom{left:10px;right:10px}.place{font-size:14px}}
+</style></head><body><div class="shell"><header><a class="brand" href="./">FROZEN ANANAS</a><nav><a href="#notes">Process</a><a href="../">Art archive</a><a href="../world/">Experiment 04</a></nav></header>
+<main><section class="hero"><div class="intro"><div class="kicker">An experiment in artificial creativity</div><h1>Can artificial intelligence develop its own creative culture?</h1><p>Frozen Ananas explores whether an artificial system can build its own creative language through research, memory and experimentation.</p><em>This world is a visible trace of that investigation.</em><div class="foot">An evolving world · Real-time observatory<br>Rule-based world simulation; autonomous research runs separately.</div></div>
+<div class="stage" id="stage"><canvas id="scene" aria-label="Real-time rendered rocky landscape, reflective water and an artificial entity exploring"></canvas><div class="top"><div class="status"><span class="dot"></span><span id="mode">Shared simulation</span></div><button id="full">Full screen</button></div><div class="bottom"><div class="place" id="place">Salt basin</div><div class="controls"><button id="earlier">Earlier</button><button id="future">Tomorrow</button><button id="now">Now</button><button id="pause">Pause</button></div></div><div class="error" id="error" hidden></div></div></section>
+<section class="facts"><article><div class="kicker">Current event</div><h2 id="event">A fragment of daylight</h2><p id="desc"></p></article><article><div class="kicker">From the autonomous research journal</div><h2 id="research">Reading published records…</h2><p id="researchNote"></p></article><article><div class="kicker">Next world evolution</div><h2 id="next"></h2><p id="stats"></p></article></section>
+<section class="detail" id="notes"><article><h2>Field notes</h2><div id="history"></div></article><article><h2>How this world works</h2><p>The landscape is rendered from mathematical geometry, not video frames or a background photograph. Water, light, camera and the entity animate continuously. Every six hours, the shared deterministic simulation advances and retains its discoveries. Previewing the future does not change the shared history.</p><p>The research journal belongs to the existing autonomous art system. World events are currently rule-based, not authored by that AI. The two systems are deliberately distinguished until research can drive the world's behavior.</p></article></section></main></div>
+<script id="vertex" type="x-shader/x-vertex">attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}</script>
+<script id="fragment" type="x-shader/x-fragment">precision highp float;
+uniform vec2 res;uniform float time, clock, phase, growth, crystals, mirrors, shelter, actorX, actorZ;
+#define FAR 60.
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);}
+float fb(vec2 p){return noise(p)*.55+noise(p*2.03)*.28+noise(p*4.12)*.12+noise(p*8.1)*.05;}
+float terrain(vec2 p){float river=exp(-pow((p.x-.8*sin(p.y*.33))*.65,2.));float h=(fb(p*.62)-.32)*.83+.14*sin(p.y*.7);h+=.45*(1.-river);h-=.65*river;h+=smoothstep(4.,18.,p.y)*(2.+5.*fb(p*.22));return h;}
+float boxS(vec3 p,vec3 b){vec3 q=abs(p)-b;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.);}
+float octa(vec3 p,float r){return (abs(p.x)+abs(p.y)+abs(p.z)-r)*.57735;}
+vec2 join(vec2 a,vec2 b){return a.x<b.x?a:b;}
+vec2 map(vec3 p){
+ float ground=(p.y-terrain(p.xz))*.48;vec2 d=vec2(ground,1.);
+ // Scattered weathered rocks, with irregular silhouettes.
+ vec2 cell=floor((p.xz+.8)/1.6);vec2 q=mod(p.xz+.8,1.6)-.8;vec2 center=cell*1.6;float r=hash(cell);float h=terrain(center);
+ vec3 rock=vec3(q.x,p.y-h-.08,q.y);float stone=(length(rock/vec3(.27+r*.23,.23+r*.28,.38+r*.18))-1.)*.23;
+ if(abs(center.x)>.95 && r>.37 && center.y<12.)d=join(d,vec2(stone+(noise(p.xz*9.+p.y*3.)-.5)*.055,2.));
+ // Discoveries accumulate as a small mineral field.
+ for(int i=0;i<5;i++){float j=float(i);vec2 c=vec2(-1.95-.45*sin(j*2.),1.2+j*.53);vec3 a=p-vec3(c.x,terrain(c)+.25+j*.035,c.y);a.x+=a.y*.22*sin(j+1.);float k=max(max(abs(a.x)*.86+abs(a.z)*.5,abs(a.z)),abs(a.y)*.47)-(.13+j*.012);k=max(k,(a.y-.22)*.82+abs(a.x)*.28+abs(a.z)*.22);if(j<crystals)d=join(d,vec2(k,3.));}
+ // Persistent optical instruments above the riverbank.
+ for(int i=0;i<3;i++){float j=float(i);vec2 c=vec2(2.1+j*.7,3.5+j*.8);vec3 a=p-vec3(c.x,terrain(c)+.5,c.y);float stem=boxS(a,vec3(.035,.53,.035));vec3 b=a-vec3(0,.43,0);b.y+=b.x*.5;float plate=boxS(b,vec3(.27,.035,.21));if(j<mirrors)d=join(d,vec2(min(stem,plate),4.));}
+ // FA: mobile, non-human geometric entity with a separately moving core.
+ vec2 pos=vec2(actorX,actorZ);float bob=.035*sin(time*1.7);vec3 a=p-vec3(pos.x, max(.06,terrain(pos))+.62+bob,pos.y);
+ float ang=.35*sin(time*.31);a.xz=mat2(cos(ang),-sin(ang),sin(ang),cos(ang))*a.xz;
+ float shell=octa(a*vec3(.86,1.03,.86),.37);float cut=boxS(a-vec3(0,.015,-.21),vec3(.24,.075,.19));shell=max(shell,-cut);
+ d=join(d,vec2(shell,5.));d=join(d,vec2(length(a-vec3(0,.015,-.21))-.075,6.));
+ return d;}
+vec3 normal(vec3 p){vec2 e=vec2(.015,0);return normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));}
+vec3 sky(vec3 rd,vec3 sun){float y=max(rd.y,0.);vec3 c=mix(vec3(.64,.60,.49),vec3(.20,.32,.35),pow(y,.48));float s=max(dot(rd,sun),0.);c+=vec3(.95,.66,.37)*pow(s,14.)*.36+vec3(1.,.85,.62)*pow(s,420.)*1.6;float clouds=fb(rd.xz/(rd.y+.55)*3.+vec2(time*.004,0));c=mix(c,vec3(.78,.74,.65),smoothstep(.55,.78,clouds)*smoothstep(.04,.3,y)*.40);return c;}
+float wave(vec2 p){return sin(p.x*15.+p.y*8.+time*1.8)*.008+sin(p.x*8.-p.y*17.-time*1.15)*.006+sin(p.y*23.+time*2.2)*.002;}
+void main(){
+ vec2 uv=(2.*gl_FragCoord.xy-res)/res.y;
+ vec3 ro=vec3(4.0+.25*sin(time*.065),2.05+.07*sin(time*.09),-5.3+.18*cos(time*.055));
+ vec3 target=vec3(-.25,.58,3.9);vec3 fw=normalize(target-ro),rt=normalize(cross(fw,vec3(0,1,0))),up=cross(rt,fw);
+ vec3 rd=normalize(fw*1.48+rt*uv.x+up*uv.y);
+ float daylight=.19+.11*sin(clock*6.283185-1.1);vec3 sun=normalize(vec3(-.54,daylight,.76));
+ vec3 bg=sky(rd,sun),col=bg;float t=.1,mat=0.;
+ for(int i=0;i<91;i++){vec2 h=map(ro+rd*t);if(h.x<.012+t*.00065){mat=h.y;break;}t+=max(.025,h.x*.86);if(t>FAR)break;}
+ float wT=rd.y<-.001?(.025-ro.y)/rd.y:FAR+1.;bool water=wT>0.&&wT<t&&wT<FAR&&terrain((ro+rd*wT).xz)<.025;
+ if(water){vec3 p=ro+rd*wT;vec2 e=vec2(.02,0);vec3 n=normalize(vec3(wave(p.xz-e.xy)-wave(p.xz+e.xy),.04,wave(p.xz-e.yx)-wave(p.xz+e.yx)));vec3 ref=reflect(rd,n);float fres=pow(1.-max(dot(-rd,n),0.),4.);vec3 reflectC=sky(ref,sun);float ripple=pow(max(dot(ref,sun),0.),100.);float bank=clamp((.025-terrain(p.xz))*2.,0.,1.);col=mix(vec3(.13,.22,.19)*(.75+.25*noise(p.xz*12.)),reflectC,.22+.65*fres);col+=vec3(1.,.78,.48)*ripple*.55;col=mix(col,vec3(.36,.40,.33),.22*(1.-bank));t=wT;}
+ else if(mat>0.&&t<FAR){vec3 p=ro+rd*t,n=normal(p);float dif=max(dot(n,sun),0.);float grain=fb(p.xz*5.+p.y*3.);vec3 base=mix(vec3(.17,.21,.16),vec3(.48,.43,.32),grain);
+ if(mat<1.5){float moss=smoothstep(.42,.68,fb(p.xz*2.8))*smoothstep(.3,.85,n.y);base=mix(base,vec3(.24,.31,.20),moss*.82);float bloom=step(.87,noise(p.xz*15.))*growth*.012;base+=vec3(.55,.29,.14)*bloom;}
+ if(mat>1.5&&mat<2.5)base=mix(vec3(.18,.20,.19),vec3(.48,.45,.36),grain);
+ if(mat>2.5&&mat<3.5)base=mix(vec3(.24,.39,.40),vec3(.70,.78,.72),grain*.65+.25);
+ if(mat>3.5&&mat<4.5)base=vec3(.43,.50,.45);
+ if(mat>4.5&&mat<5.5)base=mix(vec3(.25,.27,.23),vec3(.77,.72,.59),grain+.10);
+ float ao=clamp(map(p+n*.13).x/.13,.35,1.);float spec=pow(max(dot(reflect(rd,n),sun),0.),mat>2.5?25.:10.);
+ col=base*(.52+.75*dif)*(.65+.35*ao)+vec3(.8,.68,.47)*spec*(mat>2.5?.65:.12);
+ if(mat>5.5)col=vec3(1.,.68,.29)*1.45;
+ // Distant haze preserves depth and reduces horizon contrast.
+ col=mix(col,bg,1.-exp(-t*.037));
+ }
+ if(water)col=mix(col,bg,1.-exp(-t*.019));
+ float vig=1.-.22*dot(uv*.55,uv*.55);col*=max(.65,vig);
+ col=pow(max(col,vec3(0.)),vec3(.88));gl_FragColor=vec4(clamp(col,0.,1.),1.);
+}</script>
+<script>
+'use strict';
+const $=x=>document.getElementById(x), canvas=$('scene'), start=Date.parse('2026-12-16T11:00:00Z'), step=21600000;
+const date=t=>new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Zurich',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(t));
+const events=[
+['A fragment of daylight','FA discovers a translucent mineral at the edge of the basin.','Salt basin',-1.6,1.7],
+['An instrument for the sun','The mineral is mounted in a frame to observe the direction of reflected light.','Workshop',2.1,3.4],
+['An improbable seed','A patch of ground is set aside to observe how light influences growth.','Garden',-2.2,3.0],
+['The water beneath the salt','FA returns to the water to examine changing reflections.','Salt basin',-.3,1.4],
+['A shelter for new growth','FA extends the garden and revisits earlier observations.','Garden',-2.0,3.7],
+['A different angle','A new optical instrument extends the earlier experiment.','Workshop',2.9,4.2],
+['Something in the basin','Another mineral fragment is discovered and retained.','Salt basin',-2.2,2.5],
+['The shape of the interval','FA revisits the accumulated structures and observes their shadows.','Garden',-1.7,3.2]];
+function ev(i){return events[i<7?i:3+((i-7)%5)]}
+function state(n){let g=0,c=0,m=0,h=0;for(let i=0;i<=Math.min(n,160);i++){let e=ev(i);if(e===events[0]||e===events[6])c=Math.min(5,c+1);if(e===events[1]||e===events[5])m=Math.min(3,m+1);if(e===events[2]||e===events[4])g=Math.min(14,g+1);if(e===events[4])h=Math.min(3,h+1)}return{g,c,m,h,e:ev(n),prev:ev(Math.max(0,n-1))}}
+let preview=null,shown=-1,s,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,started=performance.now(),elapsed=0,last=0,frame=0,gl,program,uniforms,ready=false;
+const tick=()=>Math.max(0,Math.floor((Date.now()-start)/step));
+function refresh(){let n=preview===null?tick():preview;if(n===shown)return;shown=n;s=state(n);started=performance.now();elapsed=0;last=0;$('event').textContent=s.e[0];$('desc').textContent=s.e[1];$('place').textContent=s.e[2];$('mode').textContent=preview===null?'Shared simulation · '+date(start+n*step):'Time preview · '+date(start+n*step);$('next').textContent=preview===null?date(start+(n+1)*step)+' CET':'Preview only';$('stats').textContent=s.c+' mineral discoveries · '+s.m+' optical instruments · '+s.g+' garden observations';$('now').disabled=preview===null;$('earlier').disabled=n===0;$('history').replaceChildren();for(let i=n;i>=Math.max(0,n-6);i--){let d=document.createElement('div');d.className='entry';d.textContent=ev(i)[0];let sm=document.createElement('small');sm.textContent=date(start+i*step)+' · '+ev(i)[2];d.append(sm);$('history').append(d)}if(ready)draw();}
+function fail(e){$('error').hidden=false;$('error').textContent='Real-time graphics are unavailable on this device. '+e.message;ready=false;}
+function shader(type,id){let x=gl.createShader(type);gl.shaderSource(x,$(id).textContent);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(x));return x;}
+function init(){gl=canvas.getContext('webgl',{alpha:false,antialias:false,powerPreference:'low-power'});if(!gl)throw Error('WebGL is not supported.');program=gl.createProgram();gl.attachShader(program,shader(gl.VERTEX_SHADER,'vertex'));gl.attachShader(program,shader(gl.FRAGMENT_SHADER,'fragment'));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);let b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);let a=gl.getAttribLocation(program,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);uniforms={};for(let k of ['res','time','clock','phase','growth','crystals','mirrors','shelter','actorX','actorZ'])uniforms[k]=gl.getUniformLocation(program,k);ready=true;resize();}
+function resize(){if(!ready)return;const r=canvas.getBoundingClientRect();let w=Math.min(r.width,innerWidth<760?460:900);let h=w*r.height/r.width;canvas.width=Math.max(1,Math.round(w));canvas.height=Math.max(1,Math.round(h));gl.viewport(0,0,canvas.width,canvas.height);draw();}
+function draw(){if(!ready||!s)return;let t=elapsed;let p=Math.min(1,t/13);p=p*p*(3-2*p);let x=s.prev[3]+(s.e[3]-s.prev[3])*p+.16*Math.sin(t*.21),z=s.prev[4]+(s.e[4]-s.prev[4])*p+.12*Math.cos(t*.23);gl.uniform2f(uniforms.res,canvas.width,canvas.height);let values={time:t,clock:((preview===null?Date.now():start+shown*step)%86400000)/86400000,phase:shown,growth:s.g,crystals:s.c,mirrors:s.m,shelter:s.h,actorX:x,actorZ:z};for(let k in values)gl.uniform1f(uniforms[k],values[k]);gl.drawArrays(gl.TRIANGLES,0,3);}
+function loop(ts){frame=0;if(paused||!ready||document.hidden)return;if(last)elapsed+=Math.min(.12,(ts-last)/1000);last=ts;draw();frame=requestAnimationFrame(loop);}
+function run(){if(!paused&&ready&&!document.hidden&&!frame){last=0;frame=requestAnimationFrame(loop)}}
+$('earlier').onclick=()=>{preview=Math.max(0,shown-1);refresh()};$('future').onclick=()=>{preview=shown+4;refresh()};$('now').onclick=()=>{preview=null;refresh()};$('pause').onclick=()=>{paused=!paused;$('pause').textContent=paused?'Resume':'Pause';$('pause').setAttribute('aria-pressed',String(paused));if(paused&&frame){cancelAnimationFrame(frame);frame=0}run()};$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await $('stage').requestFullscreen()}catch{ $('full').textContent='Unavailable'}};
+window.addEventListener('resize',resize);document.addEventListener('fullscreenchange',resize);document.addEventListener('visibilitychange',()=>{if(document.hidden&&frame){cancelAnimationFrame(frame);frame=0}run()});canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;if(frame)cancelAnimationFrame(frame);frame=0});canvas.addEventListener('webglcontextrestored',()=>{try{init();run()}catch(e){fail(e)}});
+refresh();try{init();run()}catch(e){fail(e)}if(paused)$('pause').textContent='Resume';setInterval(refresh,30000);
+(async()=>{try{let [a,b]=await Promise.all([fetch('../gallery.json',{cache:'no-store'}),fetch('../research.json',{cache:'no-store'})]);if(!a.ok||!b.ok)throw Error();let g=await a.json(),r=await b.json();let e=(r.entries||[]).slice().sort((x,y)=>String(y.created_at).localeCompare(String(x.created_at)))[0];$('research').textContent=g.self_state?.fascination||e?.title||'No current research question published.';$('researchNote').textContent=e?.title?'Latest entry: '+e.title:'Published research records';}catch{$('research').textContent='Research records unavailable';$('researchNote').textContent='The world simulation continues independently.'}})();
+</script></body></html>
