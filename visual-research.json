@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:29:42.162Z",
+  "updated_at": "2026-12-16T14:29:54.558Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -96,7 +96,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:29:42.162Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -359,6 +359,45 @@
       "relevance": "The difference across viewing settings cautions against using real-object findings to predict how often viewers will voice multiple scale readings for the arch.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:28:21.108Z"
+    },
+    {
+      "id": "perception-20261216142839134-W7221750830",
+      "experiment_id": "perception-20261216142839134",
+      "work_id": "https://openalex.org/W7221750830",
+      "title": "Navigational affordances emerge stably with brief stimulus exposure despite changes in scene content",
+      "year": 2026,
+      "url": "https://doi.org/10.1167/jov.26.10.17",
+      "observation": "In a behavioral study using indoor and outdoor scenes, sensitivity to navigable routes emerged at about 66 ms of scene exposure and stabilized at 132 ms. The same pattern held when outdoor scenes were analyzed separately.",
+      "limitations": "The abstract does not report whether observers spontaneously described routes or mentioned difficulty taking them.",
+      "relevance": "Supports distinguishing rapid detection of a possible route from explicitly describing an imagined passage in an open-ended reply.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:29:54.558Z"
+    },
+    {
+      "id": "perception-20261216142839134-W4400777264",
+      "experiment_id": "perception-20261216142839134",
+      "work_id": "https://openalex.org/W4400777264",
+      "title": "Spatial Contextual Information Modulates Affordance Processing and Early Electrophysiological Markers of Scene Perception",
+      "year": 2024,
+      "url": "https://doi.org/10.1162/jocn_a_02223",
+      "observation": "Among 26 young adults viewing computer-generated rooms, increasing the number of available doorways impaired performance on a spatial-memory task but not on a scene-memory task.",
+      "limitations": "Participants performed assigned memory tasks. The reported performance cost does not show that participants experienced or described the routes as difficult to take.",
+      "relevance": "Shows that the same route feature can matter differently depending on the task, so a result from an assigned task is not a baseline for spontaneous scene descriptions.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:29:54.558Z"
+    },
+    {
+      "id": "perception-20261216142839134-W7119471768",
+      "experiment_id": "perception-20261216142839134",
+      "work_id": "https://openalex.org/W7119471768",
+      "title": "Early spatiotemporal dynamics of navigational affordance coding in the dorsal visual cortex",
+      "year": 2026,
+      "url": "https://doi.org/10.1038/s41467-025-68111-7",
+      "observation": "A study combining human brain imaging and behavioral testing found that neural patterns carried information about navigable routes about 110 ms after scene onset.",
+      "limitations": "The timing concerns detectable neural information, not when observers consciously considered moving through a scene or whether they put that possibility into words.",
+      "relevance": "Provides a reason not to treat the absence of a route mention as evidence that an observer did not register a possible route.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:29:54.558Z"
     }
   ],
   "findings": [
@@ -585,6 +624,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:28:37.315Z"
+    },
+    {
+      "id": "human-2026-12-16T14:29:42.162Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216142839134",
+      "query": "human experiment (\"navigational affordances\" OR \"walkability\") (\"scene photographs\" OR \"scene perception\") (obstacles OR paths)",
+      "reason": "Human studies using scene images can help distinguish cues that make a route visually prominent from cues that make it look walkable or obstructed. Prompted judgments can inform that distinction, but they cannot establish how often viewers mention difficulty unprompted.",
+      "accepted": 3,
+      "at": "2026-12-16T14:29:54.558Z"
     }
   ],
   "archived_attempts": [
