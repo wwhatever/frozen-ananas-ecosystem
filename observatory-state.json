@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:17:36.482Z",
+  "updated_at": "2026-12-16T12:29:02.634Z",
   "runs": [
     {
       "id": "director-2026-12-16T12:16:26.242Z",
@@ -214,14 +214,17 @@
       "day": "2026-12-16",
       "at": "2026-12-16T12:16:26.242Z",
       "status": "completed"
-    },
+    }
+  ],
+  "next_due": null,
+  "archived_attempts": [
     {
       "id": "synthesis-2026-12-16T12:17:30.396Z",
       "kind": "synthesis",
       "day": "2026-12-16",
       "at": "2026-12-16T12:17:30.396Z",
-      "status": "completed"
+      "status": "completed",
+      "archive_reason": "v1 migration: allow initial v2 synthesis test"
     }
-  ],
-  "next_due": "2026-12-16T13:16:33.086Z"
+  ]
 }
