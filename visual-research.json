@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:20:14.025Z",
+  "updated_at": "2026-12-16T16:20:25.835Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -349,7 +349,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T16:20:14.025Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1093,6 +1093,32 @@
       "relevance": "The findings show that performance on temporal causal inference tasks can depend on task design and cue salience.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:50:04.696Z"
+    },
+    {
+      "id": "perception-20261216161916380-W3100542460",
+      "experiment_id": "perception-20261216161916380",
+      "work_id": "https://openalex.org/W3100542460",
+      "title": "Infants understand collaboration: Neural evidence for 9-month-olds’ attribution of shared goals to coordinated joint actions",
+      "year": 2020,
+      "url": "https://doi.org/10.1080/17470919.2020.1847730",
+      "observation": "In 9-month-old infants, a cortical response measured with functional near-infrared spectroscopy during observation of two agents acting simultaneously and in coordination was interpreted by the authors as evidence of shared-goal attribution.",
+      "limitations": "The evidence is an indirect neural measure from infants observing coordinated actions, not a verbal report elicited by a still image.",
+      "relevance": "It provides evidence relevant to whether observers interpret two agents' actions as serving one goal, but not to how often viewers will express that interpretation for this painting.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T16:20:25.835Z"
+    },
+    {
+      "id": "perception-20261216161916380-W4387375952",
+      "experiment_id": "perception-20261216161916380",
+      "work_id": "https://openalex.org/W4387375952",
+      "title": "Seeing social interactions",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.tics.2023.09.001",
+      "observation": "The review summarizes behavioral evidence that people can recognize social interactions efficiently and automatically.",
+      "limitations": "The abstract does not specify the behavioral tasks, stimuli, or effect sizes. Recognizing an interaction does not establish that an observer attributes a shared immediate goal.",
+      "relevance": "It supports distinguishing a reply that recognizes a social interaction from one that explicitly links both actions to the same task.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T16:20:25.835Z"
     }
   ],
   "findings": [
@@ -1777,6 +1803,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:50:17.667Z"
+    },
+    {
+      "id": "human-2026-12-16T16:20:14.025Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216161916380",
+      "query": "(\"joint action\" OR \"social interaction perception\") (\"shared goal\" OR \"goal inference\") (photographs OR \"static images\") (participants OR experiment)",
+      "reason": "Human experiments with still images can help distinguish seeing two people as interacting from inferring that their different actions serve one immediate goal. Open-ended descriptions are the closest match because they show whether viewers volunteer that inference without being asked about cooperation.",
+      "accepted": 2,
+      "at": "2026-12-16T16:20:25.835Z"
     }
   ],
   "archived_attempts": [
