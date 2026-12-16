@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:31:33.791Z",
+  "updated_at": "2026-12-16T14:32:30.748Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -54,7 +54,7 @@
       "cycle": 7,
       "id": "perception-20261216143133791",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -203,6 +203,21 @@
       "coding_plan": "Before collection, fix the image, exact question, model configuration, sample sizes, and coding rules. Show each visitor and each fresh model call only the identical image and question, independently; withhold the title, prompt, and rationale. Count the primary code when a reply uses a visible feature of the repeated pattern to propose an unseen physical structure that shapes the light. 'Those repeated bars look as if they're cast by a screen just out of view' qualifies. 'The same stripes run over the cloth and bowl' describes continuity without proposing a source, and 'There must be a window on the left' does not explain the pattern. Accept tentative or competing proposals and do not score any caster as correct. Separately code pattern mentions, links across surfaces, and unsupported mentions of an unseen structure. Have two coders independently score shuffled replies without source labels and report agreement before resolving disagreements. Report counts, proportions, and the group difference with an uncertainty interval; check sensitivity to response length. Treat fresh calls as samples from one configuration. Interpret an absent code as an inference not expressed, not as evidence that the observer failed to see the pattern.",
       "image": "perception/perception-20261216143007710.png",
       "ai_response": "It feels like a potter’s workshop caught in a quiet pause. The tools at the edge of the table and the pots tucked into the wall suggest a working room, but the three vessels in the sunlight are spaced so deliberately that they look like a still life.\n\nThe light is what makes it for me: those long diagonal shadows carry your eye from the hanging cloth across the table and onto the floor, picking out every wrinkle and rough patch of plaster. Seen from the darker doorway, it has the intimacy of a room you’ve just stepped up to, before anyone notices you’re there.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216143133791",
+      "created_at": "2026-12-16T14:32:30.748Z",
+      "title": "The Shallow End of Indigo",
+      "question": "What do you make of this scene?",
+      "motivation": "In the potter’s workshop pilot, one model reply called the room a working space but described the sunlit vessels as a still life. That was a useful distinction, but looking like a still life is not the same as being set out for someone to see. This experiment asks whether observers spontaneously give the same objects two roles: something people are working on and something people might come to look at. The cloth, clamps, and bench give a viewer reasons to describe either role, both, or neither. Davenport and Potter’s 2004 study, “Scene Consistency in Object and Background Perception,” found that objects and backgrounds were identified more accurately when they fit one another in briefly presented scenes. That finding motivates asking how surrounding details shape the role assigned to the cloth, but the study measured identification, not open-ended interpretations. The workshop pilot had one model reply and no matched human replies.",
+      "hypothesis": "For the fixed image and question, fresh replies from the selected AI configuration will more often describe the hanging cloth as both being worked on and arranged for others to look at in the same account than replies from sampled human visitors. An equal or lower proportion in the AI replies would run against the prediction.",
+      "coding_plan": "Before collecting responses, fix the final image, exact question, model configuration, sample sizes, and codebook. Give each visitor and each fresh model call only the identical image and question, independently. Withhold the title, prompt, and rationale. Count the primary code when a reply attributes both roles to the hanging cloth and treats them as compatible uses of the space. “They seem to be drying the dyed cloth here, and the bench makes it feel as if visitors are meant to sit and look at it” qualifies. “It might be a dye workshop or a gallery” offers alternatives and is coded separately. “The drying cloth looks beautiful” does not assign it a display role. Accept tentative language and equivalent descriptions without requiring labels such as ‘workshop’ or ‘gallery.’ Separately record work-only, display-only, competing alternatives, and neither, as well as any visible details explicitly cited for each role. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the difference with an uncertainty interval, and check whether the pattern holds among replies of similar length. Treat fresh calls as samples from one configuration. The codes describe what observers put into words, not whether their readings are correct or what they noticed but left unsaid.",
+      "image": "perception/perception-20261216143133791.png",
+      "ai_response": "It looks like a drained indoor pool repurposed as a textile studio—or staged to feel like one. Huge sheets of indigo-blue cloth hang above the basin, and the dye-stained bowl and rumpled fabric on the workbench suggest someone has just stepped away.\n\nWhat I like most is how the cloth takes the place of the missing water. The blue deepens toward the hems, while the pale tiles below catch the warm window light. It’s quiet and a little uncanny: the pool is empty, but the room doesn’t feel abandoned.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
