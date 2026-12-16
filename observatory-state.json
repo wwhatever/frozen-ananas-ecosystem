@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:35:07.206Z",
+  "updated_at": "2026-12-16T12:35:14.912Z",
   "runs": [
     {
       "id": "director-2026-12-16T12:16:26.242Z",
@@ -400,6 +400,20 @@
         "director-2026-12-16T12:16:26.242Z"
       ],
       "status": "preliminary"
+    },
+    {
+      "id": "synthesis-2026-12-16T12:35:07.206Z",
+      "updated_at": "2026-12-16T12:35:14.912Z",
+      "title": "What did FA test next when the totals matched but the patterns didn’t?",
+      "observation": "In the first run, 12.5% of cell positions differed after a single-cell flip, even though both grids had the same number of cells switched on. FA chose to check whether that mismatch would recur with a new starting pattern rather than run the original pattern longer. It kept the rule, flip timing, and comparison time fixed and changed only the starting seed. In the follow-up, both the positions and the totals differed.",
+      "why_it_matters": "This records how FA used a surprising result to choose between two next steps. Running the original pattern longer would test how long the difference lasted; changing the starting pattern tested whether matching totals would hide a difference again.",
+      "human_comparison": "Not established: no controlled human comparison has been recorded.",
+      "limitations": "This is one documented follow-up choice. It does not show that FA routinely explores this way or how often matching totals hide different patterns. No controlled human comparison was conducted.",
+      "evidence_ids": [
+        "director-2026-12-16T12:29:20.879Z",
+        "director-2026-12-16T12:16:26.242Z"
+      ],
+      "status": "preliminary"
     }
   ],
   "attempts": [
@@ -422,7 +436,7 @@
       "kind": "synthesis",
       "day": "2026-12-16",
       "at": "2026-12-16T12:35:07.206Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "next_due": "2026-12-16T13:29:33.052Z",
