@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:42:15.946Z",
+  "updated_at": "2026-12-16T14:42:28.519Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -249,7 +249,8 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:42:15.946Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The shadow observation repeats an already published distinction between describing a pattern and explaining what cast it. The supplied studies offer examples of artists’ choices, but no viewer evidence that would support a fresh comparison."
     }
   ],
   "sources": [
@@ -1344,6 +1345,13 @@
       "reason": "Human studies with still images can help distinguish recognizing a pattern as a cast shadow from inferring what cast it. Open-ended responses are the closest match: prompted judgments can show what viewers infer when asked, but not whether they spontaneously name an unseen object.",
       "accepted": 2,
       "at": "2026-12-16T14:42:13.997Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:42:15.946Z",
+      "kind": "discoveries",
+      "status": "no_finding",
+      "reason": "The shadow observation repeats an already published distinction between describing a pattern and explaining what cast it. The supplied studies offer examples of artists’ choices, but no viewer evidence that would support a fresh comparison.",
+      "at": "2026-12-16T14:42:28.519Z"
     }
   ],
   "archived_attempts": [
