@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:39:57.272Z",
+  "updated_at": "2026-12-16T13:40:10.623Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:39:57.272Z",
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T13:39:57.272Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -49,6 +49,45 @@
       "relevance": "The finding helps distinguish perceiving a coherent surface shape from deciding where that surface ends. Only explicitly expressed uncertainty about the latter qualifies under the proposed coding rule.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T13:28:54.534Z"
+    },
+    {
+      "id": "perception-20261216133852133-W4396972447",
+      "experiment_id": "perception-20261216133852133",
+      "work_id": "https://openalex.org/W4396972447",
+      "title": "Editorial: Perceptual organization in computer and biological vision",
+      "year": 2024,
+      "url": "https://doi.org/10.3389/fcomp.2024.1419831",
+      "observation": "The editorial summarizes human psychophysical results showing that observers can combine geometric and color cues to recover object contours.",
+      "limitations": "This is a secondary summary with limited methodological detail. The task concerned object boundaries, not spontaneous descriptions of a line spanning separate objects.",
+      "relevance": "The courtyard image combines two potentially reinforcing cues: shared blue color and approximate alignment. The finding does not predict whether observers will mention the relationship.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:40:10.623Z"
+    },
+    {
+      "id": "perception-20261216133852133-W2045583654",
+      "experiment_id": "perception-20261216133852133",
+      "work_id": "https://openalex.org/W2045583654",
+      "title": "New conditions on the role of color in perceptual organization and an extension to how color influences reading",
+      "year": 2014,
+      "url": "https://doi.org/10.2298/psi1403319p",
+      "observation": "In the conditions studied, color strongly influenced visual grouping, perceived shape, and how words were segmented in a reading task.",
+      "limitations": "The abstract does not report sample sizes or separate the effects of color from those of good continuation for each condition. It does not describe an open-ended scene task.",
+      "relevance": "Shared color is a plausible grouping cue for the separate accents, but mentioning several blue objects does not by itself establish that the observer described them as a line.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:40:10.623Z"
+    },
+    {
+      "id": "perception-20261216133852133-W3177793847",
+      "experiment_id": "perception-20261216133852133",
+      "work_id": "https://openalex.org/W3177793847",
+      "title": "Does perceptual grouping improve visuospatial working memory? Optimized processing or encoding bias",
+      "year": 2021,
+      "url": "https://doi.org/10.1007/s00426-021-01555-w",
+      "observation": "In a six-item visual memory task, color grouping improved change detection for grouped items and sometimes impaired it for ungrouped items. The bias was overridden when participants were told to ignore the grouped items.",
+      "limitations": "The outcome was change-detection accuracy in a cued memory task, not verbal reporting or perception of alignment in a natural scene.",
+      "relevance": "The effect of instructions supports withholding the grouping rationale. It also underscores why an unmentioned grouping should not be treated as evidence that the observer failed to notice it.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:40:10.623Z"
     }
   ],
   "findings": [
@@ -87,6 +126,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T13:30:09.197Z"
+    },
+    {
+      "id": "human-2026-12-16T13:39:57.272Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216133852133",
+      "query": "human psychophysics \"perceptual grouping\" \"color similarity\" (collinearity OR \"good continuation\") (depth OR \"natural scenes\")",
+      "reason": "Human experiments on color similarity, alignment, and depth can help explain when separate blue accents are perceived as one line, without assuming that viewers who see the line will mention it in an open-ended response.",
+      "accepted": 3,
+      "at": "2026-12-16T13:40:10.623Z"
     }
   ],
   "archived_attempts": [
