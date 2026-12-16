@@ -1,7 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:00:47.382Z",
-  "attempts": [],
+  "updated_at": "2026-12-16T13:19:09.483Z",
+  "attempts": [
+    {
+      "id": "perception-20261216131909483",
+      "day": "2026-12-16",
+      "status": "reserved"
+    }
+  ],
   "experiments": [
     {
       "id": "perception-20261216124528519",
