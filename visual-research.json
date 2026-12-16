@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:43:04.032Z",
+  "updated_at": "2026-12-16T13:43:19.009Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -14,7 +14,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T13:43:04.032Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -172,6 +172,25 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T13:43:04.032Z",
+      "updated_at": "2026-12-16T13:43:19.009Z",
+      "title": "What makes an empty scene feel recently occupied?",
+      "observation": "In the flooded room, the AI read the empty chairs as signs of a gathering and the ripples as signs of a recent disturbance: “we’ve arrived just after everyone left.” In the courtyard, it read the draped cloth as a sign that someone had “just stepped inside” and said the blurred stone made the view feel like a glimpse of a private moment.",
+      "human_perspective": "A 2009 study of spontaneous descriptions of complex pictures reported that people linked details scattered across a scene, sometimes through a shared idea rather than physical closeness.",
+      "why_it_matters": "A description can connect details by giving them roles in the same story. In these replies, the chairs suggest who might have been there, while the ripples suggest how recently. The courtyard reply builds a different story: the cloth suggests a brief absence, while the shaded viewpoint makes the viewer feel like an outsider looking in.",
+      "limitations": "There was one AI reply per image from the same model configuration and no human replies to either image. The published study used different pictures and did not test whether viewers inferred a recent departure. It offers indirect context for how descriptions link details, not a comparison of human and AI responses.",
+      "next_question": "If the ripples are removed but the chairs and ribbon stay the same, do independent viewers still mention a possible gathering but less often say it has just ended?",
+      "experiment_ids": [
+        "perception-20261216124528519",
+        "perception-20261216133852133"
+      ],
+      "source_ids": [
+        "perception-20261216133852133-W1608397996"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -215,6 +234,13 @@
       "reason": "Human studies that pair open-ended scene descriptions with gaze measurements can help interpret what viewers choose to mention and why not mentioning a blue line does not establish that they failed to notice it.",
       "accepted": 3,
       "at": "2026-12-16T13:42:49.430Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T13:43:04.032Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T13:43:19.009Z"
     }
   ],
   "archived_attempts": [
