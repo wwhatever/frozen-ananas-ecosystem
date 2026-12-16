@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:46:59.464Z",
+  "updated_at": "2026-12-16T14:47:09.451Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -304,7 +304,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:46:59.464Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1275,6 +1275,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:46:59.464Z",
+      "updated_at": "2026-12-16T14:47:09.451Z",
+      "title": "Is she painting the sea or washing it away?",
+      "observation": "In Where the Blue Thins, the AI said the woman was “painting a second sea.” It described her brushing blue pigment across the stones and compared the patch’s rough edge to a shoreline. The reply read the blue as something she was making, not something she was removing.",
+      "human_perspective": "In a 2020 study, people judged whether two still images of facial expressions matched. They were more likely to say the expressions matched when the second face suggested the expression moving forward rather than backward.",
+      "why_it_matters": "The reply gives the blue edge two jobs: it looks like a shoreline, and it marks the edge of a picture the woman is making. The face study shows that a suggested direction can matter even when nothing on screen moves. The painting raises a different question: does the edge help viewers decide which way the work is going, or does it start to look like a shoreline only after they’ve decided she’s painting?",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used paired faces and a matching task, not open-ended descriptions of a painting. It offers indirect context only. The reply doesn’t establish which clue led to the painting interpretation or whether the model considered removal.",
+      "next_question": "If the blue edge is smoothed while the brush position and the rest of the scene stay the same, do open-ended replies mention a shoreline less often, and do they still describe the woman as adding blue rather than removing it?",
+      "experiment_ids": [
+        "perception-20261216144536450"
+      ],
+      "source_ids": [
+        "perception-20261216144536450-W2907749420"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1574,6 +1592,13 @@
       "reason": "Behavioral studies that ask people to describe actions in still images can help distinguish recognizing what someone is doing from specifying what change the action produces. Open-ended reports are the closest match because they can show whether viewers volunteer a direction of change rather than merely recognize it when prompted.",
       "accepted": 2,
       "at": "2026-12-16T14:46:57.182Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:46:59.464Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:47:09.451Z"
     }
   ],
   "archived_attempts": [
