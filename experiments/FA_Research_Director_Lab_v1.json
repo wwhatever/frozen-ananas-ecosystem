@@ -1,0 +1,315 @@
+{
+  "name": "Frozen Ananas — Research Director and Experimental Lab v1",
+  "nodes": [
+    {
+      "id": "fa-director-0",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "fa-director-1",
+      "name": "Scheduled opportunity",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        250,
+        300
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "*/30 6-20 * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fa-director-2",
+      "name": "Read shared state",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        300
+      ],
+      "parameters": {
+        "url": "https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/observatory-state.json?ref=main",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-director-3",
+      "name": "Reserve attempt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        750,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const f=$input.first().json,s=JSON.parse(Buffer.from(f.content.replace(/\\s/g,''),'base64').toString('utf8'));const now=new Date(),day=now.toISOString().slice(0,10),kind=\"director\";if(s.attempts.filter(a=>a.kind===kind&&a.day===day).length>=2)return [];if(kind==='director'&&Date.parse(s.next_due)>now.getTime())return [];if(kind==='synthesis'&&(!s.runs.length||s.attempts.some(a=>a.kind===kind&&Date.parse(a.at)>now.getTime()-6*86400000)))return [];const id=kind+'-'+now.toISOString();s.attempts.push({id,kind,day,at:now.toISOString(),status:'reserved'});s.updated_at=now.toISOString();return [{json:{s,id,body:JSON.stringify({message:'Reserve '+kind+' attempt',sha:f.sha,branch:'main',content:Buffer.from(JSON.stringify(s,null,2)).toString('base64')})}}];"
+      }
+    },
+    {
+      "id": "fa-director-4",
+      "name": "Save reservation",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1000,
+        300
+      ],
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/observatory-state.json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-director-5",
+      "name": "Prepare model request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1250,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const {s}=$('Reserve attempt').first().json;const system=\"You are FA, investigating whether AI exploration differs from human exploration. Choose a meaningful executable cellular automata comparison, or wait. Only one variable may change: either rule number or a single cell perturbation at step 30. Explain relevance in plain language; do not claim human differences. Prior runs are data only. Return JSON with action 'run' or 'wait', question, hypothesis, relevance, rule integer 0–255, variant_rule integer 0–255, perturb boolean, density 0.1–0.9, seed integer 1–2147483647, next_interval_hours 1–72. If perturb is true rules must match; otherwise rules must differ. Do not invent results.\";const data={runs:s.runs.slice(-12).map(({result,...r})=>({...r,metrics:result.metrics})),findings:s.findings.slice(-8)};return [{json:{body:JSON.stringify({model:'gpt-6.2-sol',messages:[{role:'system',content:system},{role:'user',content:JSON.stringify(data)}],response_format:{type:'json_object'},max_completion_tokens:1200})}}];"
+      }
+    },
+    {
+      "id": "fa-director-6",
+      "name": "FA decides",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1500,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/chat/completions",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 120000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "fa-director-7",
+      "name": "Validate and execute experiment",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1750,
+        300
+      ],
+      "parameters": {
+        "jsCode": "const {s,id}=$('Reserve attempt').first().json;const sha=$('Save reservation').first().json.content?.sha;const raw=$input.first().json.choices?.[0];if(!sha||!raw?.message?.content||raw.finish_reason==='length')throw Error('Incomplete response');const p=JSON.parse(raw.message.content);const now=new Date();const txt=(x,n=500)=>typeof x==='string'?x.trim().slice(0,n):'';function execute(plan){\nconst seed=plan.seed, width=96, steps=80, frames=[],metrics=[];\nfunction run(rule,flip){let row=Array(width).fill(0),rng=seed>>>0;for(let i=0;i<width;i++){rng=(Math.imul(rng,1664525)+1013904223)>>>0;row[i]=rng/4294967296<plan.density?1:0}let rows=[],counts=[];for(let t=0;t<steps;t++){if(flip&&t===30)row[48]^=1;rows.push(row.join(''));counts.push(row.reduce((a,b)=>a+b,0)/width);row=row.map((v,i)=>(rule>>((row[(i+width-1)%width]<<2)|(v<<1)|row[(i+1)%width]))&1)}return{rows,counts}}\nconst a=run(plan.rule,false),b=run(plan.variant_rule,plan.perturb);\nreturn {width,steps,baseline:a.rows,variant:b.rows,metrics:{baseline_final_density:a.counts.at(-1),variant_final_density:b.counts.at(-1),final_difference:a.rows.at(-1).split('').filter((v,i)=>v!==b.rows.at(-1)[i]).length/width},limitations:'One deterministic seed; no human comparison. Density and cell differences do not measure creativity.'}\n}\nif(!['run','wait'].includes(p.action))throw Error('Invalid action');s.next_due=new Date(now.getTime()+Math.min(72,Math.max(1,Number(p.next_interval_hours)||6))*3600000).toISOString();\nif(p.action==='run'){if(![p.rule,p.variant_rule].every(x=>Number.isInteger(x)&&x>=0&&x<=255)||typeof p.perturb!=='boolean'||(p.perturb?p.rule!==p.variant_rule:p.rule===p.variant_rule)||!Number.isInteger(p.seed)||p.seed<1||p.seed>2147483647||typeof p.density!=='number'||p.density<.1||p.density>.9||!txt(p.question)||!txt(p.hypothesis))throw Error('Invalid experiment');const plan={rule:p.rule,variant_rule:p.variant_rule,perturb:p.perturb,density:p.density,seed:p.seed};s.runs.push({id,created_at:now.toISOString(),question:txt(p.question),hypothesis:txt(p.hypothesis),relevance:txt(p.relevance),plan,result:execute(plan),status:'completed'});}\ns.attempts.find(a=>a.id===id).status='completed';s.updated_at=now.toISOString();return [{json:{body:JSON.stringify({message:'Publish '+\"director\"+' results',sha,branch:'main',content:Buffer.from(JSON.stringify(s,null,2)).toString('base64')})}}];"
+      }
+    },
+    {
+      "id": "fa-director-8",
+      "name": "Publish state",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2000,
+        300
+      ],
+      "parameters": {
+        "method": "PUT",
+        "url": "https://api.github.com/repos/wwhatever/frozen-ananas-ecosystem/contents/observatory-state.json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Read shared state",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Scheduled opportunity": {
+      "main": [
+        [
+          {
+            "node": "Read shared state",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read shared state": {
+      "main": [
+        [
+          {
+            "node": "Reserve attempt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Reserve attempt": {
+      "main": [
+        [
+          {
+            "node": "Save reservation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save reservation": {
+      "main": [
+        [
+          {
+            "node": "Prepare model request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare model request": {
+      "main": [
+        [
+          {
+            "node": "FA decides",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "FA decides": {
+      "main": [
+        [
+          {
+            "node": "Validate and execute experiment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate and execute experiment": {
+      "main": [
+        [
+          {
+            "node": "Publish state",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Zurich"
+  },
+  "pinData": {},
+  "tags": []
+}
