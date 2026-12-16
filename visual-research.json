@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:40:49.719Z",
+  "updated_at": "2026-12-16T14:41:02.535Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -231,7 +231,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:40:49.719Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1031,6 +1031,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:40:49.719Z",
+      "updated_at": "2026-12-16T14:41:02.535Z",
+      "title": "Does one curve make it a joint effort?",
+      "observation": "The AI described two people laying pale, shell-like discs in one broad curve. It said the deliberate spacing made it wonder whether they were “sorting a catch or marking something.” The reply put both figures to work on the same visible pattern but left what they were trying to accomplish open.",
+      "human_perspective": "In a 2020 study, nine-month-old infants watched two agents coordinate their actions toward the same goal. The researchers interpreted the infants’ brain responses as evidence that they registered a shared goal.",
+      "why_it_matters": "The painting gives the figures a single curve but doesn’t show how they coordinated, if they did. The reply reads the spacing as deliberate without settling what the curve is for. The infant study offers a useful contrast: its observers saw actions unfold together, while a viewer of the painting has to work backward from the arrangement.",
+      "limitations": "This is one AI reply from one model configuration, and no people responded to the same painting. The infant study used different stimuli and measured brain responses to observed actions, not what viewers say about a still scene. It provides indirect context, not evidence of an AI–human difference.",
+      "next_question": "If the discs form two separate arcs, one near each figure, instead of one continuous curve, do open-ended replies less often describe the figures as working together while still describing both as laying discs?",
+      "experiment_ids": [
+        "perception-20261216143927084"
+      ],
+      "source_ids": [
+        "perception-20261216143927084-W3100542460"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1266,6 +1284,13 @@
       "reason": "Human observer studies can help identify which cues make two people’s actions look like contributions to a shared goal rather than similar actions performed independently. Still-image studies are the closest match, but prompted judgments cannot establish how often viewers volunteer a shared-task interpretation.",
       "accepted": 3,
       "at": "2026-12-16T14:40:47.744Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:40:49.719Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:41:02.535Z"
     }
   ],
   "archived_attempts": [
