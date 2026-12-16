@@ -1,8 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": null,
+  "updated_at": "2026-12-16T12:16:26.242Z",
   "runs": [],
   "findings": [],
-  "attempts": [],
+  "attempts": [
+    {
+      "id": "director-2026-12-16T12:16:26.242Z",
+      "kind": "director",
+      "day": "2026-12-16",
+      "at": "2026-12-16T12:16:26.242Z",
+      "status": "reserved"
+    }
+  ],
   "next_due": null
 }
