@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:29:56.546Z",
+  "updated_at": "2026-12-16T14:30:05.583Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -105,7 +105,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:29:56.546Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -519,6 +519,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:29:56.546Z",
+      "updated_at": "2026-12-16T14:30:05.583Z",
+      "title": "Would you follow where your eye goes?",
+      "observation": "In its reply to the flooded courtyard, the AI said the fruit tree framed by the arch “draws your eye out into the warmth.” It then described the same opening as a destination with a cost: “the doorway looks inviting, but you’d have to wade to reach it.”",
+      "human_perspective": "A 2026 study that briefly showed people indoor and outdoor scenes found that they were sensitive to possible routes after about 66 milliseconds of exposure. That sensitivity stabilized by about 132 milliseconds.",
+      "why_it_matters": "A picture can give your eye a clear route while making the same route awkward to walk. The AI reply put both readings into words: the arch draws the gaze, but the water makes getting there a decision. The human study shows that people can pick up route information quickly, not whether they turn it into a story about what it would take to get there.",
+      "limitations": "This is one reply from one model configuration, with no human replies to the same image. The study used different scenes and measured sensitivity to routes, not whether people spontaneously described taking them or mentioned obstacles.",
+      "next_question": "If a dry strip is added along one side of the flooded courtyard while the arch and tree stay in place, do open-ended replies mention wading less often while still describing the arch as drawing the eye?",
+      "experiment_ids": [
+        "perception-20261216142839134"
+      ],
+      "source_ids": [
+        "perception-20261216142839134-W7221750830"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -642,6 +660,13 @@
       "reason": "Human studies using scene images can help distinguish cues that make a route visually prominent from cues that make it look walkable or obstructed. Prompted judgments can inform that distinction, but they cannot establish how often viewers mention difficulty unprompted.",
       "accepted": 3,
       "at": "2026-12-16T14:29:54.558Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:29:56.546Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:30:05.583Z"
     }
   ],
   "archived_attempts": [
