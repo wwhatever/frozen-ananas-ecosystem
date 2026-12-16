@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:25:41.082Z",
+  "updated_at": "2026-12-16T14:26:38.147Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -26,7 +26,7 @@
       "cycle": 3,
       "id": "perception-20261216142541082",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -115,6 +115,21 @@
       "coding_plan": "Before collection, fix the image, question, model configuration, sample sizes, and coding rules. Show each visitor and each fresh model call only the same image and question, independently; withhold the title, prompt, and rationale. Mark the primary code when a reply explicitly uses a nearby visible feature to locate the view relative to the scene beyond it. “It feels like I'm looking out from behind that dark wall” qualifies, as does an equivalent description of the viewpoint without first-person language. “The dark wall frames the terraces” does not locate the view; “I've just arrived” does not tie a position to a visible feature. Code those compositional and narrative readings separately, along with response length. Have two coders independently score shuffled replies without source labels, report agreement before resolving disagreements, and compare proportions with sample sizes and uncertainty intervals. Check whether the pattern holds among replies of similar length. Treat fresh calls as samples from one model configuration. The codes describe what each reply expresses, not where the observer looked or whether a proposed viewing position is correct.",
       "image": "perception/perception-20261216142408875.png",
       "ai_response": "It feels like a quiet moment just after rain on a Mediterranean hillside terrace. The olive trees, tall cypresses, and weathered stone give it a Tuscan feel, but what catches my eye is the shallow bowls reflecting the sky. They echo the sliver of water way off in the valley.\n\nThe dark wall on the left makes it feel as though you’re peeking out from a doorway. Your eye goes from the wet flagstones up the ivy-lined steps and then out to those misty hills. It’s peaceful, but there’s a little drama in the way the sunlight breaks through.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216142541082",
+      "created_at": "2026-12-16T14:26:38.147Z",
+      "title": "Salt in Low Light",
+      "question": "What do you make of this scene?",
+      "motivation": "In the waterline pilot, one model reply compared different parts of the mesh to a fishing net and a sail. In the terrace pilot, another reply connected two distant features within the scene: the reflective bowls and a sliver of water in the valley. Those observations suggest a distinction the earlier experiments did not test: when does an observer go beyond a local resemblance and use one analogy to connect several parts of a scene? The salt flat offers branching, repetition, and layering without specifying what those forms might resemble. The 2009 human study 'How we focus attention in picture viewing, picture description, and during mental imagery' reported that people sometimes linked scattered details through a shared idea in spontaneous descriptions. That finding motivates looking for a shared analogy, but it does not establish how often one will appear here. The pilots yielded individual model replies and no matched human responses.",
+      "hypothesis": "For this image and question, fresh replies from the selected AI configuration will more often use a single analogy to connect at least two distinct visible features than replies from the sampled human visitors. An equal or lower observed proportion in the model replies would run against the prediction.",
+      "coding_plan": "Before collection, fix the final image, question, model configuration, sample sizes, and coding rules. Show each visitor and each fresh model call only the identical image and question, independently, without the title or rationale. Count a reply as positive if it maps at least two distinct visible features to different parts or roles in the same comparison. For example, 'The pools are like islands, and the thin channels are routes between them on a map' qualifies. 'It looks like a map' alone does not, nor does 'The pools look like beads and the crust looks like pastry,' which makes two unrelated comparisons. Accept any comparison domain and count tentative language; do not judge whether the analogy is accurate. Separately code one-feature analogies, comparisons between features within the scene, and response length. Have two coders independently score shuffled replies without source labels and report agreement before resolving disagreements. Report sample sizes, proportions, and the difference with an uncertainty interval; check whether the pattern persists among replies of similar length. Treat fresh calls as samples from one model configuration and limit conclusions to what these replies expressed, not what observers privately saw.",
+      "image": "perception/perception-20261216142541082.png",
+      "ai_response": "It looks like a salt flat or a mineral-crusted shoreline, with dark pools interrupting the pale, cracked surface. The low, peach-colored light catches the brittle layers in the foreground, while the pools look almost ink-blue by contrast.\n\nWhat makes it feel otherworldly is the lack of a clear scale: the pools could be puddles a few steps away or lakes seen from above. Their diagonal trail pulls your eye through an otherwise still, quiet scene.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
