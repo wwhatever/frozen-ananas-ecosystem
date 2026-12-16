@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:45:18.715Z",
+  "updated_at": "2026-12-16T14:45:34.420Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -286,7 +286,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:45:18.715Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1213,6 +1213,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:45:18.715Z",
+      "updated_at": "2026-12-16T14:45:34.420Z",
+      "title": "When does a stage start to look like a greenhouse?",
+      "observation": "The AI read the stage as a makeshift greenhouse, citing the hose and watering can as signs that the theater had been repurposed rather than abandoned. But it still described the light from the tall windows as “natural stage lighting.” In its account, the theater had lost its audience, yet the stage still presented something: the trees.",
+      "human_perspective": "In a 2023 online study, 120 people viewed paintings, and pairing the paintings with music shifted ratings on three of five scales. The study reported that 93 participants noticed new qualities, such as movement or self-expression, when listening.",
+      "why_it_matters": "The hose and watering can helped the reply tell a new story about what the room was for without erasing what made it look theatrical. The music study offers a separate example of how added context can bring out a new reading while the painted details stay the same. That raises a concrete question: could a theatrical soundtrack make the same trees read as scenery for a show rather than plants in a repurposed room?",
+      "limitations": "This is one AI reply, with no human replies to the same painting. The study used different paintings and measured ratings and perceived qualities, not whether viewers inferred a change in a room’s use. It offers indirect context only.",
+      "next_question": "If viewers are randomly assigned to see the same painting in silence or with music resembling a theater overture, do their open-ended replies more often call the trees scenery for a show rather than plants being tended in a former theater?",
+      "experiment_ids": [
+        "perception-20261216144401178"
+      ],
+      "source_ids": [
+        "perception-20261216144401178-W4320731854"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1496,6 +1514,13 @@
       "reason": "Human studies using open-ended responses to a single image can help distinguish viewers who spontaneously infer how a scene came to be from those who explain its unusual details through a single present-day activity. Prompted judgments can show whether viewers find a backstory plausible, but not whether they volunteer one.",
       "accepted": 2,
       "at": "2026-12-16T14:45:15.965Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:45:18.715Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:45:34.420Z"
     }
   ],
   "archived_attempts": [
