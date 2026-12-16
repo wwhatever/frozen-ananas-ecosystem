@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:40:41.455Z",
+  "updated_at": "2026-12-16T13:40:50.537Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:39:57.272Z",
@@ -14,7 +14,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T13:40:41.455Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -115,6 +115,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T13:40:41.455Z",
+      "updated_at": "2026-12-16T13:40:50.537Z",
+      "title": "When do touches of blue become a line?",
+      "observation": "The AI mentioned the blue tiles and draped cloth together, saying both stood out against the warm brick and terracotta. It didn’t describe them as a line or path. Instead, it singled out the cloth as a clue that someone might have just stepped inside.",
+      "human_perspective": "A 2014 study reported that color influenced which visual elements people grouped together and what shapes they perceived. The study did not ask people to describe a courtyard or trace a line across separate objects.",
+      "why_it_matters": "Two objects can stand out for the same reason without being described as parts of the same shape. In this reply, blue linked the tiles and cloth by contrast with their surroundings, but the cloth took on a different role when the AI started telling a story about the scene.",
+      "limitations": "This is one reply from one model configuration, with no human responses to the same image. The published study used different stimuli and tasks, so it offers indirect context only. The reply doesn’t tell us whether the model noticed the alignment but left it unmentioned.",
+      "next_question": "If the blue accents are moved out of alignment while their color and contrast stay the same, do open-ended replies mention a line or path less often while still mentioning the blue objects together?",
+      "experiment_ids": [
+        "perception-20261216133852133"
+      ],
+      "source_ids": [
+        "perception-20261216133852133-W2045583654"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -142,6 +160,13 @@
       "reason": "Human experiments on color similarity, alignment, and depth can help explain when separate blue accents are perceived as one line, without assuming that viewers who see the line will mention it in an open-ended response.",
       "accepted": 3,
       "at": "2026-12-16T13:40:10.623Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T13:40:41.455Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T13:40:50.537Z"
     }
   ],
   "archived_attempts": [
