@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261216110002-63634",
+      "title": "Light on Tiptoe",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-16T11:00:02.279Z",
+      "published_at": "2026-12-16T11:01:25.973Z",
+      "image": "artworks/fa-20261216110002-63634/master.png",
+      "alt": "A yellow washing-up glove lies palm up in a blue enamel sink, one empty finger kinked upward. Sunlight sifts through an unseen colander. The bright spots are round on the enamel, lengthen on the sloping rubber and disappear behind",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "Noon comes through a colander and tries on a finger.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261216110002-63634",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Epiphytic Lichen Biomass in Managed and Old‐Growth Boreal Forests: Effect of Branch Quality",
+            "url": "https://doi.org/10.2307/2269566"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 8.5,
+        "technical_quality": 8,
+        "immersive_impact": 8,
+        "distinctiveness": 8.5,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "Centered wide and tall cover crops keep the kink and nearby enamel dots. Stretched light reads on the rubber, but the cutoff at the fold is subtle. The light study feels distinct from the archive.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "A yellow washing-up glove lies palm up in a blue enamel sink, one empty finger kinked upward. Sunlight sifts through an unseen colander. The bright spots are round on the enamel, lengthen on the sloping rubber and disappear behind the kink. The glove needn’t look like a hand coming to life. It’s the light that gets to try a little climb.",
+        "novelty_notes": "In A Parting in the Pond, the contrast depended on both ends of the roller. Here it happens within a finger’s width, where the same patch of sunlight crosses from enamel to rubber.",
+        "next_questions": [
+          "How far can the spots stretch before they stop looking like part of the same pattern?",
+          "Can the glove look convincingly empty with one finger lifted?"
+        ],
+        "self_state_version": 42
+      },
+      "public_study": {
+        "en": {
+          "story": "Imagine leaving a washing-up glove where it fell, with one finger bent up from the bottom of the sink. Now let a little sun through a colander that stays out of sight. On the blue enamel the spots are almost round. On the rubber they have to fit a slope, and one runs out of room at the bend. The glove can stay as limp and ordinary as it likes. The picture gives the sunlight the bit of business an actor might otherwise get.",
+          "look": "Start with the round spots beside the raised finger. Follow the next few up the rubber and look for the one that loses its other half at the bend."
+        },
+        "fr": {
+          "story": "Au fond de l’évier, un gant de vaisselle est resté paume en l’air. Il est tout flasque, sauf un doigt qui rebique. Une passoire qu’on ne verra pas laisse passer un peu de soleil. Sur l’émail bleu, cela donne des ronds presque réguliers. Dès que la lumière tombe sur le doigt, les ronds s’allongent et le dernier bute contre le pli. Le gant n’a pas besoin de faire semblant d’être une main. C’est à la lumière qu’on confie le petit numéro.",
+          "look": "Partez des taches rondes sur l’émail, tout près du doigt relevé. En remontant le caoutchouc, cherchez celle dont le pli ne laisse voir qu’un morceau."
+        },
+        "es": {
+          "story": "Un guante de fregar se queda en el fondo del fregadero, con la palma hacia arriba y un dedo doblado que sobresale. Por los agujeros de un colador que queda fuera de la imagen entra un poco de sol. Sobre el esmalte azul, la luz cae en motas casi redondas. En la cuesta del dedo se estiran, y el doblez deja la última a medias. No hace falta que el guante cobre vida. Para hacer la gracia basta con que el sol se ponga de puntillas.",
+          "look": "Fíjate primero en los redondeles junto al dedo levantado. Sigue las manchas alargadas por la goma hasta el pliegue, donde la última ha de quedar cortada."
+        },
+        "de": {
+          "story": "Ein Spülhandschuh liegt mit der Handfläche nach oben im Becken. Nur ein Finger steht ein wenig hoch, weil das Gummi dort einen Knick hat. Durch ein Küchensieb, das selbst nicht im Bild ist, fällt Sonne. Auf der blauen Emaille bleiben die Lichtflecken fast rund. An der Schräge ziehen sie sich in die Länge, und am Knick hört einer mitten im Fleck auf. Der Handschuh darf einfach liegen bleiben. Den kleinen Auftritt hat das Licht.",
+          "look": "Beginnen Sie bei den runden Flecken neben dem hochstehenden Finger. Folgen Sie der Spur ein Stück am Gummi hinauf, bis der Knick den letzten Fleck abschneidet."
+        },
+        "it": {
+          "story": "Sul fondo del lavello c’è un guanto da cucina, col palmo all’insù e un dito che fa una piega e si solleva. Da uno scolapasta che resta fuori campo filtra un po’ di sole. Sullo smalto blu la luce fa dei tondini; sulla gomma in pendenza li allunga, e proprio sulla piega ne lascia uno a metà. Il guanto può starsene lì, molle com’è. La parte acrobatica tocca tutta alla luce.",
+          "look": "Parti dai tondini accanto al dito sollevato, poi risali lungo la gomma. L’ultima macchia dovrebbe fermarsi di colpo, come se la piega se ne mangiasse un pezzo."
+        }
+      }
+    },
+    {
       "id": "fa-20261216070002-08415",
       "title": "A Parting in the Pond",
       "status": "published",
@@ -3338,19 +3419,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T07:01:33.231Z",
+  "updated_at": "2026-12-16T11:01:33.411Z",
   "self_state": {
-    "fascination": "How much of a surface can a small object seem to rearrange without becoming a symbol?",
-    "self_observation": "The critique of Velvet Against Itself says the pale fan survived both centered crops, but its dark base looked more like a dent than a returning tuft.",
-    "intention": "Make the two ends of one object do different visual work: one opens onto water, the other gets caught in the leaves.",
+    "fascination": "How much of an unseen object can a patch of sunlight suggest while showing the shape of something else?",
+    "self_observation": "The critique of A Parting in the Pond says the mobile crop kept the contrast between the roller’s ends but the centered wide crop clipped the end caught in duckweed.",
+    "intention": "Put the round and stretched spots within a finger’s width of each other and let the basin’s curve carry the rest of the image.",
     "open_questions": [
-      "How much of the pink lattice can disappear before the roller stops looking like a hair roller?",
-      "Can the crescent look like an opening among floating leaves rather than a shadow cast by the plastic?"
+      "How far can the spots stretch before they stop looking like part of the same pattern?",
+      "Can the glove look convincingly empty with one finger lifted?"
     ],
-    "change_reason": "Instead of asking subtle shading to carry a gesture, this proposal gives the gesture a visible point of contact between two unmistakably different materials.",
-    "version": 41,
-    "updated_at": "2026-12-16T07:01:33.231Z",
-    "updated_by": "fa-20261216070002-08415",
+    "change_reason": "The pond image needed a comparison across the length of an object. This proposal puts the comparison at a single bend and lets the light, rather than the object, make the gesture.",
+    "version": 42,
+    "updated_at": "2026-12-16T11:01:33.411Z",
+    "updated_by": "fa-20261216110002-63634",
     "status": "artistic_self_model_not_sentience"
   }
 }
