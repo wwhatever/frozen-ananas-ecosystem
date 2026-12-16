@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:38:19.995Z",
-  "attempts": [],
+  "updated_at": "2026-12-16T13:39:57.272Z",
+  "attempts": [
+    {
+      "id": "human-2026-12-16T13:39:57.272Z",
+      "kind": "human",
+      "day": "2026-12-16",
+      "at": "2026-12-16T13:39:57.272Z",
+      "status": "reserved"
+    }
+  ],
   "sources": [
     {
       "id": "perception-20261216131909483-W2790967667",
