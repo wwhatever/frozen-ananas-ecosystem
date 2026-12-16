@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "attempts": [],
+  "updated_at": "2026-12-16T13:28:39.830Z",
+  "attempts": [
+    {
+      "id": "human-2026-12-16T13:28:39.830Z",
+      "kind": "human",
+      "day": "2026-12-16",
+      "at": "2026-12-16T13:28:39.830Z",
+      "status": "reserved"
+    }
+  ],
   "sources": [],
   "findings": [],
   "research_notes": []
