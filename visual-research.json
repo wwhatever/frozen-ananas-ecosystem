@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:35:31.509Z",
+  "updated_at": "2026-12-16T14:35:45.009Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -168,7 +168,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:35:31.509Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -587,6 +587,45 @@
       "relevance": "Distinguishes an effect of apparent causal history on visual attention from the explicit patch-to-seat link required by the experiment’s primary code.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:34:14.340Z"
+    },
+    {
+      "id": "perception-20261216143430151-W3207625243",
+      "experiment_id": "perception-20261216143430151",
+      "work_id": "https://openalex.org/W3207625243",
+      "title": "Pupil responses to implied motion in figurative and abstract paintings",
+      "year": 2021,
+      "url": "https://doi.org/10.1371/journal.pone.0258490",
+      "observation": "Viewers could interpret the same painting as still or dynamic, and pupil responses varied with those interpretations.",
+      "limitations": "The study used motion ratings and pupil measurements, not open-ended descriptions. It did not test whether one viewer spontaneously offers opposite directions for the same material.",
+      "relevance": "Supports distinguishing whether a reply mentions motion at all from whether it offers gathering and dispersal as alternatives.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:35:45.009Z"
+    },
+    {
+      "id": "perception-20261216143430151-W2105173197",
+      "experiment_id": "perception-20261216143430151",
+      "work_id": "https://openalex.org/W2105173197",
+      "title": "Inferring the direction of implied motion depends on visual awareness",
+      "year": 2014,
+      "url": "https://doi.org/10.1167/14.4.4",
+      "observation": "In human observers, visible still images implying motion biased responses to subsequent moving probes, whereas images suppressed from awareness did not produce that directional adaptation effect.",
+      "limitations": "The experiment measured adaptation to directional cues, not spontaneous descriptions or competing interpretations of a single scene.",
+      "relevance": "Shows that directional information in still images can affect human responses, but does not establish that viewers will verbalize a direction or entertain its opposite.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:35:45.009Z"
+    },
+    {
+      "id": "perception-20261216143430151-W3196099071",
+      "experiment_id": "perception-20261216143430151",
+      "work_id": "https://openalex.org/W3196099071",
+      "title": "The implied motion aftereffect changes decisions, but not confidence",
+      "year": 2021,
+      "url": "https://doi.org/10.3758/s13414-021-02331-z",
+      "observation": "After viewing still images depicting movement, participants' direction judgments shifted without a corresponding change in confidence. Real-motion exposure changed both measures.",
+      "limitations": "The task measured judgments about subsequent direction signals, not descriptions of the still images themselves. The authors interpreted the implied-motion result as a decision bias rather than a perceptual change.",
+      "relevance": "Reinforces the distinction between a measured response and what a viewer privately perceived; it does not predict how often people will express both readings.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:35:45.009Z"
     }
   ],
   "findings": [
@@ -949,6 +988,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:34:28.154Z"
+    },
+    {
+      "id": "human-2026-12-16T14:35:31.509Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216143430151",
+      "query": "\"implied motion\" (\"motion direction\" OR ambiguity) (\"static images\" OR paintings) (participants OR psychophysics)",
+      "reason": "Human experiments on implied motion can help distinguish seeing motion in a still image from inferring which way it goes. Direction judgments can reveal which cues favor gathering or dispersal, but open-ended descriptions are needed to estimate how often viewers spontaneously offer both readings.",
+      "accepted": 3,
+      "at": "2026-12-16T14:35:45.009Z"
     }
   ],
   "archived_attempts": [
