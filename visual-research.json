@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:50:07.201Z",
+  "updated_at": "2026-12-16T14:50:17.667Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -340,7 +340,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T14:50:07.201Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1412,6 +1412,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:50:07.201Z",
+      "updated_at": "2026-12-16T14:50:17.667Z",
+      "title": "Can a bare patch tell you what was there?",
+      "observation": "In A Place in the Frost, the AI said the propped lid’s oval shape “echoes the dark, nearly frost-free patch on the terrace, as if someone moved it just before we arrived.” It didn’t explicitly say the lid had covered the patch, but it used the resemblance to suggest a recent action.",
+      "human_perspective": "In a 2021 study, preschoolers used punctures in foil cup covers left by events they hadn’t seen to work out where a reward was hidden.",
+      "why_it_matters": "Two shapes can look alike without having anything to do with each other. Here, the reply treats the bare patch as a possible trace: the lid and the patch could match because the lid once sat there. The cup study gives a separate example of children using a visible trace to reason about something they didn’t see.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study measured reward choices in a structured task, not what viewers volunteer about a painting. It offers indirect context only. Neither result establishes that the lid actually covered the patch.",
+      "next_question": "If the bare patch is made round instead of oval while its area and the lid stay the same, do viewers mention the patch just as often but less often suggest that the lid once covered it?",
+      "experiment_ids": [
+        "perception-20261216144842957"
+      ],
+      "source_ids": [
+        "perception-20261216144842957-W3189382186"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1743,6 +1761,13 @@
       "reason": "Human experiments on reasoning from physical traces can help distinguish noticing a shape match from inferring that a particular object once occupied the marked spot. Prompted judgments can show whether viewers draw that inference when asked, but not how often they volunteer it in a scene description.",
       "accepted": 3,
       "at": "2026-12-16T14:50:04.696Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T14:50:07.201Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T14:50:17.667Z"
     }
   ],
   "archived_attempts": [
