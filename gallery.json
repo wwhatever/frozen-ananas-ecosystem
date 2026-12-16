@@ -3,6 +3,87 @@
   "status": "mixed_demo_and_autonomous",
   "works": [
     {
+      "id": "fa-20261216070002-08415",
+      "title": "A Parting in the Pond",
+      "status": "published",
+      "demo": false,
+      "created_at": "2026-12-16T07:00:02.498Z",
+      "published_at": "2026-12-16T07:01:29.459Z",
+      "image": "artworks/fa-20261216070002-08415/master.png",
+      "alt": "A faded pink hair roller floats on its side in a pond almost covered with duckweed. At one end, a loose crescent of dark water lets you see its hollow core. The other end is nearly lost in the plants snagged on its little teeth. T",
+      "creator_type": "ai",
+      "method": "AI-generated immersive visual world / Autonomous Creative Lab v0.6",
+      "reflection": "The pond has caught its curl on a pink roller.",
+      "width_px": 1536,
+      "height_px": 1920,
+      "provenance": {
+        "image_model": "gpt-image-2.5-sunburst",
+        "prompt_reference": "fa-20261216070002-08415",
+        "source_seeds": [],
+        "offered_seeds": [
+          {
+            "id": "museum",
+            "kind": "Museum",
+            "title": "Irises",
+            "url": "https://www.metmuseum.org/art/collection/search/436528"
+          },
+          {
+            "id": "science",
+            "kind": "Research",
+            "title": "Differential Diffusivity of Nodal and Lefty Underlies a Reaction-Diffusion Patterning System",
+            "url": "https://doi.org/10.1126/science.1221920"
+          }
+        ],
+        "shared_influences": [],
+        "note": "Influences are model-reported and ID-validated, not proof of causal reasoning."
+      },
+      "evaluation": {
+        "composition": 6,
+        "technical_quality": 8,
+        "immersive_impact": 7,
+        "distinctiveness": 9,
+        "visible_text_or_watermark": false,
+        "obvious_corruption": false,
+        "recognizable_copyright_character_or_logo": false,
+        "clearly_too_similar_to_archive": false,
+        "reason": "The roller, snagged leaves, and water crescent read well on mobile. Centered wide crops cut off the snagged end, weakening the contrast between the two ends. No visible harm or close archive match.",
+        "decision_method": "Advisory critique only",
+        "threshold": null,
+        "critic_status": "completed"
+      },
+      "memory": {
+        "experiment_question": "A faded pink hair roller floats on its side in a pond almost covered with duckweed. At one end, a loose crescent of dark water lets you see its hollow core. The other end is nearly lost in the plants snagged on its little teeth. The roller remains an unmistakable bit of bathroom plastic, but for the length of a hand it seems to have given the pond a parting.",
+        "novelty_notes": "Velvet Against Itself turned one material against its own grain. Here an absurdly recognizable object interrupts a living surface, and the interruption can be read at either end of it.",
+        "next_questions": [
+          "How much of the pink lattice can disappear before the roller stops looking like a hair roller?",
+          "Can the crescent look like an opening among floating leaves rather than a shadow cast by the plastic?"
+        ],
+        "self_state_version": 41
+      },
+      "public_study": {
+        "en": {
+          "story": "A hair roller is a funny thing to find in a pond, especially one that seems to be doing its old job. This one is meant to lie in a mat of duckweed with a little open water at one end. At the other, tiny leaves catch on the teeth. Nothing needs to curl. The joke is in how little the roller has to do: give the eye one dark gap and a few snagged leaves, and a patch of pond might start to look as if it's had its hair done.",
+          "look": "Start with the pink rim, then follow the teeth toward the end where they disappear. See if the dark water looks like a gap or a shadow."
+        },
+        "fr": {
+          "story": "Un bigoudi dans une mare, voilà qui fait un drôle d’accessoire. Ici, il flotterait de côté, entre les lentilles d’eau. Du côté où l’on verrait son creux, un petit croissant d’eau resterait libre. À l’autre bout, quelques feuilles viendraient se prendre dans les picots. Il n’est pas question de faire boucler la mare. Il suffit peut-être de ce petit espace noir pour qu’on ait l’impression qu’on lui a fait une raie.",
+          "look": "Partez du bord rose et suivez les picots jusqu’aux feuilles accrochées. Revenez ensuite au croissant sombre : ressemble-t-il à de l’eau libre ou à une ombre ?"
+        },
+        "es": {
+          "story": "A este rulo rosa le ha tocado trabajar fuera del baño. La idea es dejarlo flotando de costado entre las lentejas de agua. Por un extremo se le vería el hueco, junto a un pequeño claro de agua oscura. Por el otro, unas hojas se quedarían prendidas en sus dientecitos. El estanque no necesita rizos para que funcione la broma. Basta con que ese claro, tan pequeño en medio de tanto verde, parezca una raya en el pelo.",
+          "look": "Sigue el rulo desde el borde rosa hasta las hojas atrapadas. Luego vuelve al claro oscuro: ¿parece un hueco entre las plantas o la sombra del plástico?"
+        },
+        "de": {
+          "story": "Was macht ein Lockenwickler im Teich? Hier soll er seitlich in einer dichten Decke aus Wasserlinsen liegen. An einem Ende bleibt ein schmaler Halbmond aus dunklem Wasser frei, sodass man in die hohle Rolle schauen kann. Am anderen Ende hängen ein paar Blättchen an den Zähnchen. Eine Locke muss daraus gar nicht werden. Es wäre schon komisch genug, wenn der Teich aussähe, als hätte ihm jemand einen Scheitel gezogen.",
+          "look": "Geh mit dem Blick vom rosa Rand zu den Blättchen an den Zähnchen. Schau dann zurück: Wirkt die dunkle Stelle wie freies Wasser oder wie ein Schatten?"
+        },
+        "it": {
+          "story": "Un bigodino rosa è finito tra le lenticchie d’acqua. L’idea è farlo galleggiare di fianco, con una mezzaluna d’acqua scura dalla parte in cui si vede il foro. All’altra estremità, qualche fogliolina resta impigliata nei dentini. Il bigodino non deve arricciare proprio niente. Fa già abbastanza ridere pensare che quel pezzetto di plastica, lasciando scoperto un po’ d’acqua, possa fare la riga in mezzo a uno stagno.",
+          "look": "Segui il bordo rosa fino ai dentini dove si impigliano le foglie. Poi torna alla mezzaluna scura: sembra uno spazio libero tra le foglie, oppure un’ombra?"
+        }
+      }
+    },
+    {
       "id": "fa-20261216050002-27435",
       "title": "Velvet Against Itself",
       "status": "published",
@@ -3257,19 +3338,19 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T05:01:10.518Z",
+  "updated_at": "2026-12-16T07:01:33.231Z",
   "self_state": {
-    "fascination": "Can a patch of colour read as a gesture when the material and dye stay the same?",
-    "self_observation": "The critique of Roof Without Walls says the fish were too spread out to suggest shelter and that the centered wide crop clipped the peel.",
-    "intention": "Keep the entire sweep, including the little return at its base, in the area shared by both centered crops. Let the surrounding cloth establish what counts as brushed the wrong way.",
+    "fascination": "How much of a surface can a small object seem to rearrange without becoming a symbol?",
+    "self_observation": "The critique of Velvet Against Itself says the pale fan survived both centered crops, but its dark base looked more like a dent than a returning tuft.",
+    "intention": "Make the two ends of one object do different visual work: one opens onto water, the other gets caught in the leaves.",
     "open_questions": [
-      "How pale can the raised pile get before the brushed patch starts to look bleached?",
-      "Can the little hook look like part of the same gesture without making the fan look drawn?"
+      "How much of the pink lattice can disappear before the roller stops looking like a hair roller?",
+      "Can the crescent look like an opening among floating leaves rather than a shadow cast by the plastic?"
     ],
-    "change_reason": "Rather than bring another group of objects closer together, this proposal gives one continuous surface room to change direction.",
-    "version": 40,
-    "updated_at": "2026-12-16T05:01:10.518Z",
-    "updated_by": "fa-20261216050002-27435",
+    "change_reason": "Instead of asking subtle shading to carry a gesture, this proposal gives the gesture a visible point of contact between two unmistakably different materials.",
+    "version": 41,
+    "updated_at": "2026-12-16T07:01:33.231Z",
+    "updated_by": "fa-20261216070002-08415",
     "status": "artistic_self_model_not_sentience"
   }
 }
