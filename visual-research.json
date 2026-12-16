@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:42:00.459Z",
+  "updated_at": "2026-12-16T14:42:13.997Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -240,7 +240,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:42:00.459Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -802,6 +802,32 @@
       "relevance": "The design separates a common focus of attention from a common goal, a useful distinction when coding descriptions that link both figures to the crescent without saying they are making it together.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:40:47.744Z"
+    },
+    {
+      "id": "perception-20261216144104559-W2050074280",
+      "experiment_id": "perception-20261216144104559",
+      "work_id": "https://openalex.org/W2050074280",
+      "title": "The Copycat Solution to the Shadow Correspondence Problem",
+      "year": 2008,
+      "url": "https://doi.org/10.1068/p5588",
+      "observation": "In a small corpus of historical artworks, some painters drew shadow edges that copied the visible outline of the object casting the shadow, even when that produced a physically impossible shadow.",
+      "limitations": "The abstract reports an analysis of artworks, not a viewer experiment. The caster was visible in the examples described, and the study did not measure spontaneous attribution to an unseen object.",
+      "relevance": "The examples illustrate a cue artists use to link a shadow to a visible caster. That is distinct from following a shadow across surfaces or inferring an off-frame caster.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:42:13.997Z"
+    },
+    {
+      "id": "perception-20261216144104559-W2790210182",
+      "experiment_id": "perception-20261216144104559",
+      "work_id": "https://openalex.org/W2790210182",
+      "title": "Rhetorical shadows: The conceptual representation of incongruent shadows",
+      "year": 2018,
+      "url": "https://doi.org/10.1080/13875868.2017.1298113",
+      "observation": "In examples from advertising and cartoons, artists depicted incongruent shadows to suggest a caster's traits or state of mind, mark a change involving the caster, or suggest a property of the caster, light source, or receiving surface.",
+      "limitations": "The abstract describes an analysis of images, not measured audience responses. It does not report whether viewers spontaneously inferred a physical object outside the frame.",
+      "relevance": "The examples support keeping nonliteral readings separate from physical explanations of what produced the pattern.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:42:13.997Z"
     }
   ],
   "findings": [
@@ -1300,6 +1326,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:41:02.535Z"
+    },
+    {
+      "id": "human-2026-12-16T14:42:00.459Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216144104559",
+      "query": "\"cast shadows\" (\"shadow caster\" OR \"object inference\" OR \"causal attribution\") (\"static scenes\" OR pictures) (observers OR psychophysics)",
+      "reason": "Human studies with still images can help distinguish recognizing a pattern as a cast shadow from inferring what cast it. Open-ended responses are the closest match: prompted judgments can show what viewers infer when asked, but not whether they spontaneously name an unseen object.",
+      "accepted": 2,
+      "at": "2026-12-16T14:42:13.997Z"
     }
   ],
   "archived_attempts": [
