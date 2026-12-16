@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:46:45.065Z",
+  "updated_at": "2026-12-16T14:46:57.182Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -295,7 +295,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:46:45.065Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -948,6 +948,32 @@
       "relevance": "The study illustrates that a still image can support different kinds of inference. In this experiment, inferring why someone tends the trees is distinct from inferring that the venue changed uses.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:45:15.965Z"
+    },
+    {
+      "id": "perception-20261216144536450-W2907749420",
+      "experiment_id": "perception-20261216144536450",
+      "work_id": "https://openalex.org/W2907749420",
+      "title": "Naming emotions in motion: Alexithymic traits impact the perception of implied motion in facial displays of affect.",
+      "year": 2020,
+      "url": "https://doi.org/10.1037/emo0000546",
+      "observation": "When judging pairs of static faces, participants were more likely to say the second face matched the first if its expression implied forward rather than backward motion.",
+      "limitations": "The task used paired facial expressions and same-or-different judgments, not open-ended descriptions of a single image with two plausible directions of change.",
+      "relevance": "Shows that the direction of change implied by still images can bias a human judgment, without establishing whether viewers spontaneously put that direction into words.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:46:57.182Z"
+    },
+    {
+      "id": "perception-20261216144536450-W2120868124",
+      "experiment_id": "perception-20261216144536450",
+      "work_id": "https://openalex.org/W2120868124",
+      "title": "Simulating the Future of Actions in the Human Corticospinal System",
+      "year": 2010,
+      "url": "https://doi.org/10.1093/cercor/bhp292",
+      "observation": "Viewers showed greater motor facilitation when they saw snapshots of the start or middle of grasping and flicking actions than when they saw the final postures. Subjective ratings linked this difference to the forward path toward later action phases rather than to the overall amount of implied motion.",
+      "limitations": "The study measured motor facilitation and subjective ratings for hand-action snapshots. It did not test competing interpretations of a surface change or collect free-form descriptions.",
+      "relevance": "Suggests that a still image of an unfinished action can lead viewers to anticipate what happens next, even though it does not show whether they would describe the blue patch as growing or shrinking.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:46:57.182Z"
     }
   ],
   "findings": [
@@ -1530,6 +1556,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:45:34.420Z"
+    },
+    {
+      "id": "human-2026-12-16T14:46:45.065Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216144536450",
+      "query": "(\"implied motion\" OR \"action ambiguity\") (\"static images\" OR photographs) (\"action descriptions\" OR \"verbal reports\" OR naming) participants",
+      "reason": "Behavioral studies that ask people to describe actions in still images can help distinguish recognizing what someone is doing from specifying what change the action produces. Open-ended reports are the closest match because they can show whether viewers volunteer a direction of change rather than merely recognize it when prompted.",
+      "accepted": 2,
+      "at": "2026-12-16T14:46:57.182Z"
     }
   ],
   "archived_attempts": [
