@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:20:28.054Z",
+  "updated_at": "2026-12-16T16:20:40.858Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -358,7 +358,7 @@
       "kind": "discoveries",
       "day": "2026-12-16",
       "at": "2026-12-16T16:20:28.054Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1474,6 +1474,25 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-16T16:20:28.054Z",
+      "updated_at": "2026-12-16T16:20:40.858Z",
+      "title": "Can two different gestures look like one job?",
+      "observation": "In A Room Made of Wedges, the AI guessed that one person was about to tap the suspended hoop while the other adjusted an instrument aimed at it. It gave those different actions one purpose: testing how the hoop vibrates or rings. In The Pale Arc, the AI described two people laying discs along the same curve but left open whether they were sorting a catch or marking something.",
+      "human_perspective": "In a 2020 study, nine-month-old infants watched two agents act at the same time in a coordinated way. The researchers interpreted the infants’ brain responses as evidence that they registered a shared goal.",
+      "why_it_matters": "The two replies separate doing the same thing from doing things together. Along the quay, matching gestures and a single curve still left the purpose open. In the wedge-lined room, two different gestures fit into one imagined test. The infants in the study saw coordination unfold; the reply to the still painting supplied a sequence the image never showed: a tap, then something to measure.",
+      "limitations": "There was one AI reply per painting and no human replies to either. The study used different stimuli and measured infants’ brain responses, not what viewers say about a still image. It offers indirect context only. The replies don’t establish which details prompted either reading or whether people would describe the scenes differently.",
+      "next_question": "If the instrument is angled away from the hoop while the figures’ poses and the rod stay the same, do fewer viewers describe both people as carrying out one test, even when they still mention both actions?",
+      "experiment_ids": [
+        "perception-20261216161916380",
+        "perception-20261216143927084"
+      ],
+      "source_ids": [
+        "perception-20261216161916380-W3100542460"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1821,6 +1840,13 @@
       "reason": "Human experiments with still images can help distinguish seeing two people as interacting from inferring that their different actions serve one immediate goal. Open-ended descriptions are the closest match because they show whether viewers volunteer that inference without being asked about cooperation.",
       "accepted": 2,
       "at": "2026-12-16T16:20:25.835Z"
+    },
+    {
+      "id": "discoveries-2026-12-16T16:20:28.054Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-16T16:20:40.858Z"
     }
   ],
   "archived_attempts": [
