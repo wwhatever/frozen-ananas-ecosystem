@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:31:05.649Z",
+  "updated_at": "2026-12-16T14:31:19.422Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -114,7 +114,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:31:05.649Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -416,6 +416,45 @@
       "relevance": "Provides a reason not to treat the absence of a route mention as evidence that an observer did not register a possible route.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:29:54.558Z"
+    },
+    {
+      "id": "perception-20261216143007710-W2885311794",
+      "experiment_id": "perception-20261216143007710",
+      "work_id": "https://openalex.org/W2885311794",
+      "title": "Assumed Lighting Direction in the Interpretation of Cast Shadows",
+      "year": 2018,
+      "url": "https://doi.org/10.1177/2041669518790576",
+      "observation": "In an ambiguous object–shadow matching task, observers showed a matching bias consistent with light coming from above and to the left. The bias toward interpreting shadows as falling below objects relative to the head persisted across the tested postures.",
+      "limitations": "The experiments used structured tasks to measure directional biases, not open-ended descriptions or spontaneous proposals about what cast a shadow.",
+      "relevance": "People can use assumed lighting direction to interpret ambiguous shadows. Inferring where light comes from is distinct from proposing an unseen structure that shapes it.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:31:19.422Z"
+    },
+    {
+      "id": "perception-20261216143007710-W2577796986",
+      "experiment_id": "perception-20261216143007710",
+      "work_id": "https://openalex.org/W2577796986",
+      "title": "Directional Bias in the Perception of Cast Shadows",
+      "year": 2017,
+      "url": "https://doi.org/10.1177/2041669516682267",
+      "observation": "Across three experiments, observers interpreted ambiguous cast shadows in line with a light-from-above assumption. Consistent shading strengthened that interpretation, and observers used both shading and cast shadows to judge lighting direction.",
+      "limitations": "The abstract reports perceptual judgments, not whether observers volunteered a common source for a pattern repeated across surfaces.",
+      "relevance": "Observers can combine cast shadows with other visible lighting cues, but the study does not show whether they use those cues to explain a pattern in an open-ended reply.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:31:19.422Z"
+    },
+    {
+      "id": "perception-20261216143007710-W2734105207",
+      "experiment_id": "perception-20261216143007710",
+      "work_id": "https://openalex.org/W2734105207",
+      "title": "Perception of object illumination depends on highlights and shadows, not shading",
+      "year": 2017,
+      "url": "https://doi.org/10.1167/17.8.2",
+      "observation": "When asked which of three photographed objects was lit differently, observers looked mostly at cast-shadow regions after their first fixation. Their performance suggested that they relied mainly on cast shadows and highlights.",
+      "limitations": "The task explicitly asked observers to compare illumination. Looking at a shadow does not establish that an observer inferred or described what cast it.",
+      "relevance": "Supports distinguishing attention to a shadow pattern from an expressed explanation of its source.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:31:19.422Z"
     }
   ],
   "findings": [
@@ -676,6 +715,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:30:05.583Z"
+    },
+    {
+      "id": "human-2026-12-16T14:31:05.649Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216143007710",
+      "query": "human psychophysics \"cast shadows\" (\"shadow correspondence\" OR \"shadow interpretation\") (occluder OR \"light source\")",
+      "reason": "Experiments on how people link cast shadows to objects or lighting can help distinguish noticing stripes across surfaces from using them to infer an unseen structure. Prompted judgments can identify cues viewers use, but cannot establish how often they volunteer that inference.",
+      "accepted": 3,
+      "at": "2026-12-16T14:31:19.422Z"
     }
   ],
   "archived_attempts": [
