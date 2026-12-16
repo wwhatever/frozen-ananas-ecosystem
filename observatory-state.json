@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:17:30.396Z",
+  "updated_at": "2026-12-16T12:17:36.482Z",
   "runs": [
     {
       "id": "director-2026-12-16T12:16:26.242Z",
@@ -192,7 +192,21 @@
       "status": "completed"
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "synthesis-2026-12-16T12:17:30.396Z",
+      "updated_at": "2026-12-16T12:17:36.482Z",
+      "title": "Can flipping one cell make a difference 50 steps later?",
+      "observation": "In one Rule 110 test, flipping a single cell left 12.5% of cells different 50 steps later, even though both runs ended with the same number of cells switched on.",
+      "why_it_matters": "Counting how many cells are on can miss a lasting change in where they are.",
+      "human_comparison": "Not established: no controlled human comparison has been recorded.",
+      "limitations": "Only one starting pattern and one flip were tested. The result does not show how often the effect occurs or whether it lasts beyond 50 steps.",
+      "evidence_ids": [
+        "director-2026-12-16T12:16:26.242Z"
+      ],
+      "status": "preliminary"
+    }
+  ],
   "attempts": [
     {
       "id": "director-2026-12-16T12:16:26.242Z",
@@ -206,7 +220,7 @@
       "kind": "synthesis",
       "day": "2026-12-16",
       "at": "2026-12-16T12:17:30.396Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "next_due": "2026-12-16T13:16:33.086Z"
