@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:28:06.606Z",
+  "updated_at": "2026-12-16T14:28:21.108Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -78,7 +78,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:28:06.606Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -302,6 +302,45 @@
       "relevance": "Illustrates why metaphors inferred from images should be distinguished from analogies that participants explicitly articulate in their replies.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:26:53.849Z"
+    },
+    {
+      "id": "perception-20261216142709658-W4392200094",
+      "experiment_id": "perception-20261216142709658",
+      "work_id": "https://openalex.org/W4392200094",
+      "title": "Internal representations of the canonical real-world distance of objects",
+      "year": 2024,
+      "url": "https://doi.org/10.1167/jov.24.2.14",
+      "observation": "Participants judged objects typically encountered nearby as smaller than objects typically encountered far away, even when their retinal and real-world sizes were matched. This pattern held at both positions on a background of converging lines.",
+      "limitations": "Participants made prompted size judgments about recognizable objects. The study did not test spontaneous descriptions or whether observers would offer two scales for the same feature.",
+      "relevance": "An object's identity can influence perceived size even when its position within the pictured layout is controlled. This supports coding object identifications separately from explicit scale readings.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:28:21.108Z"
+    },
+    {
+      "id": "perception-20261216142709658-W3204376197",
+      "experiment_id": "perception-20261216142709658",
+      "work_id": "https://openalex.org/W3204376197",
+      "title": "Familiar size affects the perceived size and distance of real objects even with binocular vision",
+      "year": 2021,
+      "url": "https://doi.org/10.1167/jov.21.10.21",
+      "observation": "At every tested combination of physical size and distance, participants estimated Rubik's cubes as larger and farther away than dice. The effect persisted during binocular viewing.",
+      "limitations": "Participants manually estimated size and distance for isolated, familiar objects viewed directly, not for an unfamiliar pictured scene.",
+      "relevance": "The study shows how familiar objects can influence scale judgments, but does not establish how observers describe a scene without a familiar-size reference.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:28:21.108Z"
+    },
+    {
+      "id": "perception-20261216142709658-W4311349699",
+      "experiment_id": "perception-20261216142709658",
+      "work_id": "https://openalex.org/W4311349699",
+      "title": "Familiar size affects perception differently in virtual reality and the real world",
+      "year": 2022,
+      "url": "https://doi.org/10.1098/rstb.2021.0464",
+      "observation": "In virtual reality, participants' manual size and distance estimates relied heavily on familiar size under both binocular and monocular viewing. In the physical-world comparison, binocular viewing reduced reliance on familiar size relative to monocular viewing.",
+      "limitations": "The study used familiar objects and prompted estimates in VR and physical settings, not open-ended descriptions of a static image.",
+      "relevance": "The difference across viewing settings cautions against using real-object findings to predict how often viewers will voice multiple scale readings for the arch.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:28:21.108Z"
     }
   ],
   "findings": [
@@ -493,6 +532,15 @@
       "status": "rejected",
       "reason": "Insufficient or invalid evidence",
       "at": "2026-12-16T14:27:07.579Z"
+    },
+    {
+      "id": "human-2026-12-16T14:28:06.606Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216142709658",
+      "query": "human psychophysics (\"absolute size\" OR \"perceived size\") (\"familiar size\" OR \"scale cues\") (\"pictorial space\" OR photographs)",
+      "reason": "Controlled studies of how people judge size in pictures can help explain why viewers may agree on the arch’s layout yet disagree about its physical scale. Size judgments alone cannot show whether viewers would spontaneously describe both readings.",
+      "accepted": 3,
+      "at": "2026-12-16T14:28:21.108Z"
     }
   ],
   "archived_attempts": [
