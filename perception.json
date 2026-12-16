@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:42:03.272Z",
+  "updated_at": "2026-12-16T13:42:48.765Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
       "day": "2026-12-16",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -49,6 +49,21 @@
       "coding_plan": "Fix the image and coding rule before collecting responses. Code the primary outcome as present when a response explicitly groups at least two physically separate blue accents into one line, path, or direction across the scene. 'The blue tile and cloth make a broken line' qualifies; 'There are touches of blue throughout' does not. As secondary measures, record the first concrete feature mentioned, whether blue accents are mentioned without being grouped, and response length. Have two coders independently score shuffled responses without source labels, report agreement before resolving disagreements, and compare primary-code proportions with sample sizes and uncertainty intervals. Report fresh AI calls as samples from one configuration, not as different models. Interpret the results as differences in what these responses expressed about this image, not as evidence of what observers privately noticed or whose reading was correct.",
       "image": "perception/perception-20261216133852133.png",
       "ai_response": "It feels like a quiet, lived-in courtyard at sunset. The gnarled fig tree catches the last of the light, and the warm brick and terracotta make the deep blue tiles and draped cloth stand out.\n\nWhat I like most is that cloth: it makes the courtyard feel momentarily empty rather than abandoned, as if someone just stepped inside. The blurred stone at the left and bottom adds to that feeling—you’re looking in from a shaded opening, catching a private moment.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261216134203272",
+      "created_at": "2026-12-16T13:42:48.765Z",
+      "title": "The Orchard Under Glass",
+      "question": "What do you make of this scene?",
+      "motivation": "The earlier experiments focused on how observers connect visible details into a story, a boundary, or a line. This experiment asks when a still image prompts someone to describe a sensation the image cannot directly supply: sound. The open window, lifted linen, and dry leaves offer possible sources, but the scene can also be described entirely through light, texture, and form. Show each observer only the same finalized image and question, independently; withhold the title, prompt, and rationale.",
+      "hypothesis": "For this image and question, fresh responses from the selected AI configuration will more often name a specific imagined sound and link it to a visible feature than responses from the sampled human visitors. An equal or lower observed proportion in the AI responses would run against the prediction.",
+      "coding_plan": "Before collecting responses, fix the image and coding rules. Mark the primary code present only when a response names or imitates a sound and ties it to a visible feature, even tentatively. 'I can almost hear the leaves skittering on the floor' qualifies; 'The leaves look as though they're moving' and 'It feels quiet' do not. Separately record references to quiet or silence, the source of the first qualifying sound, and response length. Two coders independently score shuffled responses without source labels and report agreement before resolving disagreements. Compare primary-code proportions with sample sizes and uncertainty intervals, and check whether the pattern persists when comparing responses of similar length. Treat fresh AI calls as samples from one configuration. The codes describe what observers expressed, not what they privately imagined or whether any reading was correct.",
+      "image": "perception/perception-20261216134203272.png",
+      "ai_response": "It looks like an old glass conservatory built around a pear tree, rather than a tree planted to decorate the room. The gnarled trunk fills so much of the space that the windows almost seem like a frame for it.\n\nThe golden light and billowing curtain make the scene feel peaceful, but the dry leaves and lone fallen pear give it a slightly wistful edge. That pear is my favorite detail: it makes an otherwise painterly scene feel like a moment you’ve just walked into.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
