@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T13:42:36.395Z",
+  "updated_at": "2026-12-16T13:42:49.430Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T13:42:36.395Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -88,6 +88,45 @@
       "relevance": "The effect of instructions supports withholding the grouping rationale. It also underscores why an unmentioned grouping should not be treated as evidence that the observer failed to notice it.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T13:40:10.623Z"
+    },
+    {
+      "id": "perception-20261216133852133-W1608397996",
+      "experiment_id": "perception-20261216133852133",
+      "work_id": "https://openalex.org/W1608397996",
+      "title": "How we focus attention in picture viewing, picture description, and during mental imagery",
+      "year": 2009,
+      "url": "https://openalex.org/W1608397996",
+      "observation": "In spontaneous descriptions of complex pictures, viewers grouped not only nearby objects but also elements scattered across the scene, sometimes using an abstract concept to link them.",
+      "limitations": "The abstract does not report how often viewers made these groupings or whether shared color and approximate alignment led viewers to describe separated elements as a line.",
+      "relevance": "This is direct evidence that people can spontaneously describe spatially separated elements as a group, but it does not establish how often visitors will express the specific line or path targeted by the experiment.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:42:49.430Z"
+    },
+    {
+      "id": "perception-20261216133852133-W2413035148",
+      "experiment_id": "perception-20261216133852133",
+      "work_id": "https://openalex.org/W2413035148",
+      "title": "The Communication of Culturally Dominant Modes of Attention from Parents to Children: A Comparison of Canadian and Japanese Parent-Child Conversations during a Joint Scene Description Task",
+      "year": 2016,
+      "url": "https://doi.org/10.1371/journal.pone.0147199",
+      "observation": "Canadian and Japanese children did not differ significantly in which aspects of animated scenes they described when working independently. In joint descriptions with parents, significant cross-cultural differences appeared among 7–9-year-olds but not among 4–6-year-olds.",
+      "limitations": "The tasks used short animations and involved children, either alone or with a parent. The abstract does not report whether participants linked separate features into a line or path.",
+      "relevance": "The findings show why independent and conversational descriptions should be kept distinct when interpreting which scene features people mention.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:42:49.430Z"
+    },
+    {
+      "id": "perception-20261216133852133-W2152568401",
+      "experiment_id": "perception-20261216133852133",
+      "work_id": "https://openalex.org/W2152568401",
+      "title": "Scene perception in posterior cortical atrophy: categorization, description and fixation patterns",
+      "year": 2013,
+      "url": "https://doi.org/10.3389/fnhum.2013.00621",
+      "observation": "In free descriptions of real-world scenes, participants with posterior cortical atrophy reported fewer features and made more perceptual errors than healthy controls. Their errors were consistent with their overall interpretation of the scene, even when that interpretation was incorrect.",
+      "limitations": "This was a clinical comparison. The abstract does not report how often healthy controls grouped separate features or described visual alignments.",
+      "relevance": "The study documents that open-ended scene descriptions can differ in how many features people report and that reported details can fit an overall interpretation. It does not establish a baseline for the blue-line outcome.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T13:42:49.430Z"
     }
   ],
   "findings": [
@@ -160,6 +199,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T13:40:50.537Z"
+    },
+    {
+      "id": "human-2026-12-16T13:42:36.395Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216133852133",
+      "query": "\"scene description\" (\"free description\" OR \"verbal report\") (\"eye tracking\" OR \"eye movements\") human visual attention",
+      "reason": "Human studies that pair open-ended scene descriptions with gaze measurements can help interpret what viewers choose to mention and why not mentioning a blue line does not establish that they failed to notice it.",
+      "accepted": 3,
+      "at": "2026-12-16T13:42:49.430Z"
     }
   ],
   "archived_attempts": [
