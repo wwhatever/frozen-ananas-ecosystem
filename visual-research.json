@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:38:57.170Z",
+  "updated_at": "2026-12-16T14:39:11.302Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -204,7 +204,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:38:57.170Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -688,6 +688,45 @@
       "relevance": "Provides indirect human evidence about perceptual grouping in conditions involving occlusion, but does not show whether viewers will describe the blue portions as one physical feature.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:37:09.415Z"
+    },
+    {
+      "id": "perception-20261216143723067-W2784067181",
+      "experiment_id": "perception-20261216143723067",
+      "work_id": "https://openalex.org/W2784067181",
+      "title": "Comparing Attention to Socially-Relevant Stimuli in Autism Spectrum Disorder and Developmental Coordination Disorder",
+      "year": 2018,
+      "url": "https://doi.org/10.1007/s10802-017-0393-3",
+      "observation": "In an eye-tracking study of children aged 7–10 viewing images of people, children with developmental coordination disorder showed less gaze following than children with autism spectrum disorder.",
+      "limitations": "The study measured children's eye movements, not spontaneous descriptions or choices between two plausible targets of a depicted person's gaze.",
+      "relevance": "Provides human evidence of gaze following in image viewing while distinguishing it from the experiment's outcome: whether a viewer explicitly names a gaze target.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:39:11.302Z"
+    },
+    {
+      "id": "perception-20261216143723067-W3168779416",
+      "experiment_id": "perception-20261216143723067",
+      "work_id": "https://openalex.org/W3168779416",
+      "title": "The Ubiquity of Social Attention – a Detailed Investigation of the Underlying Mechanisms",
+      "year": 2019,
+      "url": "https://doi.org/10.25972/opus-18452",
+      "observation": "When a person appeared on one side of a static scene, human participants responded faster to probes on that side, and most initial eye movements in a separate experiment went toward that side.",
+      "limitations": "The cue was the depicted person's location, not their gaze direction. The studies measured spatial orienting, not which object viewers thought the person was looking at.",
+      "relevance": "Supports the distinction between attention being drawn to a region and a viewer identifying a particular object as someone else's gaze target.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:39:11.302Z"
+    },
+    {
+      "id": "perception-20261216143723067-W1980218754",
+      "experiment_id": "perception-20261216143723067",
+      "work_id": "https://openalex.org/W1980218754",
+      "title": "What Grasps and Holds 8-Month-Old Infants' Looking Attention? The Effects of Object Size and Depth Cues",
+      "year": 2012,
+      "url": "https://doi.org/10.1155/2012/439618",
+      "observation": "In an eye-tracking study using three-object displays, 8-month-old infants usually looked first at the largest object regardless of depth cues, but looked longer at it only when depth cues were present.",
+      "limitations": "The study involved infants and manipulated object size and depth cues, not brightness or another person's gaze. It did not collect verbal interpretations.",
+      "relevance": "Shows that an object can attract a viewer's initial attention without holding it, a reason to keep the viewer's own attention separate from any gaze target they attribute to the depicted person.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:39:11.302Z"
     }
   ],
   "findings": [
@@ -1118,6 +1157,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:37:21.146Z"
+    },
+    {
+      "id": "human-2026-12-16T14:38:57.170Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216143723067",
+      "query": "(\"gaze target\" OR \"gaze following\") (\"object salience\" OR \"competing objects\") (\"static scenes\" OR photographs) (participants OR psychophysics)",
+      "reason": "Human experiments on gaze-target judgments can test whether a visually prominent object is more likely to be read as the target when two objects lie in the same general gaze direction. Prompted judgments can reveal which cues influence that choice, but not how often viewers spontaneously name the moth or leave the gaze unresolved.",
+      "accepted": 3,
+      "at": "2026-12-16T14:39:11.302Z"
     }
   ],
   "archived_attempts": [
