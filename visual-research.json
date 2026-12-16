@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:36:57.532Z",
+  "updated_at": "2026-12-16T14:37:09.415Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -186,7 +186,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:36:57.532Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -644,6 +644,32 @@
       "relevance": "Reinforces the distinction between a measured response and what a viewer privately perceived; it does not predict how often people will express both readings.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:35:45.009Z"
+    },
+    {
+      "id": "perception-20261216143559835-W7118233168",
+      "experiment_id": "perception-20261216143559835",
+      "work_id": "https://openalex.org/W7118233168",
+      "title": "Low confidence for perceptual completion of partially occluded objects",
+      "year": 2026,
+      "url": "https://doi.org/10.1167/jov.26.1.4",
+      "observation": "Across three experiments, participants reported the highest confidence for intact stimuli. Confidence for partially occluded stimuli and stimuli with illusory contours was comparable to confidence for stimuli with a cutout.",
+      "limitations": "Participants performed a perceptual task and explicitly rated their confidence. The study did not measure spontaneous descriptions of a painting or how often observers explicitly report continuity behind an occluder.",
+      "relevance": "Supports keeping a tentative claim of physical continuity distinct from the observer’s confidence in that claim.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:37:09.415Z"
+    },
+    {
+      "id": "perception-20261216143559835-W1547946897",
+      "experiment_id": "perception-20261216143559835",
+      "work_id": "https://openalex.org/W1547946897",
+      "title": "Global visual processing decreases with autistic‐like traits: A study of early lateralized potentials with spatial attention",
+      "year": 2013,
+      "url": "https://doi.org/10.1111/jpr.12014",
+      "observation": "In a sustained focal-attention task with bilateral stimulus arrays, higher Autism-Spectrum Quotient scores were associated with smaller N1 attention effects in conditions where the stimuli were grouped by feature similarity and amodal completion.",
+      "limitations": "The finding is a correlation involving an electrophysiological measure, not a verbal report. It does not establish the separate contributions of feature similarity and completion to descriptions of a scene.",
+      "relevance": "Provides indirect human evidence about perceptual grouping in conditions involving occlusion, but does not show whether viewers will describe the blue portions as one physical feature.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:37:09.415Z"
     }
   ],
   "findings": [
@@ -1040,6 +1066,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:35:57.714Z"
+    },
+    {
+      "id": "human-2026-12-16T14:36:57.532Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216143559835",
+      "query": "(\"amodal completion\" OR \"object completion\") occlusion (\"surface texture\" OR \"color similarity\" OR \"contour alignment\") human psychophysics",
+      "reason": "Human experiments on amodal completion can show how aligned contours and differences in surface appearance affect whether viewers perceive two visible fragments as one feature behind an occluder. Prompted judgments can identify which cues matter, but not how often viewers spontaneously describe a continuous feature rather than a visual echo.",
+      "accepted": 2,
+      "at": "2026-12-16T14:37:09.415Z"
     }
   ],
   "archived_attempts": [
