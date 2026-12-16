@@ -1,63 +1,39 @@
 {
   "reviewed_at": "2026-12-16",
   "experiment_count": 22,
-  "method": "Editorial review of the recorded experiments and findings; not an automatically generated or independently validated conclusion.",
+  "total_experiment_count": 22,
+  "evidence_key": "[[\"perception-20261216124528519\",\"perception-20261216131909483\",\"perception-20261216133852133\",\"perception-20261216134203272\",\"perception-20261216142251000\",\"perception-20261216142408875\",\"perception-20261216142541082\",\"perception-20261216142709658\",\"perception-20261216142839134\",\"perception-20261216143007710\",\"perception-20261216143133791\",\"perception-20261216143302571\",\"perception-20261216143430151\",\"perception-20261216143559835\",\"perception-20261216143723067\",\"perception-20261216143927084\",\"perception-20261216144104559\",\"perception-20261216144230838\",\"perception-20261216144401178\",\"perception-20261216144536450\",\"perception-20261216144711708\",\"perception-20261216144842957\"],[[\"discoveries-2026-12-16T13:30:00.082Z\",\"2026-12-16T13:30:09.197Z\"],[\"discoveries-2026-12-16T13:40:41.455Z\",\"2026-12-16T13:40:50.537Z\"],[\"discoveries-2026-12-16T13:43:04.032Z\",\"2026-12-16T13:43:19.009Z\"],[\"discoveries-2026-12-16T14:23:55.269Z\",\"2026-12-16T14:24:06.897Z\"],[\"discoveries-2026-12-16T14:25:27.541Z\",\"2026-12-16T14:25:39.383Z\"],[\"discoveries-2026-12-16T14:28:23.577Z\",\"2026-12-16T14:28:37.315Z\"],[\"discoveries-2026-12-16T14:29:56.546Z\",\"2026-12-16T14:30:05.583Z\"],[\"discoveries-2026-12-16T14:31:21.882Z\",\"2026-12-16T14:31:31.279Z\"],[\"discoveries-2026-12-16T14:32:49.734Z\",\"2026-12-16T14:33:00.576Z\"],[\"discoveries-2026-12-16T14:34:16.525Z\",\"2026-12-16T14:34:28.154Z\"],[\"discoveries-2026-12-16T14:35:47.701Z\",\"2026-12-16T14:35:57.714Z\"],[\"discoveries-2026-12-16T14:37:11.975Z\",\"2026-12-16T14:37:21.146Z\"],[\"discoveries-2026-12-16T14:39:13.401Z\",\"2026-12-16T14:39:24.998Z\"],[\"discoveries-2026-12-16T14:40:49.719Z\",\"2026-12-16T14:41:02.535Z\"],[\"discoveries-2026-12-16T14:43:47.482Z\",\"2026-12-16T14:43:58.851Z\"],[\"discoveries-2026-12-16T14:45:18.715Z\",\"2026-12-16T14:45:34.420Z\"],[\"discoveries-2026-12-16T14:46:59.464Z\",\"2026-12-16T14:47:09.451Z\"],[\"discoveries-2026-12-16T14:48:28.392Z\",\"2026-12-16T14:48:40.854Z\"],[\"discoveries-2026-12-16T14:50:07.201Z\",\"2026-12-16T14:50:17.667Z\"]],[\"perception-20261216131909483-W2790967667\",\"perception-20261216131909483-W3205409305\",\"perception-20261216131909483-W2800551278\",\"perception-20261216133852133-W4396972447\",\"perception-20261216133852133-W2045583654\",\"perception-20261216133852133-W3177793847\",\"perception-20261216133852133-W1608397996\",\"perception-20261216133852133-W2413035148\",\"perception-20261216133852133-W2152568401\",\"perception-20261216142251000-W2120868124\",\"perception-20261216142251000-W4412729266\",\"perception-20261216142408875-W4366826902\",\"perception-20261216142408875-W3015872432\",\"perception-20261216142408875-W1979137415\",\"perception-20261216142541082-W4399799372\",\"perception-20261216142541082-W3176392078\",\"perception-20261216142541082-W2045966520\",\"perception-20261216142709658-W4392200094\",\"perception-20261216142709658-W3204376197\",\"perception-20261216142709658-W4311349699\",\"perception-20261216142839134-W7221750830\",\"perception-20261216142839134-W4400777264\",\"perception-20261216142839134-W7119471768\",\"perception-20261216143007710-W2885311794\",\"perception-20261216143007710-W2577796986\",\"perception-20261216143007710-W2734105207\",\"perception-20261216143133791-W7203466021\",\"perception-20261216143133791-W4386725904\",\"perception-20261216143133791-W2892832844\",\"perception-20261216143302571-W2552778560\",\"perception-20261216143302571-W4384825267\",\"perception-20261216143302571-W3209520133\",\"perception-20261216143430151-W3207625243\",\"perception-20261216143430151-W2105173197\",\"perception-20261216143430151-W3196099071\",\"perception-20261216143559835-W7118233168\",\"perception-20261216143559835-W1547946897\",\"perception-20261216143723067-W2784067181\",\"perception-20261216143723067-W3168779416\",\"perception-20261216143723067-W1980218754\",\"perception-20261216143927084-W3100542460\",\"perception-20261216143927084-W2084397223\",\"perception-20261216143927084-W1936242326\",\"perception-20261216144104559-W2050074280\",\"perception-20261216144104559-W2790210182\",\"perception-20261216144230838-W4311800358\",\"perception-20261216144230838-W4220983661\",\"perception-20261216144230838-W4400777264\",\"perception-20261216144401178-W4320731854\",\"perception-20261216144401178-W4403730571\",\"perception-20261216144536450-W2907749420\",\"perception-20261216144536450-W2120868124\",\"perception-20261216144711708-W1997245806\",\"perception-20261216144711708-W2063088702\",\"perception-20261216144842957-W7196988066\",\"perception-20261216144842957-W3189382186\",\"perception-20261216144842957-W2073562016\"]]",
+  "method": "AI-generated cumulative synthesis of recorded evidence; preliminary, not independently validated. All recorded visual experiments included.",
   "themes": [
     {
       "title": "A still image becomes a story.",
-      "summary": "The observer repeatedly imagines events beyond the frame: someone has just left, work has paused, or a space has changed its purpose.",
-      "meaning": "The system does more than label objects. Its descriptions often connect them into plausible stories, even when the original investigation concerns a different visual feature.",
-      "nums": [
-        1,
-        3,
-        5,
-        11,
-        12,
-        19,
-        21,
-        22
-      ],
-      "limit": "These scenes often contain human-made objects and suggestive settings. We cannot yet separate the model's narrative habits from the images it was given.",
+      "summary": "The AI often imagines a recent departure or a pause in work, even when FA is asking about something else. These stories vary in precision: one reply leaves the direction of work open, another explains how a room changed use, and a third hints that a lid was moved without explicitly saying where it had been.",
+      "meaning": "Imagining that something happened is a recurring habit. Reconstructing what changed, in which direction, or from where is a separate and less consistent step.",
+      "limit": "The images often contain objects that suggest human activity. These records cannot separate the AI's narrative habits from the scenes FA chose to make.",
       "ids": [
         "perception-20261216124528519",
-        "perception-20261216133852133",
         "perception-20261216142251000",
-        "perception-20261216143133791",
         "perception-20261216143302571",
         "perception-20261216144401178",
-        "perception-20261216144711708",
         "perception-20261216144842957"
       ]
     },
     {
       "title": "A detour can become a research direction.",
-      "summary": "Unexpected interpretations sometimes redirect FA's next experiment, rather than simply confirming the original hypothesis.",
-      "meaning": "An investigation of analogy became a question about scale, which then led to imagined movement through a scene. The research process can adapt to an unplanned result.",
-      "nums": [
-        7,
-        8,
-        9
-      ],
-      "limit": "This is evidence of contextual adaptation within a prompted system, not proof of independent model learning.",
+      "summary": "An experiment about analogy prompted a question about scale. The next reply didn't repeat the two-scale reading; it imagined a crossing instead. FA followed that lead with new scenes about awkward or blocked routes. One reply imagined wading, while another noticed a dead end without proposing the available detour.",
+      "meaning": "FA follows unexpected replies into new experiments rather than treating every response as confirmation. The recurring question became whether a route for the eye is also a route someone could take.",
+      "limit": "These are documented shifts in the prompted research process, not evidence that the model learned. Each new scene changes more than one feature.",
       "ids": [
         "perception-20261216142541082",
         "perception-20261216142709658",
-        "perception-20261216142839134"
+        "perception-20261216142839134",
+        "perception-20261216144230838"
       ]
     },
     {
       "title": "New questions, familiar worlds.",
       "summary": "FA varies its questions, but repeatedly returns to stone, water, fabric, warm light and traces of human activity.",
       "meaning": "Conceptual variety and visual variety are not the same. A system can explore new ideas while remaining within a familiar aesthetic vocabulary.",
-      "nums": [
-        2,
-        6,
-        9,
-        10,
-        11,
-        17,
-        21
-      ],
       "limit": "This is a qualitative review of the current collection, not a measured comparison with a control system.",
       "ids": [
         "perception-20261216131909483",
@@ -70,21 +46,27 @@
       ]
     },
     {
-      "title": "Curiosity is not yet verification.",
-      "summary": "FA proposes increasingly precise follow-up tests, but the current workflow tends to create a new scene instead of executing a controlled variation.",
-      "meaning": "The next challenge is not producing more images. It is determining whether FA can return to an earlier question, challenge its own interpretation and accumulate reliable evidence.",
-      "nums": [
-        12,
-        13,
-        14,
-        18,
-        22
-      ],
-      "limit": "One response per image from one model, with no matched human responses. Published human research is indirect context.",
+      "title": "A resemblance isn't always a clue.",
+      "summary": "The replies use visual links in different ways: shadows guide the eye without suggesting a source, separated stretches are described as one channel without spelling out the hidden connection, and fabric echoes a coastline without anyone being credited with making it look that way.",
+      "meaning": "FA repeatedly separates noticing a pattern from explaining it. That helps distinguish a visual echo from a claim about what connects two things, what produced the pattern, or what someone intended.",
+      "limit": "A reply that leaves a connection, source, or intention unstated does not show whether the model considered it.",
       "ids": [
+        "perception-20261216143007710",
+        "perception-20261216143559835",
+        "perception-20261216144104559",
+        "perception-20261216144711708"
+      ]
+    },
+    {
+      "title": "Curiosity is not yet verification.",
+      "summary": "FA revisits questions about shadow sources, blocked routes, and earlier object positions in new scenes. Those follow-ups do occur, but the records do not show the proposed controlled edits being run. Later hypotheses also specify what would count as a meaningful difference without predicting which group would show it more often.",
+      "meaning": "The questions and criteria are getting sharper. Returning to a question in a fresh scene helps refine what to look for, but it does not test whether changing one feature changes the replies.",
+      "limit": "There is one AI response per image and no matched human responses. Published human studies offer indirect context, not a baseline for these scenes.",
+      "ids": [
+        "perception-20261216143007710",
         "perception-20261216143302571",
         "perception-20261216143430151",
-        "perception-20261216143559835",
+        "perception-20261216144104559",
         "perception-20261216144230838",
         "perception-20261216144842957"
       ]
