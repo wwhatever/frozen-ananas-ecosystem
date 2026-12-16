@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:48:11.615Z",
+  "updated_at": "2026-12-16T14:48:25.743Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -313,7 +313,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:48:11.615Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -992,6 +992,32 @@
       "relevance": "Suggests that a still image of an unfinished action can lead viewers to anticipate what happens next, even though it does not show whether they would describe the blue patch as growing or shrinking.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:46:57.182Z"
+    },
+    {
+      "id": "perception-20261216144711708-W1997245806",
+      "experiment_id": "perception-20261216144711708",
+      "work_id": "https://openalex.org/W1997245806",
+      "title": "Artifacts and Original Intent: A Cross-Cultural Perspective on the Design Stance",
+      "year": 2008,
+      "url": "https://doi.org/10.1163/156770908x289189",
+      "observation": "In forced-choice scenarios, Shuar participants in Ecuador and university students in the UK tended to classify artifacts by what their creators intended them to be rather than by how they were currently used. This tendency was reported across both groups and conditions.",
+      "limitations": "Participants chose between supplied categories. The study did not test whether viewers spontaneously infer intent from a visual resemblance in a painting.",
+      "relevance": "The finding supports distinguishing judgments about an artifact's practical use from judgments about its maker's intent. It does not predict whether viewers will think the sail's repair was meant to echo the island.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:48:25.743Z"
+    },
+    {
+      "id": "perception-20261216144711708-W2063088702",
+      "experiment_id": "perception-20261216144711708",
+      "work_id": "https://openalex.org/W2063088702",
+      "title": "Function and the Origins of the Design Stance",
+      "year": 2002,
+      "url": "https://doi.org/10.1207/s15327647jcd0303_2",
+      "observation": "Adults judged an object's function by its original design rather than by a later use, whether accidental or intentional. Five-year-olds favored original design over accidental use but not over a later intentional use. In a separate categorization experiment, five-year-olds favored the creator's intended category over one assigned by another person.",
+      "limitations": "The experiments tested judgments of artifact function and category, not open-ended descriptions of paintings or inferences about why a repair has a particular shape.",
+      "relevance": "The findings show that judgments about what an object is and what it is for need not give the same weight to the creator's intent. For the painting, identifying the cloth as repaired is distinct from inferring that someone shaped the repair to resemble the island.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:48:25.743Z"
     }
   ],
   "findings": [
@@ -1608,6 +1634,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:47:09.451Z"
+    },
+    {
+      "id": "human-2026-12-16T14:48:11.615Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216144711708",
+      "query": "(\"design stance\" OR \"design intent\" OR \"intent attribution\") (artifacts OR pictures) (resemblance OR \"visual features\" OR function) (participants OR experiment)",
+      "reason": "Human experiments on how viewers explain artifact features can help distinguish noticing a likeness from inferring that someone intended it, even when the feature also serves a practical purpose. Prompted judgments can show which explanations viewers find plausible, but not which ones they volunteer.",
+      "accepted": 2,
+      "at": "2026-12-16T14:48:25.743Z"
     }
   ],
   "archived_attempts": [
