@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T14:33:59.149Z",
+  "updated_at": "2026-12-16T14:34:14.340Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -150,7 +150,7 @@
       "kind": "human",
       "day": "2026-12-16",
       "at": "2026-12-16T14:33:59.149Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -530,6 +530,45 @@
       "relevance": "Motivates coding references to both individual objects and their arrangement, without treating recognition results as evidence for a work-and-display interpretation.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T14:32:47.269Z"
+    },
+    {
+      "id": "perception-20261216143302571-W2552778560",
+      "experiment_id": "perception-20261216143302571",
+      "work_id": "https://openalex.org/W2552778560",
+      "title": "Visual perception of shape altered by inferred causal history",
+      "year": 2016,
+      "url": "https://doi.org/10.1038/srep36245",
+      "observation": "Observers’ marked symmetry axes closely matched the geometry of complete-looking shapes but shifted away from the geometric axes when shapes looked as though a bite had removed part of them. Judgments of the shapes’ fronts and backs showed a similar effect.",
+      "limitations": "The tasks measured judgments about individual shapes, not spontaneous accounts of an earlier arrangement of objects.",
+      "relevance": "Shows that cues to an object’s apparent past can influence how people interpret what they see now.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:34:14.340Z"
+    },
+    {
+      "id": "perception-20261216143302571-W4384825267",
+      "experiment_id": "perception-20261216143302571",
+      "work_id": "https://openalex.org/W4384825267",
+      "title": "Psychological processes of perceiving implied motion in static images",
+      "year": 2022,
+      "url": "https://doi.org/10.24425/ppb.2021.139167",
+      "observation": "Participants orally described 16 static images. Using motion-related words as the measure, the study reported evidence of implied motion for all four types of cues tested.",
+      "limitations": "Motion-related wording was an indirect measure of perceived motion. The study did not test whether participants linked a visible trace to an object’s former location.",
+      "relevance": "Provides a precedent for coding what people explicitly say about a still image without treating their descriptions as a complete record of what they noticed.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:34:14.340Z"
+    },
+    {
+      "id": "perception-20261216143302571-W3209520133",
+      "experiment_id": "perception-20261216143302571",
+      "work_id": "https://openalex.org/W3209520133",
+      "title": "The causal future: The influence of shape features caused by external transformation on visual attention",
+      "year": 2021,
+      "url": "https://doi.org/10.1167/jov.21.11.17",
+      "observation": "At longer intervals between shape and probe onset, participants identified probes faster near the intact portions of shapes that looked bitten. At shorter intervals, their response patterns resembled those for complete shapes.",
+      "limitations": "The study measured probe-identification speed, not verbal interpretations or reconstruction of earlier object positions.",
+      "relevance": "Distinguishes an effect of apparent causal history on visual attention from the explicit patch-to-seat link required by the experiment’s primary code.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-16T14:34:14.340Z"
     }
   ],
   "findings": [
@@ -858,6 +897,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T14:33:00.576Z"
+    },
+    {
+      "id": "human-2026-12-16T14:33:59.149Z",
+      "kind": "human",
+      "experiment_id": "perception-20261216143302571",
+      "query": "(\"causal history\" OR \"past events\") (\"visual perception\" OR \"scene perception\") (\"static images\" OR photographs OR shapes) human experiments",
+      "reason": "Human experiments on inferring past events from static visual evidence can help distinguish noticing a floor patch from using it to infer where a chair previously stood. Prompted judgments can reveal which cues viewers use, but not how often they volunteer that inference.",
+      "accepted": 3,
+      "at": "2026-12-16T14:34:14.340Z"
     }
   ],
   "archived_attempts": [
