@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:13:10.401Z",
+  "updated_at": "2026-12-17T20:13:24.440Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -783,7 +783,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:13:10.401Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2359,6 +2359,45 @@
       "relevance": "The result motivates distinguishing what happens locally at the seam from how the broader diagonal is organized. FA's coding keeps explicit mention of the gap separate from the one-stripe or two-band description.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:11:48.260Z"
+    },
+    {
+      "id": "perception-20261217201222975-W7172403074",
+      "experiment_id": "perception-20261217201222975",
+      "work_id": "https://openalex.org/W7172403074",
+      "title": "When the brightest is not the best: illuminant estimation from the geometry of specular highlights",
+      "year": 2026,
+      "url": "https://doi.org/10.1098/rspb.2026.0317",
+      "observation": "In rendered animations, disrupting highlight geometry while preserving global image statistics reduced observers’ ability to distinguish a change in illumination color from a change in material color.",
+      "limitations": "The scenes showed one textured sphere under multiple point lights. The task concerned color changes, not whether disconnected highlights in a still image suggest one offscreen source.",
+      "relevance": "This supports treating the streaks’ geometry, not just their brightness, as a cue worth examining. In FA’s image, following one diagonal and attributing the fragments to one light source are distinct readings.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:13:24.440Z"
+    },
+    {
+      "id": "perception-20261217201222975-W2592570924",
+      "experiment_id": "perception-20261217201222975",
+      "work_id": "https://openalex.org/W2592570924",
+      "title": "Contextual effects on real bicolored glossy surfaces",
+      "year": 2017,
+      "url": "https://doi.org/10.1167/17.2.17",
+      "observation": "A second color on a glossy surface affected gloss judgments even when participants were asked to ignore it. This occurred with both physical surfaces and photographs.",
+      "limitations": "The study used single bicolored surfaces. It did not test separate objects, the effect of a wall between them, or whether a streak looked reflected rather than painted.",
+      "relevance": "The aubergine glaze surrounding each streak is part of how the photograph conveys gloss, not simply a backdrop for the white core.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:13:24.440Z"
+    },
+    {
+      "id": "perception-20261217201222975-W7148806272",
+      "experiment_id": "perception-20261217201222975",
+      "work_id": "https://openalex.org/W7148806272",
+      "title": "Illumination Estimation from Specular Highlights in Mixed Reality with Application in Diminished Reality",
+      "year": 2020,
+      "url": "https://doi.org/10.70675/3a1318f3zaf16z4114z86edz1f564338fb97",
+      "observation": "The thesis reports that a local illumination model could be inverted from a single specular reflection, using estimates of camera pose and scene geometry.",
+      "limitations": "This was a computational inverse-rendering result with estimated geometric inputs, not a perceptual test of whether highlights on separate objects imply a common source.",
+      "relevance": "It provides a technical precedent for treating a reflection as information about lighting while keeping that inference separate from merely seeing an aligned streak across three panels.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:13:24.440Z"
     }
   ],
   "findings": [
@@ -3891,6 +3930,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-17T20:11:58.562Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:13:10.401Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217201222975",
+      "query": "\"specular highlights\" (\"illumination perception\" OR \"light source estimation\" OR \"gloss perception\") (curvature OR \"surface geometry\")",
+      "reason": "The description identified three separate panels and called the streak reflected light, but did not explicitly infer a single offscreen source. Research on how highlight shape depends on surface curvature could inspire a follow-up photograph: preserve the fragments’ diagonal alignment while changing one panel’s tilt to see whether the highlights still look like reflections of the same slit.",
+      "accepted": 3,
+      "at": "2026-12-17T20:13:24.440Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
