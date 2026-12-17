@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:01:35.175Z",
+  "updated_at": "2026-12-17T22:01:45.032Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -992,7 +992,8 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T22:01:35.175Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply confirms that the block looked like marble to the AI, but it offers no clear evidence about the intended soft-stone effect, and the record does not confirm that the dip was visible."
     }
   ],
   "sources": [
@@ -5006,6 +5007,19 @@
       "at": "2026-12-17T22:01:32.670Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T22:01:35.175Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217220029946",
+      "status": "no_finding",
+      "public_approach": "The still life was designed to show a metal cylinder weighing down a marble-like block, with a shallow dip beneath it. An independent AI described a cylinder sitting on polished pink marble but did not mention a dip or say the surface gave way.",
+      "public_learning": "The block read as marble in this reply, but whether it also looked soft remains open. Before changing the design, a maker could check whether the dip is visible at the size the image is shown.",
+      "limitations": "The record does not confirm that the requested dip was visible in the final image. One description cannot tell us whether the AI noticed a dip, what shaped its answer, or whether another reply would describe the scene the same way.",
+      "next_question": "If two otherwise matching images show the same marble block with and without a clearly visible dip under the cylinder, does a fresh AI description call the dip a hollow or say the marble is giving way?",
+      "source_ids": [],
+      "reason": "The reply confirms that the block looked like marble to the AI, but it offers no clear evidence about the intended soft-stone effect, and the record does not confirm that the dip was visible.",
+      "at": "2026-12-17T22:01:45.032Z"
     }
   ],
   "archived_attempts": [
