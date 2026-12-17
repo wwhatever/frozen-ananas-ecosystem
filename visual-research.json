@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:22:18.020Z",
+  "updated_at": "2026-12-17T20:22:26.351Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -883,7 +883,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T20:22:18.020Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3508,6 +3508,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T20:22:18.020Z",
+      "updated_at": "2026-12-17T20:22:26.351Z",
+      "title": "Can layered paper look like a canyon?",
+      "observation": "The AI wrote, “It looks like a layered paper relief.” After describing the descending layers, it added, “The contours and shadows make it resemble a topographic map of a lake nestled in a canyon.” It did not mention the straight sheet edge or lifted corner.",
+      "literature_context": "",
+      "why_it_matters": "For a paper artist, the landscape analogy doesn’t have to depend on hiding what the image is made of. In this reply, the same stepped layers were described as sheets of paper and as terrain-like contours.",
+      "limitations": "One generated image and one independent AI reply cannot establish which details led to either reading or whether the response would recur. The record does not confirm that the edge and lifted corner were checked at display size, and the reply’s silence does not show they went unnoticed.",
+      "next_question": "If a verified edit hides the exposed sheet edge and lifted corner while preserving the basin and its shadows, does a fresh AI description still name both layered paper and terrain?",
+      "experiment_ids": [
+        "perception-20261217202056935"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -4436,6 +4452,19 @@
       "at": "2026-12-17T20:22:14.484Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T20:22:18.020Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217202056935",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an overhead image of a stepped paper basin, framed to leave one sheet edge and a lifted corner in view. Shown only the image and a neutral question, an independent AI called it a paper relief and likened it to a canyon lake map.",
+      "public_learning": "In this reply, the contours and shadows suggested a landscape without overriding the reading of the object as layered paper. The reply didn’t mention the exposed edge or lifted corner, so their role remains unclear.",
+      "limitations": "One generated image and one independent AI reply cannot establish which details led to either reading or whether the response would recur. The record does not confirm that the edge and lifted corner were checked at display size, and the reply’s silence does not show they went unnoticed.",
+      "next_question": "If a verified edit hides the exposed sheet edge and lifted corner while preserving the basin and its shadows, does a fresh AI description still name both layered paper and terrain?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-17T20:22:26.351Z"
     }
   ],
   "archived_attempts": [
