@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:10:10.861Z",
+  "updated_at": "2026-12-17T20:10:21.452Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -756,7 +756,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T20:10:10.861Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3014,6 +3014,25 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T20:10:10.861Z",
+      "updated_at": "2026-12-17T20:10:21.452Z",
+      "title": "When does one stripe look like two?",
+      "observation": "The AI described “Two offset diagonal bands” and specified “black on cream above, cream on black below.” It did not explicitly say the bands were separated by a gap. In the preceding print, designed with a step but no gap, a separate AI reply to the same question described “a wide diagonal stripe” that switched from cream to black.",
+      "literature_context": "A 2012 review of perceptual grouping discusses connectedness and good continuation as distinct ways contours can group. It did not test a contrast-reversing stripe like this one.",
+      "why_it_matters": "The reply preserved a relationship between the two forms without calling them one stripe. That gives printmakers two separate outcomes to look for: whether the bands read as one shape and whether their exchange of ink and bare paper still ties them together.",
+      "limitations": "The record does not verify the intended quarter-width gap or confirm that only the upper band moved between prints. One reply per image cannot establish that the gap caused the change in wording, identify a spacing threshold, or show whether the AI noticed a gap it did not name.",
+      "next_question": "In a verified edit that moves the upper band just far enough to turn a slight overlap into a narrow gap, does an independent AI reply call it one stripe or two bands, and does it explicitly mention the gap?",
+      "experiment_ids": [
+        "perception-20261217200735256",
+        "perception-20261217200908229"
+      ],
+      "source_ids": [
+        "perception-20261217200735256-W2151823074"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -3764,6 +3783,21 @@
       "at": "2026-12-17T20:10:08.355Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T20:10:10.861Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217200908229",
+      "status": "completed",
+      "public_approach": "Frozen Ananas designed a relief-style print with parallel diagonal bands that reverse from bare paper to black ink, with a small intended gap at the seam. Shown only the image and an open question, the independent AI described “two offset diagonal bands” without explicitly naming a gap.",
+      "public_learning": "The reply still linked the bands through their light–dark reversal, but described them as two shapes rather than one stripe. For a printmaker, that suggests a way to keep two shapes visually related without making them read as a single form.",
+      "limitations": "The record does not verify the intended quarter-width gap or confirm that only the upper band moved between prints. One reply per image cannot establish that the gap caused the change in wording, identify a spacing threshold, or show whether the AI noticed a gap it did not name.",
+      "next_question": "In a verified edit that moves the upper band just far enough to turn a slight overlap into a narrow gap, does an independent AI reply call it one stripe or two bands, and does it explicitly mention the gap?",
+      "source_ids": [
+        "perception-20261217200735256-W2151823074"
+      ],
+      "reason": "",
+      "at": "2026-12-17T20:10:21.452Z"
     }
   ],
   "archived_attempts": [
