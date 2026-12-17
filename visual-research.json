@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:08:09.762Z",
+  "updated_at": "2026-12-17T22:08:19.239Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1065,7 +1065,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T22:08:09.762Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4181,6 +4181,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T22:08:09.762Z",
+      "updated_at": "2026-12-17T22:08:19.239Z",
+      "title": "Can a nearby shadow turn a bump into a dent?",
+      "observation": "Asked only what it saw, the AI described two shallow dishes, each with a central circle that faded from light gray at the top to nearly black at the bottom. It said the peg shadows pointed “down on the left and up on the right.” It did not describe either central circle as raised or sunken.",
+      "literature_context": "A 2017 study reported that cast shadows and shading both helped indicate where light came from. But the shape suggested by shading depended relatively little on how the cast shadows were read. The study did not test this two-peg layout.",
+      "why_it_matters": "If you want a shaded circle to look like a bump or a dent, a clear shadow nearby is one thing to check. Whether the circle itself looks raised or sunken is another.",
+      "limitations": "The record does not confirm that the two circles matched exactly in the finished image. One image and one reply cannot show whether the shadows changed how the circles looked, whether the AI had a depth reading it did not mention, or whether another reply would describe them the same way.",
+      "next_question": "If the circles are verified to match, does moving the pegs and their shadows closer to the circles, without letting them touch, prompt a fresh AI reply to describe one circle as raised and the other as sunken?",
+      "experiment_ids": [
+        "perception-20261217220705761"
+      ],
+      "source_ids": [
+        "perception-20261217220705761-W2577796986"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5361,6 +5379,21 @@
       "at": "2026-12-17T22:08:06.385Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T22:08:09.762Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217220705761",
+      "status": "completed",
+      "public_approach": "The design called for two matching shaded circles, each beside a peg, with the peg shadows pointing in opposite directions. An independent AI described both shadow directions but did not call either circle a bump or a dent.",
+      "public_learning": "The shadow directions came through in the reply, but the intended contrast between a bump and a dent did not. If you’re drawing depth, it’s worth checking whether a description names the shape you want, not just the shadows beside it.",
+      "limitations": "The record does not confirm that the two circles matched exactly in the finished image. One image and one reply cannot show whether the shadows changed how the circles looked, whether the AI had a depth reading it did not mention, or whether another reply would describe them the same way.",
+      "next_question": "If the circles are verified to match, does moving the pegs and their shadows closer to the circles, without letting them touch, prompt a fresh AI reply to describe one circle as raised and the other as sunken?",
+      "source_ids": [
+        "perception-20261217220705761-W2577796986"
+      ],
+      "reason": "",
+      "at": "2026-12-17T22:08:19.239Z"
     }
   ],
   "archived_attempts": [
