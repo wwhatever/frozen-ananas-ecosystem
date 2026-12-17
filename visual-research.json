@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:32:34.442Z",
+  "updated_at": "2026-12-17T07:32:44.636Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -394,7 +394,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T07:32:34.442Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1612,6 +1612,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:32:34.442Z",
+      "updated_at": "2026-12-17T07:32:44.636Z",
+      "title": "Checking the finish or showing it to someone?",
+      "observation": "In Vermilion at Arm’s Length, the AI described one worker tilting a glossy red panel under a task lamp, “as if checking the finish for imperfections.” It noticed a second worker handling what looked like a similar panel behind glass, but didn’t describe the raised panel as being shown to that person.",
+      "human_perspective": "In a 2025 study, 137 participants judged whether someone was inspecting an object or requesting it. They chose “requesting” most often and responded fastest when the person made eye contact between two looks at the same object.",
+      "why_it_matters": "The reply gives the raised panel a purpose without giving the gesture an audience: it’s held up to the light, not offered for a coworker’s judgment. The study points to a cue a still painting can’t show directly—the order of the looks. A glance at a coworker may be one thing; looking from the panel to the coworker and back can tie that glance to the panel.",
+      "limitations": "This is one AI reply, with no human replies to the same painting. The study used sequences of gaze shifts and a forced choice about requesting, not open-ended descriptions of someone showing a panel. It offers indirect context and doesn’t establish what led to the AI’s reading.",
+      "next_question": "If only the panel holder’s gaze shifts from the red panel toward the coworker, do viewers more often say the holder is showing it to the coworker, and do they still describe the holder as checking the finish?",
+      "experiment_ids": [
+        "perception-20261217073108406"
+      ],
+      "source_ids": [
+        "perception-20261217073108406-W4412438519"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -1991,6 +2009,13 @@
       "reason": "This targets human experiments on whether viewers interpret a gesture in a still image as directed at another person rather than as inspection of an object. Open-ended responses are the closest match: prompted judgments can show which interpretations viewers find plausible, but not which ones they volunteer.",
       "accepted": 3,
       "at": "2026-12-17T07:32:32.123Z"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:32:34.442Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T07:32:44.636Z"
     }
   ],
   "archived_attempts": [
