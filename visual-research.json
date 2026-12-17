@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:45:17.582Z",
+  "updated_at": "2026-12-17T17:45:29.503Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -539,7 +539,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:45:17.582Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2156,6 +2156,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T17:45:17.582Z",
+      "updated_at": "2026-12-17T17:45:29.503Z",
+      "title": "What do the slots tell you?",
+      "observation": "In The Fern and the Grille, the AI said the graduated slots made it wonder whether the brass plate was part of a musical instrument. It described the fern separately, as a detail that made the workshop feel like a place someone enjoyed spending time. It didn’t connect the fern to the shape of the slots.",
+      "human_perspective": "In two experiments reported in 2012, people’s judgments about what an artifact “really” was tracked how typical it was of things given that name, rather than treating it as having one clear-cut category.",
+      "why_it_matters": "The same feature can invite two different guesses: what an object is for, and where its design came from. The reply used the slots to make the first guess and gave the fern a role in the mood of the room, not in the making of the plate. For a painter, making a plant noticeable and making it look like a design reference are two different jobs.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study asked people to judge artifact categories; it did not test whether viewers infer design inspiration from a nearby object. The reply doesn’t tell us whether the AI noticed a resemblance and chose not to mention it.",
+      "next_question": "If the fern is rotated so its leaflets line up with the slots, while the plate stays unchanged, do viewers more often suggest that the fern inspired the design, or do they only mention the resemblance more often?",
+      "experiment_ids": [
+        "perception-20261217074038674"
+      ],
+      "source_ids": [
+        "perception-20261217074038674-W2075169921"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2674,6 +2692,13 @@
       "at": "2026-12-17T17:45:15.111Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:45:17.582Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T17:45:29.503Z"
     }
   ],
   "archived_attempts": [
