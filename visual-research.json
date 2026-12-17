@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:44:59.422Z",
+  "updated_at": "2026-12-17T17:45:15.111Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -530,7 +530,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:44:59.422Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1612,6 +1612,32 @@
       "relevance": "Supports withholding the title and rationale so that wording does not cue participants to mention bowling or characterize it as ongoing.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T08:05:53.976Z"
+    },
+    {
+      "id": "perception-20261217174348116-W7241916021",
+      "experiment_id": "perception-20261217174348116",
+      "work_id": "https://openalex.org/W7241916021",
+      "title": "Dil ve görmeyi kullanarak sezgisel fiziği anlamaya çalışmak",
+      "year": 2021,
+      "url": "https://openalex.org/W7241916021",
+      "observation": "Twelve adult participants answered questions about synthetic videos in the CRAFT study. The abstract reports that the adults found the questions easy to answer.",
+      "limitations": "The abstract gives no human accuracy figures or results by question type. Participants answered directed questions about moving scenes rather than describing a still image in response to a neutral prompt.",
+      "relevance": "This is evidence about how adults answer explicit questions about events in videos, not about whether they spontaneously infer a shared visit from two trails in a still image.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:45:15.111Z"
+    },
+    {
+      "id": "perception-20261217174348116-W2955541155",
+      "experiment_id": "perception-20261217174348116",
+      "work_id": "https://openalex.org/W2955541155",
+      "title": "Picture This: A Review of Research Relating to Narrative Processing by Moving Image Versus Language",
+      "year": 2019,
+      "url": "https://doi.org/10.3389/fpsyg.2019.01161",
+      "observation": "The review concludes that people respond more diversely to verbal narratives than to moving-image narratives. It also notes that matching stimuli and task demands across the two media is difficult.",
+      "limitations": "The abstract summarizes a review and does not quantify the difference in response diversity. Its comparison concerns verbal and moving-image fiction, not open-ended interpretations of a single still image.",
+      "relevance": "The difficulty of matching stimuli and tasks supports using the same image and prompt for both observer groups, but the review does not predict how often either group will suggest a meeting.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:45:15.111Z"
     }
   ],
   "findings": [
@@ -2628,6 +2654,17 @@
       "reason": "Execution failed before literature results were saved; exact cause unavailable.",
       "accepted": 0,
       "at": "2026-12-17T08:07:49.729Z"
+    },
+    {
+      "id": "human-2026-12-17T17:44:59.422Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217174348116",
+      "query": "(\"single pictures\" OR \"static scenes\" OR \"picture description\") (\"event inference\" OR \"temporal inference\" OR \"narrative inference\") participants",
+      "reason": "This targets human studies on how viewers infer events and their timing from a still image. Open-ended descriptions are especially relevant because they can show whether viewers volunteer that the walkers met, rather than simply notice that both trails lead to the same place.",
+      "accepted": 2,
+      "at": "2026-12-17T17:45:15.111Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
