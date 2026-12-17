@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:47:24.415Z",
+  "updated_at": "2026-12-17T17:47:34.227Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -557,7 +557,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:47:24.415Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2231,6 +2231,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T17:47:24.415Z",
+      "updated_at": "2026-12-17T17:47:34.227Z",
+      "title": "Is the stair ahead of you or behind you?",
+      "observation": "In The Stair in the Blue Rectangle, the AI explicitly called the windows visible in the puddle a reflection. It described the blue stairwell differently: it drew the eye toward “a part of the building you can’t quite see.” The reply didn’t say whether the stair was seen directly or reflected.",
+      "human_perspective": "In a 2014 paper-and-pencil study, 80 people judged what would be visible from a specified viewpoint in scenes with either a mirror or an opening. They found the mirror scenes harder to reason about than the scenes with an opening.",
+      "why_it_matters": "A stair can look as though it recedes into the picture without telling you where it actually is. An opening would put it beyond the blue rectangle; a mirror could put it behind you. The reply names a reflection in the puddle but leaves that spatial question open for the stair.",
+      "limitations": "This was one AI reply, with no human replies to the same painting. The published study used different scenes and asked what was visible, not whether an ambiguous surface was a mirror or an opening. The AI’s wording doesn’t tell us whether it considered both possibilities.",
+      "next_question": "If the banister in the blue rectangle is changed to look like a mirror image of the foreground banister, with the puddle and the rest of the scene unchanged, do more viewers describe the stair as a reflection in open-ended replies?",
+      "experiment_ids": [
+        "perception-20261217174605659"
+      ],
+      "source_ids": [
+        "perception-20261217174605659-W2093595445"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2767,6 +2785,13 @@
       "at": "2026-12-17T17:47:21.860Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:47:24.415Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T17:47:34.227Z"
     }
   ],
   "archived_attempts": [
