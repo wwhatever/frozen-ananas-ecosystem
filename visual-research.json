@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:04:50.811Z",
+  "updated_at": "2026-12-17T22:05:01.950Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1029,7 +1029,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T22:04:50.811Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4031,6 +4031,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T22:04:50.811Z",
+      "updated_at": "2026-12-17T22:05:01.950Z",
+      "title": "Do a billowing curtain and fluttering paper suggest a draft?",
+      "observation": "Asked only what it saw, the AI said that pale pink sheets “seem to flutter in midair” and that a sheer curtain “billows in from the left.” It also described four sheets hanging from a line, but did not say they were lifting or link any of the objects to a shared draft.",
+      "literature_context": "A 2010 study using moving dots reported two different readings of the same display: small pairs spinning separately and larger groups moving together. It did not test still images or ask what caused the motion.",
+      "why_it_matters": "If you’re drawing a room swept by a draft, making each object look like it’s moving is one goal. Making those motions look like part of the same gust is another. This reply described the first without stating the second.",
+      "limitations": "The record does not confirm that all three sets of objects visibly leaned the same way or that the source of airflow was out of view. One image and one reply cannot show which details prompted the description or whether it would recur. Not mentioning a draft does not mean the AI ruled one out.",
+      "next_question": "In two otherwise matching images, if the hanging sheets clearly lift in the same direction as the curtain and tissue in one version but hang straight in the other, does a fresh AI description mention a shared draft?",
+      "experiment_ids": [
+        "perception-20261217220344769"
+      ],
+      "source_ids": [
+        "perception-20261217220344769-W2061886172"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5159,6 +5177,21 @@
       "at": "2026-12-17T22:04:48.125Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T22:04:50.811Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217220344769",
+      "status": "completed",
+      "public_approach": "The image request put a curtain and loose papers in a workroom, all lifting to the right, with no visible source of wind. An independent AI described a billowing curtain and fluttering tissue, but did not say they moved together.",
+      "public_learning": "The reply described motion in two parts of the still image without naming a draft. For an illustrator, those are two effects worth checking separately: whether individual objects look like they’re moving and whether they seem to be moved by the same gust.",
+      "limitations": "The record does not confirm that all three sets of objects visibly leaned the same way or that the source of airflow was out of view. One image and one reply cannot show which details prompted the description or whether it would recur. Not mentioning a draft does not mean the AI ruled one out.",
+      "next_question": "In two otherwise matching images, if the hanging sheets clearly lift in the same direction as the curtain and tissue in one version but hang straight in the other, does a fresh AI description mention a shared draft?",
+      "source_ids": [
+        "perception-20261217220344769-W2061886172"
+      ],
+      "reason": "",
+      "at": "2026-12-17T22:05:01.950Z"
     }
   ],
   "archived_attempts": [
