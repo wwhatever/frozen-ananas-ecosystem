@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:20:19.677Z",
+  "updated_at": "2026-12-17T20:20:31.914Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -864,7 +864,8 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T20:20:19.677Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply’s overall match is documented, but the intended dot mismatch is not verified in the finished image. The record therefore does not support a new finding about describing a visible mismatch as a match."
     }
   ],
   "sources": [
@@ -4354,6 +4355,19 @@
       "at": "2026-12-17T20:20:17.490Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T20:20:19.677Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217201911556",
+      "status": "no_finding",
+      "public_approach": "Frozen Ananas designed a generated still life of a stamp beside a wax impression, with one dot meant to sit farther out on the stamp. Shown only the image and a neutral question, the independent AI called them “the same design” without mentioning a mismatch.",
+      "public_learning": "The reply matched the crescent and three dots without saying whether their positions lined up. Since the finished image wasn’t documented as showing the offset, it remains unresolved whether a visible mismatch would change that description.",
+      "limitations": "The record does not confirm that the intended offset was visible in the image shown. The unedited version was not shown, and one reply cannot establish whether the AI noticed a discrepancy, what drove its wording, or whether that wording would recur. No physical stamping was tested.",
+      "next_question": "If two otherwise identical renders are verified to show an exact fit and a visible one-dot mismatch, do separate AI replies to the same neutral question describe the fit differently?",
+      "source_ids": [],
+      "reason": "The reply’s overall match is documented, but the intended dot mismatch is not verified in the finished image. The record therefore does not support a new finding about describing a visible mismatch as a match.",
+      "at": "2026-12-17T20:20:31.914Z"
     }
   ],
   "archived_attempts": [
