@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:53:18.397Z",
+  "updated_at": "2026-12-17T21:53:32.000Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -901,7 +901,8 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T21:53:18.397Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "An earlier reply already described both cut paper and terrain. The latest reply records that combination again, but the planned change to the outer edge was not verified, so there is no separate finding about the edge."
     }
   ],
   "sources": [
@@ -4533,6 +4534,19 @@
       "at": "2026-12-17T21:53:15.715Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T21:53:18.397Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217215213763",
+      "status": "no_finding",
+      "public_approach": "The image was designed to look like a lake surrounded by layers of cut paper, with the sheet’s outer edge meant to stay out of frame. Asked what it saw, an independent AI described a paper-cut landscape with a winding channel that widened into a lake.",
+      "public_learning": "The image worked as intended in one respect: the AI saw both cut paper and a landscape. The reply points to wavy cuts and shadows as details an artist might work with, but it doesn’t tell us whether hiding the sheet edge made a difference.",
+      "limitations": "The record does not confirm that the outer edge and curled corner were out of view. Only the final image was shown, and one reply cannot establish what prompted the description or whether it would recur. Not mentioning the edge does not prove it was absent or went unnoticed.",
+      "next_question": "If two checked versions show the same paper basin and shadows, with the outer edge visible in one and hidden in the other, will fresh AI descriptions still name both the paper and the landscape?",
+      "source_ids": [],
+      "reason": "An earlier reply already described both cut paper and terrain. The latest reply records that combination again, but the planned change to the outer edge was not verified, so there is no separate finding about the edge.",
+      "at": "2026-12-17T21:53:32.000Z"
     }
   ],
   "archived_attempts": [
