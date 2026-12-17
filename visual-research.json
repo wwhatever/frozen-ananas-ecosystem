@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:39:47.161Z",
+  "updated_at": "2026-12-17T07:40:00.541Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -458,7 +458,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T07:39:47.161Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1410,6 +1410,45 @@
       "relevance": "Makes the different finishes of the copper runs relevant to interpretation without predicting whether viewers will report one continuous run or two separate pieces.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T07:38:13.255Z"
+    },
+    {
+      "id": "perception-20261217073848124-W3196099071",
+      "experiment_id": "perception-20261217073848124",
+      "work_id": "https://openalex.org/W3196099071",
+      "title": "The implied motion aftereffect changes decisions, but not confidence",
+      "year": 2021,
+      "url": "https://doi.org/10.3758/s13414-021-02331-z",
+      "observation": "After viewing still photographs that implied motion, participants tended to classify subsequent motion signals as moving in the opposite direction. Their confidence did not change in the implied-motion experiment.",
+      "limitations": "The task measured direction judgments about subsequent signals, not open-ended descriptions of the photographs or whether viewers volunteered competing directions.",
+      "relevance": "Distinguishes a directional effect on a judgment from confidence in that judgment. Neither measure tells us whether a viewer would explicitly say the disk could be rising or lowering.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:40:00.541Z"
+    },
+    {
+      "id": "perception-20261217073848124-W2105173197",
+      "experiment_id": "perception-20261217073848124",
+      "work_id": "https://openalex.org/W2105173197",
+      "title": "Inferring the direction of implied motion depends on visual awareness",
+      "year": 2014,
+      "url": "https://doi.org/10.1167/14.4.4",
+      "observation": "Still images implying motion biased human observers’ judgments of subsequent real-motion probes when the images were visible, but not when they were suppressed from awareness.",
+      "limitations": "The study used continuous flash suppression and measured directional adaptation rather than asking viewers to describe an ambiguous action.",
+      "relevance": "Shows that directional cues in a visible still image can affect later motion judgments, without establishing which direction a viewer would report for the disk or whether they would name both.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:40:00.541Z"
+    },
+    {
+      "id": "perception-20261217073848124-W3207625243",
+      "experiment_id": "perception-20261217073848124",
+      "work_id": "https://openalex.org/W3207625243",
+      "title": "Pupil responses to implied motion in figurative and abstract paintings",
+      "year": 2021,
+      "url": "https://doi.org/10.1371/journal.pone.0258490",
+      "observation": "Viewers sometimes rated the same painting as static or dynamic, and their pupil responses could differ in opposite directions depending on that interpretation.",
+      "limitations": "The study measured motion ratings and pupil responses, not perceived direction or the spontaneous mention of alternatives.",
+      "relevance": "Documents that viewers can disagree about whether the same still artwork depicts motion at all, supporting separate coding of stationary readings and readings that leave the direction open.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:40:00.541Z"
     }
   ],
   "findings": [
@@ -2281,6 +2320,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T07:38:25.642Z"
+    },
+    {
+      "id": "human-2026-12-17T07:39:47.161Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217073848124",
+      "query": "\"implied motion\" (\"static images\" OR photographs) (\"motion direction\" OR \"direction judgment\") (participants OR psychophysics)",
+      "reason": "This targets human experiments on how viewers infer motion direction from still images. Direction judgments can show whether viewers favor one direction over another, but open-ended descriptions are needed to test whether they spontaneously mention both raising and lowering.",
+      "accepted": 3,
+      "at": "2026-12-17T07:40:00.541Z"
     }
   ],
   "archived_attempts": [
