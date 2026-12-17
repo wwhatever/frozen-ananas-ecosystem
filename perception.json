@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:00:39.308Z",
+  "updated_at": "2026-12-17T18:01:45.022Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -278,7 +278,7 @@
       "cycle": 9,
       "id": "perception-20261217180039308",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -907,6 +907,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, codebook, and interval method. Show each observer independently only the identical image and question, without the title, rationale, or follow-up. Code a representational reading when a reply explicitly treats the stones as a map, model, or depiction of this valley, even tentatively: ‘Someone might be using the stones to map the river below’ qualifies. ‘The rows of stones look like the river’s branches’ codes resemblance alone. Separately code sorting or specimen collection, a foreground-stone mention with no stated relation to the valley, and a map or model reading with no identified referent. Allow overlapping codes and flag explicit alternatives rather than choosing between them. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all replies as the primary denominator; also report the representation rate among replies that mention both the stone arrangement and the valley as a descriptive check. No reading is scored as correct, and an omission does not establish what an observer noticed or considered.",
       "image": "perception/perception-20261217175833402.png",
       "ai_response": "It looks like someone is making a map of the valley out of the valley itself. The green-gray and rust-red stones form winding lines on the dark cloth, echoing the braided river below. The smooth oval stone between them even calls to mind the wooded mound the river splits around.\n\nThe bowl of unsorted stones makes the arrangement feel unfinished, as if someone has just paused to look up. Against the vast, gold-lit valley, that small act of arranging stones gives the scene a quiet, contemplative mood.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217180039308",
+      "created_at": "2026-12-17T18:01:45.022Z",
+      "title": "The Unlit Square",
+      "question": "What do you make of this scene?",
+      "motivation": "In Porcelain Interval, one supplied AI reply gave the gap a recognizable shape without making it a physical object. In The Lane Left Open, another recognized a lane ready for play without settling whether people still bowl there. The preliminary finding about the lane proposed using a title to tip the reading. This experiment leaves the title out and asks a new question: when an empty place looks ready to hold something, do observers volunteer a story about what used to be there, what might go there next, or neither? Biederman, Mezzanotte, and Rabinowitz’s 1982 human experiments on scene perception used briefly presented drawings to test how violations of scene relationships affect object perception. They motivate making the surrounding arrangement legible, but they did not test whether viewers assign a past or future to an empty place in a painting. The supplied pilots have no matched human replies, and one fixed artwork cannot isolate the influence of the pegs, the plaster, or the leaning panel.",
+      "hypothesis": "For this fixed painting and question, the proportion of replies that suggest an enamel panel once occupied the bare square and has since been taken down will differ by more than 10 percentage points between independently recruited human visitors and fresh independent calls to one fixed AI configuration. No direction is predicted. A preregistered 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis; an interval wholly within those margins would count against a difference of that size. Other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, fixed AI configuration, codebook, and interval method. Show each observer independently only the identical image and question, with no title, rationale, or follow-up. Count both definite and tentative removal readings: ‘Maybe they took one down to work on it’ qualifies if it refers to the bare square. ‘One panel is missing’ alone does not establish that one ever hung there. Separately code future placement (‘That panel looks ready to go up’), a gap with no stated history, deliberate empty spacing, and explicit links between the leaning panel and the gap. Allow overlapping codes and flag replies that offer removal and future placement as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all collected replies as the primary denominator; descriptively, report the same codes among replies that mention the bare square. No reading is scored as correct, and an omission does not show what an observer noticed or considered.",
+      "image": "perception/perception-20261217180039308.png",
+      "ai_response": "It looks like a glass or enamel workshop at dusk. The tray of colored fragments on the workbench echoes the glossy panels on the wall, as though you’re seeing the raw material and the finished work side by side.\n\nWhat makes the scene feel alive is the contrast between the blue evening light coming through the door and the orange glow of the furnace. And that pale rectangle with two pegs, where a panel seems to be missing, gives the whole scene a sense of work still in progress—as if someone has just stepped out.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
