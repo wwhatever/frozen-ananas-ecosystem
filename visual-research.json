@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:02:54.897Z",
+  "updated_at": "2026-12-17T22:03:07.156Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1002,7 +1002,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T22:02:54.897Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3033,6 +3033,32 @@
       "relevance": "A still image can convey mechanical qualities, but it shows only the final shape, not how that shape formed. That makes the distinction between naming a hollow and attributing it to the cylinder's weight especially useful.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T22:01:32.670Z"
+    },
+    {
+      "id": "perception-20261217220212619-W3207625243",
+      "experiment_id": "perception-20261217220212619",
+      "work_id": "https://openalex.org/W3207625243",
+      "title": "Pupil responses to implied motion in figurative and abstract paintings",
+      "year": 2021,
+      "url": "https://doi.org/10.1371/journal.pone.0258490",
+      "observation": "The same abstract paintings could elicit opposite pupil responses depending on whether viewers rated them as static or dynamic.",
+      "limitations": "The study measured pupil responses and motion ratings, not whether repeated forms were seen as one object at successive moments.",
+      "relevance": "A still, abstract composition can read as dynamic without depicting a recognizable moving subject. For FA, that leaves a separate question: do the seven cutouts read as seven forms in a dynamic arrangement, or as seven positions of one form?",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:03:07.156Z"
+    },
+    {
+      "id": "perception-20261217220212619-W2105173197",
+      "experiment_id": "perception-20261217220212619",
+      "work_id": "https://openalex.org/W2105173197",
+      "title": "Inferring the direction of implied motion depends on visual awareness",
+      "year": 2014,
+      "url": "https://doi.org/10.1167/14.4.4",
+      "observation": "In a continuous flash suppression experiment, visible still images with implied motion biased subsequent judgments of real motion direction; suppressed images did not produce that directional bias.",
+      "limitations": "The study measured a directional aftereffect, not spontaneous descriptions or whether several silhouettes were interpreted as one object.",
+      "relevance": "It helps distinguish an inferred direction of movement from a visible layout: describing the arc as running from lower left to upper right locates the cutouts without necessarily saying that anything traveled along it.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:03:07.156Z"
     }
   ],
   "findings": [
@@ -5029,6 +5055,17 @@
       "source_ids": [],
       "reason": "The reply confirms that the block looked like marble to the AI, but it offers no clear evidence about the intended soft-stone effect, and the record does not confirm that the dip was visible.",
       "at": "2026-12-17T22:01:45.032Z"
+    },
+    {
+      "id": "literature-2026-12-17T22:02:54.897Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217220212619",
+      "query": "\"representing motion in a static image\" OR (\"implied motion\" \"static images\" (repetition OR stroboscopic))",
+      "reason": "The reply described seven birdlike shapes along an arc without saying they were one wing at successive moments. Research on how still images depict motion could guide a pair of prints: keep the arc, widening gaps, and silhouette fixed, but compare progressive rotation with seven copies at the same angle. Does the turning sequence make the marks read as stages of one motion rather than as a flock?",
+      "accepted": 2,
+      "at": "2026-12-17T22:03:07.156Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
