@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:03:50.021Z",
+  "updated_at": "2026-12-17T18:04:03.771Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -693,7 +693,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T18:03:50.021Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2087,6 +2087,45 @@
       "relevance": "The contrast between measures supports treating volunteered removal readings as a feature of the replies, not as a complete record of the interpretations viewers considered.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T18:02:03.927Z"
+    },
+    {
+      "id": "perception-20261217180247102-W2885311794",
+      "experiment_id": "perception-20261217180247102",
+      "work_id": "https://openalex.org/W2885311794",
+      "title": "Assumed Lighting Direction in the Interpretation of Cast Shadows",
+      "year": 2018,
+      "url": "https://doi.org/10.1177/2041669518790576",
+      "observation": "In an ambiguous object–shadow matching task, observers showed a bias consistent with lighting from above and to the left. A bias toward placing shadows below objects relative to the head persisted across all tested postures.",
+      "limitations": "The experiments measured matching biases, not whether observers spontaneously inferred an unseen caster in an open-ended scene description.",
+      "relevance": "Human observers use the position of a shadow relative to an object when linking the two, but the study does not establish whether the wall shadow prompts viewers to infer a person.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T18:04:03.771Z"
+    },
+    {
+      "id": "perception-20261217180247102-W2109586513",
+      "experiment_id": "perception-20261217180247102",
+      "work_id": "https://openalex.org/W2109586513",
+      "title": "Pacman in the sky with shadows: the effect of cast shadows on the perceptual completion of occluded figures by chimpanzees and humans",
+      "year": 2010,
+      "url": "https://doi.org/10.1186/1744-9081-6-38",
+      "observation": "In the human condition, adding a cast shadow to the Pacman-shaped figure reduced the tendency to perceive it as a complete circle partly hidden by a square.",
+      "limitations": "The task used simple geometric figures and measured perceptual completion, not verbal reports about an unseen source.",
+      "relevance": "A cast shadow can change what humans perceive as hidden behind another object, without showing that they infer a wholly unseen person.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T18:04:03.771Z"
+    },
+    {
+      "id": "perception-20261217180247102-W2102220510",
+      "experiment_id": "perception-20261217180247102",
+      "work_id": "https://openalex.org/W2102220510",
+      "title": "Moving Cast Shadows and the Perception of Relative Depth",
+      "year": 1994,
+      "url": "https://openalex.org/W2102220510",
+      "observation": "In experiments with human observers, changing the motion of an object's cast shadow changed its perceived motion in depth, overriding cues that otherwise favored interpretations based on constant object size or a general viewpoint.",
+      "limitations": "The experiments used moving displays and measured perceived object motion, not spontaneous source attribution from a still image.",
+      "relevance": "The findings show that humans can use a cast shadow to infer a property of its source, but they do not establish whether viewers will infer that someone is currently casting the wall shadow.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T18:04:03.771Z"
     }
   ],
   "findings": [
@@ -3409,6 +3448,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T18:02:16.348Z"
+    },
+    {
+      "id": "human-2026-12-17T18:03:50.021Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217180247102",
+      "query": "\"cast shadows\" (\"hidden objects\" OR \"occluded objects\" OR \"shadow interpretation\") (perception OR psychophysics) (observers OR participants)",
+      "reason": "This looks for human experiments on whether viewers use cast shadows to infer a source they cannot see. Such studies could clarify which cues support that inference, but prompted judgments would not show how often viewers spontaneously infer that an unseen person is present now, rather than merely noting a human-shaped shadow.",
+      "accepted": 3,
+      "at": "2026-12-17T18:04:03.771Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
