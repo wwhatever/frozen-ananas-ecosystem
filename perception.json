@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:44:53.252Z",
+  "updated_at": "2026-12-17T07:46:03.018Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -201,7 +201,7 @@
       "cycle": 8,
       "id": "perception-20261217074453252",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -665,6 +665,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, fixed AI configuration, and codebook. Show each observer only the identical image and question, independently, withholding the title, prompt, rationale, and coding examples. For the primary code, count both definite and tentative accounts of deliberate wind use. 'Maybe they're letting the wind open the cloth' qualifies; 'the wind is opening the cloth' describes a cause without assigning anyone a purpose. Separately code efforts to resist or contain the wind, wind-driven movement without a stated human purpose, and cloth handling without a reference to wind. Keep overlapping codes: using the wind while securing a corner differs from offering wind use and wind resistance as alternative readings, so flag those cases separately. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the confidence interval using all collected replies in the primary denominator. As a descriptive check, report the deliberate-use rate among replies that mention both the wind and a figure handling the cloth. No interpretation is scored as correct, and silence about the wind does not show that an observer failed to notice it.",
       "image": "perception/perception-20261217074250162.png",
       "ai_response": "It feels like a private ritual, though it’s hard to say what it’s for. One person lifts the sheer orange cloth into the wind while the other crouches to hold it against the rock. The two small stones weighing down a corner are my favorite detail: they make the scene feel practical and improvised, even as the backlit cloth looks almost like a flame.\n\nI keep coming back to the fact that the standing figure is looking out to sea while the crouching one is focused on the fabric. That split makes it feel like a still from a film: one person is attending to the task at hand, and the other seems to be waiting for something.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217074453252",
+      "created_at": "2026-12-17T07:46:03.018Z",
+      "title": "The Bird on the Other Side of Noon",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied Apricot Screen pilot, one AI reply wondered how the blue spheres reached the floor without saying who had noticed them. The proposed follow-up would give one figure a direct view. This experiment instead gives a figure an indirect clue while keeping the source out of sight: does an observer describe the seated visitor as seeing a shadow, recognizing the bird from it, or not noticing anything? Those are different claims, and none follows simply from the shadow being visible. Samson and colleagues’ 2010 study, ‘Seeing It Their Way: Evidence for Rapid and Involuntary Computation of What Other People See,’ used judgments about dots visible to a participant or an avatar. It motivates separating the viewer’s access from a depicted figure’s access, but it did not test what people volunteer about an indirect clue in a painting. The earlier reply is a single preliminary observation without matched human responses. This fixed-image experiment compares descriptions, not the causal effect of the screen or shadow.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that explicitly suggest the seated visitor recognizes or suspects the bird's presence from its shadow will differ by more than 10 percentage points between independently recruited human visitors and independent fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis. An interval wholly within those margins would count against a difference of that size; otherwise the result would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each human visitor and each fresh AI call only the identical image and question, independently; withhold the title, prompt, rationale, and examples. For the primary outcome, count definite or tentative claims that the seated visitor takes the shadow as evidence of a bird: ‘Maybe the person on the bench can tell there's a bird from the wing shadow’ qualifies. ‘The seated person can see the shadow’ describes access, ‘they're looking at the shadow’ describes attention, and ‘that's the bird's shadow’ identifies the source from the observer's perspective; none qualifies by itself. Code these separately, along with explicit claims that the seated figure is unaware, claims of direct sight, and accounts that leave the figure's awareness unresolved. Allow overlapping codes and flag explicit alternatives rather than forcing a single reading. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report group counts, proportions, and the confidence interval using all collected replies in the primary denominator. As a descriptive check, report the primary rate among replies mentioning both the seated figure and the shadow. No interpretation is scored as correct, and silence about a figure's awareness is not evidence that the observer failed to consider it.",
+      "image": "perception/perception-20261217074453252.png",
+      "ai_response": "It feels like a quiet scene with an oddly tense center. The warm stone, cypresses, and still water make the terrace look inviting, but that long salmon-pink wall cuts it in two. We can see both people from above, yet from where they are, they seem just out of each other’s sight.\n\nThe cormorant-like bird is my favorite detail. It may simply be drying its wings, but against two people who are so still—the woman standing, the man sitting with his hat in his hands—it looks almost theatrical. The scene feels like a story paused just before something happens, and the bird is the only one willing to break the silence.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
