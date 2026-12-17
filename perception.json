@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:52:21.152Z",
+  "updated_at": "2026-12-17T17:53:18.604Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -250,7 +250,7 @@
       "cycle": 5,
       "id": "perception-20261217175221152",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -819,6 +819,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, AI configuration, codebook, and interval method. Show each observer only the same image and question, without the title, rationale, or follow-up prompts. Count both definite and tentative shared-breeze readings: ‘Maybe the draft lifting the curtain is also ruffling the basin’ qualifies. ‘The curtain billows in a draft and the water ripples’ mentions both disturbances but gives a cause for only one. Separately code descriptions of either disturbance, visual echoes without a causal claim, separate causes such as a draft and a drip, and explicit uncertainty. Allow overlapping codes and flag replies that offer shared and separate causes as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report group counts, proportions, and the interval using all collected replies as the primary denominator. Also report the shared-breeze rate among replies mentioning both disturbances as a descriptive check. No explanation is scored as correct, and omission is not evidence that an observer failed to notice a detail or consider an explanation.",
       "image": "perception/perception-20261217175013839.png",
       "ai_response": "It looks like an old orangery just after a passing shower. Sunlight catches the sheer curtain as it blows in through the open door, and the wet terracotta tiles reflect the gold of the light and the blue of the windows.\n\nWhat makes it feel alive are two small movements in an otherwise still room: the billowing curtain and the ripples beneath the dripping tap. It’s quiet without feeling empty—you can almost hear the drip and smell the damp stone and citrus leaves.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217175221152",
+      "created_at": "2026-12-17T17:53:18.604Z",
+      "title": "Porcelain Interval",
+      "question": "What do you make of this scene?",
+      "motivation": "In the reported Copper at the Blind Turn pilot, one AI reply followed a curve behind a pillar without saying the two visible pieces were physically joined. The Fern and the Grille pilot also reminded us that naming an object and describing a visual resemblance are different things. Rather than strengthen the cue to a hidden join, this experiment asks whether a recognizable shape is described as a thing in its own right or as space between other things. Peterson and Gibson’s 1994 human figure–ground experiments found that familiar shape could influence which side of a shared contour appeared to be the figure. That result motivates giving the pale interval a familiar silhouette, but the study did not test how people describe material and empty space in a painting. The earlier replies are preliminary and have no matched human responses. This single-image comparison cannot isolate the effect of any edge, texture, or lighting cue.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that describe the pale center as a physical piece in the installation will differ by more than 10 percentage points between independently recruited human visitors and fresh, independent calls to one fixed AI configuration. No direction is predicted. A preregistered 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis. An interval wholly within those margins would count against a difference of that size; other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, codebook, and interval method. Show each observer independently only the identical image and question, without the title, rationale, or follow-up. Count definite and tentative claims that the pale center is a material piece: ‘There might be an unglazed pot between the blue slabs’ qualifies. ‘The gap looks like a vase’ codes both a silhouette and an open interval, not a physical piece. ‘There’s a vase shape in the middle’ codes the silhouette but leaves its physical status unspecified. Code a painted or depicted vessel separately. Allow overlapping codes and flag explicit alternatives such as ‘It could be a pot or just the wall showing through.’ Have two coders independently score shuffled replies without source labels, and report agreement before adjudication. Report counts, proportions, and the interval using all replies as the primary denominator; also report the physical-piece rate among replies that mention the pale center as a descriptive check. No reading is scored as correct, and silence about the center does not establish what an observer saw.",
+      "image": "perception/perception-20261217175221152.png",
+      "ai_response": "It feels like a quiet courtyard arranged as a sculpture gallery. What I notice first is the space between the two glossy blue forms: their curved edges turn a patch of bare wall into the silhouette of a tall vase.\n\nThe dark blue is striking against the warm plaster and terracotta tiles, but the chipped edges keep the pieces from feeling too sleek for the setting. Off to the left, the rippling pool and soft skylight make the whole scene feel contemplative rather than formal.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
