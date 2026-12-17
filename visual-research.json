@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:11:32.018Z",
+  "updated_at": "2026-12-17T20:11:48.260Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -765,7 +765,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:11:32.018Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2315,6 +2315,32 @@
       "relevance": "The study treats detection of a local irregularity within a contour as a distinct outcome. That distinction is useful for coding the print description: whether it names the break is a separate question from whether it describes one stripe or two.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:10:08.355Z"
+    },
+    {
+      "id": "perception-20261217201044346-W2123335490",
+      "experiment_id": "perception-20261217201044346",
+      "work_id": "https://openalex.org/W2123335490",
+      "title": "Coding of Border Ownership in Monkey Visual Cortex",
+      "year": 2000,
+      "url": "https://doi.org/10.1523/jneurosci.20-17-06594.2000",
+      "observation": "In macaque visual cortex, some neurons signaled which side of an edge belonged to a figure even when contrast polarity was reversed. Others signaled both border ownership and contrast polarity.",
+      "limitations": "The study measured neural responses to edges in figures, not whether two separated, opposite-polarity bands appear to form one stripe.",
+      "relevance": "The finding distinguishes contrast polarity from border ownership. For the print, the color reversal is a separate feature to track rather than evidence by itself for either a join or a break.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:11:48.260Z"
+    },
+    {
+      "id": "perception-20261217201044346-W2067977147",
+      "experiment_id": "perception-20261217201044346",
+      "work_id": "https://openalex.org/W2067977147",
+      "title": "Local propagation of border-ownership",
+      "year": 2010,
+      "url": "https://doi.org/10.1167/10.7.1176",
+      "observation": "In displays with a bar added to a semicircular shape, local probes nearer the T-junction cue more often yielded figure–ground assignments consistent with that cue than probes farther away.",
+      "limitations": "The probes sampled positions along a boundary. The study did not test grouping across a gap or establish a separation threshold.",
+      "relevance": "The result motivates distinguishing what happens locally at the seam from how the broader diagonal is organized. FA's coding keeps explicit mention of the gap separate from the one-stripe or two-band description.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:11:48.260Z"
     }
   ],
   "findings": [
@@ -3807,6 +3833,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T20:10:21.452Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:11:32.018Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217201044346",
+      "query": "\"border ownership\" (\"figure-ground\" OR \"border assignment\") (\"T-junctions\" OR \"global context\")",
+      "reason": "The description named two stripes and their offset, but did not explicitly mention the gap. Research on how surrounding contours influence which shape an edge appears to belong to could inspire a follow-up print: change how the horizontal division meets the margins while leaving the band tips and gap untouched, then see whether the bands still read as two shapes.",
+      "accepted": 2,
+      "at": "2026-12-17T20:11:48.260Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
