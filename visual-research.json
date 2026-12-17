@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:57:49.645Z",
+  "updated_at": "2026-12-17T17:58:00.655Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -648,7 +648,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:57:49.645Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2576,6 +2576,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T17:57:49.645Z",
+      "updated_at": "2026-12-17T17:58:00.655Z",
+      "title": "Is the lantern meant for us?",
+      "observation": "In One Lantern at the Water Gate, the AI said the woman lowers the lantern onto the wet stone ledge. It gave the viewer a place in the scene, too: the shadowed arch made it feel as if “we’re watching from a place we weren’t meant to be.” The viewer was a witness, not the person being offered the lantern.",
+      "human_perspective": "In a 2025 pantomime experiment, people rated gestures as most communicative when the surroundings gave them some clues to the action’s practical purpose. Ratings were lower when the purpose was fully apparent or when the surroundings gave no clues at all. The study asked how communicative the gesture seemed, not who it was meant for.",
+      "why_it_matters": "A painting can put you close enough to receive an object and still make you feel like you’re eavesdropping. In this reply, the ledge gave the lantern somewhere to go, while the arch gave the viewer somewhere to watch. Making the viewer feel present and making the gesture feel meant for them are two different jobs.",
+      "limitations": "This was one AI reply, with no human replies to the same painting. The pantomime study used different stimuli and prompted ratings, so it offers only indirect context. The reply doesn’t establish which detail led to the set-down reading or whether the AI considered a handoff.",
+      "next_question": "If the woman looks toward the viewer instead of away, with the lantern, ledge, and framing unchanged, do more viewers say she’s offering them the lantern, or do they only say she’s noticed them?",
+      "experiment_ids": [
+        "perception-20261217175625851"
+      ],
+      "source_ids": [
+        "perception-20261217175625851-W7154586542"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -3202,6 +3220,13 @@
       "at": "2026-12-17T17:57:47.070Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:57:49.645Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T17:58:00.655Z"
     }
   ],
   "archived_attempts": [
