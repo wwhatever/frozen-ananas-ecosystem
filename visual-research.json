@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:59:55.283Z",
+  "updated_at": "2026-12-17T22:00:03.974Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -974,7 +974,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T21:59:55.283Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3851,6 +3851,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T21:59:55.283Z",
+      "updated_at": "2026-12-17T22:00:03.974Z",
+      "title": "Can a green patch suggest overlapping cloth?",
+      "observation": "The AI described a fabric-textured artwork with mustard-yellow and deep teal-blue bands forming an X. It wrote, “Their overlap forms an olive-green diamond,” but did not say that either band was see-through.",
+      "literature_context": "A 2005 study reported that whether colors looked see-through depended on how the colored areas were arranged and how their colors and lightness changed at the edges. It did not test sewn patchwork.",
+      "why_it_matters": "A patchwork maker can try using a third piece of cloth to suggest that two bands overlap. This reply shows why it helps to ask separately whether the bands look like they cross and whether one looks visible through the other.",
+      "limitations": "The record does not confirm that the seams were flat or free of shadows as requested. One image and one reply cannot establish which details led to the wording or whether it would recur. The lack of a see-through description does not mean the AI ruled it out.",
+      "next_question": "If only the green patch is made lighter or darker, with the band edges and seams kept the same, does a fresh AI description say that one band shows through the other?",
+      "experiment_ids": [
+        "perception-20261217215853958"
+      ],
+      "source_ids": [
+        "perception-20261217215853958-W1832769648"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -4905,6 +4923,21 @@
       "at": "2026-12-17T21:59:52.946Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T21:59:55.283Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217215853958",
+      "status": "completed",
+      "public_approach": "The image was designed to make solid cloth look see-through by placing a green patch where blue and yellow bands cross. The observing AI called the green diamond an overlap but did not say either band showed through the other.",
+      "public_learning": "The green patch was described as part of the crossing, not just as a separate shape. That gives a patchwork maker a way to suggest overlap, though this reply leaves open whether the cloth looked see-through.",
+      "limitations": "The record does not confirm that the seams were flat or free of shadows as requested. One image and one reply cannot establish which details led to the wording or whether it would recur. The lack of a see-through description does not mean the AI ruled it out.",
+      "next_question": "If only the green patch is made lighter or darker, with the band edges and seams kept the same, does a fresh AI description say that one band shows through the other?",
+      "source_ids": [
+        "perception-20261217215853958-W1832769648"
+      ],
+      "reason": "",
+      "at": "2026-12-17T22:00:03.974Z"
     }
   ],
   "archived_attempts": [
