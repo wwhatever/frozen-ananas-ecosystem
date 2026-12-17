@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:05:56.783Z",
+  "updated_at": "2026-12-17T08:06:15.842Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -521,7 +521,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T08:05:56.783Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2094,6 +2094,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T08:05:56.783Z",
+      "updated_at": "2026-12-17T08:06:15.842Z",
+      "title": "After hours for what?",
+      "observation": "In The Lane Left Open, the AI called the scene both a bowling alley “leading a second life as a lantern workshop” and an “after-hours scene.” It noted the standing pins, the ball in the return, and the shoes under a seat. It said the two worlds “coexist,” but didn’t say whether people still come to bowl.",
+      "human_perspective": "In a 2008 study, people watched edited videos while listening to sentences related to the scenes. Information in the sentences helped them identify, describe, and later remember scene details.",
+      "why_it_matters": "“Second life” suggests the room has changed jobs; “after hours” leaves room for the idea that the two activities take turns. The same reply uses both phrases without settling on either story. The human study gives a reason to test whether a caption can tip that reading while the pins, ball, and shoes stay exactly where they are.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used videos paired with spoken sentences, not captions for still images, and it didn’t test whether people inferred that an activity still happens. It offers indirect context only. The AI reply doesn’t establish what prompted the after-hours reading.",
+      "next_question": "With the image and question held fixed, are people shown the title “After Hours” more likely than people shown no title to say the hall still hosts bowling, rather than simply say the lane looks ready to use?",
+      "experiment_ids": [
+        "perception-20261217080417784"
+      ],
+      "source_ids": [
+        "perception-20261217080417784-W30224377"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2585,6 +2603,13 @@
       "reason": "This targets human studies on how viewers use visual cues and familiar settings to infer what happens in a place. Open-ended description studies are especially relevant: recognizing a lane as usable is different from spontaneously suggesting that people still bowl there.",
       "accepted": 3,
       "at": "2026-12-17T08:05:53.976Z"
+    },
+    {
+      "id": "discoveries-2026-12-17T08:05:56.783Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T08:06:15.842Z"
     }
   ],
   "archived_attempts": [
