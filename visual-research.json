@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:54:45.030Z",
+  "updated_at": "2026-12-17T21:54:58.139Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -911,7 +911,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T21:54:45.030Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2760,6 +2760,45 @@
       "relevance": "Because lighting can change how a depression reads, keeping the light and inner shadows fixed is a useful construction check when hiding the outer edge.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T21:53:15.715Z"
+    },
+    {
+      "id": "perception-20261217215358592-W2075724496",
+      "experiment_id": "perception-20261217215358592",
+      "work_id": "https://openalex.org/W2075724496",
+      "title": "Contour integration by the human visual system: Evidence for a local “association field”",
+      "year": 1993,
+      "url": "https://doi.org/10.1016/0042-6989(93)90156-q",
+      "observation": "Observers detected paths made of separated Gabor patches among randomly oriented patches, even when the gaps were larger than the individual patches. Detection suffered when neighboring elements were arranged side by side rather than end to end.",
+      "limitations": "The forced-choice task measured detection of a path, not whether that path drew attention to an empty center or competed with brighter marks.",
+      "relevance": "The finding suggests why the direction of each detached ribbon matters: successive ribbons can read as a single sweep without forming a continuous line.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:54:58.139Z"
+    },
+    {
+      "id": "perception-20261217215358592-W2088683765",
+      "experiment_id": "perception-20261217215358592",
+      "work_id": "https://openalex.org/W2088683765",
+      "title": "A higher-order mechanism beyond good continuation in contour integration",
+      "year": 2005,
+      "url": "https://doi.org/10.1167/5.8.348",
+      "observation": "Pairs of arcs made from oriented Gabor elements were easier to detect when they enclosed a shared area than when they faced away from each other. The advantage persisted when the enclosing arcs met at sharp angles rather than suggesting a smooth continuation.",
+      "limitations": "The study measured detection of the arc configuration, not attention to the enclosed area. FA's loose swirl does not form a closed contour.",
+      "relevance": "The study separates two ideas relevant to the print: individual marks can read as a path, and their overall arrangement can suggest a shared interior.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:54:58.139Z"
+    },
+    {
+      "id": "perception-20261217215358592-W2151823074",
+      "experiment_id": "perception-20261217215358592",
+      "work_id": "https://openalex.org/W2151823074",
+      "title": "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization.",
+      "year": 2012,
+      "url": "https://doi.org/10.1037/a0029333",
+      "observation": "This review treats perceptual grouping and figure–ground organization as distinct topics. It discusses good continuation and closure in contour integration and completion, and reviews how image cues, experience, and attention relate to figure–ground organization.",
+      "limitations": "The abstract does not report a direct test of a blank region surrounded by colored marks or establish how that region would compete with brighter areas.",
+      "relevance": "The distinction helps interpret the description of an open center: the reply names both the swirl and its interior, but it does not show where attention went.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:54:58.139Z"
     }
   ],
   "findings": [
@@ -4556,6 +4595,17 @@
       "source_ids": [],
       "reason": "An earlier reply already described both cut paper and terrain. The latest reply records that combination again, but the planned change to the outer edge was not verified, so there is no separate finding about the edge.",
       "at": "2026-12-17T21:53:32.000Z"
+    },
+    {
+      "id": "literature-2026-12-17T21:54:45.030Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217215358592",
+      "query": "\"contour integration\" (\"good continuation\" OR cocircularity) (curvature OR closure) \"visual perception\"",
+      "reason": "The description named an off-center opening, but it doesn’t show that the opening drew attention before the brighter ribbons did. Research on how separated curves group into a contour suggests a follow-up print: rotate only the muted inner ribbons so their curves no longer trace the blank circle, while keeping the gap and bright outer sweep unchanged. Does the empty space still read as the swirl’s center?",
+      "accepted": 3,
+      "at": "2026-12-17T21:54:58.139Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
