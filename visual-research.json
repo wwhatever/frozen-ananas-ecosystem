@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:36:08.540Z",
+  "updated_at": "2026-12-17T07:36:23.422Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -422,7 +422,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T07:36:08.540Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1296,6 +1296,45 @@
       "relevance": "Reinforces the distinction between visual attention and verbal reporting: leaving cycling out of a reply does not establish that the observer failed to notice cycling-related cues.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T07:34:24.487Z"
+    },
+    {
+      "id": "perception-20261217073504937-W4412421124",
+      "experiment_id": "perception-20261217073504937",
+      "work_id": "https://openalex.org/W4412421124",
+      "title": "Human color constancy in cast shadows",
+      "year": 2025,
+      "url": "https://doi.org/10.1177/20416695251349737",
+      "observation": "In two experiments using colored hexagons and simulated sunlight and skylight, observers generally showed good color constancy in cast shadows. Skylight color affected observers differently, and whether the region was perceived as a shadow did not affect the measured color constancy.",
+      "limitations": "The experiments measured subjective white points in a controlled scene, not spontaneous explanations of a colored patch in a painting.",
+      "relevance": "A color judgment and recognition of a lighting effect are distinct outcomes. The study does not establish whether viewers would name the colored pane as the source of the stair patch.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:36:23.422Z"
+    },
+    {
+      "id": "perception-20261217073504937-W2400048407",
+      "experiment_id": "perception-20261217073504937",
+      "work_id": "https://openalex.org/W2400048407",
+      "title": "Suggesting that the illumination differs between two scenes does not enhance color constancy",
+      "year": 2012,
+      "url": "https://doi.org/10.2352/cgiv.2012.6.1.art00057",
+      "observation": "When participants matched surfaces against differently colored textured backgrounds, the background color difference had only a modest effect on their matches. A more realistic simulation of an illumination change produced similar results.",
+      "limitations": "The authors inferred how much of the color difference participants attributed to illumination from their matches; they did not collect open-ended accounts of what produced the color.",
+      "relevance": "This illustrates why a color response alone is not evidence that a viewer attributed the stair patch to a particular light source.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:36:23.422Z"
+    },
+    {
+      "id": "perception-20261217073504937-W4386747033",
+      "experiment_id": "perception-20261217073504937",
+      "work_id": "https://openalex.org/W4386747033",
+      "title": "EFFECTS OF MEMORY COLOR ON COLOR PERCEPTION OF NATURAL OBJECTS UNDER DIFFERENT ILLUMINATION",
+      "year": 2017,
+      "url": "https://doi.org/10.58837/chula.the.2017.287",
+      "observation": "In online experiments, observers selected perceived colors for images of natural objects under simulated colored illumination. The reported color constancy index averaged 68% for object images and 41% for abstract Mondrian patterns using the same colors.",
+      "limitations": "The task measured color selections rather than verbal attributions, and the comparison does not isolate which cues in the object images supported higher constancy.",
+      "relevance": "Image context can matter for judgments under colored illumination, but these findings do not identify which details in the stair scene would prompt a viewer to name the pane.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:36:23.422Z"
     }
   ],
   "findings": [
@@ -2099,6 +2138,15 @@
       "status": "rejected",
       "reason": "Insufficient or invalid evidence",
       "at": "2026-12-17T07:34:40.880Z"
+    },
+    {
+      "id": "human-2026-12-17T07:36:08.540Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217073504937",
+      "query": "(\"lightness perception\" OR \"color constancy\") (\"illumination\" AND \"reflectance\") (\"cast shadow\" OR \"colored light\") (observers OR psychophysics)",
+      "reason": "This targets human experiments on how viewers distinguish light falling on a surface from the surface’s own color. Those studies can identify cues that make the saffron patch look like projected light, but prompted judgments cannot establish whether viewers spontaneously name the colored pane as its source.",
+      "accepted": 3,
+      "at": "2026-12-17T07:36:23.422Z"
     }
   ],
   "archived_attempts": [
