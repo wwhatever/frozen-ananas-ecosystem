@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:40:03.856Z",
+  "updated_at": "2026-12-17T07:40:14.350Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -467,7 +467,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T07:40:03.856Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1895,6 +1895,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:40:03.856Z",
+      "updated_at": "2026-12-17T07:40:14.350Z",
+      "title": "Is it moving, or just about to?",
+      "observation": "In The Weight of Red, the AI said the figure by the winch made the suspended disc feel like “something that could move at any moment.” It didn’t say the disc was already moving, or that it was rising or falling.",
+      "human_perspective": "In a 2021 study of implied motion in paintings, viewers sometimes rated the same artwork as still or dynamic, and their pupil responses could differ depending on how they rated it.",
+      "why_it_matters": "Knowing which way the disc is going isn’t the only uncertainty. The AI’s reply found tension in the possibility of movement without describing any movement already underway. That gives us a third reading to listen for alongside “it’s moving” and “it’s just hanging there”: “it might move any second.”",
+      "limitations": "There was one AI reply and no human replies to this painting. The published study used other artworks and measured motion ratings and pupil responses, not whether viewers distinguish movement about to happen from movement already underway in their own words. The reply doesn’t establish which detail prompted its reading.",
+      "next_question": "If the worker grips the winch handle rather than standing beside it, with the disc and cables unchanged, do more viewers describe movement as about to happen, or do more say it’s already underway?",
+      "experiment_ids": [
+        "perception-20261217073848124"
+      ],
+      "source_ids": [
+        "perception-20261217073848124-W3207625243"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2338,6 +2356,13 @@
       "reason": "This targets human experiments on how viewers infer motion direction from still images. Direction judgments can show whether viewers favor one direction over another, but open-ended descriptions are needed to test whether they spontaneously mention both raising and lowering.",
       "accepted": 3,
       "at": "2026-12-17T07:40:00.541Z"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:40:03.856Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T07:40:14.350Z"
     }
   ],
   "archived_attempts": [
