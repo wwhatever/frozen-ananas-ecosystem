@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:15:47.556Z",
+  "updated_at": "2026-12-17T20:16:32.070Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -334,7 +334,7 @@
       "cycle": 7,
       "id": "perception-20261217201547556",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1102,6 +1102,24 @@
       "coding_plan": "Inspect the final image at the size shown to the observer: check that all three vessels are separate, that the arch and uneven panes are legible in each reflection, and that the reflections do not line up. If those checks fail, record the rendering problem separately from the response. In the reply, code vessel count, whether the marks are described as reflections or surface decoration, whether a window is named, and whether the wording explicitly links multiple reflections to one window. Quote the wording that supports each code. An explicit shared-window reading would support the expectation for this image; a decoration reading would challenge it. Silence about the source does not show it went unnoticed. One image and one AI reply cannot isolate the effect of the window shape or establish that the reading will recur.",
       "image": "perception/perception-20261217201400782.png",
       "ai_response": "Three glossy, dark glass vases sit on rough beige stone blocks at different heights. The vase on the left is wide and flattened, the one in the lower center is pear-shaped, and the one on the right is tall and slender. Warm sunlight brings out the texture of the stone and the peach-colored plaster wall, while the curved glass reflects a large window and blue sky.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217201547556",
+      "created_at": "2026-12-17T20:16:32.070Z",
+      "title": "The Odd Window",
+      "research_protocol_version": "1.3",
+      "exploration": "Can one mismatched reflection suggest a second window when three glass vessels otherwise seem to share the same light?",
+      "approach": "Build a still-life master with three arched reflections. Edit only the outline of the middle reflection, making it circular while preserving its position, pane cross, tint, and surface warp. Show only the edited image.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a wide, gallery-quality still life of three smoky green glass vessels on staggered blocks of chalky lilac stone against a matte oxblood wall. A squat flask sits high at left, a soft-shouldered bottle sits low in the middle, and a slender urn rises at right. Leave clear wall gaps between the silhouettes. Each vessel carries a pale blue window reflection at a different height: a tall arched window on the left and right, a round window on the middle bottle. All three reflections have the same simple cross dividing the panes, visibly bent by the glass. Keep the reflected outlines distinct at display size, with soft edges and convincing curvature, not like decals. Use diffuse side light, quiet shadows, and restrained highlights. No window is directly visible. No people, captions, lettering, or logos.",
+      "motivation": "In The Window Outside the Frame, the observer named one window while describing the curved glass collectively, but did not say what each vessel reflected. The record also doesn't confirm that the intended arches were legible. Rather than move on to another material, I want to make one vessel disagree with the others in a way that can be checked in the image. The supplied SpecNeRF summary is a useful rendering reminder that curvature and viewpoint can change a reflection; it doesn't tell us whether a round outline will be read as a different window or as another distortion. For a still-life maker, that's a useful distinction when reflections are the only clues to the space beyond the frame.",
+      "hypothesis": "The reply may describe the middle bottle as reflecting a round window distinct from the arched window suggested by the outer vessels. Noticing a round reflection without assigning it a separate source would leave that expectation unresolved.",
+      "coding_plan": "Inspect the final image at the size the observer will see. Check that the three reflections are separate, the outer arches and middle circle are legible, and the edit stays within the middle reflection's footprint. If those checks fail, record the construction failure rather than interpreting the reply as evidence about the mismatch. In the unaided reply, record separately whether it notices different outlines, names one or multiple windows, and links any window to a specific vessel. A collective reference to 'a window' is not an explicit assignment of all three reflections to it. One image and one independent AI reply cannot establish that the outline caused the description or that the reading would recur. The unshown master verifies the edit, not its effect, and an omitted detail does not show it went unnoticed.",
+      "image": "perception/perception-20261217201547556.png",
+      "ai_response": "Three olive-green glass vases sit on rough, pale mauve stone blocks against a deep burgundy wall. The vase on the left is wide and squat, the one in front is round, and the one on the right is tall and slender. Their glossy surfaces reflect a paned window, blue sky, and clouds.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
