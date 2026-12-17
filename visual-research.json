@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:59:38.464Z",
+  "updated_at": "2026-12-17T17:59:54.736Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -657,7 +657,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:59:38.464Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1986,6 +1986,32 @@
       "relevance": "Documents how cues and task context accompany real object transfers, without establishing how a viewer assigns the recipient role in an ambiguous scene.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:57:47.070Z"
+    },
+    {
+      "id": "perception-20261217175833402-W1798566753",
+      "experiment_id": "perception-20261217175833402",
+      "work_id": "https://openalex.org/W1798566753",
+      "title": "Children’s picture interpretation: Appearance or intention?",
+      "year": 2015,
+      "url": "https://doi.org/10.1037/a0039571",
+      "observation": "When asked to identify what a picture depicted, children aged 3–4 and 5–6 relied on cues about the creator’s intention when the picture was grayscale, but on appearance when its color matched a different object of the same shape. An adult experiment replicated this pattern.",
+      "limitations": "Participants were asked directly to identify a referent in a structured task. The study did not measure whether viewers spontaneously interpret an arrangement within an unfamiliar painting as a depiction.",
+      "relevance": "The findings support distinguishing a reply that notes visual resemblance from one that identifies what an arrangement is meant to depict. They do not establish a human–AI difference.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:59:54.736Z"
+    },
+    {
+      "id": "perception-20261217175833402-W159205507",
+      "experiment_id": "perception-20261217175833402",
+      "work_id": "https://openalex.org/W159205507",
+      "title": "A theory of pictures : investigating the mediating role of picture modality in children's understanding of the picture-creator and picture-referent relationships",
+      "year": 2015,
+      "url": "https://openalex.org/W159205507",
+      "observation": "Across experiments, children aged 3–8 showed a growing understanding that drawings depend more on their creators’ intentions and imagination, whereas photographs depend more on their real-world referents.",
+      "limitations": "The abstract summarizes the developmental pattern without reporting effect sizes. The experiments concerned drawings and photographs, not spontaneous interpretations of a stone arrangement within a painting.",
+      "relevance": "Children’s judgments about what a picture represents depended in part on the kind of picture. This offers context for interpreting replies about the stones, but does not estimate how often viewers will describe them as a map.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:59:54.736Z"
     }
   ],
   "findings": [
@@ -3236,6 +3262,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T17:58:00.655Z"
+    },
+    {
+      "id": "human-2026-12-17T17:59:38.464Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217175833402",
+      "query": "(\"pictorial representation\" OR \"picture interpretation\") (resemblance OR \"visual similarity\") (\"artist's intention\" OR \"intentional depiction\") experiment",
+      "reason": "This targets human experiments on whether viewers treat a visual likeness as a depiction based on inferred intent rather than resemblance alone. Prompted judgments can help explain why viewers might read the stones as a map, but cannot establish how often they volunteer that reading.",
+      "accepted": 2,
+      "at": "2026-12-17T17:59:54.736Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
