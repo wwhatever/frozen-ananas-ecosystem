@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:53:02.364Z",
+  "updated_at": "2026-12-17T21:53:15.715Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -892,7 +892,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T21:53:02.364Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2702,6 +2702,45 @@
       "relevance": "It offers a way to describe the composition at two levels: the basin supplies the overall terrain-like shape, while the lifted corner provides local evidence of a paper sheet.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:22:14.484Z"
+    },
+    {
+      "id": "perception-20261217215213763-W4399419533",
+      "experiment_id": "perception-20261217215213763",
+      "work_id": "https://openalex.org/W4399419533",
+      "title": "Interactions Between 3D Surface Shape and Material Perception",
+      "year": 2024,
+      "url": "https://doi.org/10.1146/annurev-vision-102122-094213",
+      "observation": "The review describes how structure within a single image can support judgments of both surface shape and material, even though different combinations of shape, material, and lighting can produce the same image.",
+      "limitations": "The abstract does not report tests of layered paper, hidden sheet edges, or terrain resemblance.",
+      "relevance": "This gives FA a rationale for tracking two readings separately: the inner cut edges can suggest layered paper while the contours and shadows suggest a basin, even when the sheet perimeter is out of frame.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:53:15.715Z"
+    },
+    {
+      "id": "perception-20261217215213763-W2054066773",
+      "experiment_id": "perception-20261217215213763",
+      "work_id": "https://openalex.org/W2054066773",
+      "title": "Frequency-based heuristics for material perception",
+      "year": 2013,
+      "url": "https://doi.org/10.1167/13.14.7",
+      "observation": "The study links perceived roughness, thickness, and undulation to luminance variation at different spatial scales. In movies, those impressions varied with the relative strength of the corresponding frequency bands.",
+      "limitations": "The abstract does not identify cues specific to paper or test whether fine texture and broad contours retain their roles when an outer edge is hidden.",
+      "relevance": "It offers a reason to distinguish fine cues such as paper fibers and narrow cut-edge shadows from broad cues such as the stepped terraces when describing what remains visible.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:53:15.715Z"
+    },
+    {
+      "id": "perception-20261217215213763-W7126029533",
+      "experiment_id": "perception-20261217215213763",
+      "work_id": "https://openalex.org/W7126029533",
+      "title": "Features of Visual Perception of Volumetric Wall Panels Depending on Lighting Scenarios",
+      "year": 2026,
+      "url": "https://doi.org/10.70315/uloap.ulirs.2026.0301004",
+      "observation": "The article discusses how grazing, directional, diffuse, and mixed lighting can accentuate or suppress relief and change whether forms appear concave or convex.",
+      "limitations": "The focus is architectural wall panels, especially gypsum reliefs; the abstract does not establish which lighting would work best for layered paper.",
+      "relevance": "Because lighting can change how a depression reads, keeping the light and inner shadows fixed is a useful construction check when hiding the outer edge.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:53:15.715Z"
     }
   ],
   "findings": [
@@ -4474,6 +4513,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-17T20:22:26.351Z"
+    },
+    {
+      "id": "literature-2026-12-17T21:53:02.364Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217215213763",
+      "query": "(\"material perception\" OR \"material recognition\") (\"surface texture\" OR \"edge texture\") (\"cast shadows\" OR \"shape from shading\")",
+      "reason": "The reply described both cut paper and a topographic relief without a visible outer margin, but it does not establish which cues supported either reading. Research on texture and shading could guide a follow-up: smooth the visible fibers along the inner cut edges while preserving the terrace contours and shadows, then explore whether the basin still reads as both paper and terrain.",
+      "accepted": 3,
+      "at": "2026-12-17T21:53:15.715Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
