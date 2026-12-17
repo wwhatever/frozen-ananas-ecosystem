@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:01:16.221Z",
+  "updated_at": "2026-12-17T22:01:32.670Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -983,7 +983,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T22:01:16.221Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2975,6 +2975,45 @@
       "relevance": "The green patch can be considered in relation to both bands and the chalk background, rather than judged as an isolated swatch.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T21:59:52.946Z"
+    },
+    {
+      "id": "perception-20261217220029946-W2598787266",
+      "experiment_id": "perception-20261217220029946",
+      "work_id": "https://openalex.org/W2598787266",
+      "title": "Inferring the stiffness of unfamiliar objects from optical, shape, and motion cues",
+      "year": 2017,
+      "url": "https://doi.org/10.1167/17.3.18",
+      "observation": "In rendered unfamiliar objects, optical material cues dominated stiffness judgments when paired with static shape cues. When the full deformation sequence was shown, both optical and motion cues contributed.",
+      "limitations": "The findings apply to the tested renderings and rating tasks. The abstract does not establish how marble veining or a shallow dip beneath a weight affects a still image.",
+      "relevance": "The still life sets up a similar tension: polished, veined stone signals rigidity, while the dip is meant to signal yielding. Recognizing marble and describing it as giving way are distinct readings.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:01:32.670Z"
+    },
+    {
+      "id": "perception-20261217220029946-W3029910287",
+      "experiment_id": "perception-20261217220029946",
+      "work_id": "https://openalex.org/W3029910287",
+      "title": "Softness and weight from shape: Material properties inferred from local shape features",
+      "year": 2020,
+      "url": "https://doi.org/10.1167/jov.20.6.2",
+      "observation": "Local surface features changed softness and weight ratings depending on feature type, amplitude, and frequency. The relationship between surface curvature and those ratings varied by feature type.",
+      "limitations": "The study used novel stimuli with varied surface features. The abstract does not report how a broad depression under a cylinder would be interpreted.",
+      "relevance": "The profile of the dip matters as a design question, not just its visibility: a clearly visible hollow can still read as a fixed feature rather than as deformation under load.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:01:32.670Z"
+    },
+    {
+      "id": "perception-20261217220029946-W2784603228",
+      "experiment_id": "perception-20261217220029946",
+      "work_id": "https://openalex.org/W2784603228",
+      "title": "Shatter and splatter: The contribution of mechanical and optical properties to the perception of soft and hard breaking materials",
+      "year": 2018,
+      "url": "https://doi.org/10.1167/18.1.14",
+      "observation": "In a study of simulated materials breaking on impact, both single frames and moving sequences conveyed material qualities. When motion and surface appearance were combined, motion sometimes dominated and sometimes strengthened the effect of appearance.",
+      "limitations": "The stimuli depicted breakage on impact, not gradual compression under a resting weight. The abstract does not identify which static cues distinguish a carved hollow from a sag.",
+      "relevance": "A still image can convey mechanical qualities, but it shows only the final shape, not how that shape formed. That makes the distinction between naming a hollow and attributing it to the cylinder's weight especially useful.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:01:32.670Z"
     }
   ],
   "findings": [
@@ -4947,6 +4986,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T22:00:03.974Z"
+    },
+    {
+      "id": "literature-2026-12-17T22:01:16.221Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217220029946",
+      "query": "(\"visual perception\" OR \"material perception\") (\"perceived stiffness\" OR \"perceived softness\") (\"shape cues\" OR deformation) (static OR images)",
+      "reason": "The reply identified polished marble but mentioned neither a dent nor pressure. Research on how still images convey softness could guide a follow-up: keep the dent depth, veining, lighting, and cylinder fixed, but add a slight raised rim to one version. Does the rim make the hollow look pressed into the stone rather than carved out?",
+      "accepted": 3,
+      "at": "2026-12-17T22:01:32.670Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
