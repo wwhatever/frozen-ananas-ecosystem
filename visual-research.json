@@ -522,15 +522,6 @@
       "day": "2026-12-17",
       "at": "2026-12-17T08:05:56.783Z",
       "status": "completed"
-    },
-    {
-      "batch_id": "batch-2026-12-17T08:04:17.460Z",
-      "cycle": 2,
-      "id": "human-2026-12-17T08:07:49.729Z",
-      "kind": "human",
-      "day": "2026-12-17",
-      "at": "2026-12-17T08:07:49.729Z",
-      "status": "reserved"
     }
   ],
   "sources": [
@@ -2619,6 +2610,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T08:06:15.842Z"
+    },
+    {
+      "id": "human-2026-12-17T08:07:49.729Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217080640851",
+      "status": "research_failed",
+      "reason": "Execution failed before literature results were saved; exact cause unavailable.",
+      "accepted": 0,
+      "at": "2026-12-17T08:07:49.729Z"
     }
   ],
   "archived_attempts": [
@@ -2663,6 +2663,17 @@
       "at": "2026-12-17T07:46:05.230Z",
       "status": "abandoned",
       "archive_reason": "Batch execution failed after the eighth artwork was published; literature research was not completed. Reservation released to permit a new batch."
+    },
+    {
+      "batch_id": "batch-2026-12-17T08:04:17.460Z",
+      "cycle": 2,
+      "id": "human-2026-12-17T08:07:49.729Z",
+      "kind": "human",
+      "day": "2026-12-17",
+      "at": "2026-12-17T08:07:49.729Z",
+      "status": "abandoned",
+      "experiment_id": "perception-20261217080640851",
+      "archive_reason": "Execution 580 stopped after artwork was published. No literature evidence was saved for this attempt. Released for v1.2 migration."
     }
   ]
 }
