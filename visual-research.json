@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:42:08.950Z",
+  "updated_at": "2026-12-17T07:42:22.306Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -485,7 +485,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T07:42:08.950Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1944,6 +1944,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:42:08.950Z",
+      "updated_at": "2026-12-17T07:42:22.306Z",
+      "title": "Does the bike mean people still ride here?",
+      "observation": "In The Infield in Violet, the AI called the velodrome “briefly turned into a textile workshop.” It read the bicycle as “a reminder of what the space was built for” and described the sewing as the only action in the scene. It didn’t say whether people still ride there at other times.",
+      "human_perspective": "In a 2023 study, 30 people gave spoken descriptions of real-world scenes. Features that made objects useful for particular actions helped predict the order in which people mentioned those objects. The study measured when an object came up, not whether speakers thought anyone was still using it.",
+      "why_it_matters": "A bicycle can bring riding to mind without settling whether riding still happens there. The reply even calls the workshop temporary, but leaves open whether the track and workshop take turns. For an artist depicting a shared space, making its original purpose easy to recognize is a different job from making both uses feel current.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used other scenes and measured order of mention, so it offers only indirect context. The reply doesn’t establish that cycling has stopped or tell us whether the AI considered both uses continuing.",
+      "next_question": "If a helmet and water bottle are placed beside the bicycle while the track and sewing setup stay unchanged, do more viewers describe both cycling and sewing as current uses, even if the bicycle is mentioned just as often?",
+      "experiment_ids": [
+        "perception-20261217073303863"
+      ],
+      "source_ids": [
+        "perception-20261217073303863-W4361269247"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2403,6 +2421,13 @@
       "reason": "This targets human experiments on how people weigh an artifact’s visible features and practical function against its maker’s intentions. Such studies can inform the distinction between noticing that the grille resembles the fern and inferring that the maker used the fern as a model, without assuming viewers will volunteer that inference.",
       "accepted": 1,
       "at": "2026-12-17T07:42:06.433Z"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:42:08.950Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T07:42:22.306Z"
     }
   ],
   "archived_attempts": [
