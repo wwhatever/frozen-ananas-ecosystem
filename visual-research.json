@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:01:45.032Z",
+  "updated_at": "2026-12-17T22:02:54.897Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -994,6 +994,15 @@
       "at": "2026-12-17T22:01:35.175Z",
       "status": "no_finding",
       "reason": "The reply confirms that the block looked like marble to the AI, but it offers no clear evidence about the intended soft-stone effect, and the record does not confirm that the dip was visible."
+    },
+    {
+      "batch_id": "batch-2026-12-17T21:52:13.279Z",
+      "cycle": 7,
+      "id": "literature-2026-12-17T22:02:54.897Z",
+      "kind": "literature",
+      "day": "2026-12-17",
+      "at": "2026-12-17T22:02:54.897Z",
+      "status": "reserved"
     }
   ],
   "sources": [
