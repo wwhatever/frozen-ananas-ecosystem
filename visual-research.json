@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:02:06.351Z",
+  "updated_at": "2026-12-17T18:02:16.348Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -684,7 +684,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T18:02:06.351Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2713,6 +2713,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T18:02:06.351Z",
+      "updated_at": "2026-12-17T18:02:16.348Z",
+      "title": "Has the panel come down, or is it about to go up?",
+      "observation": "In The Unlit Square, the AI described a pale rectangle with two pegs “where a panel seems to be missing.” It read the workshop as a place where work was still in progress, “as if someone has just stepped out,” but didn’t say whether a panel had been taken down or was waiting to go up.",
+      "human_perspective": "In two experiments reported in 2024, people viewing wordless picture stories were more likely to offer explanations when a picture showing an action was left out than when it was included. The gap was between pictures, not on a wall.",
+      "why_it_matters": "Calling a panel “missing” makes the bare spot sound like somewhere a panel belongs, without saying whether it ever hung there. The reply imagines a recent departure for the worker but leaves the panel’s history open. A painter can suggest that a room is mid-task without spelling out which step comes next.",
+      "limitations": "There was one AI reply and no human replies to this painting. The published study used picture sequences and offers only indirect context: it did not test whether a blank spot in a single scene suggests a past or future action. The reply doesn’t establish which detail prompted the work-in-progress reading.",
+      "next_question": "If the leaning panel is moved from across the workshop to directly below the bare square, with everything else unchanged, do more viewers say it’s waiting to go up, say it was taken down, or simply link it to the square without giving it a history?",
+      "experiment_ids": [
+        "perception-20261217180039308"
+      ],
+      "source_ids": [
+        "perception-20261217180039308-W4402047929"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -3375,6 +3393,13 @@
       "at": "2026-12-17T18:02:03.927Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T18:02:06.351Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T18:02:16.348Z"
     }
   ],
   "archived_attempts": [
