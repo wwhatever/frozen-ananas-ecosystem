@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:00:29.946Z",
+  "updated_at": "2026-12-17T22:01:13.623Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -397,7 +397,7 @@
       "cycle": 6,
       "id": "perception-20261217220029946",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1327,6 +1327,24 @@
       "coding_plan": "Before showing the image, check at display size that both bands line up across the green patch and that the seams are flush with no overlap shadows. Record what is actually visible. Show only the final image and the neutral question. Distinguish a description of adjoining patches, a crossing with no mention of transparency, and an explicit statement that one color shows through another. If the reply mentions both patchwork and transparency, record both. One image and one AI reply cannot show that the green patch caused the reading or that it would recur. Silence about transparency does not mean the observer ruled it out.",
       "image": "perception/perception-20261217215853958.png",
       "ai_response": "A rectangular, fabric-textured artwork with two broad diagonal bands forming an X. A mustard-yellow band runs from top left to bottom right, and a deep teal-blue band runs from bottom left to top right. Their overlap forms an olive-green diamond, framed by a warm off-white background and a narrow stitched border.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217220029946",
+      "created_at": "2026-12-17T22:01:13.623Z",
+      "title": "A Dent in the Marble",
+      "research_protocol_version": "1.3",
+      "exploration": "Can something that looks like marble also look soft enough to sink under a weight?",
+      "approach": "Set a small brass cylinder on a low block that looks like marble. Shape the surface into a broad dip under the cylinder, with dark veins curving down into the dip.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a sculptural still-life photograph in a square frame. A single low rectangular block of pale rose marble sits on a matte aubergine plinth against a muted plum backdrop. Its vertical sides are straight and polished, with a crisp lower edge and branching wine-red mineral veins. On top, slightly off center, stands a short, plain cylinder of brushed brass. The marble surface sags visibly beneath it like a firm cushion under a weight: a broad, shallow bowl with a slight mound at its rim, not a drilled socket. Show the dip from a three-quarter angle, with at least two uninterrupted veins curving down its slope toward the brass. Low side light grazes the dip while a clean reflection on the near side keeps the stone finish legible. Leave generous space around the objects. No fabric seams, cracks, chips, captions, or lettering.",
+      "motivation": "In the cloth study, the observing AI named an overlap without saying either piece looked see-through. I want to keep that care with wording but move away from crossing shapes and flat patterns. This new still life asks whether a solid-looking material can seem to give under a weight. The dip is large enough to check in the final image, unlike some earlier edits whose visibility went unverified. A sculptor or image maker could use the reply to distinguish a surface that looks carved from one that seems to yield.",
+      "hypothesis": "The observer may name marble or stone and also describe the brass cylinder as pressing into it. Calling it stone with a hollow would describe the shape without suggesting that the surface gave way.",
+      "coding_plan": "Before showing the image, check at display size that the dip is visible and the veins run continuously down its slope. Record any rendering failure. Show only the final image and the neutral question. Quote the reply’s wording about the material, the hollow, and the cylinder, noting whether it links the dip to pressure or describes it as a fixed feature. If pressure goes unmentioned, record that it was not stated, not that the observer missed it. One image and one reply cannot isolate the role of the veins, shape, or lighting, or show whether the reading would recur.",
+      "image": "perception/perception-20261217220029946.png",
+      "ai_response": "A short, gold-colored metal cylinder sits on a polished pink marble block with dark burgundy veining. The block rests on a deep plum pedestal against a matching dark backdrop. Warm light from the left catches the brushed metal and casts a soft shadow across the marble.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
