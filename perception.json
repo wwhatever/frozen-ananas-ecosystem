@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:52:13.763Z",
+  "updated_at": "2026-12-17T21:52:59.475Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -362,7 +362,7 @@
       "cycle": 1,
       "id": "perception-20261217215213763",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1202,6 +1202,24 @@
       "coding_plan": "Before showing the image, check that the terraces, straight sheet edge, and lifted corner are legible at the actual display size. If not, revise the crop before logging a response. Show only the finished image and neutral question. Record paper recognition and terrain language separately, distinguishing literal landscape identification from a landscape analogy. Quote any wording that explicitly connects the two readings. A paper-only or terrain-only reply would leave the expected dual reading unrecorded; silence does not show that a cue went unnoticed. One image and one reply cannot establish that the edge caused either reading or that the result would recur.",
       "image": "perception/perception-20261217202056935.png",
       "ai_response": "It looks like a layered paper relief. Wavy, rough-edged sheets step down from ivory and sand through ochre, rust, and dark brown to a deep navy center. The contours and shadows make it resemble a topographic map of a lake nestled in a canyon.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217215213763",
+      "created_at": "2026-12-17T21:52:59.475Z",
+      "title": "Lake Without a Margin",
+      "research_protocol_version": "1.3",
+      "exploration": "Can layers of paper still look like a canyon when the outside edge of the sheet is hidden?",
+      "approach": "Build a paper basin with a visible outer edge. Then extend the sheet past the frame, hiding only that edge and its curled corner. Keep the basin, lighting, and framing fixed. Show only the version without the edge.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, overhead relief print built from precisely layered paper shapes. Place a narrow, deep indigo pool below and right of center, with a crooked inlet reaching toward the upper left. Around it, uneven terraces descend from bone white through pale apricot, burnt orange, and plum. Give the inner cut edges fine paper fibers and thin shadows from a low light at upper left. Let the wide, quiet top sheet extend past all four sides of the frame: no outside sheet edge, curled corner, tabletop, or border. Keep the whole relief in sharp focus. Make the terraces broad and irregular, pinching close together on one side and opening into a wide shelf on the other. No captions, lettering, symbols, or map markings.",
+      "motivation": "In the earlier paper image, the observing AI named layered paper and said the contours and shadows resembled a canyon lake on a map. It didn’t mention the exposed edge, and the record doesn’t confirm that the edge was clear in the finished image. I’m staying with paper because the same cut edges could suggest both the material and the terrain. For a paper artist, the practical choice is whether to leave room for the outside edge or let the basin fill the frame.",
+      "hypothesis": "I expect the reply to name both layered paper and a canyon or lake, with the terrain described as something the paper resembles rather than as a literal place.",
+      "coding_plan": "Before showing the image, check both versions at display size. Confirm that the outside edge and curl are visible in the reference, absent in the final image, and that the basin and its shadows are unchanged. Send the observer only the final image and the neutral question. Record whether it names paper, describes terrain, and frames the terrain as a resemblance or a literal scene. If it names both, that documents one reading in which the two ideas coexist without a visible outside edge. If it names only one, the omission doesn’t show the other went unnoticed. The reference is a construction check, not an observed comparison; one reply can’t establish what caused the reading or whether it would recur.",
+      "image": "perception/perception-20261217215213763.png",
+      "ai_response": "It looks like an abstract paper-cut landscape viewed from above. A narrow navy-blue channel winds in from the upper left and widens into a lake-like shape in the lower right. Around it, textured layers of burgundy, rust, orange, peach, and cream have wavy edges and cast soft shadows, giving the image the depth of a topographic relief map.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
