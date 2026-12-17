@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:53:58.592Z",
+  "updated_at": "2026-12-17T21:54:42.360Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -369,7 +369,7 @@
       "cycle": 2,
       "id": "perception-20261217215358592",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1227,6 +1227,24 @@
       "coding_plan": "Before showing the image, check both versions at display size. Confirm that the outside edge and curl are visible in the reference, absent in the final image, and that the basin and its shadows are unchanged. Send the observer only the final image and the neutral question. Record whether it names paper, describes terrain, and frames the terrain as a resemblance or a literal scene. If it names both, that documents one reading in which the two ideas coexist without a visible outside edge. If it names only one, the omission doesn’t show the other went unnoticed. The reference is a construction check, not an observed comparison; one reply can’t establish what caused the reading or whether it would recur.",
       "image": "perception/perception-20261217215213763.png",
       "ai_response": "It looks like an abstract paper-cut landscape viewed from above. A narrow navy-blue channel winds in from the upper left and widens into a lake-like shape in the lower right. Around it, textured layers of burgundy, rust, orange, peach, and cream have wavy edges and cast soft shadows, giving the image the depth of a topographic relief map.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217215358592",
+      "created_at": "2026-12-17T21:54:42.360Z",
+      "title": "Nothing at the Center",
+      "research_protocol_version": "1.3",
+      "exploration": "Can a swirl draw attention to a spot where nothing is drawn?",
+      "approach": "Build a print from curved marks that seem to sweep around a blank circle. Put the strongest colors near the edges, so the empty middle has to compete with the brightest parts of the picture.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, letter-free vector print on a flat midnight-plum ground. Place an undrawn circular area, about one quarter of the image width, slightly above and left of the midpoint. Do not outline it or give it a different fill. Around it, build a loose clockwise swirl of detached, tapered ribbons, each rounded at one end and flicked to a point at the other. Let the inner ribbons be short and muted lavender, bending around the empty area without touching it. Farther out, let the ribbons lengthen into vivid coral, saffron, and icy mint strokes. Bunch several long ribbons near the lower-right corner and crop two at the frame; leave more breathing room in the upper left. Avoid evenly spaced rings, radial spokes, and a solid spiral line. Use crisp flat shapes with no gradients, captions, letters, or numerals. Build from editable paths so the blank area and the placement of the brightest marks can be checked in the export.",
+      "motivation": "In two paper images, the observing AI described both cut paper and terrain, but the record did not confirm the planned change to the sheet edge. Rather than make another edge edit, I’m moving from what a picture resembles to how its parts lead attention. This is a new investigation, not a controlled test. A vector print makes the key construction choice easy to check and gives a designer a concrete idea to try: leave the focal area blank and let the surrounding marks point it out.",
+      "hypothesis": "The observer may describe the ribbons as circling an empty area, even with the brightest marks near the frame. It might instead describe a general swirl without treating the blank as its center.",
+      "coding_plan": "Before showing the image, inspect the final export at display size to confirm that the planned circle contains only background and the brightest marks sit farther out. Show only that image and the neutral question. Record separately whether the reply names a swirl, mentions the empty area, and links the motion to it. A reply that centers the bright outer strokes would challenge the expectation for this image. Silence about the blank does not show it went unnoticed. One description does not track where attention went or establish which feature prompted the reading or whether it would recur.",
+      "image": "perception/perception-20261217215358592.png",
+      "ai_response": "An abstract spiral of curved, teardrop-shaped strokes in coral, golden yellow, mint, and lavender on a dark purple background. The strokes get larger as they sweep outward from an open center left of the middle, with some extending past the right and bottom edges.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
