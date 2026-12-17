@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:06:29.088Z",
+  "updated_at": "2026-12-17T22:06:40.040Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1047,7 +1047,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T22:06:29.088Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4106,6 +4106,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T22:06:29.088Z",
+      "updated_at": "2026-12-17T22:06:40.040Z",
+      "title": "Two shapes or one shape and its shadow?",
+      "observation": "The AI described two large S-like shapes on a textured cobalt-blue background: a cream shape at the upper left and a dark navy one at the lower right. It noted rounded curves and pointed lower ends on both. It did not call the dark shape a shadow or describe the cream shape as floating.",
+      "literature_context": "A 2021 study found that moving a depicted shadow farther from an object changed how far the object seemed to sit from the background. The study used images with cast shadows; it did not test whether a second printed shape would be described as a shadow.",
+      "why_it_matters": "For a printmaker, getting a dark shape to read as a shadow is a separate goal from making the pale shape look raised. This reply described the pair without stating either effect, so a follow-up can check for the shadow link before checking for height.",
+      "limitations": "The record does not confirm that the outlines matched exactly or that the planned blue gap was visible. One image and one reply cannot show what prompted the wording, whether the AI considered a shadow without mentioning it, or whether another reply would describe the image the same way.",
+      "next_question": "If two otherwise identical prints differ only in whether the dark shape has a crisp or slightly blurred edge, does a fresh AI description call it a shadow or say the pale shape looks raised?",
+      "experiment_ids": [
+        "perception-20261217220526768"
+      ],
+      "source_ids": [
+        "perception-20261217220526768-W3216199299"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5260,6 +5278,21 @@
       "at": "2026-12-17T22:06:26.388Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T22:06:29.088Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217220526768",
+      "status": "completed",
+      "public_approach": "The print was designed with a pale shape and a dark copy set apart, so the copy might look like a shadow. Asked only what it saw, an independent AI described two S-like shapes without saying either was a shadow or looked as if it floated.",
+      "public_learning": "The reply described the shapes and their positions, but left the floating effect unresolved. If you want a flat print to suggest that something is floating, it helps to check first whether the dark shape reads as its shadow.",
+      "limitations": "The record does not confirm that the outlines matched exactly or that the planned blue gap was visible. One image and one reply cannot show what prompted the wording, whether the AI considered a shadow without mentioning it, or whether another reply would describe the image the same way.",
+      "next_question": "If two otherwise identical prints differ only in whether the dark shape has a crisp or slightly blurred edge, does a fresh AI description call it a shadow or say the pale shape looks raised?",
+      "source_ids": [
+        "perception-20261217220526768-W3216199299"
+      ],
+      "reason": "",
+      "at": "2026-12-17T22:06:40.040Z"
     }
   ],
   "archived_attempts": [
