@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:48:04.686Z",
+  "updated_at": "2026-12-17T17:49:11.576Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -236,7 +236,7 @@
       "cycle": 3,
       "id": "perception-20261217174804686",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -775,6 +775,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, AI configuration, codebook, and confidence interval method. Show each observer only the identical image and question, independently, without the title, rationale, or follow-up prompts. Count definite or tentative reflection readings tied to the stair: ‘Maybe that’s a mirror catching the stair behind us’ qualifies; ‘there’s a sheen across the stairwell’ does not. Separately code a direct view through an opening or pane, a picture or other depiction, a stair or rectangle mentioned without a spatial interpretation, and an explicit echo between the two rails without a claim that they are the same rail. Allow overlapping codes and flag replies that offer reflection and direct view as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval with all collected replies in the primary denominator; as a descriptive check, report the reflection rate among replies that mention the stair in the rectangle. No reading is scored as correct, and omission does not show what an observer noticed or considered.",
       "image": "perception/perception-20261217174605659.png",
       "ai_response": "It looks like an old indoor pool or bathhouse, drained and quiet on a winter afternoon. The detail that makes it for me is the puddle at the bottom: it catches the reflection of the tall windows, a little reminder of how the whole room might have looked with the pool full.\n\nThe straight lines of the tile and window frames make the room feel orderly, while the curved banisters and the blue stairwell draw your eye toward a part of the building you can’t quite see. It feels less like a ruin than a place caught in a long pause.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217174804686",
+      "created_at": "2026-12-17T17:49:11.576Z",
+      "title": "The Alcove Above the Salt",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied A Fold in the Wind pilot, one AI reply described how two people handled a cloth but left their purpose for the wind unstated. In Between the Yellow Umbrellas, another assigned the two sellers different objects of attention. This experiment asks whether observers infer a social intention without clear shared attention: does someone standing out of the way read as deliberately making room for another person, or simply as pausing beside the path? The 2019 human study ‘Cues to intention bias action perception toward the most efficient trajectory’ reported that people remembered a disappearing hand as closer to an efficient reaching path than it had been. That prompted position-judgment task motivates distinguishing physical position from the purpose that can make sense of it; it did not test courteous yielding or open-ended descriptions. The two pilot replies are preliminary observations with no matched human responses. A single fixed painting can compare what observers volunteer, but cannot establish whether the alcove, stance, basket, or another feature prompted a reading.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that suggest the figure at the alcove deliberately makes room for the approaching carrier will differ by more than 10 percentage points between independently recruited human visitors and independent fresh calls to one fixed AI configuration. No direction is predicted. A preregistered 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis. An interval wholly inside those margins would count against a difference of that size; otherwise the result would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, fixed AI configuration, codebook, and interval method. Show each visitor and each fresh AI call only the identical image and question, independently, with no title, rationale, or follow-up prompt. Count definite and tentative attributions of yielding: ‘Maybe the person in blue has tucked into the alcove to let the basket carrier pass’ qualifies. ‘There’s enough room for the carrier to pass’ describes clearance, and ‘the person in blue is waiting’ leaves the reason unspecified; neither qualifies. Code clearance, waiting without a stated purpose, and explicit independent motives such as resting or taking in the view separately. Allow overlapping codes and flag replies that present yielding and an independent motive as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all collected replies as the primary denominator; descriptively, also report the yielding rate among replies that mention both figures. No reading is scored as correct, and not mentioning yielding does not show that an observer failed to consider it.",
+      "image": "perception/perception-20261217174804686.png",
+      "ai_response": "It feels peaceful and precarious at the same time. Two people with woven baskets are about to meet on a narrow cliffside path, with pale turquoise pools and what look like salt flats far below. One has paused in the shade of a rock overhang while the other approaches in the sun.\n\nWhat I like most is how ordinary the encounter seems against such a dramatic drop. The ledge looks dizzying to us, but their unhurried body language makes it feel like a path they’ve walked a hundred times.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
