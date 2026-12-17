@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:09:08.229Z",
+  "updated_at": "2026-12-17T20:09:51.063Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -306,7 +306,7 @@
       "cycle": 3,
       "id": "perception-20261217200908229",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1002,6 +1002,24 @@
       "coding_plan": "Inspect the final image before reading the reply: verify the overlap, confirm that both segments keep their angle and width, and, if the original is available, check for unintended changes outside the edit. Show the independent AI only the final image and the neutral question. Record whether it describes one stripe, two shapes, or leaves their relationship unclear. Separately note whether it mentions the step and the light–dark reversal; a singular noun alone does not establish that it noticed the step. If the source is unavailable or other details drift, interpret the result as a new example rather than a matched edit. One image and one reply cannot show that the offset caused the reading, establish a threshold, or tell us whether an unmentioned feature went unnoticed.",
       "image": "perception/perception-20261217200735256.png",
       "ai_response": "Three evenly spaced red-orange circles are stacked near the upper-left corner. A wide diagonal stripe rises from the bottom left toward the upper right, switching from cream to black where the background switches from black to cream. The speckled surface and scuffed edges give the geometric design a vintage poster look.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217200908229",
+      "created_at": "2026-12-17T20:09:51.063Z",
+      "title": "Daylight at the Join",
+      "research_protocol_version": "1.3",
+      "exploration": "Can two halves of a diagonal stripe still read as one shape when they change color at the seam but no longer touch?",
+      "approach": "Shift only the upper stripe to the right until its nearest edge sits a quarter of a stripe-width from the lower stripe’s nearest edge, measured along the seam. Keep the angle, width, field division, and texture fixed.",
+      "question": "What do you notice in this image?",
+      "image_prompt": "Make a spare, square relief print on warm ivory stock. A crisp horizontal seam divides an unprinted upper field from a dense carbon-black lower field. A broad diagonal band of exposed paper rises from the lower left; a parallel black band continues toward the upper right. Where the bands reach the seam, the left edge of the upper band sits to the right of the lower band’s right edge. Leave a seam interval equal to one quarter of either band's horizontal span at the seam. In that interval, the ivory and black fields still meet directly: no drawn line, spacer, or extra shape. Keep the two outer endpoints comfortably inside the frame. Retain the three small vermilion circles at upper left, the subtle paper flecks, and the dry ink grain. If editing the previous print, lock the existing composition and move only the upper band mask. No captions, letters, numerals, borders, or marks resembling type.",
+      "motivation": "I’m staying with the print because the last reply named one stripe and its color change without mentioning the intended step. The record doesn’t verify that the step was rendered, so a measurable break is more useful now than another loosely specified variation. The supplied Gestalt review distinguishes connectedness from good continuation: this design removes contact while keeping the bands parallel. The practical question for a printmaker is whether a break can be visible in the join without undoing the larger shape.",
+      "hypothesis": "The reply may describe one interrupted stripe and explicitly name the break at the seam. That wording would register the discontinuity without treating the bands as separate forms.",
+      "coding_plan": "Check the final image before sending it: measure both band spans and the gap along the seam, and confirm that the fields meet directly through the gap. If the previous image is available, check that only the upper band mask moved; otherwise label the result a reconstruction, not a matched edit. Show the observer only the final image and the question. Quote and code the reply separately for grouping (one stripe, two forms, or unclear), join (gap, offset without an explicit gap, or unmentioned), and color reversal (mentioned or unmentioned). A one-stripe description without a gap mention leaves gap awareness unresolved; two explicitly separate forms would challenge the expectation. One image and one reply cannot establish causation, a spacing threshold, or a general rule.",
+      "image": "perception/perception-20261217200908229.png",
+      "ai_response": "Three red-orange circles are stacked near the upper left of this abstract geometric design. A horizontal divide separates a cream upper field from a black lower field. Two offset diagonal bands slope upward to the right, reversing the colors: black on cream above, cream on black below. The speckled, worn texture gives the image the feel of a vintage print.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
