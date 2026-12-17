@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:04:17.784Z",
+  "updated_at": "2026-12-17T08:05:33.453Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -208,7 +208,7 @@
       "cycle": 1,
       "id": "perception-20261217080417784",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -687,6 +687,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each human visitor and each fresh AI call only the identical image and question, independently; withhold the title, prompt, rationale, and examples. For the primary outcome, count definite or tentative claims that the seated visitor takes the shadow as evidence of a bird: ‘Maybe the person on the bench can tell there's a bird from the wing shadow’ qualifies. ‘The seated person can see the shadow’ describes access, ‘they're looking at the shadow’ describes attention, and ‘that's the bird's shadow’ identifies the source from the observer's perspective; none qualifies by itself. Code these separately, along with explicit claims that the seated figure is unaware, claims of direct sight, and accounts that leave the figure's awareness unresolved. Allow overlapping codes and flag explicit alternatives rather than forcing a single reading. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report group counts, proportions, and the confidence interval using all collected replies in the primary denominator. As a descriptive check, report the primary rate among replies mentioning both the seated figure and the shadow. No interpretation is scored as correct, and silence about a figure's awareness is not evidence that the observer failed to consider it.",
       "image": "perception/perception-20261217074453252.png",
       "ai_response": "It feels like a quiet scene with an oddly tense center. The warm stone, cypresses, and still water make the terrace look inviting, but that long salmon-pink wall cuts it in two. We can see both people from above, yet from where they are, they seem just out of each other’s sight.\n\nThe cormorant-like bird is my favorite detail. It may simply be drying its wings, but against two people who are so still—the woman standing, the man sitting with his hat in his hands—it looks almost theatrical. The scene feels like a story paused just before something happens, and the bird is the only one willing to break the silence.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217080417784",
+      "created_at": "2026-12-17T08:05:33.453Z",
+      "title": "The Lane Left Open",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied pilot for The Infield in Violet, one AI reply recognized the velodrome and called its textile workshop temporary, yet treated the bicycle as a reminder of the track's original purpose without saying whether people still rode there. The proposed follow-up would add personal gear beside the bicycle. This experiment takes a different direction: it gives the older activity an unobstructed, apparently usable space of its own. Does the open lane read as part of a bowling hall that people still use, or as a preserved feature of a place now used for something else? A 2023 human scene-description study (OpenAlex W4361269247, as summarized in the supplied record) reported that features related to what objects could be used for helped predict when speakers mentioned those objects. That finding motivates coding recognition of a possible use separately from a claim that the use continues. The study did not ask whether people thought an activity still took place, and the velodrome pilot contains no matched human replies. This single-image comparison cannot establish whether the clear lane, the set pins, or another detail prompted a reading.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that describe lantern-making as happening in the hall and bowling as an ongoing or recurring use of the same hall will differ by more than 10 percentage points between independently recruited human visitors and independent fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference wholly above +10 or wholly below −10 percentage points would support the hypothesis. An interval wholly within those margins would count against a difference of that size; all other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, codebook, and interval method. Show each observer only the identical image and question, independently, without the title or rationale. For the primary code, count definite or tentative accounts of both uses, such as ‘Maybe they make lanterns on the spare lanes and still bowl on the other one.’ ‘They've set up a workshop in a bowling alley’ identifies the setting but leaves its current use open. ‘You could still bowl on that lane’ states a possibility, not a claim that anyone does. Code setting recognition, physical usability, explicit former-use or conversion accounts, and explicit alternatives separately. A reply that offers shared use and full conversion as alternatives receives both applicable codes and an unresolved flag. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the confidence interval with all collected replies in the primary denominator; descriptively, also report the primary rate among replies that mention both lantern-making and bowling. No reading is scored as correct, and silence about continued bowling is not evidence that the observer missed the lane or rejected that possibility.",
+      "image": "perception/perception-20261217080417784.png",
+      "ai_response": "It feels like a bowling alley leading a second life as a lantern workshop. Two people are bent over red paper lanterns and bare frames under amber work lamps, while the lane beside them is still set up for a game: pins standing, a ball in the return, shoes tucked under a seat.\n\nWhat makes it work for me is how casually the two worlds coexist. Neither worker seems to find the bowling lane odd, and the polished wood catches both the warmth of their lamps and the blue dusk from the windows. It has the quiet of an after-hours scene, with the sense that something festive is being made while the rest of the building sleeps.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
