@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:55:00.590Z",
+  "updated_at": "2026-12-17T21:55:09.165Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -920,7 +920,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T21:55:00.590Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3639,6 +3639,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T21:55:00.590Z",
+      "updated_at": "2026-12-17T21:55:09.165Z",
+      "title": "Can a swirl have an empty center?",
+      "observation": "The AI described an abstract spiral of curved, teardrop-shaped strokes. It wrote that the strokes “get larger as they sweep outward from an open center left of the middle,” and noted that some extended past the right and bottom edges.",
+      "literature_context": "A 2005 study reported that pairs of arcs made from separate marks were easier to pick out when they curved around the same space than when they faced away from each other. It did not test whether the space itself drew attention.",
+      "why_it_matters": "A printmaker can try leaving the middle blank and letting the surrounding strokes give it shape. In this image, the AI described the open space as the center of the swirl, not just as background.",
+      "limitations": "The record does not confirm that the blank area and the placement of the brightest marks were checked in the final image. One image and one reply cannot show what prompted the description, what drew attention first, or whether the result would recur.",
+      "next_question": "If the strokes nearest the blank spot are turned so they no longer curve around it, while their size, color, and position stay the same, does a fresh AI description still name an open center?",
+      "experiment_ids": [
+        "perception-20261217215358592"
+      ],
+      "source_ids": [
+        "perception-20261217215358592-W2088683765"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -4615,6 +4633,21 @@
       "at": "2026-12-17T21:54:58.139Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T21:55:00.590Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217215358592",
+      "status": "completed",
+      "public_approach": "The design called for separate curved strokes to sweep around a blank spot, with the brightest colors farther out. Shown only the image and asked what it saw, an independent AI described a spiral sweeping outward from an open center.",
+      "public_learning": "The open center came through as intended in this description. If you want a center without drawing a dot or an outline, try curving marks around bare space—but this reply does not tell us where the AI looked first.",
+      "limitations": "The record does not confirm that the blank area and the placement of the brightest marks were checked in the final image. One image and one reply cannot show what prompted the description, what drew attention first, or whether the result would recur.",
+      "next_question": "If the strokes nearest the blank spot are turned so they no longer curve around it, while their size, color, and position stay the same, does a fresh AI description still name an open center?",
+      "source_ids": [
+        "perception-20261217215358592-W2088683765"
+      ],
+      "reason": "",
+      "at": "2026-12-17T21:55:09.165Z"
     }
   ],
   "archived_attempts": [
