@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:16:34.533Z",
+  "updated_at": "2026-12-17T20:16:51.232Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -819,7 +819,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:16:34.533Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2473,6 +2473,45 @@
       "relevance": "It gives a technical counterpart to FA's distinction between window shapes read as reflections and the same shapes read as marks on the glass.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:15:09.849Z"
+    },
+    {
+      "id": "perception-20261217201547556-W2159817251",
+      "experiment_id": "perception-20261217201547556",
+      "work_id": "https://openalex.org/W2159817251",
+      "title": "Toward a Theory of Shape from Specular Flow",
+      "year": 2007,
+      "url": "https://doi.org/10.1109/iccv.2007.4408883",
+      "observation": "A curved mirror-like surface distorts the scene it reflects. Under far-field illumination, the study relates changes in the reflected image during relative motion to the shape of the surface.",
+      "limitations": "The analysis uses motion and far-field illumination. It does not establish whether a round reflection in a single still image can be distinguished from a warped arch.",
+      "relevance": "The middle bottle’s round reflection need not imply a second window: vessel curvature provides a competing explanation for a change in outline.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:16:51.232Z"
+    },
+    {
+      "id": "perception-20261217201547556-W1984925729",
+      "experiment_id": "perception-20261217201547556",
+      "work_id": "https://openalex.org/W1984925729",
+      "title": "When are reflections useful in perceiving the shape of shiny surfaces?",
+      "year": 2008,
+      "url": "https://doi.org/10.1167/8.6.446",
+      "observation": "The authors report that mirror reflections were a weak cue to surface shape across the reflected environments and distances they tested.",
+      "limitations": "The study tested judgments of surface shape on computer-generated mirror-like objects, not whether reflections on separate glass vessels were attributed to one source or several.",
+      "relevance": "It gives a reason not to assume that visible reflection warp makes the role of vessel curvature clear. Noticing the round outline and attributing it to a separate window are distinct observations.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:16:51.232Z"
+    },
+    {
+      "id": "perception-20261217201547556-W2470381645",
+      "experiment_id": "perception-20261217201547556",
+      "work_id": "https://openalex.org/W2470381645",
+      "title": "Flow-guided warping for image-based shape manipulation",
+      "year": 2016,
+      "url": "https://doi.org/10.1145/2897824.2925937",
+      "observation": "The authors describe a single-image warping method that exaggerates directional patterns associated with surface curvature to make objects appear sharper or rounder.",
+      "limitations": "The method targets perceived object shape. The abstract does not test outline-only reflection edits or judgments about the identity of an off-frame source.",
+      "relevance": "An edit intended to change the window outline could also change how curved the bottle looks. Preserving the bend of the pane cross helps keep those two cues separate in the design.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:16:51.232Z"
     }
   ],
   "findings": [
@@ -4093,6 +4132,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T20:15:21.717Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:16:34.533Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217201547556",
+      "query": "\"specular reflections\" (\"shape perception\" OR \"shape from specular flow\") (distortion OR curvature) \"surface shape\"",
+      "reason": "The description mentions a paned window but does not identify the middle reflection as round or assign it a separate source. Research on how curved surfaces distort reflected patterns could guide a matched follow-up: keep the middle reflection circular in both versions, but change how its pane cross bends, to explore whether the circle reads as a warped arch or a different window.",
+      "accepted": 3,
+      "at": "2026-12-17T20:16:51.232Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
