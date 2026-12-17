@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:51:23.909Z",
+  "updated_at": "2026-12-17T17:51:36.271Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -584,7 +584,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:51:23.909Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1770,6 +1770,32 @@
       "relevance": "Provides behavioral evidence that observers can use still images to classify the social character of an encounter, a narrower judgment than attributing a specific intention.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:49:30.770Z"
+    },
+    {
+      "id": "perception-20261217175013839-W7221502768",
+      "experiment_id": "perception-20261217175013839",
+      "work_id": "https://openalex.org/W7221502768",
+      "title": "Between East and West: Parents’ Self-Construal, Socialization Goals, Mental State and Rule-Behaviour Talk in New Zealand and Malaysia",
+      "year": 2024,
+      "url": "https://openalex.org/W7221502768",
+      "observation": "Parents in Malaysia (38) and New Zealand (37) described pictures with their children. Mental-state talk was prominent in both groups, and the study also documented differences in how the groups talked about rules and behavior.",
+      "limitations": "This was a parent–child interaction. The abstract does not report whether participants attributed multiple visual details to a shared cause or how they responded to a neutral prompt on their own.",
+      "relevance": "Shows that human picture descriptions can include interpretations beyond visible details, but does not establish how often observers volunteer a shared cause.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:51:36.271Z"
+    },
+    {
+      "id": "perception-20261217175013839-W4320896605",
+      "experiment_id": "perception-20261217175013839",
+      "work_id": "https://openalex.org/W4320896605",
+      "title": "DementiaBank: Theoretical Rationale, Protocol, and Illustrative Analyses",
+      "year": 2023,
+      "url": "https://doi.org/10.1044/2022_ajslp-22-00281",
+      "observation": "Twenty neurotypical adults and 33 adults with mild cognitive impairment from possible Alzheimer’s disease completed a discourse protocol that included picture description. Their language samples were recorded, transcribed, and coded.",
+      "limitations": "The abstract does not give the exact picture-description prompt or report findings on causal explanations.",
+      "relevance": "Provides a methodological precedent for collecting and coding human picture descriptions, not a baseline for shared-breeze responses.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:51:36.271Z"
     }
   ],
   "findings": [
@@ -2894,6 +2920,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T17:49:42.857Z"
+    },
+    {
+      "id": "human-2026-12-17T17:51:23.909Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217175013839",
+      "query": "(\"common cause\" OR \"causal attribution\") (\"visual scenes\" OR \"picture description\") (\"open-ended\" OR \"free response\") participants",
+      "reason": "This targets human studies that use open-ended responses to examine whether viewers spontaneously explain two visible effects with a single cause, rather than merely describe them or choose among prompted explanations.",
+      "accepted": 2,
+      "at": "2026-12-17T17:51:36.271Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
