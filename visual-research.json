@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:44:13.905Z",
+  "updated_at": "2026-12-17T07:44:27.520Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -503,7 +503,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T07:44:13.905Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2019,6 +2019,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:44:13.905Z",
+      "updated_at": "2026-12-17T07:44:27.520Z",
+      "title": "Are they using the wind or holding it back?",
+      "observation": "In A Fold in the Wind, the AI said one person “lifts the sheer orange cloth into the wind” while the other holds it against the rock. It singled out the stones weighing down a corner as a practical detail, but left open what the people wanted the wind to do, if anything.",
+      "human_perspective": "In a 2015 study, people watched a hand move and judged where it was when it disappeared. They remembered it as having gone farther along its path than it had, especially when the movement fit the goal the actor had announced.",
+      "why_it_matters": "The study shows how knowing a goal can change where a movement seems to end. The painting leaves viewers with the reverse problem: they can see the cloth lifting and a corner held down, but those details don’t settle the goal. Holding down a corner could be a way to fight the gust or a way to let the rest of the cloth billow on purpose.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used moving displays and announced goals, not open-ended descriptions of a still scene. It offers indirect context only. The AI’s wording doesn’t tell us whether it considered deliberate wind use.",
+      "next_question": "If the standing figure looks at the billowing cloth instead of out to sea, with the grips, stones, and cloth unchanged, do more viewers say the figure is deliberately using the wind rather than simply holding the cloth in it?",
+      "experiment_ids": [
+        "perception-20261217074250162"
+      ],
+      "source_ids": [
+        "perception-20261217074250162-W2174887015"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2494,6 +2512,13 @@
       "reason": "This targets human experiments on how viewers infer what someone is trying to do from a still image. The findings can inform the distinction between seeing the wind move the cloth and interpreting a figure as harnessing or resisting it. Prompted judgments, however, cannot show whether viewers volunteer either interpretation.",
       "accepted": 3,
       "at": "2026-12-17T07:44:11.618Z"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:44:13.905Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T07:44:27.520Z"
     }
   ],
   "archived_attempts": [
