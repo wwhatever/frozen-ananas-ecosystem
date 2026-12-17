@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:07:53.071Z",
+  "updated_at": "2026-12-17T22:08:06.385Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1056,7 +1056,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T22:07:53.071Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3178,6 +3178,45 @@
       "relevance": "The recorded description identifies two shapes but does not state a shadow relationship. That leaves the link unreported, not ruled out.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T22:06:26.388Z"
+    },
+    {
+      "id": "perception-20261217220705761-W2577796986",
+      "experiment_id": "perception-20261217220705761",
+      "work_id": "https://openalex.org/W2577796986",
+      "title": "Directional Bias in the Perception of Cast Shadows",
+      "year": 2017,
+      "url": "https://doi.org/10.1177/2041669516682267",
+      "observation": "Observers used both cast shadows and shading to judge lighting direction, but the shape they inferred from shading was relatively independent of how they interpreted the shadows or judged the scene lighting.",
+      "limitations": "The abstract does not report testing identical shaded circles beside separate objects with oppositely directed shadows.",
+      "relevance": "This distinguishes noticing the pegs’ opposite shadows from interpreting one circle as a bump and the other as a dent.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:08:06.385Z"
+    },
+    {
+      "id": "perception-20261217220705761-W1965909209",
+      "experiment_id": "perception-20261217220705761",
+      "work_id": "https://openalex.org/W1965909209",
+      "title": "Contextual lighting cues can override the light-from-above prior",
+      "year": 2010,
+      "url": "https://doi.org/10.1167/9.8.65",
+      "observation": "In rendered scenes with strong directional lighting, convex-versus-concave judgments of ambiguously shaded disks implied a lighting direction close to the one used in the rendering.",
+      "limitations": "The study used complex rendered scenes and varied the balance of directional and ambient light; the abstract does not isolate the effect of a single nearby cast shadow.",
+      "relevance": "This supports the premise that surrounding lighting cues can change how ambiguous disk shading is read, while leaving open whether one peg per plate provides enough context.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:08:06.385Z"
+    },
+    {
+      "id": "perception-20261217220705761-W2008840450",
+      "experiment_id": "perception-20261217220705761",
+      "work_id": "https://openalex.org/W2008840450",
+      "title": "The Shading Cue in Context",
+      "year": 2010,
+      "url": "https://doi.org/10.1068/i0401",
+      "observation": "The authors note that a circular disk with a monotonic luminance gradient is compatible with multiple surface shapes. In the variations they examined, outline shape strongly influenced perceived shape, but they found no influence of contexts that let observers infer lighting direction.",
+      "limitations": "The abstract does not describe the contextual cues in enough detail to determine how closely they match the peg-and-shadow design.",
+      "relevance": "The circle’s gradient does not uniquely specify a bump or dent. Duplicating the outline and gradient holds those cues constant without assuming that the nearby shadows will resolve the ambiguity.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:08:06.385Z"
     }
   ],
   "findings": [
@@ -5302,6 +5341,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T22:06:40.040Z"
+    },
+    {
+      "id": "literature-2026-12-17T22:07:53.071Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217220705761",
+      "query": "\"shape from shading\" (\"cast shadows\" OR \"lighting direction\") (\"light from above\" OR \"convex concave\" OR \"local illumination\")",
+      "reason": "The description noted the opposite peg shadows but did not say whether either circle looked raised or recessed. Research on how viewers use nearby lighting cues to interpret ambiguous shading could guide a follow-up print: move the pegs and their shadows closer to the circles without touching them, while leaving both gradients unchanged.",
+      "accepted": 3,
+      "at": "2026-12-17T22:08:06.385Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
