@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:14:52.572Z",
+  "updated_at": "2026-12-17T20:15:09.849Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -801,7 +801,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:14:52.572Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2416,6 +2416,45 @@
       "relevance": "It provides a technical precedent for treating a reflection as information about lighting while keeping that inference separate from merely seeing an aligned streak across three panels.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:13:24.440Z"
+    },
+    {
+      "id": "perception-20261217201400782-W4311134465",
+      "experiment_id": "perception-20261217201400782",
+      "work_id": "https://openalex.org/W4311134465",
+      "title": "Learning-based Inverse Rendering of Complex Indoor Scenes with Differentiable Monte Carlo Raytracing",
+      "year": 2022,
+      "url": "https://doi.org/10.1145/3550469.3555407",
+      "observation": "The inverse-rendering framework uses a single photograph to estimate geometry, materials, and spatially varying lighting. It explicitly predicts lighting outside the frame and models specular reflections to match the input photograph.",
+      "limitations": "The abstract reports computational reconstruction results; it does not test whether separated reflections are read as coming from one off-frame source.",
+      "relevance": "This provides a rendering precedent for treating the unseen window as part of the scene lighting rather than treating each reflected arch as an independent mark.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:15:09.849Z"
+    },
+    {
+      "id": "perception-20261217201400782-W4402783077",
+      "experiment_id": "perception-20261217201400782",
+      "work_id": "https://openalex.org/W4402783077",
+      "title": "SpecNeRF: Gaussian Directional Encoding for Specular Reflections",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/cvpr52733.2024.02002",
+      "observation": "SpecNeRF models glossy reflections under nearby indoor lighting by accounting for how the lighting varies across positions in the scene and how the reflected appearance depends on viewpoint.",
+      "limitations": "The abstract does not address which features of a reflected shape remain recognizable across differently curved vessels or whether alignment matters.",
+      "relevance": "This supports a rendering rationale for letting one window look different across the three vessels instead of repeating an identical arch at each position.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:15:09.849Z"
+    },
+    {
+      "id": "perception-20261217201400782-W7166025246",
+      "experiment_id": "perception-20261217201400782",
+      "work_id": "https://openalex.org/W7166025246",
+      "title": "Extracting Neural Materials from Images",
+      "year": 2026,
+      "url": "https://doi.org/10.48550/arxiv.2606.26715",
+      "observation": "NeuMatEx uses uncertainty estimates to guide material extraction and reduce the chance that lighting and specular effects are encoded as part of the surface material.",
+      "limitations": "This is a computational material-separation result, not evidence about how a viewer distinguishes a reflection from surface decoration.",
+      "relevance": "It gives a technical counterpart to FA's distinction between window shapes read as reflections and the same shapes read as marks on the glass.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:15:09.849Z"
     }
   ],
   "findings": [
@@ -3992,6 +4031,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T20:13:35.338Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:14:52.572Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217201400782",
+      "query": "\"inverse rendering\" (\"environment map\" OR \"environment lighting\") (\"specular reflections\" OR \"mirror reflections\")",
+      "reason": "The description names one large window while describing three vessels, but it doesn’t say which details made the reflections read as coming from the same source. Research on recovering off-camera surroundings from reflections could inspire a matched still life: keep the three warped arches at the same heights, but remove the off-center divider from each to explore whether the arch alone still suggests one window.",
+      "accepted": 3,
+      "at": "2026-12-17T20:15:09.849Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
