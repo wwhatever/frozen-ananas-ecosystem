@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:53:32.000Z",
+  "updated_at": "2026-12-17T21:54:45.030Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -903,6 +903,15 @@
       "at": "2026-12-17T21:53:18.397Z",
       "status": "no_finding",
       "reason": "An earlier reply already described both cut paper and terrain. The latest reply records that combination again, but the planned change to the outer edge was not verified, so there is no separate finding about the edge."
+    },
+    {
+      "batch_id": "batch-2026-12-17T21:52:13.279Z",
+      "cycle": 2,
+      "id": "literature-2026-12-17T21:54:45.030Z",
+      "kind": "literature",
+      "day": "2026-12-17",
+      "at": "2026-12-17T21:54:45.030Z",
+      "status": "reserved"
     }
   ],
   "sources": [
