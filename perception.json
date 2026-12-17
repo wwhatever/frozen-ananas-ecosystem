@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:54:17.103Z",
+  "updated_at": "2026-12-17T17:55:25.135Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -257,7 +257,7 @@
       "cycle": 6,
       "id": "perception-20261217175417103",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -841,6 +841,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, codebook, and interval method. Show each observer independently only the identical image and question, without the title, rationale, or follow-up. Count definite and tentative claims that the pale center is a material piece: ‘There might be an unglazed pot between the blue slabs’ qualifies. ‘The gap looks like a vase’ codes both a silhouette and an open interval, not a physical piece. ‘There’s a vase shape in the middle’ codes the silhouette but leaves its physical status unspecified. Code a painted or depicted vessel separately. Allow overlapping codes and flag explicit alternatives such as ‘It could be a pot or just the wall showing through.’ Have two coders independently score shuffled replies without source labels, and report agreement before adjudication. Report counts, proportions, and the interval using all replies as the primary denominator; also report the physical-piece rate among replies that mention the pale center as a descriptive check. No reading is scored as correct, and silence about the center does not establish what an observer saw.",
       "image": "perception/perception-20261217175221152.png",
       "ai_response": "It feels like a quiet courtyard arranged as a sculpture gallery. What I notice first is the space between the two glossy blue forms: their curved edges turn a patch of bare wall into the silhouette of a tall vase.\n\nThe dark blue is striking against the warm plaster and terracotta tiles, but the chipped edges keep the pieces from feeling too sleek for the setting. Off to the left, the rippling pool and soft skylight make the whole scene feel contemplative rather than formal.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217175417103",
+      "created_at": "2026-12-17T17:55:25.135Z",
+      "title": "Apricot Wheel at the Crest",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied pilot for The Weight of Red, one AI reply said a suspended disc felt like something that could move at any moment, without saying it was moving. That suggests a better question than which way an object seems to be going: does the reply place motion in the present, in the immediate future, or leave its timing open? Rather than make the original winch cue stronger, this painting trades the suspended disc for an object whose position on a ramp and proximity to a hand can suggest movement without settling whether it has begun. A 2021 human study summarized in the supplied notes found that the same painting could receive both still and dynamic ratings, with pupil responses sometimes varying with those ratings. That study used other artworks and did not ask viewers to distinguish imminent motion from motion already underway. The pilot has no matched human replies, and this single-image experiment cannot identify which detail prompted a reading.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that place the wheel's motion in the immediate future will differ by more than 10 percentage points between independently recruited human visitors and fresh independent calls to one fixed AI configuration. No direction is predicted. A preregistered 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis. An interval wholly within those margins would count against a difference of that size; any other result would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, AI configuration, codebook, and interval method. Show each observer only the identical image and question, independently, with no title or follow-up. Code imminent motion when the reply places the start of rolling or turning in the next moment, even tentatively: ‘It looks as if the wheel could roll any second’ qualifies, while ‘It could roll down that ramp’ states a possibility without timing. Separately code motion already underway, explicit stillness, possible motion with no timing, and wheel mentions with no motion claim. Allow overlapping codes: ‘It has stopped and is about to roll again’ can express both present stillness and imminent motion. Flag explicit alternatives rather than resolving them. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Use all collected replies in the primary denominator and report the rate among wheel-mentioning replies as a descriptive check. These codes describe what observers wrote, not which reading was correct or which possibilities they privately considered.",
+      "image": "perception/perception-20261217175417103.png",
+      "ai_response": "It feels like a rooftop workshop caught in a moment of concentration. A woman in a paint-stained apron steadies a large wooden wheel with just her fingertips, as though she’s checking how it rolls. The basin of vivid blue paint and the stack of blue curved pieces in the foreground make me wonder if the wheel is next in line to be painted.\n\nWhat I like most is the contrast in scale: there’s a whole city glowing behind her, with tiled roofs, a river, and a distant dome, but her attention is entirely on the rim beneath her hand. The golden light makes the view feel grand; that small, careful gesture makes the scene feel intimate.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
