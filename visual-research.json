@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:08:15.651Z",
+  "updated_at": "2026-12-17T20:08:30.647Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -729,7 +729,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:08:15.651Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2201,6 +2201,45 @@
       "relevance": "Good continuation and matching contrast polarity favor different connections in FA’s design: each edge lines up across the seam, but its contrast reverses. The chapter helps explain why continuity is plausible without being guaranteed.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:06:55.931Z"
+    },
+    {
+      "id": "perception-20261217200735256-W2151823074",
+      "experiment_id": "perception-20261217200735256",
+      "work_id": "https://openalex.org/W2151823074",
+      "title": "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization.",
+      "year": 2012,
+      "url": "https://doi.org/10.1037/a0029333",
+      "observation": "The review discusses good continuation and connectedness as distinct grouping principles and explains their role in linking contours.",
+      "limitations": "The abstract does not report a test of offset stripe segments that remain in contact across a contrast reversal, or establish an offset threshold.",
+      "relevance": "The edit keeps the stripe segments touching and preserves their angle while breaking edge alignment. This separates two design features that coincide in the aligned print.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:08:30.647Z"
+    },
+    {
+      "id": "perception-20261217200735256-W2190177721",
+      "experiment_id": "perception-20261217200735256",
+      "work_id": "https://openalex.org/W2190177721",
+      "title": "Traditional and New Principles of Perceptual Grouping",
+      "year": 2014,
+      "url": "https://doi.org/10.1093/oxfordhb/9780199686858.013.060",
+      "observation": "The chapter distinguishes studies of individual grouping cues under otherwise fixed conditions from research on how multiple cues combine into a single percept.",
+      "limitations": "The abstract gives no specific rule for weighing partial contact against edge misalignment and contrast reversal.",
+      "relevance": "This supports keeping the stripe's width, angle, and contrast fixed in a matched edit, while recording the one-stripe description separately from whether the step was explicitly mentioned.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:08:30.647Z"
+    },
+    {
+      "id": "perception-20261217200735256-W2902371821",
+      "experiment_id": "perception-20261217200735256",
+      "work_id": "https://openalex.org/W2902371821",
+      "title": "Measuring the perceptual grouping of non-adjacent surfaces that are invisibly (amodally) or visibly connected",
+      "year": 2018,
+      "url": "https://doi.org/10.1371/journal.pone.0208000",
+      "observation": "In a motion-based grouping task, the study found that surfaces grouped when linked by a visible surface or when they could plausibly continue behind an occluder.",
+      "limitations": "The task involved non-adjacent surfaces and motion judgments, not a static print whose stripe segments directly touch along a seam.",
+      "relevance": "The finding makes the retained contact worth tracking as a grouping cue, but does not show whether one-third overlap is sufficient for this print to read as one stripe.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:08:30.647Z"
     }
   ],
   "findings": [
@@ -3603,6 +3642,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T20:07:06.679Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:08:15.651Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217200735256",
+      "query": "\"perceptual grouping\" (\"element connectedness\" OR \"uniform connectedness\") (\"good continuation\" OR luminance)",
+      "reason": "The reply described one stripe and noted the light–dark reversal, but did not say whether it noticed the step. Research on connectedness offers a different angle from the earlier search on alignment: can contact support grouping when edges do not line up? A follow-up print could compare the same offset with and without a narrow gap at the seam.",
+      "accepted": 3,
+      "at": "2026-12-17T20:08:30.647Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
