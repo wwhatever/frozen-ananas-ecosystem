@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:19:55.282Z",
+  "updated_at": "2026-12-17T20:20:17.490Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -855,7 +855,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:19:55.282Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2587,6 +2587,45 @@
       "relevance": "It helps distinguish the causal story suggested within the still life—the stamp made the dent—from what the image itself can establish about any actual contact.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:18:33.476Z"
+    },
+    {
+      "id": "perception-20261217201911556-W2002505016",
+      "experiment_id": "perception-20261217201911556",
+      "work_id": "https://openalex.org/W2002505016",
+      "title": "What Difference Reveals About Similarity",
+      "year": 2012,
+      "url": "https://doi.org/10.1111/j.1551-6709.2012.01250.x",
+      "observation": "Across four experiments, highly dissimilar image pairs were faster to flag as different, but highly similar pairs were faster to describe a specific difference between. The authors propose structural alignment as an explanation for this reversal.",
+      "limitations": "The abstract distinguishes explicit difference tasks; it does not establish what gets mentioned in an open-ended description or whether visual similarity implies a common source.",
+      "relevance": "Supports coding an overall match and an explicit mention of the displaced dot separately. Calling the designs the same does not settle whether the offset was noticed.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:20:17.490Z"
+    },
+    {
+      "id": "perception-20261217201911556-W3133788543",
+      "experiment_id": "perception-20261217201911556",
+      "work_id": "https://openalex.org/W3133788543",
+      "title": "Spatial Alignment Facilitates Visual Comparison in Children",
+      "year": 2022,
+      "url": "https://doi.org/10.1111/cogs.13182",
+      "observation": "Six- and eight-year-olds compared visual pairs faster and more accurately when the figures were placed side by side with parallel structural axes. The benefit held for both concrete and purely relational matches.",
+      "limitations": "The study used a same–different task. The abstract does not report tests of mirrored relief and recess or judgments about whether one object made the other.",
+      "relevance": "Provides a layout rationale for putting the stamp face and wax recess side by side so their features can be compared. The mirrored overlay separately verifies which features actually register.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:20:17.490Z"
+    },
+    {
+      "id": "perception-20261217201911556-W2623950207",
+      "experiment_id": "perception-20261217201911556",
+      "work_id": "https://openalex.org/W2623950207",
+      "title": "Simulating Time-Course Phenomena in Perceptual Similarity via Incremental Encoding",
+      "year": 2006,
+      "url": "https://openalex.org/W2623950207",
+      "observation": "The abstract describes earlier same–different findings in which speeded judgments relied heavily on shared attributes, while judgments with more time leaned more on relations. A simulation modeled those findings under the account that attributes are encoded before relations.",
+      "limitations": "The simulation shows that this encoding account can reproduce the reported pattern, not that it is the only explanation. The task was a timed same–different judgment, not an open-ended description.",
+      "relevance": "Helps distinguish what the edit preserves—a crescent and three dots—from what it changes: one dot’s position relative to the other features.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:20:17.490Z"
     }
   ],
   "findings": [
@@ -4295,6 +4334,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T20:18:44.830Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:19:55.282Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217201911556",
+      "query": "\"structural alignment\" \"alignable differences\" (\"visual comparison\" OR \"visual similarity\" OR \"perceptual similarity\")",
+      "reason": "The description called the seal the “same design” without mentioning the shifted dot. Research on how people compare corresponding parts suggests a follow-up still life: keep the shift the same distance, but move the dot along the crescent’s curve in one version and away from it in another. This would explore whether preserving the larger pattern lets the stamp and seal still read as a pair.",
+      "accepted": 3,
+      "at": "2026-12-17T20:20:17.490Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
