@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:57:29.627Z",
+  "updated_at": "2026-12-17T17:57:47.070Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -639,7 +639,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:57:29.627Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1929,6 +1929,45 @@
       "relevance": "The finding supports treating what viewers write under a neutral prompt as a task-specific response, not as a complete record of the physical outcomes they considered.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:55:42.916Z"
+    },
+    {
+      "id": "perception-20261217175625851-W7154586542",
+      "experiment_id": "perception-20261217175625851",
+      "work_id": "https://openalex.org/W7154586542",
+      "title": "Communicating through Acting: The Role of Contextual Affordance in Intuitive Pantomimetic Gestural Communication",
+      "year": 2025,
+      "url": "https://doi.org/10.48448/ys2b-9976",
+      "observation": "In a behavioral experiment on pantomime, observers rated actions as most communicative when the context partly revealed a practical purpose. Ratings were lower when the context fully revealed that purpose or gave no cues to it.",
+      "limitations": "The abstract does not report the sample size. Communicativeness ratings do not show whether observers spontaneously identified themselves as the intended recipient.",
+      "relevance": "Distinguishes perceiving an action as communicative from deciding whom it is directed toward, a distinction central to coding the lantern replies.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:57:47.070Z"
+    },
+    {
+      "id": "perception-20261217175625851-W3158305314",
+      "experiment_id": "perception-20261217175625851",
+      "work_id": "https://openalex.org/W3158305314",
+      "title": "H2O: A Benchmark for Visual Human-human Object Handover Analysis",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/iccv48922.2021.01547",
+      "observation": "The H2O dataset contains about 18,000 video clips involving 15 people handing 30 objects to one another.",
+      "limitations": "The clips document actual transfers. The abstract reports no test of how human viewers interpret an ambiguous gesture in a still image.",
+      "relevance": "Provides examples of enacted handovers, but no evidence about when viewers infer a handover to someone at their viewpoint.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:57:47.070Z"
+    },
+    {
+      "id": "perception-20261217175625851-W4380985928",
+      "experiment_id": "perception-20261217175625851",
+      "work_id": "https://openalex.org/W4380985928",
+      "title": "Mothers’ communicative cues and the development of infants’ helping: Linking participation and problem solving in the first year of life",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/sode.12693",
+      "observation": "In two semi-structured helping tasks with 40 mother–infant dyads, mothers used reaches, gestures requesting an object, and verbal requests in both tasks. More maternal scaffolding was associated with more object handovers, and infants handed objects over more often in the participation task.",
+      "limitations": "The study measured infants' behavior during live interactions, not observers' interpretations of a depicted gesture. The cues came from someone requesting an object, not from someone offering it.",
+      "relevance": "Documents how cues and task context accompany real object transfers, without establishing how a viewer assigns the recipient role in an ambiguous scene.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:57:47.070Z"
     }
   ],
   "findings": [
@@ -3143,6 +3182,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T17:55:56.090Z"
+    },
+    {
+      "id": "human-2026-12-17T17:57:29.627Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217175625851",
+      "query": "(\"object offering\" OR \"object handover\" OR \"communicative gestures\") (\"first-person perspective\" OR \"directed at me\") perception participants",
+      "reason": "This targets human experiments on whether viewers perceive an offering gesture as directed at them rather than at someone else. Prompted judgments can help identify relevant cues, but they cannot show how often viewers spontaneously cast themselves as the lantern’s recipient.",
+      "accepted": 3,
+      "at": "2026-12-17T17:57:47.070Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
