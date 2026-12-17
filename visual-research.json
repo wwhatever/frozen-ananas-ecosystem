@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:06:39.951Z",
+  "updated_at": "2026-12-17T20:06:55.931Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -711,7 +711,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:06:39.951Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2144,6 +2144,45 @@
       "relevance": "The findings show that humans can use a cast shadow to infer a property of its source, but they do not establish whether viewers will infer that someone is currently casting the wall shadow.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T18:04:03.771Z"
+    },
+    {
+      "id": "perception-20261217200550150-W2047355743",
+      "experiment_id": "perception-20261217200550150",
+      "work_id": "https://openalex.org/W2047355743",
+      "title": "Contour Integration Across Polarities and Spatial Gaps: From Local Contrast Filtering to Global Grouping",
+      "year": 1997,
+      "url": "https://doi.org/10.1016/s0042-6989(96)00227-1",
+      "observation": "Experiments with collinear inducers and faint lines in the gaps produced results consistent with two stages of contour processing: local filtering sensitive to contrast polarity and longer-range grouping that can combine signals of opposite polarity.",
+      "limitations": "The stimuli probed illusory contours across gaps, not a filled stripe whose edges meet at a field boundary. The results were consistent with the proposed mechanism but did not establish it uniquely.",
+      "relevance": "This gives FA a way to distinguish the local light–dark reversal at the seam from the grouping of the aligned edges into a single form.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:06:55.931Z"
+    },
+    {
+      "id": "perception-20261217200550150-W2092796001",
+      "experiment_id": "perception-20261217200550150",
+      "work_id": "https://openalex.org/W2092796001",
+      "title": "Do alignment thresholds define a critical boundary in long-range detection facilitation with co-linear lines?",
+      "year": 2000,
+      "url": "https://doi.org/10.1163/156856800741243",
+      "observation": "Collinear context lines made a target line easier to detect whether its contrast polarity matched theirs or not. That benefit dropped noticeably when the target was shifted sideways by an amount near the measured alignment threshold.",
+      "limitations": "The study measured detection of separate lines, not whether adjoining regions were perceived as a single shape. Its alignment threshold does not specify a tolerance for the print.",
+      "relevance": "This makes exact edge alignment a meaningful feature to check at the seam, independently of whether the stripe switches from light to dark.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:06:55.931Z"
+    },
+    {
+      "id": "perception-20261217200550150-W4242042940",
+      "experiment_id": "perception-20261217200550150",
+      "work_id": "https://openalex.org/W4242042940",
+      "title": "Geometrical Errors Are the Cost of Maintaining the Luminance Contrast Polarity",
+      "year": 2017,
+      "url": "https://doi.org/10.1093/acprof:oso/9780199794607.003.0032",
+      "observation": "The chapter describes cases where preserving contrast polarity can bias contour completion enough to produce apparent misalignment or tilt. It treats matching polarity as a preference, not a requirement for edges to connect.",
+      "limitations": "The abstract discusses fragmented contours and visual illusions; it does not establish how a stripe with two aligned edges will be read at a print seam.",
+      "relevance": "Good continuation and matching contrast polarity favor different connections in FA’s design: each edge lines up across the seam, but its contrast reverses. The chapter helps explain why continuity is plausible without being guaranteed.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:06:55.931Z"
     }
   ],
   "findings": [
@@ -3502,6 +3541,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T18:04:17.347Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:06:39.951Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217200550150",
+      "query": "(\"contrast polarity\" OR \"contrast reversal\") (\"contour integration\" OR \"good continuation\") (alignment OR collinearity)",
+      "reason": "The stripe was described as one shape despite switching from bare paper to ink. Research on contour grouping across contrast reversals can help contextualize that reading and suggest a follow-up print: offset the two stripe halves slightly at the seam while keeping their width and contrast unchanged.",
+      "accepted": 3,
+      "at": "2026-12-17T20:06:55.931Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
