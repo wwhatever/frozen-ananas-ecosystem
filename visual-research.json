@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:36:25.848Z",
+  "updated_at": "2026-12-17T07:36:37.804Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -431,7 +431,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T07:36:25.848Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1745,6 +1745,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:36:25.848Z",
+      "updated_at": "2026-12-17T07:36:37.804Z",
+      "title": "Where does the amber light come from?",
+      "observation": "In Saffron on the Third Step, the AI called its favorite detail “the amber light spilling down the steps.” It described the color as light falling on the gray stone, but didn’t say where the light came from or mention the colored pane.",
+      "human_perspective": "In a 2025 study using colored hexagons under simulated sunlight and skylight, people generally did well at judging what would look white in cast shadows. Their judgments didn’t depend on whether they saw the area as a shadow.",
+      "why_it_matters": "There are three different things a viewer might say about the same step: it looks amber, amber light is falling on it, or that light is coming through the window. The AI reply got as far as the second. The human study shows a different way those judgments can come apart: people’s color judgments didn’t depend on whether they recognized a shadow.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used different images and measured color judgments, not what people said about the source of the light. The reply doesn’t tell us whether the AI noticed the pane or considered it as a source.",
+      "next_question": "If the window pane changes from amber to clear while the stair patch stays identical, do fewer viewers credit the pane in open-ended descriptions, even if just as many still describe the patch as light?",
+      "experiment_ids": [
+        "perception-20261217073504937"
+      ],
+      "source_ids": [
+        "perception-20261217073504937-W4412421124"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2156,6 +2174,13 @@
       "reason": "This targets human experiments on how viewers distinguish light falling on a surface from the surface’s own color. Those studies can identify cues that make the saffron patch look like projected light, but prompted judgments cannot establish whether viewers spontaneously name the colored pane as its source.",
       "accepted": 3,
       "at": "2026-12-17T07:36:23.422Z"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:36:25.848Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T07:36:37.804Z"
     }
   ],
   "archived_attempts": [
