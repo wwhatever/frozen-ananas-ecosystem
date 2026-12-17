@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:37:59.175Z",
+  "updated_at": "2026-12-17T07:38:13.255Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -440,7 +440,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T07:37:59.175Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1353,6 +1353,45 @@
       "relevance": "Image context can matter for judgments under colored illumination, but these findings do not identify which details in the stair scene would prompt a viewer to name the pane.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T07:36:23.422Z"
+    },
+    {
+      "id": "perception-20261217073700465-W4385996481",
+      "experiment_id": "perception-20261217073700465",
+      "work_id": "https://openalex.org/W4385996481",
+      "title": "Perceptual organization and visual awareness: the case of amodal completion",
+      "year": 2023,
+      "url": "https://doi.org/10.3389/fpsyg.2023.1201681",
+      "observation": "Across four shape-discrimination experiments, priming results suggested that participants could complete a partly hidden shape along its local contours without awareness of the prime, but only when those contours supported a single local completion. When the shape supported multiple completions, the experiments found no evidence of completion without awareness.",
+      "limitations": "The study inferred completion from a priming task with controlled shapes. It did not measure what people spontaneously say about an ambiguous scene.",
+      "relevance": "Supports distinguishing a contour-based reading of the copper runs from an explicit claim that they are physically joined behind the pier.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:38:13.255Z"
+    },
+    {
+      "id": "perception-20261217073700465-W2025660462",
+      "experiment_id": "perception-20261217073700465",
+      "work_id": "https://openalex.org/W2025660462",
+      "title": "Probing the amodal completion of asymmetrically occluded angles: A test of interpolation models",
+      "year": 2001,
+      "url": "https://doi.org/10.1167/1.3.461",
+      "observation": "When observers adjusted lines to indicate the tangent of a partly hidden right-angle contour, their settings were consistent with a smooth path behind the occluder. The inferred path was closer to the shortest connection when the visible junctions were closer together on the retina.",
+      "limitations": "The task asked observers to estimate a hidden contour in a simple geometric display, not to decide whether two visible pieces belonged to one object.",
+      "relevance": "Shows how observers trace a hidden path when asked to do so, without establishing whether they would volunteer a continuity claim in an open-ended description.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:38:13.255Z"
+    },
+    {
+      "id": "perception-20261217073700465-W2090598785",
+      "experiment_id": "perception-20261217073700465",
+      "work_id": "https://openalex.org/W2090598785",
+      "title": "AMODAL COMPLETION OF BOUNDARIES IN COLOURED SURFACES",
+      "year": 2012,
+      "url": "https://doi.org/10.2117/psysoc.2012.227",
+      "observation": "Participants marked where they thought a boundary between two colored regions lay behind an occluder. Their judgments depended on color as well as spatial cues.",
+      "limitations": "Participants were told to locate a boundary within a partly hidden rectangle. The task did not test whether a color difference makes observers describe visible fragments as separate objects.",
+      "relevance": "Makes the different finishes of the copper runs relevant to interpretation without predicting whether viewers will report one continuous run or two separate pieces.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:38:13.255Z"
     }
   ],
   "findings": [
@@ -2190,6 +2229,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T07:36:37.804Z"
+    },
+    {
+      "id": "human-2026-12-17T07:37:59.175Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217073700465",
+      "query": "\"amodal completion\" occlusion (\"good continuation\" OR \"surface similarity\" OR color) (observers OR psychophysics)",
+      "reason": "This targets human experiments on whether aligned contours favor seeing one object behind an occluder even when the visible fragments differ in color or finish. Such studies can clarify which cues favor continuity, but prompted judgments cannot establish whether viewers volunteer that interpretation in an open-ended description.",
+      "accepted": 3,
+      "at": "2026-12-17T07:38:13.255Z"
     }
   ],
   "archived_attempts": [
