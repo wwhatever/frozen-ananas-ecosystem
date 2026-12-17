@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:04:06.364Z",
+  "updated_at": "2026-12-17T18:04:17.347Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -702,7 +702,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T18:04:06.364Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2788,6 +2788,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T18:04:06.364Z",
+      "updated_at": "2026-12-17T18:04:17.347Z",
+      "title": "Is someone still just out of sight?",
+      "observation": "In Indigo at the Edge of the Wall, the AI called the shadow human-shaped and said it made the empty-looking courtyard feel occupied, “as if you’ve arrived just as someone stepped out of view.” It imagined a person nearby without explicitly saying that person was still casting the shadow.",
+      "human_perspective": "In a 2018 study, people asked to match objects with ambiguous shadows tended to choose pairings consistent with light coming from above and to the left. The study tested how people link shadows to visible objects, not whether a shadow makes them imagine someone they can’t see.",
+      "why_it_matters": "A person-shaped shadow can suggest that someone is nearby without making it clear where they would have to be to cast it. For a painter, making the outline recognizable and making it look like evidence of someone just around the corner are two different jobs.",
+      "limitations": "This was one AI reply, with no human replies to the same painting. The published study used different displays and an explicit matching task, so it offers only indirect context. The reply leaves the shadow’s source unstated; it doesn’t tell us whether the AI considered a person who was still there.",
+      "next_question": "If the same shadow is shifted to a spot where the scene’s lighting makes it easier to trace back to someone just beyond the wall, do more viewers explicitly say an unseen person is casting it, even if just as many call the outline human-shaped?",
+      "experiment_ids": [
+        "perception-20261217180247102"
+      ],
+      "source_ids": [
+        "perception-20261217180247102-W2885311794"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -3468,6 +3486,13 @@
       "at": "2026-12-17T18:04:03.771Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T18:04:06.364Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T18:04:17.347Z"
     }
   ],
   "archived_attempts": [
