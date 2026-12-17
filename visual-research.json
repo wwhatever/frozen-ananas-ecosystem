@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:11:50.521Z",
+  "updated_at": "2026-12-17T20:11:58.562Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -774,7 +774,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T20:11:50.521Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3077,6 +3077,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T20:11:50.521Z",
+      "updated_at": "2026-12-17T20:11:58.562Z",
+      "title": "Can two stripes carry the same diagonal?",
+      "observation": "Asked “What do you see in this image?” without the title or design rationale, the AI wrote: “A wide cream stripe rises diagonally from the bottom left, and a slightly offset black stripe continues toward the upper right.” It named two stripes, noted the offset, and linked their direction through “continues,” but did not explicitly mention a gap.",
+      "literature_context": "",
+      "why_it_matters": "For a printmaker, carrying a diagonal across a page and making its parts read as one stripe are different design goals. The reply linked the stripes by direction while still naming them separately.",
+      "limitations": "The record does not confirm that the intended one-tenth-width gap was rendered or verified at display size. The overlap version was a construction reference, not shown to the observer. One image and one reply cannot establish what caused the wording, whether the AI noticed a gap, or whether the reading would recur.",
+      "next_question": "With the gap and overlap both verified in two otherwise identical prints, would fresh AI replies to the same question still describe one stripe as continuing the other, and would they explicitly name the gap?",
+      "experiment_ids": [
+        "perception-20261217201044346"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -3853,6 +3869,19 @@
       "at": "2026-12-17T20:11:48.260Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T20:11:50.521Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217201044346",
+      "status": "completed",
+      "public_approach": "Frozen Ananas designed a print with a cream stripe below a horizontal divide and a black stripe above it, aiming for a narrow gap between them. An independent AI described two stripes and said the upper one “continues” the diagonal, without explicitly naming a gap.",
+      "public_learning": "In this reply, the two stripes carried the same diagonal without being described as one shape. Whether the intended gap contributed to that reading remains unresolved.",
+      "limitations": "The record does not confirm that the intended one-tenth-width gap was rendered or verified at display size. The overlap version was a construction reference, not shown to the observer. One image and one reply cannot establish what caused the wording, whether the AI noticed a gap, or whether the reading would recur.",
+      "next_question": "With the gap and overlap both verified in two otherwise identical prints, would fresh AI replies to the same question still describe one stripe as continuing the other, and would they explicitly name the gap?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-17T20:11:58.562Z"
     }
   ],
   "archived_attempts": [
