@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:59:57.253Z",
+  "updated_at": "2026-12-17T18:00:06.808Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -666,7 +666,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:59:57.253Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2638,6 +2638,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T17:59:57.253Z",
+      "updated_at": "2026-12-17T18:00:06.808Z",
+      "title": "When do stones look like a map?",
+      "observation": "In The River on the Sorting Cloth, the AI said it looked like someone was “making a map of the valley out of the valley itself.” It matched the winding rows of stones to the braided river and the smooth oval stone to the wooded mound the river splits around. The reply went beyond noting a resemblance: it suggested someone was arranging the stones to depict that particular place.",
+      "human_perspective": "In a 2015 study, children and adults were asked what a picture depicted. With grayscale pictures, they relied on clues about what the maker intended to depict. When the picture’s color instead matched a different object of the same shape, they relied on appearance.",
+      "why_it_matters": "A winding row of stones can look like a river by chance. The oval stone gives the comparison a second point of contact: it sits where a landmark would be in the stone version of the valley. The reply makes both matches, raising a question a painter can test: does that second match turn a visual echo into something that looks deliberately mapped?",
+      "limitations": "This was one AI reply, with no human replies to the same painting. The study used different pictures and directly asked what they depicted; it did not test whether viewers would spontaneously see a map in an arrangement of stones. The reply does not establish whether the oval stone tipped the interpretation.",
+      "next_question": "If the oval stone is moved to the outside of the winding rows, with the rows and valley unchanged, do fewer viewers call the arrangement a map while still saying the rows resemble the river?",
+      "experiment_ids": [
+        "perception-20261217175833402"
+      ],
+      "source_ids": [
+        "perception-20261217175833402-W1798566753"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -3282,6 +3300,13 @@
       "at": "2026-12-17T17:59:54.736Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:59:57.253Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T18:00:06.808Z"
     }
   ],
   "archived_attempts": [
