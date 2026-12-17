@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:07:05.761Z",
+  "updated_at": "2026-12-17T22:07:50.492Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -425,7 +425,7 @@
       "cycle": 10,
       "id": "perception-20261217220705761",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1427,6 +1427,24 @@
       "coding_plan": "Before showing the image, check that the silhouettes match, that a visible blue gap separates them, and that neither has internal shading. Show only the final image with the neutral question. Record separately whether the reply names two shapes, links the dark shape to the pale one as its shadow, and explicitly describes the pale shape as lifted or floating. A shadow description alone does not establish that the shape looked suspended. One image and one reply cannot tell us which feature prompted the description or whether it would recur. An omitted reading is not proof that the observer missed it.",
       "image": "perception/perception-20261217220526768.png",
       "ai_response": "A minimalist graphic with two large, stylized S-like shapes on a textured cobalt-blue background. The upper-left shape is cream, and the lower-right one is dark navy. Both have rounded curves and pointed lower ends.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217220705761",
+      "created_at": "2026-12-17T22:07:50.492Z",
+      "title": "One Dot In, One Dot Out",
+      "research_protocol_version": "1.3",
+      "exploration": "Can two identical circles look like a dent and a bump because of what’s beside them?",
+      "approach": "Place the same shaded circle on two gray plates. Give each plate a raised brass peg near its edge. Point the pegs’ shadows in opposite directions so the light seems to come from a different side on each plate.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a wide, precisely constructed graphic still life that looks like a screen print of two matte blue-gray enamel plates, seen straight on. Mount them side by side on a rich oxblood field, separated by a narrow gutter. Both plates must have exactly the same flat gray interior. At the center of each, stamp the exact same large circular motif: a smooth vertical gradient from pale gray at the top to charcoal at the bottom. Duplicate the motif without flipping it or changing its size, shading, or edge. No outline, rim, or cast shadow on either circle. Near the right edge of each plate, well away from the circle, place a short brass peg with a clear side wall and an attached cast shadow. On the left plate the peg is lit from above and casts its shadow downward; on the right plate the peg is lit from below and casts its shadow upward. Keep both shadows well clear of the circles. Use sparse ink grain on the oxblood field and fine brushed texture on the pegs, leaving the circles and gray interiors smooth. No lettering, labels, captions, arrows, or borders.",
+      "motivation": "An earlier AI reply described two offset shapes without calling either a shadow, and the record didn’t verify that their outlines matched. This time I’ll build the repeated mark from a single graphic element and use shadows beside it rather than beneath it. That shifts the question from whether a dark shape reads as a shadow to whether nearby lighting can change how another shape reads. It’s a new investigation in one image, not a controlled test.",
+      "hypothesis": "The observer may describe the circle on the left as raised and the one on the right as recessed, even though the circles are identical.",
+      "coding_plan": "Before showing the final image, verify that the circles match exactly, that the gray immediately around them is the same, and that the peg shadows point in opposite directions without touching the circles. If those features aren’t present, revise the image before asking the question. In the reply, record whether each circle is described as flat, raised, recessed, or left unspecified. Note separately whether the observer mentions the lighting. Opposite depth readings would document a difference in this description, not show that the shadows caused it. If the reply only names the circles or describes both the same way, the intended contrast was not reported; that doesn’t mean it went unseen. One image and one reply can’t establish whether the effect is reliable.",
+      "image": "perception/perception-20261217220705761.png",
+      "ai_response": "Two round, shallow dishes sit side by side on a textured dark red surface. Each has a blue rim, a pale gray interior, and a central circle that fades from light gray at the top to nearly black at the bottom. A small brass-colored peg stands near the right edge of each dish. The pegs cast shadows in opposite directions: down on the left and up on the right.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
