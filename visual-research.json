@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:49:13.980Z",
+  "updated_at": "2026-12-17T17:49:30.770Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -566,7 +566,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:49:13.980Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1713,6 +1713,45 @@
       "relevance": "Shows that a visible relationship between an object and its reflection can inform spatial judgments, without establishing whether viewers will interpret the two rails as the same rail.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:47:21.860Z"
+    },
+    {
+      "id": "perception-20261217174804686-W3201907722",
+      "experiment_id": "perception-20261217174804686",
+      "work_id": "https://openalex.org/W3201907722",
+      "title": "Perception of the Potential for Interaction in Social Scenes",
+      "year": 2021,
+      "url": "https://doi.org/10.1177/20416695211040237",
+      "observation": "After briefly viewing photographs, participants described how they might respond to the person shown and rated how likely an interaction was. Their proposed responses varied with the depicted behavior but not with camera-to-actor distance; interaction-likelihood ratings varied with both.",
+      "limitations": "The prompts explicitly asked about possible interaction with the depicted person. They did not measure whether observers spontaneously attributed a motive to one of two figures.",
+      "relevance": "Shows that people use depicted behavior in still images to judge whether an interaction might occur, but does not establish whether they would volunteer a yielding interpretation.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:49:30.770Z"
+    },
+    {
+      "id": "perception-20261217174804686-W4289526663",
+      "experiment_id": "perception-20261217174804686",
+      "work_id": "https://openalex.org/W4289526663",
+      "title": "The role of motion in the neural representation of social interactions in the posterior temporal cortex",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.neuroimage.2022.119533",
+      "observation": "In 22 participants, two brain regions responded more strongly to social interactions than to independent actions in videos and intact image sequences, but not in static images or scrambled sequences.",
+      "limitations": "The reported contrast concerns brain responses, not what participants said or whether they inferred an intention. It does not show that people cannot recognize interactions in still images.",
+      "relevance": "Shows why findings from moving scenes may not carry over to a single painting.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:49:30.770Z"
+    },
+    {
+      "id": "perception-20261217174804686-W4409548619",
+      "experiment_id": "perception-20261217174804686",
+      "work_id": "https://openalex.org/W4409548619",
+      "title": "Expert-level understanding of social scenes requires early visual experience",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.isci.2025.112454",
+      "observation": "Twenty-eight Ethiopian children who regained pattern vision in late childhood after being born with bilateral cataracts classified social scenes as friendly or aggressive above chance but less accurately than typically developing peers. The difference was reported for videos, still images, and point-light displays.",
+      "limitations": "Participants chose between prompted categories. The study did not measure spontaneous descriptions, courteous yielding, or how often observers infer a motive from an ambiguous stance.",
+      "relevance": "Provides behavioral evidence that observers can use still images to classify the social character of an encounter, a narrower judgment than attributing a specific intention.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:49:30.770Z"
     }
   ],
   "findings": [
@@ -2801,6 +2840,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T17:47:34.227Z"
+    },
+    {
+      "id": "human-2026-12-17T17:49:13.980Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217174804686",
+      "query": "(\"social interaction perception\" OR \"intention attribution\") (\"body posture\" OR \"body orientation\") (\"static images\" OR photographs)",
+      "reason": "This targets human experiments on whether viewers use posture and orientation in still images to infer that one person’s behavior is directed at another. Prompted judgments can help explain why a pause might read as deliberate yielding, but they cannot show how often viewers volunteer that interpretation.",
+      "accepted": 3,
+      "at": "2026-12-17T17:49:30.770Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
