@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:51:50.360Z",
+  "updated_at": "2026-12-17T17:53:21.280Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -595,6 +595,15 @@
       "at": "2026-12-17T17:51:38.733Z",
       "status": "rejected",
       "reason": "Insufficient or invalid evidence"
+    },
+    {
+      "batch_id": "batch-2026-12-17T17:43:47.611Z",
+      "cycle": 5,
+      "id": "human-2026-12-17T17:53:21.280Z",
+      "kind": "human",
+      "day": "2026-12-17",
+      "at": "2026-12-17T17:53:21.280Z",
+      "status": "reserved"
     }
   ],
   "sources": [
