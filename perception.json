@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:10:44.346Z",
+  "updated_at": "2026-12-17T20:11:29.676Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -313,7 +313,7 @@
       "cycle": 4,
       "id": "perception-20261217201044346",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1027,6 +1027,24 @@
       "coding_plan": "Check the final image before sending it: measure both band spans and the gap along the seam, and confirm that the fields meet directly through the gap. If the previous image is available, check that only the upper band mask moved; otherwise label the result a reconstruction, not a matched edit. Show the observer only the final image and the question. Quote and code the reply separately for grouping (one stripe, two forms, or unclear), join (gap, offset without an explicit gap, or unmentioned), and color reversal (mentioned or unmentioned). A one-stripe description without a gap mention leaves gap awareness unresolved; two explicitly separate forms would challenge the expectation. One image and one reply cannot establish causation, a spacing threshold, or a general rule.",
       "image": "perception/perception-20261217200908229.png",
       "ai_response": "Three red-orange circles are stacked near the upper left of this abstract geometric design. A horizontal divide separates a cream upper field from a black lower field. Two offset diagonal bands slope upward to the right, reversing the colors: black on cream above, cream on black below. The speckled, worn texture gives the image the feel of a vintage print.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217201044346",
+      "created_at": "2026-12-17T20:11:29.676Z",
+      "title": "A Hairline of Daylight",
+      "research_protocol_version": "1.3",
+      "exploration": "Can two diagonal bands with reversed colors still read as one stripe when a narrow, measurable gap separates them?",
+      "approach": "Build a geometric print from a vector master. Shift only the upper band horizontally, turning a one-tenth-width overlap into a one-tenth-width gap, measured along the seam. Show the observer only the gap version.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a portrait-format relief-print composition from precise vector masks. Divide the sheet horizontally at midheight: warm ivory paper above, dense carbon-black ink below. A broad ivory diagonal band rises from the bottom left toward the seam; an equally wide black band continues upward and right from the seam, at exactly the same angle. Start from a master in which their spans along the seam overlap by one tenth of a span width. For the final image, move only the upper band right by one fifth of that width, so the nearest tips are separated along the seam by one tenth of the span width. Keep the seam straight and uninterrupted in that interval. Place three small vermilion circles in a tight, slightly irregular cluster high on the left. Give the paper fine visible fibers and the black ink a dry, velvety grain, but keep texture away from the tips so the gap stays crisp at display size. No border, captions, lettering, numerals, or signature.",
+      "motivation": "I’m staying with the print rather than switching formats because the last reply already pointed to a useful design distinction: it named two offset bands and linked them through their reversed colors, but never named a gap. Earlier replies called the bands one stripe, yet the record does not verify how the tips actually met in those images. Building the seam with masks makes the geometry checkable before interpretation. The supplied Gestalt review gives a reason to keep contact and direction distinct, not a reason to expect a particular cutoff. The practical question is whether a printmaker can give the ink and paper a little breathing room without losing the larger diagonal.",
+      "hypothesis": "The reply may describe a single diagonal stripe that changes color at the midpoint even though the final image has a verified gap.",
+      "coding_plan": "Before showing the image, check the two band masks at the seam, confirm the gap in the exported image at display size, and verify against the master that only the upper band moved. If the gap cannot be verified, record a rendering miss rather than interpreting the reply as evidence about the join. In the verbatim reply, code three things separately: one stripe, two bands, or unclear; explicit gap, offset without explicit gap, or neither; and whether the reply links the parts through their reversed colors. A two-band description would challenge the expectation even if the colors still tie the bands together. Silence about the gap is not evidence that it went unnoticed. The overlap master is a construction reference, not an observed comparison: one image and one AI reply cannot isolate a cause, establish a threshold, or show that the reading would recur.",
+      "image": "perception/perception-20261217201044346.png",
+      "ai_response": "It’s a minimalist abstract design with a grainy, paper-like texture. The upper half is cream and the lower half is nearly black. A wide cream stripe rises diagonally from the bottom left, and a slightly offset black stripe continues toward the upper right. Three small red-orange circles form a loose triangle near the upper-left corner.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
