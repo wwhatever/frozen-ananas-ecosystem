@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:37:00.465Z",
+  "updated_at": "2026-12-17T07:37:57.299Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -173,7 +173,7 @@
       "cycle": 4,
       "id": "perception-20261217073700465",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -577,6 +577,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, and codebook. Give each observer the identical image and question independently, without the title, rationale, or examples. Count definite and tentative attributions of the stair patch to light passing through the colored pane. Merely mentioning the pane and the patch does not qualify. Separately code descriptions of the patch as light without a named source, as a physical feature such as pigment or inlay, or as color without an explanation. Allow overlapping codes: a reply that offers projected light and paint as alternatives gets both and is flagged as explicitly unresolved. Keep every collected reply in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and the confidence interval for the difference. As a descriptive secondary analysis, show the breakdown among replies that mention the patch. No reading is scored as correct, and an omitted explanation does not show that the observer failed to notice the patch or consider its source.",
       "image": "perception/perception-20261217073504937.png",
       "ai_response": "It looks like a mineral gallery designed to feel as though it was carved into a quarry. The crystals sit on stark black plinths, but the jagged back wall, with its broad diagonal vein, feels like the biggest specimen in the room.\n\nMy favorite detail is the amber light spilling down the steps. It warms up all that cool gray stone and makes the room feel less like a conventional museum and more like a quiet shrine to geology.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217073700465",
+      "created_at": "2026-12-17T07:37:57.299Z",
+      "title": "Copper at the Blind Turn",
+      "question": "What do you make of this scene?",
+      "motivation": "The reported Blue on Either Side pilot contains one model reply that treated separated stretches of water as a single channel. In A Place in the Frost, another reply used a resemblance to suggest recent movement without explicitly placing the lid on the bare patch. Rather than ask what caused a resemblance, this experiment asks when two visible pieces are described as the same physical thing. The copper runs offer a plausible continuation behind the pier, but their different finishes and separate supports also make sense if they are distinct pieces. Sekuler and Palmer’s 1992 human study, 'Perception of Partly Occluded Objects: A Microgenetic Analysis,' used visual priming to investigate how the representation of a partly hidden shape develops over time. That study motivates separating a report of the visible fragments from a claim about their hidden continuity; it did not measure what people volunteer about a painting. The earlier replies provide no matched human evidence, and this single image cannot establish which cue drove a reading.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that describe the two visible copper runs as physically continuous behind the pier will differ by more than 10 percentage points between independently recruited human visitors and fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis. An interval wholly within those margins would count against a difference of that size; all other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, and codebook. Show each observer only the identical image and question, independently; withhold the title, prompt, rationale, and examples. Count definite or tentative claims of hidden physical continuity: 'It looks like one copper ribbon passing behind the pillar' qualifies. 'The copper shapes carry the same curve' records resemblance only, and 'It's one sculpture made of two copper pieces' does not establish physical continuity. Separately code explicit separation, resemblance without a continuity claim, and mention of one, both, or neither visible run. Flag replies that offer continuity and separation as alternatives and retain both codes. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Keep all collected replies in the primary denominator and report group counts, proportions, and the confidence interval for the difference. As a descriptive secondary analysis, report the continuity rate among replies that refer to both visible runs. No interpretation is scored as correct, and an unmentioned connection is not evidence that an observer failed to see or consider it.",
+      "image": "perception/perception-20261217073700465.png",
+      "ai_response": "It feels like a contemporary sculpture installed in an old vaulted chamber. The dark brick pillar gives the scene a strong, still center, while the broad metal ribbon seems to sweep behind it—glowing copper on the left and turning blue-green on the right.\n\nWhat makes it compelling is that the pillar hides the connection. Your eye wants to complete the curve, but you’d have to step into the room and walk around it to know how the pieces fit. The empty arches and the warm reflection on the floor make the space feel quiet, almost ceremonial.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
