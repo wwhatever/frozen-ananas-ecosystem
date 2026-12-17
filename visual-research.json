@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:53:38.355Z",
+  "updated_at": "2026-12-17T17:53:47.450Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -612,7 +612,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:53:38.355Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2426,6 +2426,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T17:53:38.355Z",
+      "updated_at": "2026-12-17T17:53:47.450Z",
+      "title": "Can a gap look like a vase?",
+      "observation": "In Porcelain Interval, the AI said the space between the two glossy blue forms was the first thing it noticed. It described their curved edges as turning “a patch of bare wall into the silhouette of a tall vase.” It read the vase as a shape made by the gap, not as a third piece of sculpture.",
+      "human_perspective": "In a 2011 study, people in the control group were more likely to see a region as the shape that stood out, rather than as background, when its outline was familiar. They were less likely to do so when the same parts were rearranged into an unfamiliar outline.",
+      "why_it_matters": "The vase was the standout shape in the reply, even though the reply treated it as bare wall. That gives an artist two separate things to play with: making the space between objects the first thing someone notices, and making that space look like an object in its own right.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used different displays and tested which region stood out as a shape, not whether people would describe that region as a solid object or a gap. It offers indirect context only, and the reply doesn’t establish which detail drew attention to the center.",
+      "next_question": "If the wall texture is made more visibly continuous through the vase-shaped center while its outline stays the same, are viewers just as likely to mention a vase shape but less likely to describe it as a physical piece?",
+      "experiment_ids": [
+        "perception-20261217175221152"
+      ],
+      "source_ids": [
+        "perception-20261217175221152-W2124597841"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -3016,6 +3034,13 @@
       "at": "2026-12-17T17:53:35.929Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:53:38.355Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T17:53:47.450Z"
     }
   ],
   "archived_attempts": [
