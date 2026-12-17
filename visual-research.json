@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:55:45.384Z",
+  "updated_at": "2026-12-17T17:55:56.090Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -630,7 +630,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:55:45.384Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2501,6 +2501,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T17:55:45.384Z",
+      "updated_at": "2026-12-17T17:55:56.090Z",
+      "title": "Is she testing the wheel or letting it go?",
+      "observation": "In Apricot Wheel at the Crest, the AI said the woman “steadies a large wooden wheel with just her fingertips, as though she’s checking how it rolls.” That gives her touch a possible purpose, but the reply doesn’t say the wheel is already rolling or about to roll.",
+      "human_perspective": "In a 2024 study, adults and children judged which way tilted objects would fall. Models based on the objects’ shapes fit those judgments well. The study asked which way the objects would move, not when they would start moving or what someone handling them intended.",
+      "why_it_matters": "A ramp invites a prediction about where a wheel might go. The reply instead makes the fingertips part of a story about what the worker is doing: testing the wheel. An artist can make a possible path easy to imagine without making the wheel feel like it’s about to take that path.",
+      "limitations": "There was one AI reply and no human replies to this painting. The published study used different images and explicitly asked for a direction, so it offers only indirect context. The reply doesn’t establish which detail prompted the testing interpretation.",
+      "next_question": "If the woman’s fingertips hover just off the rim instead of touching it, with the wheel and ramp unchanged, do more viewers say the wheel is about to roll and fewer describe her as testing it?",
+      "experiment_ids": [
+        "perception-20261217175417103"
+      ],
+      "source_ids": [
+        "perception-20261217175417103-W4391026955"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -3109,6 +3127,13 @@
       "at": "2026-12-17T17:55:42.916Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:55:45.384Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T17:55:56.090Z"
     }
   ],
   "archived_attempts": [
