@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:50:13.839Z",
+  "updated_at": "2026-12-17T17:51:21.522Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -243,7 +243,7 @@
       "cycle": 4,
       "id": "perception-20261217175013839",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -797,6 +797,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, fixed AI configuration, codebook, and interval method. Show each visitor and each fresh AI call only the identical image and question, independently, with no title, rationale, or follow-up prompt. Count definite and tentative attributions of yielding: ‘Maybe the person in blue has tucked into the alcove to let the basket carrier pass’ qualifies. ‘There’s enough room for the carrier to pass’ describes clearance, and ‘the person in blue is waiting’ leaves the reason unspecified; neither qualifies. Code clearance, waiting without a stated purpose, and explicit independent motives such as resting or taking in the view separately. Allow overlapping codes and flag replies that present yielding and an independent motive as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all collected replies as the primary denominator; descriptively, also report the yielding rate among replies that mention both figures. No reading is scored as correct, and not mentioning yielding does not show that an observer failed to consider it.",
       "image": "perception/perception-20261217174804686.png",
       "ai_response": "It feels peaceful and precarious at the same time. Two people with woven baskets are about to meet on a narrow cliffside path, with pale turquoise pools and what look like salt flats far below. One has paused in the shade of a rock overhang while the other approaches in the sun.\n\nWhat I like most is how ordinary the encounter seems against such a dramatic drop. The ledge looks dizzying to us, but their unhurried body language makes it feel like a path they’ve walked a hundred times.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217175013839",
+      "created_at": "2026-12-17T17:51:21.522Z",
+      "title": "Two Disturbances in the Orangerie",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied A Fold in the Wind pilot, one AI reply named the wind as a cause of the cloth's movement but left the people's purpose unstated. In Where the Snow Gives Way, one reply connected both trails to the pavilion without saying the walkers were there together. Rather than add a stronger cue to either scene, this experiment asks a new question: when two visible disturbances could share a cause, do observers volunteer one explanation for both or describe them separately? In Michotte's human experiments on perceived causality, changing the timing and spacing of moving shapes changed whether viewers reported that one shape launched another. Those experiments motivate distinguishing a causal account from a description of motion, but they did not test shared causes in still paintings or what viewers volunteer to a neutral question. The pilot replies are preliminary observations without matched human responses. This fixed-image comparison cannot establish what effect the pipe, casement, or any other detail has on replies.",
+      "hypothesis": "For the fixed image and question, the proportion of replies that explicitly attribute both the lifted curtain and the rippled water to the same breeze will differ by more than 10 percentage points between independently recruited human visitors and fresh, independent calls to one fixed AI configuration. No direction is predicted. A preregistered 95% confidence interval for the AI-minus-human difference wholly beyond either margin would support the hypothesis; an interval wholly within the margins would count against a difference of that size. Other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, AI configuration, codebook, and interval method. Show each observer only the same image and question, without the title, rationale, or follow-up prompts. Count both definite and tentative shared-breeze readings: ‘Maybe the draft lifting the curtain is also ruffling the basin’ qualifies. ‘The curtain billows in a draft and the water ripples’ mentions both disturbances but gives a cause for only one. Separately code descriptions of either disturbance, visual echoes without a causal claim, separate causes such as a draft and a drip, and explicit uncertainty. Allow overlapping codes and flag replies that offer shared and separate causes as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report group counts, proportions, and the interval using all collected replies as the primary denominator. Also report the shared-breeze rate among replies mentioning both disturbances as a descriptive check. No explanation is scored as correct, and omission is not evidence that an observer failed to notice a detail or consider an explanation.",
+      "image": "perception/perception-20261217175013839.png",
+      "ai_response": "It looks like an old orangery just after a passing shower. Sunlight catches the sheer curtain as it blows in through the open door, and the wet terracotta tiles reflect the gold of the light and the blue of the windows.\n\nWhat makes it feel alive are two small movements in an otherwise still room: the billowing curtain and the ripples beneath the dripping tap. It’s quiet without feeling empty—you can almost hear the drip and smell the damp stone and citrus leaves.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
