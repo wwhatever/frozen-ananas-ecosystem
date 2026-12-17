@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:43:48.116Z",
+  "updated_at": "2026-12-17T17:44:57.104Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -222,7 +222,7 @@
       "cycle": 1,
       "id": "perception-20261217174348116",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -731,6 +731,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, codebook, and confidence interval method. Show each observer only the identical image and question, independently; withhold the title, image prompt, rationale, and coding examples. Count definite or tentative readings of shared attention to the raised print: ‘They seem to be looking over the sheet together’ qualifies. ‘One seller is showing the other a print’ codes an attempted display but does not establish that the recipient is looking. ‘They’re comparing prints’ does not qualify unless the reply situates both sellers’ attention on the raised sheet. Separately code attempted display, attention to different prints, and cooperation without a specified focus. Retain explicit alternatives and flag them rather than forcing a choice. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report group counts, proportions, and the interval using all replies in the primary denominator; descriptively, also report the rate among replies that mention both sellers and the raised sheet. No reading is scored as correct, and an unmentioned interpretation is not evidence that the observer failed to consider it.",
       "image": "perception/perception-20261217080640851.png",
       "ai_response": "It looks like a painted scene from an open-air print market. A woman lifts a rough-edged sheet into the sunlight, making its red circle and purple arc glow, while the man across from her studies a print laid flat on the table. Behind them, shoppers weave between yellow umbrellas, with a stone dome and a cypress rising above the stalls.\n\nWhat I like is how quiet the foreground feels despite the crowd. The two figures are absorbed in looking, and the light through that one sheet makes you pause and look with them.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217174348116",
+      "created_at": "2026-12-17T17:44:57.104Z",
+      "title": "Where the Snow Gives Way",
+      "question": "What do you make of this scene?",
+      "motivation": "In the reported Copper at the Blind Turn pilot, one AI reply followed the curve behind a pillar without deciding whether the metal actually joined. In The Weight of Red, another described movement as imminent rather than underway. This experiment brings those distinctions together: two paths can lead to the same place without belonging to the same moment. When the tracks stop at the tiles, do observers volunteer that the walkers met, or describe the paths without linking the visits in time? The 2001 human study ‘Probing the amodal completion of asymmetrically occluded angles’ asked participants to estimate how a partly hidden contour continued. It motivates separating a path viewers can imagine from a connection they actually assert, but it did not study footprints, inferred encounters, or open-ended descriptions. The earlier AI replies are preliminary observations without matched human responses. This is a new test of how observers put traces into a story, not a test of which visual cue causes that story.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that suggest the people who left the two trails met or were present at the pavilion together will differ by more than 10 percentage points between independently recruited human visitors and independent fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference entirely above +10 or below −10 percentage points would support the hypothesis. An interval entirely within those margins would count against a difference of that size; otherwise the result would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, fixed AI configuration, codebook, and interval method. Show each observer only the identical image and question, independently, with no title, rationale, or follow-up prompt. Count definite or tentative claims of a shared visit tied to both trails: ‘Maybe two people met under the roof’ qualifies; ‘Two sets of tracks lead to the pavilion’ names a shared destination but not a shared moment. Code shared destination, separate visits, one walker making both trails, and mentions of prints without a narrative separately. Allow overlapping codes and flag replies that explicitly offer a meeting and separate visits as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all collected replies in the primary denominator; also report the shared-visit rate among replies that mention both trails as a descriptive check. No reading is scored as correct, and an omitted interpretation does not show that the observer failed to consider it.",
+      "image": "perception/perception-20261217174348116.png",
+      "ai_response": "It feels peaceful, with a hint of mystery. The low sun warms the river and catches the gazebo roof, while the snow in the foreground stays blue in shadow. But the footprints are what hold my attention: one trail heads straight for the gazebo, the other curves toward it, and the bench is empty. It makes the scene feel less like an untouched winter landscape and more like a place someone has just left.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
