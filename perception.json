@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:31:08.406Z",
+  "updated_at": "2026-12-17T07:32:13.340Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -152,7 +152,7 @@
       "cycle": 1,
       "id": "perception-20261217073108406",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -511,6 +511,21 @@
       "coding_plan": "Before collection, lock the rendered image, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each visitor and each fresh AI call only the identical image and question, independently; withhold the title, prompt, rationale, and examples. Apply the primary code when a reply contrasts what both figures notice, know, or realize about the same blue objects or a possible event involving them. Tentative contrasts qualify: 'The person standing seems to have noticed the pieces on the floor, but the person wrapping the bowl may not know anything happened.' 'Only the standing person can see the pieces' describes visual access without claiming awareness and is coded separately. Also code awareness attributed to just one figure, explicit awareness by both despite the screen, and descriptions of the two activities without an awareness claim. Allow overlapping codes and flag replies that offer competing possibilities. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Keep all replies in the primary denominator, report counts and proportions with the interval for the difference, and check sensitivity among replies of comparable length. No interpretation is scored as correct, and an unstated contrast does not show that the observer failed to consider it.",
       "image": "perception/perception-20261216162102899.png",
       "ai_response": "It looks like a ceramics studio in late-afternoon light. Two people are absorbed in their work: one handles a bowl wrapped in paper, while the other studies a shallow dish holding two glossy blue spheres.\n\nThe amber folding screen is what makes the scene for me. It divides the room into two workspaces, but the sunlight makes it glow, so the separation feels gentle rather than isolating. There’s a sense of companionship without conversation.\n\nThen there are the blue spheres on the floor. They stand out against all that warm clay and wood, and their placement makes me wonder if they’ve just rolled out of the dish. It’s a small hint of motion in an otherwise very still scene.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217073108406",
+      "created_at": "2026-12-17T07:32:13.340Z",
+      "title": "Vermilion at Arm’s Length",
+      "question": "What do you make of this scene?",
+      "motivation": "In A Room Made of Wedges, one model reply linked two gestures into a shared test. In The Apricot Screen, another proposed that the spheres had rolled without saying who noticed. Rather than move the screen to give both figures the same view, this experiment asks whether viewers describe a gesture as meant for another person even when that person gives no clear response. Holding up the enamel square makes sense as an inspection, as a way of showing it to someone, or as both. Manera and colleagues’ 2011 study, ‘Communicative Interactions Improve Visual Detection of Biological Motion,’ found that a communicative gesture by one moving point-light figure helped human participants detect a second figure amid visual noise. That study measured detection in moving displays, not spontaneous attributions of intent in a painting. The earlier replies motivate the distinction but provide no matched human evidence.",
+      "hypothesis": "For this fixed image and question, test the nondirectional prediction that the proportion of replies describing the raised square as deliberately shown to the person in the booth differs by at least 10 percentage points between independently recruited visitors and fresh calls to one fixed AI configuration. A 95% confidence interval for the AI-minus-human difference entirely above +10 or below −10 percentage points would support the prediction. An interval entirely within those margins would count against a difference of that size; all other results would be inconclusive.",
+      "coding_plan": "Preregister the final image, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each visitor and each fresh AI call only the identical image and question, independently. Withhold the title, prompt, rationale, and coding examples. Count tentative and definite claims that the worker is showing the square to the person in the booth, signaling with it, or soliciting that person’s judgment. ‘Maybe she’s holding it up for the person in the booth to check’ qualifies; ‘the person in the booth is looking at the red square’ describes attention but does not establish that the gesture was addressed to them. Separately code inspection by the holder, attention or acknowledgment by the booth worker, and joint work without a stated communicative gesture. Allow overlapping codes and distinguish dual-purpose readings from replies that offer inspection and showing as alternatives. Keep all collected replies in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report counts, proportions, and the confidence interval. As a descriptive secondary analysis, report the showing rate among replies that mention both figures and the square. The comparison concerns what observers express, not what they privately considered or which reading is correct.",
+      "image": "perception/perception-20261217073108406.png",
+      "ai_response": "It looks like a quiet moment near the end of a shift in a factory or finishing workshop. The worker on the left is tilting a glossy red panel under a task lamp, as if checking the finish for imperfections. Another worker handles what looks like a similar panel behind the glass partition. The rows of wheeled racks suggest production on a large scale, but that small act of inspection makes the scene feel more about care than machinery.\n\nI like how the lighting tells two stories at once: the orange sunset draws your eye down the long, blue aisle, while the lamp catches the red panel and brings you back to the work at hand. It feels absorbed and unhurried, as though the day is ending but the last piece still deserves a careful look.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
