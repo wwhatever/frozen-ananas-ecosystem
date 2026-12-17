@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:06:10.505Z",
+  "updated_at": "2026-12-17T22:06:26.388Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1038,7 +1038,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T22:06:10.505Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3121,6 +3121,45 @@
       "relevance": "The distinction between local and global motion gives FA a useful way to code the reply: describing the curtain as billowing and the tissue as fluttering does not by itself describe a room-wide movement.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T22:04:48.125Z"
+    },
+    {
+      "id": "perception-20261217220526768-W4385850758",
+      "experiment_id": "perception-20261217220526768",
+      "work_id": "https://openalex.org/W4385850758",
+      "title": "The art of the float",
+      "year": 2023,
+      "url": "https://doi.org/10.1167/jov.23.8.13",
+      "observation": "The authors describe a pictorial distinction: a shadow that touches an object can anchor it to the ground, while a detached shadow can make it appear to float. Their box experiments also found that, without a shadow, a ground surface with clear support cues made the box more likely to look grounded than an ambiguous surface did.",
+      "limitations": "The reported experiments used a wooden box and depicted surfaces, not matched silhouettes on a uniform field. In those experiments, adding cast shadows made the box appear to contact the ground.",
+      "relevance": "The blue gap gives the print a way to depict a detached shadow without drawing a floor. The study also points to the background as a separate cue to whether a shape looks supported.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:06:26.388Z"
+    },
+    {
+      "id": "perception-20261217220526768-W3216199299",
+      "experiment_id": "perception-20261217220526768",
+      "work_id": "https://openalex.org/W3216199299",
+      "title": "Scaling depth from shadow offset",
+      "year": 2021,
+      "url": "https://doi.org/10.1167/jov.21.12.15",
+      "observation": "Across the tested conditions, perceived object-to-background distance changed strongly and linearly with shadow offset. Shadow blur and lighting direction had relatively little effect on those distance judgments.",
+      "limitations": "The study measured perceived distance in cast-shadow displays. It does not establish whether a crisp, displaced silhouette will be recognized as a shadow in the first place.",
+      "relevance": "The down-right offset is a candidate depth cue if the navy silhouette reads as the ivory shape’s shadow. Naming a shadow and describing the ivory shape as lifted are distinct observations.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:06:26.388Z"
+    },
+    {
+      "id": "perception-20261217220526768-W1985115678",
+      "experiment_id": "perception-20261217220526768",
+      "work_id": "https://openalex.org/W1985115678",
+      "title": "Casting Light on the Objects of Perception",
+      "year": 2004,
+      "url": "https://doi.org/10.1068/p3311ed",
+      "observation": "The editorial notes that in static images, cast shadows can be confused with changes in surface reflectance. It also notes that a shadow must be linked to the object casting it to serve as a depth cue.",
+      "limitations": "The supplied editorial abstract is truncated and summarizes other work. It does not report a direct test of whether matching, offset silhouettes are linked as object and shadow.",
+      "relevance": "The recorded description identifies two shapes but does not state a shadow relationship. That leaves the link unreported, not ruled out.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T22:06:26.388Z"
     }
   ],
   "findings": [
@@ -5201,6 +5240,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T22:05:01.950Z"
+    },
+    {
+      "id": "literature-2026-12-17T22:06:10.505Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217220526768",
+      "query": "\"cast shadows\" (\"depth perception\" OR \"perceived depth\") (\"shadow offset\" OR \"shadow displacement\" OR \"shadow correspondence\")",
+      "reason": "The description named two shapes without linking them as object and shadow. Research on cast shadows can guide a print series that varies only the diagonal offset, keeping the inks and outlines fixed and a blue gap visible throughout. The key distinction is whether the dark shape reads as a shadow and, separately, whether the pale shape looks lifted off the paper.",
+      "accepted": 3,
+      "at": "2026-12-17T22:06:26.388Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
