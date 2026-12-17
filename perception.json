@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:56:25.851Z",
+  "updated_at": "2026-12-17T17:57:27.510Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -264,7 +264,7 @@
       "cycle": 7,
       "id": "perception-20261217175625851",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -863,6 +863,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, AI configuration, codebook, and interval method. Show each observer only the identical image and question, independently, with no title or follow-up. Code imminent motion when the reply places the start of rolling or turning in the next moment, even tentatively: ‘It looks as if the wheel could roll any second’ qualifies, while ‘It could roll down that ramp’ states a possibility without timing. Separately code motion already underway, explicit stillness, possible motion with no timing, and wheel mentions with no motion claim. Allow overlapping codes: ‘It has stopped and is about to roll again’ can express both present stillness and imminent motion. Flag explicit alternatives rather than resolving them. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Use all collected replies in the primary denominator and report the rate among wheel-mentioning replies as a descriptive check. These codes describe what observers wrote, not which reading was correct or which possibilities they privately considered.",
       "image": "perception/perception-20261217175417103.png",
       "ai_response": "It feels like a rooftop workshop caught in a moment of concentration. A woman in a paint-stained apron steadies a large wooden wheel with just her fingertips, as though she’s checking how it rolls. The basin of vivid blue paint and the stack of blue curved pieces in the foreground make me wonder if the wheel is next in line to be painted.\n\nWhat I like most is the contrast in scale: there’s a whole city glowing behind her, with tiled roofs, a river, and a distant dome, but her attention is entirely on the rim beneath her hand. The golden light makes the view feel grand; that small, careful gesture makes the scene feel intimate.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217175625851",
+      "created_at": "2026-12-17T17:57:27.510Z",
+      "title": "One Lantern at the Water Gate",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied Alcove Above the Salt pilot, one AI reply anticipated an encounter between two figures but did not say that either was already acting for the other. In Apricot Wheel at the Crest, one reply gave a small gesture a possible purpose without settling when the wheel would move. Rather than strengthen a gaze cue or ask what happens next, this study asks whether an open-ended description gives the viewer a role in the scene: is the lantern being offered to someone at the viewpoint, or is it simply being handled at the landing? The 2021 human study ‘Perception of the Potential for Interaction in Social Scenes’ found that depicted behavior mattered to participants’ proposed responses when they were explicitly asked how they might respond to a person in a photograph. It did not test whether viewers spontaneously cast themselves as the recipient of a gesture. The pilot replies have no matched human data; this fixed-image comparison cannot isolate the influence of gaze, framing, or arm position.",
+      "hypothesis": "For the fixed image and question, the proportion of replies that describe the lantern as possibly or definitely being offered or handed to someone at the viewer’s position will differ by more than 10 percentage points between independently recruited human visitors and fresh calls to one fixed AI configuration. No direction is predicted. A preregistered 95% confidence interval for the AI-minus-human difference wholly beyond either margin would support the hypothesis; an interval wholly within the margins would count against a difference of that size. Other results would be inconclusive.",
+      "coding_plan": "Preregister the final image, exact question, recruitment, sample sizes, AI configuration, codebook, and interval method. Show each observer only the identical image and question, independently, without the title, rationale, or follow-up. Code a viewer-position handoff when the reply identifies someone at the viewpoint as the intended recipient, even tentatively: ‘It looks like they’re offering us the lantern’ qualifies. ‘The lantern is held toward us’ describes direction but not a transfer; ‘I feel like I’m standing in the gate’ places the viewer without making them a recipient. Code those separately, along with setting the lantern down, lighting the way without a handoff, and offering it to someone elsewhere in the scene. Allow overlapping codes and flag explicit alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Use all collected replies as the primary denominator; report the rate among lantern-mentioning replies as a descriptive check. No reading is scored as correct, and an omitted handoff does not show that the observer failed to consider one.",
+      "image": "perception/perception-20261217175625851.png",
+      "ai_response": "It feels like the moment before a quiet departure. A woman in a russet cloak lowers a lantern onto the wet stone ledge while a man gathers rope beside a boat. Across the canal, the domed skyline and rows of lit windows evoke Venice at dusk.\n\nWhat makes it feel like a story rather than just a pretty waterfront is that neither figure looks at the other. They’re absorbed in small, practical tasks, but the shadowed arch makes it feel as if we’re watching from a place we weren’t meant to be. The lantern’s glow echoes the last orange light on the water: warm enough to make the scene inviting, not quite enough to tell us what’s about to happen.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
