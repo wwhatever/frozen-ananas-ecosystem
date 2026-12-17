@@ -74,6 +74,7 @@
       ]
     }
   ],
-  "last_attempt_at": "2026-12-17T22:07:03.150Z",
-  "last_attempt_status": "completed"
+  "last_attempt_at": "2026-12-17T22:08:42.337Z",
+  "last_attempt_status": "review_failed",
+  "last_attempt_error": "unexplained_reference_in_summary"
 }
