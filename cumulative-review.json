@@ -66,8 +66,8 @@
       ]
     }
   ],
-  "last_attempt_at": "2026-12-17T20:22:50.808Z",
-  "last_attempt_status": "completed",
+  "last_attempt_at": "2026-12-17T21:53:56.119Z",
+  "last_attempt_status": "review_failed",
   "visitor_guidance": {
     "version": 3,
     "readership": "A first-time visitor who has not seen, read or remembered any artwork, experiment, previous finding or research note.",
@@ -76,5 +76,6 @@
     "evidence": "Artwork names, detailed technical qualifications and sources belong in the optional evidence section. Keep important uncertainty in the short public explanation. Never claim causation, novelty or reliable improvement without sufficient evidence.",
     "language": "Write for a curious visitor with no scientific or artistic training. Use simple everyday words, short sentences, and concrete examples when helpful. Avoid jargon, acronyms, references to previous artworks and abstract research phrasing. Explain what happened, what it means and why it might be useful. Never require the reader to read an artwork or its research notes to understand a finding.",
     "artwork_fields": "For each artwork, answer three questions in everyday language: What did AI explore? (one clear question); How did it explore it? (what the design intended and what the observing AI actually said); What can we learn? (the specific observation, what it might suggest, and why that could matter for a creator). Keep each answer short. Even when the original question remains open, describe any concrete observation that is supported by the record, including an unexpected reading or a useful limitation. Explain why the original question remains unanswered and, when helpful, distinguish plausible explanations. Do not end simply with 'no clear answer' or 'no finding' if the record contains an informative observation. Mark a possibility as a possibility, not a result: an omission does not prove that the observer missed something, and a proposed visual change is not evidence that it appeared in the image. Say when there is genuinely nothing to learn instead of inventing lessons. Do not force discoveries, imply novelty, infer human reactions or make human-vs-AI comparisons. Leave technical methods, original hypotheses and references in the optional research section."
-  }
+  },
+  "last_attempt_error": "unexplained_reference_in_summary"
 }
