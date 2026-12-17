@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:53:21.280Z",
+  "updated_at": "2026-12-17T17:53:35.929Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -603,7 +603,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:53:21.280Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1815,6 +1815,45 @@
       "relevance": "Provides a methodological precedent for collecting and coding human picture descriptions, not a baseline for shared-breeze responses.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:51:36.271Z"
+    },
+    {
+      "id": "perception-20261217175221152-W2124597841",
+      "experiment_id": "perception-20261217175221152",
+      "work_id": "https://openalex.org/W2124597841",
+      "title": "Interactions of Memory and Perception in Amnesia: The Figure–Ground Perspective",
+      "year": 2011,
+      "url": "https://doi.org/10.1093/cercor/bhr347",
+      "observation": "Control participants perceived regions with familiar configurations as figure more often than regions made from the same parts rearranged into novel configurations. Participants with perirhinal cortex damage did not show that preference and were also impaired at identifying the familiar objects.",
+      "limitations": "The experiments assessed figure assignment and object identification, not whether people spontaneously describe a recognizable region as a physical object or as open space.",
+      "relevance": "Supports using a familiar silhouette as a cue to figure assignment while keeping silhouette recognition separate from claims that the pale center is a physical piece.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:53:35.929Z"
+    },
+    {
+      "id": "perception-20261217175221152-W3021950373",
+      "experiment_id": "perception-20261217175221152",
+      "work_id": "https://openalex.org/W3021950373",
+      "title": "Perception and Saccades during Figure-Ground Segregation and Border-Ownership Discrimination in Natural Contours",
+      "year": 2020,
+      "url": "https://doi.org/10.1587/transinf.2019edp7020",
+      "observation": "In two human psychophysical tasks, local border-ownership judgments were consistent with global figure–ground judgments, but participants' gaze traveled farther in the global figure–ground task.",
+      "limitations": "The tasks elicited specific perceptual judgments rather than open-ended scene descriptions. The abstract does not establish how either judgment maps onto claims about material or empty space.",
+      "relevance": "Distinguishes which side of an edge appears to own it from how the larger region is organized, without treating either judgment as evidence that the region is a physical piece.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:53:35.929Z"
+    },
+    {
+      "id": "perception-20261217175221152-W3132395577",
+      "experiment_id": "perception-20261217175221152",
+      "work_id": "https://openalex.org/W3132395577",
+      "title": "High-definition transcranial direct current stimulation of the lateral occipital cortex influences figure-ground perception",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.neuropsychologia.2021.107792",
+      "observation": "Compared with sham stimulation, stimulation of the right lateral occipital cortex increased reports that the critical region was figure in part-rearranged displays, bringing those reports up to the level observed for familiar displays.",
+      "limitations": "Participants chose which region appeared as figure in masked two-region displays after stimulation or sham. The study did not collect spontaneous descriptions or ask whether the region was a physical object.",
+      "relevance": "Shows that familiar parts and their arrangement matter in a controlled figure-assignment task, but does not predict how visitors will describe the vase-shaped interval.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:53:35.929Z"
     }
   ],
   "findings": [
@@ -2957,6 +2996,17 @@
       "status": "rejected",
       "reason": "Insufficient or invalid evidence",
       "at": "2026-12-17T17:51:50.360Z"
+    },
+    {
+      "id": "human-2026-12-17T17:53:21.280Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217175221152",
+      "query": "(\"figure-ground\" OR \"Rubin vase\") (\"familiar shape\" OR \"object recognition\") (\"border ownership\" OR \"shape familiarity\") (observers OR participants)",
+      "reason": "This targets human experiments on whether a familiar silhouette makes one side of a shared contour appear to be an object rather than background. That distinction is relevant to the vase-shaped interval, though prompted figure–ground judgments cannot establish how often viewers spontaneously describe it as a physical piece.",
+      "accepted": 3,
+      "at": "2026-12-17T17:53:35.929Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
