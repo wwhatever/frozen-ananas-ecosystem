@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:59:40.281Z",
+  "updated_at": "2026-12-17T21:59:52.946Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -965,7 +965,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T21:59:40.281Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2918,6 +2918,45 @@
       "relevance": "The reply names one winding gap and says the rectangle crosses it, but does not explicitly say the strip continues behind the rectangle. That distinction can be recorded without inferring what went unnoticed.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T21:58:14.703Z"
+    },
+    {
+      "id": "perception-20261217215853958-W4280514702",
+      "experiment_id": "perception-20261217215853958",
+      "work_id": "https://openalex.org/W4280514702",
+      "title": "Perceptual scale for transparency: Common fate overrides geometrical and color cues",
+      "year": 2022,
+      "url": "https://doi.org/10.1167/jov.22.6.6",
+      "observation": "In forced-preference experiments on perceived transparency, junction geometry often outweighed inconsistent color cues. Motion increased perceived transparency at X-junctions but could make a patch at T-junctions look opaque.",
+      "limitations": "The experiments varied motion, geometry, and color in controlled stimuli; the abstract does not establish how those cues work in a static textile image.",
+      "relevance": "The aligned edges at the green patch make both bands read as continuing through the crossing. The study gives a reason to treat that alignment as a visual cue in its own right, without treating the word 'overlap' as an explicit report of seeing through.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:59:52.946Z"
+    },
+    {
+      "id": "perception-20261217215853958-W1832769648",
+      "experiment_id": "perception-20261217215853958",
+      "work_id": "https://openalex.org/W1832769648",
+      "title": "Configural and perceptual factors influencing the perception of color transparency",
+      "year": 2005,
+      "url": "https://doi.org/10.5075/epfl-thesis-3181",
+      "observation": "The thesis reports that perceived color transparency depended on the spatial arrangement, luminance level, and direction and magnitude of the color change. A model based on systematic color shifts did not explain all the results.",
+      "limitations": "The abstract does not identify a teal, yellow, and green combination that would reliably look transparent, and it reports no test of sewn patchwork.",
+      "relevance": "The moss-green patch is not a transparency cue simply because its hue falls between the band colors. Its lightness and its color relationships with the surrounding regions also matter.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:59:52.946Z"
+    },
+    {
+      "id": "perception-20261217215853958-W2111086019",
+      "experiment_id": "perception-20261217215853958",
+      "work_id": "https://openalex.org/W2111086019",
+      "title": "Global integration of local color differences in transparency perception: An fMRI study",
+      "year": 2006,
+      "url": "https://doi.org/10.1017/s0952523806233200",
+      "observation": "Changing how consistently local color differences fit together around an image region changed whether that region appeared transparent.",
+      "limitations": "The abstract does not specify a color recipe for a four-region crossing or establish how fabric texture and seams affect the reading.",
+      "relevance": "The green patch can be considered in relation to both bands and the chalk background, rather than judged as an isolated swatch.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:59:52.946Z"
     }
   ],
   "findings": [
@@ -4846,6 +4885,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T21:58:26.977Z"
+    },
+    {
+      "id": "literature-2026-12-17T21:59:40.281Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217215853958",
+      "query": "\"perceptual transparency\" (\"color scission\" OR \"chromatic transparency\") (\"X-junctions\" OR \"color mixture\")",
+      "reason": "The description called the green diamond an overlap but didn’t say either band showed through the other. Research on perceptual transparency can guide a follow-up: keep the bands and seams fixed, but compare a green patch whose color is consistent with a transparent overlay to one that isn’t. Does one crossing look layered while the other looks like adjacent opaque patches?",
+      "accepted": 3,
+      "at": "2026-12-17T21:59:52.946Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
