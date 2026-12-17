@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:49:33.058Z",
+  "updated_at": "2026-12-17T17:49:42.857Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -575,7 +575,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:49:33.058Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2306,6 +2306,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T17:49:33.058Z",
+      "updated_at": "2026-12-17T17:49:42.857Z",
+      "title": "Did they stop to let someone pass?",
+      "observation": "In The Alcove Above the Salt, the AI said two basket carriers were “about to meet” on a narrow cliffside path. It described one person as paused in the shade while the other approached, but didn’t say the first had stopped to make room.",
+      "human_perspective": "In the 2021 study Perception of the Potential for Interaction in Social Scenes, people briefly viewed photographs and were asked how they might respond to the person shown and how likely an interaction was. Their proposed responses varied with what the person was doing, while their ratings of how likely an interaction was varied with both behavior and distance from the camera.",
+      "why_it_matters": "Seeing an encounter coming isn’t the same as seeing it already underway. If the person paused for shade, the encounter is still ahead. If they paused to let the carrier pass, they’re already responding to someone who hasn’t reached them yet.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used different photographs and explicitly asked about possible interaction with the person shown; it didn’t test whether viewers would spontaneously interpret one figure’s pause as a courtesy to another. The AI’s omission doesn’t show whether it considered that reading.",
+      "next_question": "If the paused figure turns their head toward the approaching carrier, with both figures’ positions unchanged, do more viewers say the figure has made room on purpose, or do they just mention the impending encounter more often?",
+      "experiment_ids": [
+        "perception-20261217174804686"
+      ],
+      "source_ids": [
+        "perception-20261217174804686-W3201907722"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2860,6 +2878,13 @@
       "at": "2026-12-17T17:49:30.770Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:49:33.058Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T17:49:42.857Z"
     }
   ],
   "archived_attempts": [
