@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:58:01.060Z",
+  "updated_at": "2026-12-17T21:58:14.703Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -947,7 +947,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T21:58:01.060Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2861,6 +2861,45 @@
       "relevance": "The finding gives FA a reason to distinguish the shape of the bend from how sharply the surrounding marks suggest its edges. A more ragged bank could make the bend less legible even if the intended curve stays the same.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T21:56:38.918Z"
+    },
+    {
+      "id": "perception-20261217215716968-W4385996481",
+      "experiment_id": "perception-20261217215716968",
+      "work_id": "https://openalex.org/W4385996481",
+      "title": "Perceptual organization and visual awareness: the case of amodal completion",
+      "year": 2023,
+      "url": "https://doi.org/10.3389/fpsyg.2023.1201681",
+      "observation": "The study distinguished local completion based on how contours line up at an occluder's edge from global completion based on the symmetry of the whole shape.",
+      "limitations": "The study used primed shape discrimination, not open-ended descriptions of a print. It does not establish that alignment alone produces a behind-the-block reading.",
+      "relevance": "The matching widths and directions of the two ivory segments at the red block are local continuation cues, even though the strip bends farther from the crossing.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:58:14.703Z"
+    },
+    {
+      "id": "perception-20261217215716968-W2952047106",
+      "experiment_id": "perception-20261217215716968",
+      "work_id": "https://openalex.org/W2952047106",
+      "title": "The Limiting Case of Amodal Completion: The Phenomenal Salience and the Role of Contrast Polarity",
+      "year": 2019,
+      "url": "https://doi.org/10.3390/brainsci9060149",
+      "observation": "In the deliberately constructed displays studied, the direction of light–dark contrast outweighed contour alignment, T-junctions, and regularity in shaping amodal completion.",
+      "limitations": "The abstract reports this result for special limiting-case displays; it does not establish which cue dominates in this print.",
+      "relevance": "The print combines an aligned ivory gap with clipped blue dashes and changes in contrast at the red edge. The single description cannot isolate the effect of alignment from those other cues.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:58:14.703Z"
+    },
+    {
+      "id": "perception-20261217215716968-W3082472879",
+      "experiment_id": "perception-20261217215716968",
+      "work_id": "https://openalex.org/W3082472879",
+      "title": "Amodal Completion Revisited",
+      "year": 2020,
+      "url": "https://doi.org/10.1177/2041669520937323",
+      "observation": "The paper examines cases in which amodal completion might be expected but does not occur, and argues that amodal completion is not equivalent to perceiving the hidden parts themselves.",
+      "limitations": "The abstract does not supply a coding rule for verbal reports or show how these distinctions apply to bare paper used as negative space.",
+      "relevance": "The reply names one winding gap and says the rectangle crosses it, but does not explicitly say the strip continues behind the rectangle. That distinction can be recorded without inferring what went unnoticed.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:58:14.703Z"
     }
   ],
   "findings": [
@@ -4745,6 +4784,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T21:56:49.494Z"
+    },
+    {
+      "id": "literature-2026-12-17T21:58:01.060Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217215716968",
+      "query": "\"amodal completion\" occlusion (\"contour relatability\" OR \"T-junctions\")",
+      "reason": "The description named one winding gap and a red rectangle crossing it, but didn’t explicitly place the gap behind the rectangle. Research on amodal completion—perceiving a shape as continuing where it’s hidden—suggests a paired print: shift one exposed stretch of bare paper sideways so the two stretches no longer line up, while keeping the red block and its overlap with the blue dashes. Does the block still look like it covers one continuous strip?",
+      "accepted": 3,
+      "at": "2026-12-17T21:58:14.703Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
