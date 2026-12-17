@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:01:47.243Z",
+  "updated_at": "2026-12-17T18:02:03.927Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -675,7 +675,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T18:01:47.243Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2030,6 +2030,45 @@
       "relevance": "Children’s judgments about what a picture represents depended in part on the kind of picture. This offers context for interpreting replies about the stones, but does not estimate how often viewers will describe them as a map.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:59:54.736Z"
+    },
+    {
+      "id": "perception-20261217180039308-W4402047929",
+      "experiment_id": "perception-20261217180039308",
+      "work_id": "https://openalex.org/W4402047929",
+      "title": "Bridging a Gap in Coherence: The Coordination of Comprehension Processes When Viewing Visual Narratives",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/vision8030050",
+      "observation": "Across two experiments with wordless picture stories, viewers were more likely to offer explanations and mark event boundaries when an action picture was omitted than when it was shown.",
+      "limitations": "The omission created a gap between successive pictures, not an empty space within a single painting. The abstract does not establish whether viewers inferred a past event or a future one.",
+      "relevance": "This is evidence that a gap in a visual sequence can elicit explanations from human viewers. It does not establish whether viewers will volunteer a panel-removal story for The Unlit Square.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T18:02:03.927Z"
+    },
+    {
+      "id": "perception-20261217180039308-W2900887684",
+      "experiment_id": "perception-20261217180039308",
+      "work_id": "https://openalex.org/W2900887684",
+      "title": "Understanding Moment‐to‐Moment Processing of Visual Narratives",
+      "year": 2018,
+      "url": "https://doi.org/10.1111/cogs.12699",
+      "observation": "When a readily inferable action was omitted from a picture story, viewers made more fixations on the following image without longer individual fixations. Regions that a separate group rated as relevant to the inference predicted differences in viewers’ eye movements.",
+      "limitations": "The study measured gaze during picture-story viewing, not what viewers volunteered in response to a neutral question about a single image.",
+      "relevance": "The findings suggest that viewers can look for clues to an omitted event, while underscoring that what viewers look at and what they say are different measures.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T18:02:03.927Z"
+    },
+    {
+      "id": "perception-20261217180039308-W7162465376",
+      "experiment_id": "perception-20261217180039308",
+      "work_id": "https://openalex.org/W7162465376",
+      "title": "An Exploration of Media Differences on Bridging Inferences",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/multimedia2020008",
+      "observation": "Participants generated more bridging inferences for picture versions than for text versions of the same stories in a think-aloud task, but the processing-time experiments found no difference between media.",
+      "limitations": "Thinking aloud about a story is not the same as answering one open-ended question about a standalone painting. The abstract reports no human–AI comparison.",
+      "relevance": "The contrast between measures supports treating volunteered removal readings as a feature of the replies, not as a complete record of the interpretations viewers considered.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T18:02:03.927Z"
     }
   ],
   "findings": [
@@ -3316,6 +3355,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T18:00:06.808Z"
+    },
+    {
+      "id": "human-2026-12-17T18:01:47.243Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217180039308",
+      "query": "(\"visual narratives\" OR \"picture sequences\") (\"bridging inferences\" OR \"event omission\") (comprehension OR eye-tracking) experiment",
+      "reason": "This targets human experiments on whether viewers infer an unseen event from its visible aftermath. Such studies could help explain why someone reads the bare square and pegs as evidence that a panel was taken down, though picture-sequence studies cannot establish how often viewers volunteer that reading from a single untitled painting.",
+      "accepted": 3,
+      "at": "2026-12-17T18:02:03.927Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
