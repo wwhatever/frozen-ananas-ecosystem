@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:16:32.070Z",
+  "updated_at": "2026-12-17T20:17:30.105Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -335,6 +335,13 @@
       "id": "perception-20261217201547556",
       "day": "2026-12-17",
       "status": "completed"
+    },
+    {
+      "batch_id": "batch-2026-12-17T20:05:49.648Z",
+      "cycle": 8,
+      "id": "perception-20261217201730105",
+      "day": "2026-12-17",
+      "status": "reserved"
     }
   ],
   "experiments": [
