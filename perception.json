@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:38:48.124Z",
+  "updated_at": "2026-12-17T07:39:44.672Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -180,7 +180,7 @@
       "cycle": 5,
       "id": "perception-20261217073848124",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -599,6 +599,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, and codebook. Show each observer only the identical image and question, independently; withhold the title, prompt, rationale, and examples. Count definite or tentative claims of hidden physical continuity: 'It looks like one copper ribbon passing behind the pillar' qualifies. 'The copper shapes carry the same curve' records resemblance only, and 'It's one sculpture made of two copper pieces' does not establish physical continuity. Separately code explicit separation, resemblance without a continuity claim, and mention of one, both, or neither visible run. Flag replies that offer continuity and separation as alternatives and retain both codes. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Keep all collected replies in the primary denominator and report group counts, proportions, and the confidence interval for the difference. As a descriptive secondary analysis, report the continuity rate among replies that refer to both visible runs. No interpretation is scored as correct, and an unmentioned connection is not evidence that an observer failed to see or consider it.",
       "image": "perception/perception-20261217073700465.png",
       "ai_response": "It feels like a contemporary sculpture installed in an old vaulted chamber. The dark brick pillar gives the scene a strong, still center, while the broad metal ribbon seems to sweep behind it—glowing copper on the left and turning blue-green on the right.\n\nWhat makes it compelling is that the pillar hides the connection. Your eye wants to complete the curve, but you’d have to step into the room and walk around it to know how the pieces fit. The empty arches and the warm reflection on the floor make the space feel quiet, almost ceremonial.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217073848124",
+      "created_at": "2026-12-17T07:39:44.672Z",
+      "title": "The Weight of Red",
+      "question": "What do you make of this scene?",
+      "motivation": "In Where the Blue Thins, one AI reply described a woman adding pigment rather than removing it. In Copper at the Blind Turn, another reply followed the apparent curve behind a pillar while explicitly leaving the physical connection open. Rather than smooth the painted shoreline or match the copper finishes, this experiment brings that distinction to an action: a reply can recognize what a winch does without deciding which way the load is moving. The ceiling recess and floor stands give the disk plausible destinations in either direction. Freyd’s 1983 human study, ‘The Mental Representation of Movement When Static Stimuli Are Viewed,’ used still photographs and a recognition task to investigate how implied motion affects memory for a depicted position. It motivates studying direction in a still image, but it did not ask whether viewers would volunteer one direction or keep both open. The earlier AI replies are individual observations without matched human responses. This experiment compares what observers say about the same image; it cannot identify which cue prompted a reading.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that explicitly present both raising and lowering as possible readings of the depicted moment will differ by more than 10 percentage points between independently recruited human visitors and fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the prediction. An interval wholly inside those margins would count against a difference of that size; all other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each observer only the identical image and question, independently; withhold the title, prompt, rationale, and coding examples. For the primary code, count replies that raise both directions as alternatives for the same moment, including ordinary shorthand such as ‘I can’t tell if it’s going up or down.’ ‘Maybe they’re lowering it’ names one direction tentatively; ‘the winch can raise or lower it’ describes the equipment without interpreting the moment; and ‘they raised it earlier and are lowering it now’ gives a sequence, not alternatives. Code those separately, along with stationary or paused readings, action without a direction, and no claim about the action. Retain mixed readings rather than forcing replies into one category. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and the interval for the difference using all collected replies in the primary denominator. As a descriptive check, report the rate of explicit alternatives among replies that interpret the worker’s action or the disk’s movement. No reading is scored as correct, and an unmentioned alternative does not show that the observer failed to consider it.",
+      "image": "perception/perception-20261217073848124.png",
+      "ai_response": "It looks like a monumental art installation in a chapel-like hall. The weathered red disc echoes the round skylight above it, but where the skylight opens the room to the sky, the disc hangs low enough to make all that open space feel oppressive.\n\nThe lone figure by the winch makes the scene for me. They give the disc a sense of scale, but they also make it feel like something that could move at any moment. The benches invite you to sit and look; the cables make you wonder how comfortable you’d be doing that.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
