@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:55:27.304Z",
+  "updated_at": "2026-12-17T17:55:42.916Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -621,7 +621,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:55:27.304Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1872,6 +1872,45 @@
       "relevance": "Shows that familiar parts and their arrangement matter in a controlled figure-assignment task, but does not predict how visitors will describe the vase-shaped interval.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:53:35.929Z"
+    },
+    {
+      "id": "perception-20261217175417103-W4391026955",
+      "experiment_id": "perception-20261217175417103",
+      "work_id": "https://openalex.org/W4391026955",
+      "title": "Object geometry serves humans’ intuitive physics of stability",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41598-024-51677-5",
+      "observation": "Adults and children judged which way tilted objects would fall. Models using object geometry, particularly the geometric centroid, fit their judgments well.",
+      "limitations": "The task explicitly asked about direction, not when motion would start. The model fit does not establish which cues participants actually used.",
+      "relevance": "Object geometry can help account for where people expect an object to move, but that does not tell us whether they would spontaneously say the wheel is about to roll.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:55:42.916Z"
+    },
+    {
+      "id": "perception-20261217175417103-W4281686635",
+      "experiment_id": "perception-20261217175417103",
+      "work_id": "https://openalex.org/W4281686635",
+      "title": "Invariant representation of physical stability in the human brain",
+      "year": 2022,
+      "url": "https://doi.org/10.7554/elife.71736",
+      "observation": "In humans viewing natural images, frontoparietal fMRI responses distinguished physically stable from unstable scenes across scenarios and were stronger for unstable scenes.",
+      "limitations": "The abstract reports neural responses, not spontaneous descriptions or judgments distinguishing imminent motion from motion already underway.",
+      "relevance": "This provides context for why a still image can convey the possibility of near-term physical change without showing that viewers will describe it as imminent.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:55:42.916Z"
+    },
+    {
+      "id": "perception-20261217175417103-W2397978230",
+      "experiment_id": "perception-20261217175417103",
+      "work_id": "https://openalex.org/W2397978230",
+      "title": "Consistent physics underlying ballistic motion prediction",
+      "year": 2013,
+      "url": "https://openalex.org/W2397978230",
+      "observation": "Participants showed different biases across two motion-prediction tasks and a task that asked them to draw a future path. The drawings showed more idiosyncratic biases than the prediction responses.",
+      "limitations": "The study tested trajectory prediction and drawing, not open-ended descriptions of paintings or judgments about motion onset.",
+      "relevance": "The finding supports treating what viewers write under a neutral prompt as a task-specific response, not as a complete record of the physical outcomes they considered.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:55:42.916Z"
     }
   ],
   "findings": [
@@ -3050,6 +3089,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T17:53:47.450Z"
+    },
+    {
+      "id": "human-2026-12-17T17:55:27.304Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217175417103",
+      "query": "(\"intuitive physics\" OR \"physical stability\") (\"motion prediction\" OR \"will fall\") (\"static images\" OR scenes) (participants OR human)",
+      "reason": "This targets human experiments on how viewers use support and balance cues in still scenes to predict what will move next. Those studies can inform why the wheel at the crest might look about to roll, but prompted predictions cannot show how often viewers spontaneously describe motion as imminent rather than already underway.",
+      "accepted": 3,
+      "at": "2026-12-17T17:55:42.916Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
