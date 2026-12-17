@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:38:16.141Z",
+  "updated_at": "2026-12-17T07:38:25.642Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -449,7 +449,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T07:38:16.141Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1820,6 +1820,24 @@
       ],
       "status": "indirect_comparison",
       "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:38:16.141Z",
+      "updated_at": "2026-12-17T07:38:25.642Z",
+      "title": "Is it one ribbon behind the pillar?",
+      "observation": "In Copper at the Blind Turn, the AI described a metal ribbon that “seems to sweep behind” the brick pillar, copper on the left and blue-green on the right. It said the eye wants to complete the curve, but that you’d have to walk around the pillar to know how the pieces fit.",
+      "human_perspective": "In a 2001 study, people adjusted lines to show the direction they thought a partly hidden contour would take. Their settings traced a smooth path behind the obstruction. The task asked them to estimate the hidden path, not to decide whether two visible pieces belonged to one object.",
+      "why_it_matters": "The reply finds a convincing route for the curve without settling whether the metal actually joins behind the pillar. That’s a useful distinction: you can picture where an edge would go without being sure there’s an edge there at all.",
+      "limitations": "There was one AI reply and no human replies to this painting. The study used simple shapes and explicitly asked people to estimate a contour, so it offers only indirect context for what viewers might volunteer about the sculpture. The reply doesn't establish which visual cue prompted its reading.",
+      "next_question": "If both visible runs are given the same finish while their curves stay unchanged, do viewers more often say the metal is physically joined, even if they’re no more likely to describe a curve continuing behind the pillar?",
+      "experiment_ids": [
+        "perception-20261217073700465"
+      ],
+      "source_ids": [
+        "perception-20261217073700465-W2025660462"
+      ],
+      "status": "indirect_comparison",
+      "comparison_scope": "Published human research and individual AI responses; no matched human experiment"
     }
   ],
   "research_notes": [
@@ -2247,6 +2265,13 @@
       "reason": "This targets human experiments on whether aligned contours favor seeing one object behind an occluder even when the visible fragments differ in color or finish. Such studies can clarify which cues favor continuity, but prompted judgments cannot establish whether viewers volunteer that interpretation in an open-ended description.",
       "accepted": 3,
       "at": "2026-12-17T07:38:13.255Z"
+    },
+    {
+      "id": "discoveries-2026-12-17T07:38:16.141Z",
+      "kind": "discoveries",
+      "status": "completed",
+      "reason": "",
+      "at": "2026-12-17T07:38:25.642Z"
     }
   ],
   "archived_attempts": [
