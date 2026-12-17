@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:34:09.279Z",
+  "updated_at": "2026-12-17T07:34:24.487Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -403,7 +403,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T07:34:09.279Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1238,6 +1238,45 @@
       "relevance": "It provides a reason to keep object-directed attention separate from attributed intent: the study manipulated those cues separately, but its reaction-time measure did not establish how viewers interpreted the action.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T07:32:32.123Z"
+    },
+    {
+      "id": "perception-20261217073303863-W4361269247",
+      "experiment_id": "perception-20261217073303863",
+      "work_id": "https://openalex.org/W4361269247",
+      "title": "Speakers prioritise affordance-based object semantics in scene descriptions",
+      "year": 2023,
+      "url": "https://doi.org/10.1080/23273798.2023.2190136",
+      "observation": "In spoken descriptions of real-world scenes by 30 participants, object properties related to how people could interact with them predicted the order in which objects were mentioned.",
+      "limitations": "The study measured order of mention, not whether speakers inferred that an activity was ongoing or distinguished current use from original purpose.",
+      "relevance": "Supports coding mentions of the bicycle and track separately from claims that cycling still occurs.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:34:24.487Z"
+    },
+    {
+      "id": "perception-20261217073303863-W4248312964",
+      "experiment_id": "perception-20261217073303863",
+      "work_id": "https://openalex.org/W4248312964",
+      "title": "Oddness at a glance: Unraveling the time course of typical and atypical scene perception",
+      "year": 2013,
+      "url": "https://doi.org/10.1167/13.9.1048",
+      "observation": "Ten participants typed descriptions of briefly presented, masked images. At shorter exposures, they tended to describe unusual scenes in ways that fit more familiar situations.",
+      "limitations": "The meeting abstract reports exposures of 20 to 500 milliseconds. It does not establish whether the same tendency occurs during unrestricted viewing or when deciding whether two uses coexist.",
+      "relevance": "Suggests a reason to distinguish descriptions that explain an unusual juxtaposition as a change of use from descriptions that allow both uses to continue, without predicting how often either reading will occur.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:34:24.487Z"
+    },
+    {
+      "id": "perception-20261217073303863-W2889635064",
+      "experiment_id": "perception-20261217073303863",
+      "work_id": "https://openalex.org/W2889635064",
+      "title": "Meaning Guides Attention during Real-World Scene Description",
+      "year": 2018,
+      "url": "https://doi.org/10.1038/s41598-018-31894-5",
+      "observation": "Across two free-viewing scene-description tasks, both scene meaning and visual salience predicted where viewers looked. After accounting for their correlation, only meaning explained unique variation in fixation locations.",
+      "limitations": "The reported outcome was where viewers looked, not what they said about the scene. It does not identify which cue would drive an interpretation of the velodrome.",
+      "relevance": "Reinforces the distinction between visual attention and verbal reporting: leaving cycling out of a reply does not establish that the observer failed to notice cycling-related cues.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:34:24.487Z"
     }
   ],
   "findings": [
@@ -2025,6 +2064,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T07:32:44.636Z"
+    },
+    {
+      "id": "human-2026-12-17T07:34:09.279Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217073303863",
+      "query": "(\"scene gist\" OR \"scene affordances\") (\"scene description\" OR \"free description\") (photographs OR images) (participants OR experiment)",
+      "reason": "This targets human studies that use open-ended descriptions of images. The closest studies would help distinguish naming what a space was built for, noting what it could still support, and spontaneously describing two activities as current uses.",
+      "accepted": 3,
+      "at": "2026-12-17T07:34:24.487Z"
     }
   ],
   "archived_attempts": [
