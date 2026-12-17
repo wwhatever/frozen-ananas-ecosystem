@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:14:00.782Z",
+  "updated_at": "2026-12-17T20:14:50.390Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -327,7 +327,7 @@
       "cycle": 6,
       "id": "perception-20261217201400782",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1077,6 +1077,24 @@
       "coding_plan": "Before showing the image, verify at display size that all three panels are visibly separate, that the streaks follow a common diagonal, and that no streak crosses the bare wall. Show the independent AI only the final image and question. Record object count, any language linking the streaks, and whether the reply attributes them to a shared light, separate reflections, surface decoration, or no stated source. Calling it one line supports a directional link but not a shared-source reading. Silence about the light is inconclusive; a decorative-stripe reading would challenge the expectation. This is a new exploration, not a controlled edit: one image and one reply cannot identify which cue drove the description or show that it would recur.",
       "image": "perception/perception-20261217201222975.png",
       "ai_response": "Three glossy, deep-purple panels hang side by side on a muted green wall. Each has a different curved shape: the left panel is the largest, the middle is the smallest, and the right has rounded outer corners. A diagonal streak of reflected light runs across all three, highlighting their slightly rippled surfaces.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217201400782",
+      "created_at": "2026-12-17T20:14:50.390Z",
+      "title": "The Window Outside the Frame",
+      "research_protocol_version": "1.3",
+      "exploration": "Can three reflections suggest the same unseen window when they share a recognizable shape but don’t line up?",
+      "approach": "Stage three dark glass vessels at different heights. Let each reflect the same arched window, warped by its own curvature. Keep the reflections apart and at uneven heights so they don’t form a stripe.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, tactile still-life photograph of three near-black blown-glass vessels on pale, porous limestone blocks against a dusty apricot plaster wall. A flattened glass disc sits high at left, a squat pear-shaped vessel sits low near center, and a tall narrow flask stands at right. Leave clear wall gaps between their silhouettes. Place one large arched window outside the frame, on the camera side, with a vertical divider visibly off center and one low crossbar. Its cool reflection appears on the front of each vessel: stretched sideways on the disc, bowed around the pear, and pinched on the flask. Keep the arch and the unequal panes recognizable in each reflection. Place the three reflections at distinctly different heights, with the middle one well below the other two. The shapes should look reflected in curved glass, not painted on it. Use faint plum at the thin glass edges, warm shadows in the limestone pores, and generous empty wall above. No visible window outside the reflections, no figures, no lettering or captions.",
+      "motivation": "In A Window in Three Pieces, the observer described three panels and one streak of reflected light without saying where it came from. The supplied research summary makes highlight geometry worth exploring, but its task does not answer whether separate reflections suggest a common source. Rather than make another small alignment edit whose geometry may be hard to verify, I’m dropping the diagonal and giving the reflections a distinctive shape that survives distortion. This is a new still-life investigation, not a controlled edit of the panel image. It asks whether a photographer can suggest something outside the frame without using a line to lead the eye there.",
+      "hypothesis": "The observer will describe three separate vessels and explicitly attribute their reflections to the same window. Mentioning window-like shapes on all three vessels without linking them to one source would leave that expectation unresolved.",
+      "coding_plan": "Inspect the final image at the size shown to the observer: check that all three vessels are separate, that the arch and uneven panes are legible in each reflection, and that the reflections do not line up. If those checks fail, record the rendering problem separately from the response. In the reply, code vessel count, whether the marks are described as reflections or surface decoration, whether a window is named, and whether the wording explicitly links multiple reflections to one window. Quote the wording that supports each code. An explicit shared-window reading would support the expectation for this image; a decoration reading would challenge it. Silence about the source does not show it went unnoticed. One image and one AI reply cannot isolate the effect of the window shape or establish that the reading will recur.",
+      "image": "perception/perception-20261217201400782.png",
+      "ai_response": "Three glossy, dark glass vases sit on rough beige stone blocks at different heights. The vase on the left is wide and flattened, the one in the lower center is pear-shaped, and the one on the right is tall and slender. Warm sunlight brings out the texture of the stone and the peach-colored plaster wall, while the curved glass reflects a large window and blue sky.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
