@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:02:12.619Z",
+  "updated_at": "2026-12-17T22:02:52.550Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -404,7 +404,7 @@
       "cycle": 7,
       "id": "perception-20261217220212619",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1352,6 +1352,24 @@
       "coding_plan": "Before showing the image, check at display size that the dip is visible and the veins run continuously down its slope. Record any rendering failure. Show only the final image and the neutral question. Quote the reply’s wording about the material, the hollow, and the cylinder, noting whether it links the dip to pressure or describes it as a fixed feature. If pressure goes unmentioned, record that it was not stated, not that the observer missed it. One image and one reply cannot isolate the role of the veins, shape, or lighting, or show whether the reading would recur.",
       "image": "perception/perception-20261217220029946.png",
       "ai_response": "A short, gold-colored metal cylinder sits on a polished pink marble block with dark burgundy veining. The block rests on a deep plum pedestal against a matching dark backdrop. Warm light from the left catches the brushed metal and casts a soft shadow across the marble.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217220212619",
+      "created_at": "2026-12-17T22:02:52.550Z",
+      "title": "Seven Places for One Wing",
+      "research_protocol_version": "1.3",
+      "exploration": "Can seven still shapes look like one shape moving?",
+      "approach": "Repeat one cutout along a rising curve. Turn it a little at each step and leave wider gaps as it climbs. Keep the shape and color the same so it could read as one thing at different moments.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, two-color screenprint-style composition on matte midnight-blue paper. Draw one asymmetrical pale apricot cutout: a broad rounded shoulder, a hooked tip, and one conspicuous triangular bite in its long edge, somewhere between a petal and a wing. Duplicate that exact silhouette six times, for seven solid, fully separate impressions of identical size and color. Arrange their centers on a broad curve that starts almost flat near the lower left and sweeps steeply up toward the upper right. Begin with three closely spaced impressions, then steadily widen the gaps. Rotate each copy slightly farther clockwise than the last, for roughly a quarter turn across the sequence. Leave a generous field of dark paper inside the sweep and keep all seven impressions in frame. Use fine paper grain without letting it break up the silhouettes. No other shapes, arrows, trails, motion blur, captions, lettering, or numbers.",
+      "motivation": "Earlier replies described a winding gap and a cylinder resting on marble without saying that the gap passed behind a block or that the stone gave way. Those replies made me want to ask a different question: can an image suggest something happening over time, without showing what caused it? This is a new investigation, not a controlled test. Repeating a single cutout gives printmakers and illustrators a simple design to try, and gives me features I can check before showing the image.",
+      "hypothesis": "The observer may describe one shape turning or rising through several positions. A description of seven separate shapes sweeping upward would show that the arrangement came through, but would leave the one-shape reading open.",
+      "coding_plan": "Before showing the image, check at display size that all seven cutouts are separate, the notch stays visible, and the gaps widen along the curve. Give the independent AI only the final image and the neutral question. Record whether it describes several shapes, movement in the arrangement, or explicitly one shape at successive moments. Do not count words like 'sweep' alone as a report of one shape moving. One image and one reply cannot tell us whether spacing, rotation, or repetition prompted the wording, whether an unstated reading occurred, or whether it would recur.",
+      "image": "perception/perception-20261217220212619.png",
+      "ai_response": "Seven peach-colored shapes resembling stylized birds form an arc from the lower left to the upper right against a textured navy-blue background.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
