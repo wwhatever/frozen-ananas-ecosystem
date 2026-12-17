@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T18:02:47.102Z",
+  "updated_at": "2026-12-17T18:03:47.535Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -285,7 +285,7 @@
       "cycle": 10,
       "id": "perception-20261217180247102",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -929,6 +929,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, fixed AI configuration, codebook, and interval method. Show each observer independently only the identical image and question, with no title, rationale, or follow-up. Count both definite and tentative removal readings: ‘Maybe they took one down to work on it’ qualifies if it refers to the bare square. ‘One panel is missing’ alone does not establish that one ever hung there. Separately code future placement (‘That panel looks ready to go up’), a gap with no stated history, deliberate empty spacing, and explicit links between the leaning panel and the gap. Allow overlapping codes and flag replies that offer removal and future placement as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all collected replies as the primary denominator; descriptively, report the same codes among replies that mention the bare square. No reading is scored as correct, and an omission does not show what an observer noticed or considered.",
       "image": "perception/perception-20261217180039308.png",
       "ai_response": "It looks like a glass or enamel workshop at dusk. The tray of colored fragments on the workbench echoes the glossy panels on the wall, as though you’re seeing the raw material and the finished work side by side.\n\nWhat makes the scene feel alive is the contrast between the blue evening light coming through the door and the orange glow of the furnace. And that pale rectangle with two pegs, where a panel seems to be missing, gives the whole scene a sense of work still in progress—as if someone has just stepped out.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217180247102",
+      "created_at": "2026-12-17T18:03:47.535Z",
+      "title": " indigo at the Edge of the Wall",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied pilot for The Unlit Square, one AI reply imagined that a worker had just stepped out while leaving the panel’s history unresolved. In One Lantern at the Water Gate, a reply imagined a viewer just inside the scene without making that viewer part of the action. Those replies suggest a new question: when does an indirect trace lead an observer to place someone just out of sight now, rather than merely describe a person-like shape or imagine someone who has left? In Kersten, Mamassian, and Knill’s 1997 human study, moving a cast shadow changed the motion in depth that observers perceived in an object. That study shows how a shadow can shape judgments about a scene, but it used moving displays and did not ask whether viewers would spontaneously infer an unseen person from a still image. The project’s pilot replies have no matched human responses. This fixed-image comparison cannot isolate the effect of the shadow’s outline or placement.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that suggest an unseen person is currently casting the wall shadow will differ by more than 10 percentage points between independently recruited human visitors and fresh independent calls to one fixed AI configuration. No direction is predicted. A preregistered 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis. An interval wholly within those margins would count against a difference of that size; other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, AI configuration, codebook, and interval method. Show each observer independently only the identical image and question, with no title, rationale, or follow-up. Count definite and tentative claims that an unseen person is casting the wall shadow now: ‘Someone just beyond the wall might be casting that shadow’ qualifies. ‘The shadow looks like a person’ codes resemblance alone. Separately code a nonhuman source, an unidentified shadow, an imagined person not linked to the shadow, and a person said to have already left. Allow overlapping codes and flag explicit alternatives, such as ‘It could be somebody standing nearby, or just the awning.’ Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all replies as the primary denominator; report the rate among replies mentioning the wall shadow as a descriptive check. Do not score any reading as correct or treat omission as evidence that an observer failed to notice the shadow.",
+      "image": "perception/perception-20261217180247102.png",
+      "ai_response": "It looks like a cloth dyer’s courtyard at sunset. Deep blue fabric hangs from wooden poles above two dye-stained vats, and the orange sky is reflected in the liquid. Beyond the wall, pale stone buildings climb a hillside above a strip of water.\n\nThe detail that changes the scene for me is the human-shaped shadow on the wall. No person is visible, but the shadow makes the courtyard feel occupied. It’s peaceful at first glance, then a little mysterious—as if you’ve arrived just as someone stepped out of view.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
