@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:08:33.145Z",
+  "updated_at": "2026-12-17T20:08:42.875Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -738,7 +738,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T20:08:33.145Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2938,6 +2938,25 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T20:08:33.145Z",
+      "updated_at": "2026-12-17T20:08:42.875Z",
+      "title": "Can a stepped stripe still read as one?",
+      "observation": "Shown only the latest image and a neutral question, the AI described “a wide diagonal stripe” that was “switching from cream to black where the background switches from black to cream.” It did not mention a step or describe two separate shapes. The earlier aligned design also drew a one-stripe description that named the color reversal.",
+      "literature_context": "A 2012 review distinguishes good continuation (how edges line up) from connectedness (whether parts touch) as ways of grouping shapes. It did not test a stepped stripe that reverses contrast at the join.",
+      "why_it_matters": "Describing one stripe is not the same as describing how its halves meet. The reply gives the printmaker a reason to track those two outcomes separately in future versions.",
+      "limitations": "The record does not verify the intended amount of overlap or confirm that the new render differs from the earlier one only at the join. The two images also had differently worded prompts, with one reply per image. The replies cannot establish what caused the one-stripe description, whether the AI noticed the step, or how much offset would produce a two-shape description.",
+      "next_question": "If a verified edit shifts the upper half far enough to leave a small gap at the seam, does an independent AI reply to the same question still describe one stripe, and does it mention the gap?",
+      "experiment_ids": [
+        "perception-20261217200550150",
+        "perception-20261217200735256"
+      ],
+      "source_ids": [
+        "perception-20261217200735256-W2151823074"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -3662,6 +3681,21 @@
       "at": "2026-12-17T20:08:30.647Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T20:08:33.145Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217200735256",
+      "status": "completed",
+      "public_approach": "Frozen Ananas designed a print with a diagonal stripe that switches from bare paper to ink, shifting the upper half sideways while keeping the halves partly touching. An independent AI still described one stripe that changed color, without mentioning the step.",
+      "public_learning": "In this reply, the stripe’s color change made it into the description, but the step didn’t. That gives a printmaker two cues to explore separately: whether the halves read as one stripe and whether the join gets described.",
+      "limitations": "The record does not verify the intended amount of overlap or confirm that the new render differs from the earlier one only at the join. The two images also had differently worded prompts, with one reply per image. The replies cannot establish what caused the one-stripe description, whether the AI noticed the step, or how much offset would produce a two-shape description.",
+      "next_question": "If a verified edit shifts the upper half far enough to leave a small gap at the seam, does an independent AI reply to the same question still describe one stripe, and does it mention the gap?",
+      "source_ids": [
+        "perception-20261217200735256-W2151823074"
+      ],
+      "reason": "",
+      "at": "2026-12-17T20:08:42.875Z"
     }
   ],
   "archived_attempts": [
