@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:09:53.948Z",
+  "updated_at": "2026-12-17T20:10:08.355Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -747,7 +747,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:09:53.948Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2258,6 +2258,45 @@
       "relevance": "The finding makes the retained contact worth tracking as a grouping cue, but does not show whether one-third overlap is sufficient for this print to read as one stripe.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:08:30.647Z"
+    },
+    {
+      "id": "perception-20261217200908229-W4414307876",
+      "experiment_id": "perception-20261217200908229",
+      "work_id": "https://openalex.org/W4414307876",
+      "title": "Contour integration in the parafovea and the near periphery: testing the association field account",
+      "year": 2025,
+      "url": "https://doi.org/10.1098/rspb.2025.1107",
+      "observation": "The study reports that contour detection was stable across a wide range of element spacings and orientation noise in the parafovea, but was less tolerant of increased spacing and orientation changes in the near periphery.",
+      "limitations": "The abstract does not establish a spacing threshold for two broad, contrast-reversed bands meeting a field boundary. The print's quarter-width gap cannot be mapped directly onto the study's spacings.",
+      "relevance": "The print holds band angle constant while adding a gap. The study identifies spacing as a factor in contour grouping and shows that its effect depends on where the contour falls in the visual field.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:10:08.355Z"
+    },
+    {
+      "id": "perception-20261217200908229-W894910591",
+      "experiment_id": "perception-20261217200908229",
+      "work_id": "https://openalex.org/W894910591",
+      "title": "Investigation of shape processing using psychophysics and fMRI",
+      "year": 2003,
+      "url": "https://doi.org/10.82308/15975",
+      "observation": "Using spatially bandpass stimuli with circular structure, the thesis reports evidence that global shape processing combines local signals across positions and across attributes including contrast polarity.",
+      "limitations": "The stimuli were circular patterns, not offset diagonal bands. The abstract does not isolate a polarity reversal at a seam or test it together with a gap.",
+      "relevance": "Contrast polarity is directly relevant to the print: the pale band on black becomes a black band on pale paper across the seam. The thesis supports considering polarity reversal separately from the loss of contact.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:10:08.355Z"
+    },
+    {
+      "id": "perception-20261217200908229-W1995655920",
+      "experiment_id": "perception-20261217200908229",
+      "work_id": "https://openalex.org/W1995655920",
+      "title": "Set-size effects for sampled shapes: experiments and model",
+      "year": 2013,
+      "url": "https://doi.org/10.3389/fncom.2013.00067",
+      "observation": "When the number of elements in a sampled contour was held fixed and their spacing varied, detection of a single element's orientation deviation improved as spacing decreased.",
+      "limitations": "The task used contours assembled from Gabor patches and tested detection of a rotated element, not recognition of a gap or grouping of two bands in a free description.",
+      "relevance": "The study treats detection of a local irregularity within a contour as a distinct outcome. That distinction is useful for coding the print description: whether it names the break is a separate question from whether it describes one stripe or two.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:10:08.355Z"
     }
   ],
   "findings": [
@@ -3705,6 +3744,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T20:08:42.875Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:09:53.948Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217200908229",
+      "query": "(\"contour grouping\" OR \"contour integration\") (\"lateral offset\" OR \"positional jitter\") (spacing OR separation) psychophysics",
+      "reason": "The reply described two offset bands and noted the color reversal, but did not explicitly mention the gap. Research on contour grouping could inspire a matched print that keeps the bands disconnected and the distance between their tips fixed while reducing the offset perpendicular to the stripe’s axis. That would probe whether better alignment can restore the reading of one interrupted stripe without restoring contact.",
+      "accepted": 3,
+      "at": "2026-12-17T20:10:08.355Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
