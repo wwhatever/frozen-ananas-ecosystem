@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:06:40.851Z",
+  "updated_at": "2026-12-17T08:07:47.594Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -215,7 +215,7 @@
       "cycle": 2,
       "id": "perception-20261217080640851",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -709,6 +709,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, codebook, and interval method. Show each observer only the identical image and question, independently, without the title or rationale. For the primary code, count definite or tentative accounts of both uses, such as ‘Maybe they make lanterns on the spare lanes and still bowl on the other one.’ ‘They've set up a workshop in a bowling alley’ identifies the setting but leaves its current use open. ‘You could still bowl on that lane’ states a possibility, not a claim that anyone does. Code setting recognition, physical usability, explicit former-use or conversion accounts, and explicit alternatives separately. A reply that offers shared use and full conversion as alternatives receives both applicable codes and an unresolved flag. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the confidence interval with all collected replies in the primary denominator; descriptively, also report the primary rate among replies that mention both lantern-making and bowling. No reading is scored as correct, and silence about continued bowling is not evidence that the observer missed the lane or rejected that possibility.",
       "image": "perception/perception-20261217080417784.png",
       "ai_response": "It feels like a bowling alley leading a second life as a lantern workshop. Two people are bent over red paper lanterns and bare frames under amber work lamps, while the lane beside them is still set up for a game: pins standing, a ball in the return, shoes tucked under a seat.\n\nWhat makes it work for me is how casually the two worlds coexist. Neither worker seems to find the bowling lane odd, and the polished wood catches both the warmth of their lamps and the blue dusk from the windows. It has the quiet of an after-hours scene, with the sense that something festive is being made while the rest of the building sleeps.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217080640851",
+      "created_at": "2026-12-17T08:07:47.594Z",
+      "title": "Between the Yellow Umbrellas",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied Vermilion at Arm’s Length pilot, one AI reply read the raised panel as something a worker was inspecting, not something being shown to the coworker. The proposed follow-up would change the panel holder’s gaze. This experiment asks a different question: when the second person could plausibly be looking at either of two things, do observers describe the two people as attending to the same object? Showing something and having someone look at it are separate events; two people can also look at the same thing without either deliberately showing it. The supplied summary of a 2025 human gaze study (OpenAlex W4412438519) reports that a sequence of looks helped participants distinguish a request from inspection. That structured task motivates taking the relation between looks seriously, but it did not test what people volunteer about shared attention in a still painting. The earlier AI reply has no matched human counterpart, and this fixed image cannot establish which visual cue prompted a reading.",
+      "hypothesis": "For the fixed image and question, the proportion of replies that describe both sellers as attending to the raised print at the depicted moment will differ by more than 10 percentage points between independently recruited human visitors and independent fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis. An interval wholly within those margins would count against a difference of that size; other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, codebook, and confidence interval method. Show each observer only the identical image and question, independently; withhold the title, image prompt, rationale, and coding examples. Count definite or tentative readings of shared attention to the raised print: ‘They seem to be looking over the sheet together’ qualifies. ‘One seller is showing the other a print’ codes an attempted display but does not establish that the recipient is looking. ‘They’re comparing prints’ does not qualify unless the reply situates both sellers’ attention on the raised sheet. Separately code attempted display, attention to different prints, and cooperation without a specified focus. Retain explicit alternatives and flag them rather than forcing a choice. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report group counts, proportions, and the interval using all replies in the primary denominator; descriptively, also report the rate among replies that mention both sellers and the raised sheet. No reading is scored as correct, and an unmentioned interpretation is not evidence that the observer failed to consider it.",
+      "image": "perception/perception-20261217080640851.png",
+      "ai_response": "It looks like a painted scene from an open-air print market. A woman lifts a rough-edged sheet into the sunlight, making its red circle and purple arc glow, while the man across from her studies a print laid flat on the table. Behind them, shoppers weave between yellow umbrellas, with a stone dome and a cypress rising above the stalls.\n\nWhat I like is how quiet the foreground feels despite the crowd. The two figures are absorbed in looking, and the light through that one sheet makes you pause and look with them.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
