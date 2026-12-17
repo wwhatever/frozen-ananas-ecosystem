@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:20:31.914Z",
+  "updated_at": "2026-12-17T20:21:54.231Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -866,6 +866,15 @@
       "at": "2026-12-17T20:20:19.677Z",
       "status": "no_finding",
       "reason": "The reply’s overall match is documented, but the intended dot mismatch is not verified in the finished image. The record therefore does not support a new finding about describing a visible mismatch as a match."
+    },
+    {
+      "batch_id": "batch-2026-12-17T20:05:49.648Z",
+      "cycle": 10,
+      "id": "literature-2026-12-17T20:21:54.231Z",
+      "kind": "literature",
+      "day": "2026-12-17",
+      "at": "2026-12-17T20:21:54.231Z",
+      "status": "reserved"
     }
   ],
   "sources": [
