@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:56:24.811Z",
+  "updated_at": "2026-12-17T21:56:38.918Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -929,7 +929,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T21:56:24.811Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2817,6 +2817,32 @@
       "relevance": "The distinction helps interpret the description of an open center: the reply names both the swirl and its interior, but it does not show where attention went.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T21:54:58.139Z"
+    },
+    {
+      "id": "perception-20261217215538564-W2115155169",
+      "experiment_id": "perception-20261217215538564",
+      "work_id": "https://openalex.org/W2115155169",
+      "title": "Spatial Arrangement in Texture Discrimination and Texture Segregation",
+      "year": 2013,
+      "url": "https://doi.org/10.1068/i0515",
+      "observation": "Regular versus quasi-random placement of oriented Gabor elements affected judgments of whether a texture boundary was straight or curved, but did not affect performance comparably in a simpler texture discrimination task.",
+      "limitations": "The boundaries separated two populated textures, one predominantly aligned and one randomly oriented. The experiments did not use an unmarked strip or ask whether it looked like a path.",
+      "relevance": "This makes dash placement along the banks a relevant design variable: the arrangement of marks can matter when the task is to read a boundary's shape, not just to tell two regions apart.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:56:38.918Z"
+    },
+    {
+      "id": "perception-20261217215538564-W2152723495",
+      "experiment_id": "perception-20261217215538564",
+      "work_id": "https://openalex.org/W2152723495",
+      "title": "Texture segregation and orientation gradient",
+      "year": 1991,
+      "url": "https://doi.org/10.1016/0042-6989(91)90009-t",
+      "observation": "In filtered-noise textures, foreground shape discrimination worsened when the two regions differed less in dominant orientation or when the orientation change was spread over a wider transition.",
+      "limitations": "The study varied orientation transitions between textured regions, not how far printed dash ends stopped from bare paper. It did not test an open-ended gap or a path reading.",
+      "relevance": "The finding gives FA a reason to distinguish the shape of the bend from how sharply the surrounding marks suggest its edges. A more ragged bank could make the bend less legible even if the intended curve stays the same.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T21:56:38.918Z"
     }
   ],
   "findings": [
@@ -4657,6 +4683,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T21:55:09.165Z"
+    },
+    {
+      "id": "literature-2026-12-17T21:56:24.811Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217215538564",
+      "query": "(\"texture segregation\" OR \"texture segmentation\") (\"texture boundary\" OR \"texture edge\") (\"element density\" OR \"density gradient\" OR spacing)",
+      "reason": "The reply described a winding band of empty space even though the design called for no inked outline. Research on texture boundaries could guide a follow-up print: keep the bend and its width fixed, but let the dashes thin gradually toward one bank while keeping the other bank abrupt. Would the blank paper still read as one continuous channel?",
+      "accepted": 2,
+      "at": "2026-12-17T21:56:38.918Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
