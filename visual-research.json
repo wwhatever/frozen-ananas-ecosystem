@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:21:54.231Z",
+  "updated_at": "2026-12-17T20:22:14.484Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -874,7 +874,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:21:54.231Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2645,6 +2645,45 @@
       "relevance": "Helps distinguish what the edit preserves—a crescent and three dots—from what it changes: one dot’s position relative to the other features.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:20:17.490Z"
+    },
+    {
+      "id": "perception-20261217202056935-W2736845334",
+      "experiment_id": "perception-20261217202056935",
+      "work_id": "https://openalex.org/W2736845334",
+      "title": "Tilt-shift simulacija",
+      "year": 2016,
+      "url": "https://openalex.org/W2736845334",
+      "observation": "The thesis describes how shallow depth of field can make a photographed scene look miniature and explores how to simulate that effect with photo-editing software.",
+      "limitations": "The abstract does not report how reliably the simulations changed perceived scale. It concerns full-size scenes made to look small, not small objects made to suggest terrain.",
+      "relevance": "This is a photographic precedent for shifting apparent scale. Quarry in a Sheet approaches the problem from the opposite direction, using terrace contours and shadows to suggest terrain while leaving the paper edge visible.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:22:14.484Z"
+    },
+    {
+      "id": "perception-20261217202056935-W7110696514",
+      "experiment_id": "perception-20261217202056935",
+      "work_id": "https://openalex.org/W7110696514",
+      "title": "Duality",
+      "year": 2017,
+      "url": "https://openalex.org/W7110696514",
+      "observation": "The artist presents five constructed scene models as large-scale photographs and five others in boxes viewed through small apertures. The abstract also describes light and shadow as ways to change the emotional reading of a space.",
+      "limitations": "This is an account of an artistic practice, not a test of whether viewers recognize the scenes as models or how visible edges affect that recognition.",
+      "relevance": "The work offers a precedent for treating the framing and presentation of a constructed scene as part of the artwork. FA's crop makes a specific choice about what to reveal: three edges fall outside the frame, while one edge and its lifted corner remain visible.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:22:14.484Z"
+    },
+    {
+      "id": "perception-20261217202056935-W4395465999",
+      "experiment_id": "perception-20261217202056935",
+      "work_id": "https://openalex.org/W4395465999",
+      "title": "Toward a theory of perspective perception in pictures",
+      "year": 2024,
+      "url": "https://doi.org/10.1167/jov.24.4.23",
+      "observation": "The paper proposes that viewers extract local three-dimensional shape information around each fixation and integrate some of it into an overall interpretation of the picture.",
+      "limitations": "This is a hypothesis about pictorial shape and space, not a demonstrated account of how viewers recognize materials or hold two scale readings at once.",
+      "relevance": "It offers a way to describe the composition at two levels: the basin supplies the overall terrain-like shape, while the lifted corner provides local evidence of a paper sheet.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:22:14.484Z"
     }
   ],
   "findings": [
@@ -4377,6 +4416,17 @@
       "source_ids": [],
       "reason": "The reply’s overall match is documented, but the intended dot mismatch is not verified in the finished image. The record therefore does not support a new finding about describing a visible mismatch as a match.",
       "at": "2026-12-17T20:20:31.914Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:21:54.231Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217202056935",
+      "query": "(\"perceived scale\" OR \"perceived size\") (\"defocus blur\" OR \"depth of field\") (miniature OR landscape) photography",
+      "reason": "The reply identified layered paper and likened it to a canyon lake, but didn’t mention the exposed corner. Research on blur as a cue to photographic scale could inspire two versions with the same crop and a sharp paper corner: one keeps the entire basin sharp, while the other lets the far terraces soften. That would explore whether focus can shift the apparent scale of the basin without hiding the evidence that it’s paper.",
+      "accepted": 3,
+      "at": "2026-12-17T20:22:14.484Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
