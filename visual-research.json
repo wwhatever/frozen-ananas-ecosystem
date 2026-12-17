@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:32:15.582Z",
+  "updated_at": "2026-12-17T07:32:32.123Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -385,7 +385,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T07:32:15.582Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1181,6 +1181,45 @@
       "relevance": "Shows that viewing angle can matter when people interpret a spatial description from someone else’s perspective. It offers indirect context for coding visual access separately from inferred awareness.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-16T16:22:17.047Z"
+    },
+    {
+      "id": "perception-20261217073108406-W4412438519",
+      "experiment_id": "perception-20261217073108406",
+      "work_id": "https://openalex.org/W4412438519",
+      "title": "The temporal context of eye contact influences perceptions of communicative intent",
+      "year": 2025,
+      "url": "https://doi.org/10.1098/rsos.250277",
+      "observation": "In a task with 137 participants, people judged whether an agent was inspecting or requesting one of three objects. They chose the request interpretation most often and responded fastest when the agent made eye contact between two looks toward the same object.",
+      "limitations": "The task required a choice between inspection and requesting after a sequence of gaze shifts. It did not measure what viewers spontaneously say about a still image.",
+      "relevance": "This directly supports distinguishing inspection from communication directed at another person, while showing that the timing of gaze cues can affect that judgment.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:32:32.123Z"
+    },
+    {
+      "id": "perception-20261217073108406-W1995371886",
+      "experiment_id": "perception-20261217073108406",
+      "work_id": "https://openalex.org/W1995371886",
+      "title": "Early Binding of Gaze, Gesture, and Emotion: Neural Time Course and Correlates",
+      "year": 2012,
+      "url": "https://doi.org/10.1523/jneurosci.5636-11.2012",
+      "observation": "In a human neuroimaging study, gaze direction and pointing direction were integrated at about 190 ms after stimulus onset, and gaze, gesture, and emotion were integrated at about 200 ms.",
+      "limitations": "These are neural timing findings, not reports of whether participants interpreted a gesture as communicative. Pointing also differs from holding up an object.",
+      "relevance": "The findings show that observers can process gaze and gesture together, but do not establish that the booth worker's apparent attention would make viewers interpret the raised square as being shown.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:32:32.123Z"
+    },
+    {
+      "id": "perception-20261217073108406-W4403451572",
+      "experiment_id": "perception-20261217073108406",
+      "work_id": "https://openalex.org/W4403451572",
+      "title": "Implied motion guides neither gaze following nor intention attribution",
+      "year": 2024,
+      "url": "https://doi.org/10.1101/2024.10.15.618221",
+      "observation": "Human participants judged motion direction after viewing images that either linked an agent to an object through gaze or suggested an object-directed action through equipment in the agent's hand. At the group level, reaction times did not show the predicted motion aftereffect for either cue.",
+      "limitations": "The study used an indirect motion-perception measure. It did not ask participants what the agent intended or whether the action was directed at another person.",
+      "relevance": "It provides a reason to keep object-directed attention separate from attributed intent: the study manipulated those cues separately, but its reaction-time measure did not establish how viewers interpreted the action.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:32:32.123Z"
     }
   ],
   "findings": [
@@ -1934,6 +1973,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-16T16:22:28.617Z"
+    },
+    {
+      "id": "human-2026-12-17T07:32:15.582Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217073108406",
+      "query": "(\"communicative intent\" OR \"intention attribution\") (gesture OR \"object-directed action\") (photographs OR \"static images\") (participants OR experiment)",
+      "reason": "This targets human experiments on whether viewers interpret a gesture in a still image as directed at another person rather than as inspection of an object. Open-ended responses are the closest match: prompted judgments can show which interpretations viewers find plausible, but not which ones they volunteer.",
+      "accepted": 3,
+      "at": "2026-12-17T07:32:32.123Z"
     }
   ],
   "archived_attempts": [
