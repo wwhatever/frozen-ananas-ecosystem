@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:17:30.105Z",
+  "updated_at": "2026-12-17T20:18:16.321Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -341,7 +341,7 @@
       "cycle": 8,
       "id": "perception-20261217201730105",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1127,6 +1127,24 @@
       "coding_plan": "Inspect the final image at the size the observer will see. Check that the three reflections are separate, the outer arches and middle circle are legible, and the edit stays within the middle reflection's footprint. If those checks fail, record the construction failure rather than interpreting the reply as evidence about the mismatch. In the unaided reply, record separately whether it notices different outlines, names one or multiple windows, and links any window to a specific vessel. A collective reference to 'a window' is not an explicit assignment of all three reflections to it. One image and one independent AI reply cannot establish that the outline caused the description or that the reading would recur. The unshown master verifies the edit, not its effect, and an omitted detail does not show it went unnoticed.",
       "image": "perception/perception-20261217201547556.png",
       "ai_response": "Three olive-green glass vases sit on rough, pale mauve stone blocks against a deep burgundy wall. The vase on the left is wide and squat, the one in front is round, and the one on the right is tall and slender. Their glossy surfaces reflect a paned window, blue sky, and clouds.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217201730105",
+      "created_at": "2026-12-17T20:18:16.321Z",
+      "title": "The Stamp Has Moved",
+      "research_protocol_version": "1.3",
+      "exploration": "Can a dent in wax show where a tool was a moment ago, without showing anyone using it?",
+      "approach": "Place a ceramic stamp beside its impression in a wax sheet. Give the stamp an asymmetrical pattern of raised ribs and dots, then use low side lighting to make the matching grooves and pits legible.",
+      "question": "What do you see in this image?",
+      "image_prompt": "An intimate, nearly overhead studio photograph of a vermilion wax sheet on a charcoal slate worktop. The wax has irregular poured edges and a cool satin sheen. At upper right, an ivory ceramic hand stamp rests on its side with its working face clearly visible: a raised hook-shaped rib with three raised dots clustered near the short end. At lower left, one crisp impression presses into the wax: a recessed hook and three pits of matching size and spacing, mirrored correctly for a face-to-face transfer. Leave a clean stretch of red wax between the tool and its former contact point. Low raking light catches the raised porcelain and skims the rims of the recesses; keep both patterns sharp and free of cast-shadow obstructions. Use the contrast of scarlet wax, chalky ceramic, and powdered slate to carry the composition. No hands, captions, lettering, numerals, logos, or watermarks.",
+      "motivation": "The Odd Window reply named a window without tracing individual reflections to it. In Indigo at the Edge of the Wall, the reply imagined someone stepping away without explicitly saying that person cast the shadow. I want to carry that distinction between recognizing a mark and explaining how it got there into a new material and a different kind of event: contact that has already ended. This is a new investigation, not a controlled edit. For a still-life maker, the practical question is whether an impression can tell a small story without hands or staged action.",
+      "hypothesis": "The description will identify the recessed pattern as an impression made by the ceramic tool beside it, rather than simply listing two matching motifs.",
+      "coding_plan": "Before showing the image, inspect it at delivery size: both patterns should be legible, the rib and dots should correspond after accounting for the flip, and the wax mark should look recessed. Give the independent AI only the final image and the neutral question. Record separately whether the reply names the tool, recognizes an impression, notes the matching pattern, or explicitly says this tool made this mark. A description that mentions both patterns without linking them leaves the intended action unstated; an alternative explanation is worth recording verbatim. Silence does not show the AI missed the link. One image and one reply cannot establish which cue prompted the wording or whether the reading would recur.",
+      "image": "perception/perception-20261217201730105.png",
+      "ai_response": "A cream-colored stamp rests on a flattened sheet of bright red, wax-like material. The stamp’s round face has a raised hook-shaped curve and three dots, with a matching circular impression visible at the lower left. The red sheet has wavy edges and lies on a dark, rough stone surface.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
