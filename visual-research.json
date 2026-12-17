@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:05:35.686Z",
+  "updated_at": "2026-12-17T08:05:53.976Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -512,7 +512,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T08:05:35.686Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1555,6 +1555,45 @@
       "relevance": "Shows that explicit goal information can affect judgments of movement. It does not establish which goals viewers infer when shown the scene without explanatory context.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T07:44:11.618Z"
+    },
+    {
+      "id": "perception-20261217080417784-W4412622363",
+      "experiment_id": "perception-20261217080417784",
+      "work_id": "https://openalex.org/W4412622363",
+      "title": "Distinct roles of central and peripheral vision in rapid scene understanding",
+      "year": 2026,
+      "url": "https://doi.org/10.1167/jov.26.6.6",
+      "observation": "In a study of 32 sighted participants, simulated peripheral vision loss led to less informative descriptions of briefly viewed real-world scenes than simulated central vision loss or the control condition, especially for scenes showing social interaction. Fixations on people and key objects predicted description quality.",
+      "limitations": "The study restricted eye movements and measured description quality by similarity to reference responses. It did not test whether viewers inferred that an activity recurs.",
+      "relevance": "Supports distinguishing what people mention in a scene description from what they may have noticed or inferred. It does not identify which bowling cues would prompt a claim of continued use.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T08:05:53.976Z"
+    },
+    {
+      "id": "perception-20261217080417784-W7209767338",
+      "experiment_id": "perception-20261217080417784",
+      "work_id": "https://openalex.org/W7209767338",
+      "title": "Visual Expertise in History: Historians’ and Novices’ Visual Processing and Interpretation of Historical Images",
+      "year": 2026,
+      "url": "https://openalex.org/W7209767338",
+      "observation": "When interpreting a more challenging series of historical images, historians gave more appropriate topic answers than novices and were more likely to situate the topic within a historical process.",
+      "limitations": "The task involved identifying a topic across multiple historical images, not freely describing one scene or deciding whether a depicted space remains in use.",
+      "relevance": "Shows that viewers with different expertise can draw different broader interpretations from the same images. It does not establish how familiarity with bowling would affect replies.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T08:05:53.976Z"
+    },
+    {
+      "id": "perception-20261217080417784-W30224377",
+      "experiment_id": "perception-20261217080417784",
+      "work_id": "https://openalex.org/W30224377",
+      "title": "Tracking eye movements to uncover the nature of visual-linguistic interaction in static and dynamic scenes",
+      "year": 2008,
+      "url": "https://openalex.org/W30224377",
+      "observation": "Participants watched edited videos while hearing related sentences and then described the scenes. Information from the sentences helped them identify, describe, and later remember scene details.",
+      "limitations": "The task paired moving scenes with sentences that referred to actions and objects. It did not test spontaneous interpretations of a still image under a neutral question.",
+      "relevance": "Supports withholding the title and rationale so that wording does not cue participants to mention bowling or characterize it as ongoing.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T08:05:53.976Z"
     }
   ],
   "findings": [
@@ -2528,6 +2567,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T07:44:27.520Z"
+    },
+    {
+      "id": "human-2026-12-17T08:05:35.686Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217080417784",
+      "query": "(\"scene perception\" OR \"scene description\") (\"activity inference\" OR \"scene schemas\") (photographs OR \"static images\") participants",
+      "reason": "This targets human studies on how viewers use visual cues and familiar settings to infer what happens in a place. Open-ended description studies are especially relevant: recognizing a lane as usable is different from spontaneously suggesting that people still bowl there.",
+      "accepted": 3,
+      "at": "2026-12-17T08:05:53.976Z"
     }
   ],
   "archived_attempts": [
