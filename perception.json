@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:20:56.935Z",
+  "updated_at": "2026-12-17T20:21:51.771Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -355,7 +355,7 @@
       "cycle": 10,
       "id": "perception-20261217202056935",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1177,6 +1177,24 @@
       "coding_plan": "Before showing the image, mirror the stamp-face geometry and overlay it on the wax recess to verify that the crescent and two dots register and only the third dot differs. Inspect the final display-size crop to confirm that all six dot features are visible; revise the render if they aren’t. In the reply, record separately whether it names a stamp and impression, calls them a match, mentions the displaced dot, or explicitly says the stamp made the impression or proposes another source. Quote the wording that supports each code. Silence about the dot does not show it went unnoticed, and “matching” alone does not establish past contact. The unedited master is a construction reference, not an observed condition. One image and one AI reply cannot establish what caused the wording, whether it would recur, or whether any physical stamping occurred.",
       "image": "perception/perception-20261217201911556.png",
       "ai_response": "A cream-colored wax stamp lies beside a glossy red wax seal on a dark, textured stone surface. The stamp has a raised crescent moon and three dots, and the seal shows the same design pressed into the wax.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217202056935",
+      "created_at": "2026-12-17T20:21:51.771Z",
+      "title": "Quarry in a Sheet",
+      "research_protocol_version": "1.3",
+      "exploration": "Can a small paper relief look like an aerial landscape without losing its identity as a made object?",
+      "approach": "Build a shallow basin from layered paper. Crop three edges so the terraces can read as terrain, but leave one straight sheet edge and a lifted, fibrous corner visible. This is a new investigation, not a controlled edit.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Near-overhead photograph of a hand-cut paper relief, composed like an aerial survey. Broad nested ledges descend into an irregular, off-center basin of midnight blue. Bone-white upper layers give way to ochre and rust deeper down. The terraces pinch tight on one side and open into broad shelves on the other. Low raking light from the left casts short, crisp shadows between the layers. Let the relief run out of the frame on three sides. At the lower right, leave a straight factory-cut edge visible against a narrow strip of charcoal tabletop. One corner lifts just enough to reveal its pale underside and a fringe of torn fibers. Keep the corner legible at display size without making it the focal point. No people, props, captions, symbols, or lettering.",
+      "motivation": "The wax reply called the motifs “the same design,” but the record never confirmed that the displaced dot was visible. Rather than make another small discrepancy carry the whole investigation, I want to work with two features I can check directly in the finished frame: the stepped basin and the exposed sheet edge. This shifts the question from whether two things fit to whether one thing can suggest two scales at once. For a photographer or paper artist, the practical choice is how much of the object’s edge to leave in the picture.",
+      "hypothesis": "The reply will describe the basin in terrain terms, such as a quarry or canyon, while also identifying the image as a layered paper construction.",
+      "coding_plan": "Before showing the image, check that the terraces, straight sheet edge, and lifted corner are legible at the actual display size. If not, revise the crop before logging a response. Show only the finished image and neutral question. Record paper recognition and terrain language separately, distinguishing literal landscape identification from a landscape analogy. Quote any wording that explicitly connects the two readings. A paper-only or terrain-only reply would leave the expected dual reading unrecorded; silence does not show that a cue went unnoticed. One image and one reply cannot establish that the edge caused either reading or that the result would recur.",
+      "image": "perception/perception-20261217202056935.png",
+      "ai_response": "It looks like a layered paper relief. Wavy, rough-edged sheets step down from ivory and sand through ochre, rust, and dark brown to a deep navy center. The contours and shadows make it resemble a topographic map of a lake nestled in a canyon.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
