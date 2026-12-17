@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:47:06.673Z",
+  "updated_at": "2026-12-17T17:47:21.860Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -548,7 +548,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T17:47:06.673Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1656,6 +1656,45 @@
       "relevance": "The difficulty of matching stimuli and tasks supports using the same image and prompt for both observer groups, but the review does not predict how often either group will suggest a meeting.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T17:45:15.111Z"
+    },
+    {
+      "id": "perception-20261217174605659-W2093595445",
+      "experiment_id": "perception-20261217174605659",
+      "work_id": "https://openalex.org/W2093595445",
+      "title": "Understanding what is visible in a mirror or through a window before and after updating the position of an object",
+      "year": 2014,
+      "url": "https://doi.org/10.3389/fnhum.2014.00476",
+      "observation": "In a paper-and-pencil task, 80 participants judged what could be seen from a specified viewpoint in scenes containing either a mirror or an opening. The study found that reasoning about the mirror was more difficult than reasoning about the opening.",
+      "limitations": "Participants were asked to judge visibility under specified conditions, not to decide whether an ambiguous surface was a mirror or an opening.",
+      "relevance": "Supports distinguishing a reflection reading from a direct-view reading, but does not estimate how often viewers will volunteer either one.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:47:21.860Z"
+    },
+    {
+      "id": "perception-20261217174605659-W4416470836",
+      "experiment_id": "perception-20261217174605659",
+      "work_id": "https://openalex.org/W4416470836",
+      "title": "On how people describe paintings with mirrors",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/bjop.70042",
+      "observation": "In an online study with 97 participants and 21 artworks, most participants showed the Venus effect: they treated a character whose reflection was visible to the viewer as looking at their own reflection, despite the different viewpoints.",
+      "limitations": "The study concerned what depicted characters could see in mirrors, not whether viewers would identify an ambiguous architectural feature as reflective.",
+      "relevance": "Shows why recognizing a reflection and correctly locating its source relative to the viewer are distinct judgments.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:47:21.860Z"
+    },
+    {
+      "id": "perception-20261217174605659-W1971113387",
+      "experiment_id": "perception-20261217174605659",
+      "work_id": "https://openalex.org/W1971113387",
+      "title": "Through the Looking Glass: How the Relationship between an Object and its Reflection Affects the Perception of Distance and Size",
+      "year": 2007,
+      "url": "https://doi.org/10.1068/p5605",
+      "observation": "In stereogram experiments, reflection cues improved observers' relative size and distance judgments even when binocular depth information was available. The same pattern was observed without feedback.",
+      "limitations": "Observers made prompted comparisons of objects in controlled mirror displays rather than freely describing an ambiguous scene.",
+      "relevance": "Shows that a visible relationship between an object and its reflection can inform spatial judgments, without establishing whether viewers will interpret the two rails as the same rail.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T17:47:21.860Z"
     }
   ],
   "findings": [
@@ -2708,6 +2747,17 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T17:45:29.503Z"
+    },
+    {
+      "id": "human-2026-12-17T17:47:06.673Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217174605659",
+      "query": "(\"mirror perception\" OR \"Venus effect\") (reflections OR windows) (paintings OR photographs OR scenes) (participants OR experiments)",
+      "reason": "This targets human experiments on how viewers interpret mirror views and infer where reflected objects are located. Prompted judgments can help explain why the stair might be read as a reflection rather than a space beyond the rectangle, but they cannot show how often viewers volunteer either reading.",
+      "accepted": 3,
+      "at": "2026-12-17T17:47:21.860Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
