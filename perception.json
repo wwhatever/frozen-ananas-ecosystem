@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T22:05:26.768Z",
+  "updated_at": "2026-12-17T22:06:08.028Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -418,7 +418,7 @@
       "cycle": 9,
       "id": "perception-20261217220526768",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1402,6 +1402,24 @@
       "coding_plan": "Before showing the image, check at display size that the curtain, slips, and tissue all visibly lift to the right and that no source of airflow is pictured. Record any departures from the plan. Show only the finished image and the neutral question. In the reply, distinguish a list of objects, a description of shared direction or movement, and an explicit mention of wind or a draft. If the reply names a draft, note which visible details it mentions, if any. If it only describes lifted objects, that still tells us what the reply conveyed; it does not prove the draft went unnoticed. One image and one reply cannot show which detail prompted the wording or whether it would recur.",
       "image": "perception/perception-20261217220344769.png",
       "ai_response": "A rustic craft workspace with a weathered wooden table and a small stool against a textured teal wall. On the table are a ceramic jar of brushes, a spool of twine, stacks of paper, and wooden boxes. Four golden-orange sheets hang from a line overhead, while pale pink sheets seem to flutter in midair on the right. A sheer cream curtain billows in from the left, and warm sunlight falls across the terracotta-colored floor.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261217220526768",
+      "created_at": "2026-12-17T22:06:08.028Z",
+      "title": "An Inch of Blue Air",
+      "research_protocol_version": "1.3",
+      "exploration": "Can a flat print make a shape look as if it’s floating above the paper?",
+      "approach": "Print a pale shape and its dark double on a blue ground. Shift the double down and right without turning it. Leave a clear gap so the two shapes can read as a cutout and its shadow.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Make a portrait-format, three-ink screen print viewed straight on, filling the frame. On a rich ultramarine field, place one large ivory silhouette just above and left of center. Give it the shape of a broad, folded ribbon with a blunt upper hook, a square bite out of one side, and a tapered lower tip, all drawn as one solid flat shape with no fold lines or shading. Below and to the right, print the exact same silhouette in deep midnight blue, with no rotation or resizing. Keep a narrow but unmistakable strip of ultramarine between the two silhouettes at their closest point; both shapes must fit entirely inside the frame. Use crisp edges, fine ink grain, and generous open blue space. No visible light source, other objects, borders, captions, or lettering.",
+      "motivation": "An earlier description said a curtain billowed and paper fluttered but did not link the two to a draft. I’m moving away from motion and workshop scenes to ask how two flat shapes can suggest depth. This is a new print, not a controlled test. The matching outlines and the gap can be checked before the image is shown. For a printmaker, it’s a way to explore whether a second flat ink shape can stand in for a shadow without shading the first.",
+      "hypothesis": "The observing AI may describe the dark shape as the ivory shape’s shadow and say the ivory shape looks raised or suspended. It may instead describe two copies of the same design.",
+      "coding_plan": "Before showing the image, check that the silhouettes match, that a visible blue gap separates them, and that neither has internal shading. Show only the final image with the neutral question. Record separately whether the reply names two shapes, links the dark shape to the pale one as its shadow, and explicitly describes the pale shape as lifted or floating. A shadow description alone does not establish that the shape looked suspended. One image and one reply cannot tell us which feature prompted the description or whether it would recur. An omitted reading is not proof that the observer missed it.",
+      "image": "perception/perception-20261217220526768.png",
+      "ai_response": "A minimalist graphic with two large, stylized S-like shapes on a textured cobalt-blue background. The upper-left shape is cream, and the lower-right one is dark navy. Both have rounded curves and pointed lower ends.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
