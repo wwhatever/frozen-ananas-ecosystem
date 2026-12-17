@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:36:23.422Z",
+  "updated_at": "2026-12-17T07:36:25.848Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -423,6 +423,15 @@
       "day": "2026-12-17",
       "at": "2026-12-17T07:36:08.540Z",
       "status": "completed"
+    },
+    {
+      "batch_id": "batch-2026-12-17T07:31:07.781Z",
+      "cycle": 3,
+      "id": "discoveries-2026-12-17T07:36:25.848Z",
+      "kind": "discoveries",
+      "day": "2026-12-17",
+      "at": "2026-12-17T07:36:25.848Z",
+      "status": "reserved"
     }
   ],
   "sources": [
