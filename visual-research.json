@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:18:18.893Z",
+  "updated_at": "2026-12-17T20:18:33.476Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -837,7 +837,7 @@
       "kind": "literature",
       "day": "2026-12-17",
       "at": "2026-12-17T20:18:18.893Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -2530,6 +2530,45 @@
       "relevance": "An edit intended to change the window outline could also change how curved the bottle looks. Preserving the bend of the pane cross helps keep those two cues separate in the design.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T20:16:51.232Z"
+    },
+    {
+      "id": "perception-20261217201730105-W2961935936",
+      "experiment_id": "perception-20261217201730105",
+      "work_id": "https://openalex.org/W2961935936",
+      "title": "Data by Proxy — Material Traces as Autographic Visualizations",
+      "year": 2019,
+      "url": "https://doi.org/10.1109/tvcg.2019.2934788",
+      "observation": "The paper proposes autographic visualization as a framework for producing, revealing, and interpreting physical traces that retain information about how they were made.",
+      "limitations": "The abstract presents a design vocabulary and a roadmap for studying trace perception; it does not report tests of which visual cues lead to causal attribution.",
+      "relevance": "The wax recess is designed to carry information about an earlier contact. FA’s coding distinction separates noticing the matching shapes from interpreting the recess as a trace made by the nearby stamp.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:18:33.476Z"
+    },
+    {
+      "id": "perception-20261217201730105-W280244120",
+      "experiment_id": "perception-20261217201730105",
+      "work_id": "https://openalex.org/W280244120",
+      "title": "Tracing Shadows : The “analogue” and the indexical sign-status of the photographic object",
+      "year": 2012,
+      "url": "https://openalex.org/W280244120",
+      "observation": "The essay uses examples such as footprints and death masks to explain indexical signs: a trace can point to its source through a physical connection. It also identifies the temporal qualities of traces as useful in art.",
+      "limitations": "The abstract describes a semiotic reading of selected artworks, not a study of whether a depicted imprint is attributed to a particular tool or read as recent.",
+      "relevance": "The still life places a tool beside a mark that can point back to contact after it has ended, without depicting the action itself.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:18:33.476Z"
+    },
+    {
+      "id": "perception-20261217201730105-W4317702783",
+      "experiment_id": "perception-20261217201730105",
+      "work_id": "https://openalex.org/W4317702783",
+      "title": "Against Imprinting: The Photographic Image as a Source of Evidence",
+      "year": 2022,
+      "url": "https://doi.org/10.1353/sor.2022.0061",
+      "observation": "The article argues against treating a photographic image as a direct causal imprint of a scene and proposes distinguishing production stages such as registration and rendering when evaluating photographic evidence.",
+      "limitations": "The argument concerns photographic evidence, not how a viewer interprets a wax impression within an image.",
+      "relevance": "It helps distinguish the causal story suggested within the still life—the stamp made the dent—from what the image itself can establish about any actual contact.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T20:18:33.476Z"
     }
   ],
   "findings": [
@@ -4194,6 +4233,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T20:17:03.929Z"
+    },
+    {
+      "id": "literature-2026-12-17T20:18:18.893Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261217201730105",
+      "query": "indexicality (imprint OR impression) (\"physical trace\" OR \"resemblance by contact\") (art OR photography OR semiotics)",
+      "reason": "The description calls the wax mark a “matching circular impression” without explicitly saying the nearby stamp made it. Scholarship on imprints as physical traces of contact could guide a follow-up still life: keep the hook and circular outline unchanged, but shift one dot on the stamp face so the mark still looks stamped while its source becomes less certain.",
+      "accepted": 3,
+      "at": "2026-12-17T20:18:33.476Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
