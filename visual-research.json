@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:51:38.733Z",
+  "updated_at": "2026-12-17T17:51:50.360Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -593,7 +593,8 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T17:51:38.733Z",
-      "status": "reserved"
+      "status": "rejected",
+      "reason": "Insufficient or invalid evidence"
     }
   ],
   "sources": [
@@ -2940,6 +2941,13 @@
       "at": "2026-12-17T17:51:36.271Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T17:51:38.733Z",
+      "kind": "discoveries",
+      "status": "rejected",
+      "reason": "Insufficient or invalid evidence",
+      "at": "2026-12-17T17:51:50.360Z"
     }
   ],
   "archived_attempts": [
