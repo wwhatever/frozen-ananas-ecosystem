@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:35:04.937Z",
+  "updated_at": "2026-12-17T07:36:06.322Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -166,7 +166,7 @@
       "cycle": 3,
       "id": "perception-20261217073504937",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -555,6 +555,21 @@
       "coding_plan": "Preregister the rendered image, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each visitor and each fresh AI call only the identical image and question, independently; withhold the title, rationale, and coding examples. Count a reply for the primary outcome if it describes both uses as current, even tentatively or at different times: 'They might still ride here when the sewing is done for the day' qualifies. 'Someone is sewing in a velodrome' identifies the building without saying it is still used for cycling, and 'They could reopen the track someday' proposes a future use. Separately code explicit replacement of cycling by textile work, identification of the building without a claim about current cycling, and mentions of the bicycle and clear lane. Flag replies that offer both coexistence and replacement as alternatives; they can receive both codes. Keep every collected reply in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and the confidence interval for the difference. As a descriptive secondary analysis, report how often coexistence is expressed among replies that mention both cycling and textile work. No reading is scored as correct, and an omitted use is not evidence that the observer failed to notice it.",
       "image": "perception/perception-20261217073303863.png",
       "ai_response": "It looks like an indoor velodrome briefly turned into a textile workshop. A lone person bends over a worktable under a task lamp, working on a long sweep of sheer lavender fabric draped over wooden stands. The bicycle leaning against the rail is a reminder of what the space was built for.\n\nWhat makes it feel quietly surreal is the contrast in pace: the steep wooden track is designed for speed, but the only action is careful handwork. The folds of fabric echo the curve of the track, so the makeshift workshop feels oddly at home there.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217073504937",
+      "created_at": "2026-12-17T07:36:06.322Z",
+      "title": "Saffron on the Third Step",
+      "question": "What do you make of this scene?",
+      "motivation": "In A Place in the Frost, one model reply linked a bare patch to recent movement without explicitly saying the lid had occupied the patch. In The Ridge in the Linen, a reply noted a likeness without explaining its origin. Rather than alter the frost patch to make the shapes less alike, this experiment asks a different question: when a colored shape could belong to the stone or to the light falling on it, do observers merely describe the color, or do they say what produces it? In Adelson’s 1993 human study, 'Perceptual Organization and the Judgment of Brightness,' the apparent organization of a pattern changed brightness judgments even when local luminance relationships were preserved. That work motivates giving the same patch two plausible relationships to its surroundings, but it did not measure what people volunteer about a painting. The earlier replies are individual observations without matched human data. This fixed-image comparison cannot establish whether the window, the stair geometry, or another detail prompted a reading.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that attribute the saffron patch to light passing through the colored pane will differ by more than 10 percentage points between independently recruited human visitors and fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis; an interval wholly inside those margins would count against a difference of that size. All other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, AI configuration, and codebook. Give each observer the identical image and question independently, without the title, rationale, or examples. Count definite and tentative attributions of the stair patch to light passing through the colored pane. Merely mentioning the pane and the patch does not qualify. Separately code descriptions of the patch as light without a named source, as a physical feature such as pigment or inlay, or as color without an explanation. Allow overlapping codes: a reply that offers projected light and paint as alternatives gets both and is flagged as explicitly unresolved. Keep every collected reply in the primary denominator. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and the confidence interval for the difference. As a descriptive secondary analysis, show the breakdown among replies that mention the patch. No reading is scored as correct, and an omitted explanation does not show that the observer failed to notice the patch or consider its source.",
+      "image": "perception/perception-20261217073504937.png",
+      "ai_response": "It looks like a mineral gallery designed to feel as though it was carved into a quarry. The crystals sit on stark black plinths, but the jagged back wall, with its broad diagonal vein, feels like the biggest specimen in the room.\n\nMy favorite detail is the amber light spilling down the steps. It warms up all that cool gray stone and makes the room feel less like a conventional museum and more like a quiet shrine to geology.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
