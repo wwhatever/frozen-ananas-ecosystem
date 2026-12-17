@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:05:50.150Z",
+  "updated_at": "2026-12-17T20:06:36.853Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -292,7 +292,7 @@
       "cycle": 1,
       "id": "perception-20261217200550150",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -955,6 +955,24 @@
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
       "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217200550150",
+      "created_at": "2026-12-17T20:06:36.853Z",
+      "title": "The Stripe That Changes Sides",
+      "research_protocol_version": "1.3",
+      "exploration": "Can a stripe still look like one shape when it changes from printed ink to bare paper halfway across the image?",
+      "approach": "Make a flat print with a dark lower field and a bare upper field. A diagonal stripe is bare paper below the join and dark ink above it. Its edges line up exactly where the contrast reverses.",
+      "question": "How would you describe this image?",
+      "image_prompt": "A portrait-format two-color relief print on pale gray fibrous paper, viewed straight on. A hard horizontal divide just below center separates a dense carbon-black lower field from bare paper above. One broad diagonal stripe rises from the lower left to the upper right, with both ends stopping well inside the image. Below the divide the stripe is unprinted paper cut out of the black field; above it the stripe is solid black ink on bare paper. At the divide, both slanted edges meet their counterparts exactly, without a jog, gap, or outline. Keep the seam crisp and let the black field show grain, small pinholes, and uneven roller pressure elsewhere. Three small vermilion disks sit close together in the upper left, well away from the stripe, balancing the heavy lower field. The composition is bold, spare, and tactile. No perspective, cast shadows, captions, lettering, or watermark.",
+      "motivation": "In Porcelain Interval, the observer described a vase-shaped gap while still identifying it as bare wall. That suggests a useful distinction between tracing a shape and deciding what it is made of. This new investigation carries that distinction into printmaking: can exposed paper take over from ink without breaking the shape? A flat black-and-gray print also breaks with the recent run of warm, blue-toned scenes about unfinished work. It develops an earlier observation without treating a new composition as a controlled follow-up.",
+      "hypothesis": "The observer will describe a single diagonal stripe crossing the divide and mention that it switches from light to dark, rather than describe two separate wedges.",
+      "coding_plan": "Before reading the reply, check the final image for edge alignment, comparable stripe widths, and a clean reversal at the divide. If those features are missing, record a rendering miss rather than count the reply against the idea. Then quote the wording that describes the stripe and code it as one continuous form, two separate forms, ambiguous, or unmentioned. Separately note whether the reply identifies the reversal or simply describes a diagonal. A split reading in an accurately rendered image would challenge the expectation for this composition. One image and one AI reply cannot isolate the effect of alignment or establish a general principle; an omission only tells us what was not reported.",
+      "image": "perception/perception-20261217200550150.png",
+      "ai_response": "A minimalist geometric print divided horizontally into an off-white upper half and a black lower half. A broad diagonal stripe rises from lower left to upper right, switching from off-white to black where it crosses the midpoint. Three red-orange circles form a loose triangle in the upper-left corner. The speckled paper and worn ink give the crisp shapes a vintage print texture.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
     }
   ],
   "archived_attempts": [
