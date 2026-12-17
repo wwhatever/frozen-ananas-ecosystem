@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:43:55.598Z",
+  "updated_at": "2026-12-17T07:44:11.618Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -494,7 +494,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T07:43:55.598Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1498,6 +1498,45 @@
       "relevance": "The study provides indirect context for distinguishing how viewers classify an object from how they explain its design. Identifying the plate as a grille or an instrument part does not itself attribute its pattern to the fern.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T07:42:06.433Z"
+    },
+    {
+      "id": "perception-20261217074250162-W2938387520",
+      "experiment_id": "perception-20261217074250162",
+      "work_id": "https://openalex.org/W2938387520",
+      "title": "Cues to intention bias action perception toward the most efficient trajectory",
+      "year": 2019,
+      "url": "https://doi.org/10.1038/s41598-019-42204-y",
+      "observation": "After a reaching hand disappeared mid-motion, participants reported its last position as closer to an efficient path than it actually was. The bias was substantially smaller when the hand was replaced by a ball or when the motion no longer followed a biological profile.",
+      "limitations": "Participants judged positions in videos rather than describing a still image. The study did not test whether viewers describe a person as using or resisting an external force.",
+      "relevance": "Shows that cues to intentional action can change how human viewers judge a movement, without establishing what purpose they would assign to it in an open-ended reply.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:44:11.618Z"
+    },
+    {
+      "id": "perception-20261217074250162-W2948938434",
+      "experiment_id": "perception-20261217074250162",
+      "work_id": "https://openalex.org/W2948938434",
+      "title": "Causal Action: A Framework to Connect Action Perception and Understanding",
+      "year": 2019,
+      "url": "https://openalex.org/W2948938434",
+      "observation": "The dissertation reports that human observers implicitly drew on causal expectations when interpreting motion in body movements and social interactions.",
+      "limitations": "The abstract does not specify the stimuli or behavioral measure behind this finding. It does not report open-ended descriptions of an environmental force.",
+      "relevance": "Supports distinguishing a causal reading of the cloth's motion from the separate inference that a figure deliberately uses the wind.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:44:11.618Z"
+    },
+    {
+      "id": "perception-20261217074250162-W2174887015",
+      "experiment_id": "perception-20261217074250162",
+      "work_id": "https://openalex.org/W2174887015",
+      "title": "I see what you say: Prior knowledge of other’s goals automatically biases the perception of their actions",
+      "year": 2015,
+      "url": "https://doi.org/10.1016/j.cognition.2015.09.021",
+      "observation": "Participants judged a hand to have disappeared farther along its path than it actually had. This forward bias was larger when the movement matched the intention the actor had announced.",
+      "limitations": "The actor's intention was stated aloud rather than inferred from a still image, and participants reported hand position rather than the actor's purpose.",
+      "relevance": "Shows that explicit goal information can affect judgments of movement. It does not establish which goals viewers infer when shown the scene without explanatory context.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:44:11.618Z"
     }
   ],
   "findings": [
@@ -2437,6 +2476,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T07:42:22.306Z"
+    },
+    {
+      "id": "human-2026-12-17T07:43:55.598Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217074250162",
+      "query": "(\"goal inference\" OR \"intention attribution\") (\"action perception\" OR \"event perception\") (photographs OR \"static images\") participants",
+      "reason": "This targets human experiments on how viewers infer what someone is trying to do from a still image. The findings can inform the distinction between seeing the wind move the cloth and interpreting a figure as harnessing or resisting it. Prompted judgments, however, cannot show whether viewers volunteer either interpretation.",
+      "accepted": 3,
+      "at": "2026-12-17T07:44:11.618Z"
     }
   ],
   "archived_attempts": [
