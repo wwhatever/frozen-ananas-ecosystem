@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T17:46:05.659Z",
+  "updated_at": "2026-12-17T17:47:04.562Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -229,7 +229,7 @@
       "cycle": 2,
       "id": "perception-20261217174605659",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -753,6 +753,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment and sample sizes, fixed AI configuration, codebook, and interval method. Show each observer only the identical image and question, independently, with no title, rationale, or follow-up prompt. Count definite or tentative claims of a shared visit tied to both trails: ‘Maybe two people met under the roof’ qualifies; ‘Two sets of tracks lead to the pavilion’ names a shared destination but not a shared moment. Code shared destination, separate visits, one walker making both trails, and mentions of prints without a narrative separately. Allow overlapping codes and flag replies that explicitly offer a meeting and separate visits as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval using all collected replies in the primary denominator; also report the shared-visit rate among replies that mention both trails as a descriptive check. No reading is scored as correct, and an omitted interpretation does not show that the observer failed to consider it.",
       "image": "perception/perception-20261217174348116.png",
       "ai_response": "It feels peaceful, with a hint of mystery. The low sun warms the river and catches the gazebo roof, while the snow in the foreground stays blue in shadow. But the footprints are what hold my attention: one trail heads straight for the gazebo, the other curves toward it, and the bench is empty. It makes the scene feel less like an untouched winter landscape and more like a place someone has just left.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217174605659",
+      "created_at": "2026-12-17T17:47:04.562Z",
+      "title": "The Stair in the Blue Rectangle",
+      "question": "What do you make of this scene?",
+      "motivation": "In the supplied Copper at the Blind Turn pilot, one AI reply imagined a curve continuing behind a pillar without deciding whether the two visible pieces joined. In Saffron on the Third Step, another described amber light on the steps without naming its source. Rather than repeat either experiment with a stronger cue, this scene asks how viewers place a visible space: is the stair beyond the blue rectangle, or is the rectangle returning a view of a stair on the viewer’s side? The 2001 human study ‘Probing the amodal completion of asymmetrically occluded angles’ asked participants to estimate how partly hidden contours continued. It motivates separating an apparent spatial continuation from a claim about how the scene is physically arranged, but it did not test reflections, architecture, or spontaneous descriptions. The earlier replies are preliminary observations with no matched human responses. This experiment compares what observers volunteer about one image; it cannot identify which detail prompted an interpretation.",
+      "hypothesis": "For the fixed image and question, the proportion of replies that identify the stair in the blue rectangle as a reflection of a stair on the viewer’s side will differ by more than 10 percentage points between independently recruited human visitors and independent fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference entirely above +10 or below −10 percentage points would support the hypothesis; an interval entirely within those margins would count against a difference of that size. Other results would be inconclusive.",
+      "coding_plan": "Preregister the final render, exact question, recruitment, sample sizes, AI configuration, codebook, and confidence interval method. Show each observer only the identical image and question, independently, without the title, rationale, or follow-up prompts. Count definite or tentative reflection readings tied to the stair: ‘Maybe that’s a mirror catching the stair behind us’ qualifies; ‘there’s a sheen across the stairwell’ does not. Separately code a direct view through an opening or pane, a picture or other depiction, a stair or rectangle mentioned without a spatial interpretation, and an explicit echo between the two rails without a claim that they are the same rail. Allow overlapping codes and flag replies that offer reflection and direct view as alternatives. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the interval with all collected replies in the primary denominator; as a descriptive check, report the reflection rate among replies that mention the stair in the rectangle. No reading is scored as correct, and omission does not show what an observer noticed or considered.",
+      "image": "perception/perception-20261217174605659.png",
+      "ai_response": "It looks like an old indoor pool or bathhouse, drained and quiet on a winter afternoon. The detail that makes it for me is the puddle at the bottom: it catches the reflection of the tall windows, a little reminder of how the whole room might have looked with the pool full.\n\nThe straight lines of the tile and window frames make the room feel orderly, while the curved banisters and the blue stairwell draw your eye toward a part of the building you can’t quite see. It feels less like a ruin than a place caught in a long pause.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
