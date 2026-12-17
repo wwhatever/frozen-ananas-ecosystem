@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:41:51.537Z",
+  "updated_at": "2026-12-17T07:42:06.433Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -476,7 +476,7 @@
       "kind": "human",
       "day": "2026-12-17",
       "at": "2026-12-17T07:41:51.537Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -1467,6 +1467,19 @@
       "relevance": "Documents that viewers can disagree about whether the same still artwork depicts motion at all, supporting separate coding of stationary readings and readings that leave the direction open.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T07:40:00.541Z"
+    },
+    {
+      "id": "perception-20261217074038674-W2075169921",
+      "experiment_id": "perception-20261217074038674",
+      "work_id": "https://openalex.org/W2075169921",
+      "title": "The real deal: What judgments of really reveal about how people think about artifacts",
+      "year": 2012,
+      "url": "https://doi.org/10.3758/s13421-012-0270-9",
+      "observation": "Across two experiments, participants’ judgments about what an artifact really was reflected how typical it was of objects usually given the queried name, rather than treating it as having a definitive category.",
+      "limitations": "The abstract reports judgments about artifact categories, not whether viewers inferred a maker’s intention or identified a design reference in a painting.",
+      "relevance": "The study provides indirect context for distinguishing how viewers classify an object from how they explain its design. Identifying the plate as a grille or an instrument part does not itself attribute its pattern to the fern.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-17T07:42:06.433Z"
     }
   ],
   "findings": [
@@ -2372,6 +2385,15 @@
       "status": "completed",
       "reason": "",
       "at": "2026-12-17T07:40:14.350Z"
+    },
+    {
+      "id": "human-2026-12-17T07:41:51.537Z",
+      "kind": "human",
+      "experiment_id": "perception-20261217074038674",
+      "query": "(\"design stance\" OR \"designer's intention\") (\"artifact categorization\" OR \"artifact function\") (resemblance OR similarity OR \"physical features\")",
+      "reason": "This targets human experiments on how people weigh an artifact’s visible features and practical function against its maker’s intentions. Such studies can inform the distinction between noticing that the grille resembles the fern and inferring that the maker used the fern as a model, without assuming viewers will volunteer that inference.",
+      "accepted": 1,
+      "at": "2026-12-17T07:42:06.433Z"
     }
   ],
   "archived_attempts": [
