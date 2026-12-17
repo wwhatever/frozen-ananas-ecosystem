@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T07:40:38.674Z",
+  "updated_at": "2026-12-17T07:41:49.165Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -187,7 +187,7 @@
       "cycle": 6,
       "id": "perception-20261217074038674",
       "day": "2026-12-17",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -621,6 +621,21 @@
       "coding_plan": "Preregister the final render, exact question, recruitment plan, sample sizes, AI configuration, and codebook. Show each observer only the identical image and question, independently; withhold the title, prompt, rationale, and coding examples. For the primary code, count replies that raise both directions as alternatives for the same moment, including ordinary shorthand such as ‘I can’t tell if it’s going up or down.’ ‘Maybe they’re lowering it’ names one direction tentatively; ‘the winch can raise or lower it’ describes the equipment without interpreting the moment; and ‘they raised it earlier and are lowering it now’ gives a sequence, not alternatives. Code those separately, along with stationary or paused readings, action without a direction, and no claim about the action. Retain mixed readings rather than forcing replies into one category. Have two coders independently score shuffled replies without source labels, report agreement before adjudication, and report group counts, proportions, and the interval for the difference using all collected replies in the primary denominator. As a descriptive check, report the rate of explicit alternatives among replies that interpret the worker’s action or the disk’s movement. No reading is scored as correct, and an unmentioned alternative does not show that the observer failed to consider it.",
       "image": "perception/perception-20261217073848124.png",
       "ai_response": "It looks like a monumental art installation in a chapel-like hall. The weathered red disc echoes the round skylight above it, but where the skylight opens the room to the sky, the disc hangs low enough to make all that open space feel oppressive.\n\nThe lone figure by the winch makes the scene for me. They give the disc a sense of scale, but they also make it feel like something that could move at any moment. The benches invite you to sit and look; the cables make you wonder how comfortable you’d be doing that.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "human_responses_collected": 0,
+      "status": "awaiting_comparison"
+    },
+    {
+      "id": "perception-20261217074038674",
+      "created_at": "2026-12-17T07:41:49.165Z",
+      "title": "The Fern and the Grille",
+      "question": "What do you make of this scene?",
+      "motivation": "In the reported pilot for The Ridge in the Linen, one AI reply said the sail’s folds echoed the shoreline but did not attribute that likeness to the person repairing the sail. Rather than move the likeness from a fold to a stitched edge, this experiment asks whether viewers credit a nearby natural form as a design reference when the manufactured pattern also makes sense on its own. The grille’s slots could read as a practical arrangement for airflow, a pattern borrowed from the fern, or both. Bloom and Markson’s 1998 study, “Intention and Analogy in Children’s Naming of Pictorial Representations,” examined how intended referents and visual resemblance inform children’s naming of drawings. That work motivates distinguishing resemblance from intention, but it did not test whether viewers infer a maker’s intention from an unfamiliar painting. The sail reply is a single observation with no matched human responses, and the new image cannot isolate which cue prompted any reading.",
+      "hypothesis": "For this fixed image and question, the proportion of replies that suggest the grille’s pattern was deliberately modeled on the pictured fern will differ by more than 10 percentage points between independently recruited human visitors and fresh calls to one fixed AI configuration. No direction is predicted. A 95% confidence interval for the AI-minus-human difference wholly above +10 or below −10 percentage points would support the hypothesis; an interval wholly within those margins would count against a difference of that size. All other results would be inconclusive.",
+      "coding_plan": "Preregister the final image, exact question, recruitment and sample sizes, AI configuration, and codebook. Show each observer only the identical image and question, independently; withhold the title, image prompt, rationale, and examples. Count definite or tentative claims that the depicted fern served as a design reference, regardless of who is credited with the design. ‘Maybe the worker used that frond as a model’ qualifies; ‘the slots look like fern leaves’ records resemblance only. Code generic botanical inspiration, practical function, and a visual echo credited to the painter rather than the maker separately. Allow overlapping codes so a reply can describe the grille as both functional and deliberately fern-inspired, and flag replies that explicitly leave the connection unresolved. Have two coders independently score shuffled replies without source labels and report agreement before adjudication. Report counts, proportions, and the confidence interval with all collected replies in the primary denominator. As a descriptive secondary check, report the attribution rate among replies that mention both the fern and the grille. No reading is scored as correct, and silence about intent does not show that an observer failed to consider it.",
+      "image": "perception/perception-20261217074038674.png",
+      "ai_response": "It feels like a portrait of someone absorbed in his work. A craftsman is hand-filing a slotted brass plate at a scarred wooden bench. The graduated slots make me wonder if it’s part of a musical instrument, though it’s hard to tell from the plate alone.\n\nWhat makes the scene work for me is the contrast between the amber desk lamp and the blue dusk outside. The lamp draws your eye right to his hands, while the rooftops beyond the window give the sense that the rest of the city is winding down. And the fern in the old glass bottle is a lovely touch: amid all that wood and metal, it makes the workshop feel like a place someone enjoys spending time.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "human_responses_collected": 0,
