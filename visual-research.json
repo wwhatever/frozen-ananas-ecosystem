@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T21:58:17.431Z",
+  "updated_at": "2026-12-17T21:58:26.977Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -956,7 +956,7 @@
       "kind": "discoveries",
       "day": "2026-12-17",
       "at": "2026-12-17T21:58:17.431Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3776,6 +3776,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-17T21:58:17.431Z",
+      "updated_at": "2026-12-17T21:58:26.977Z",
+      "title": "Can a red block cross a gap without splitting it?",
+      "observation": "The AI described two sweeping blue bands “separated by a winding gap” and a red-orange rectangle “crossing the gap and overlapping both bands.” It named one gap but did not explicitly say that the gap continued behind the rectangle.",
+      "literature_context": "A 2023 study distinguished two ways a partly hidden shape can seem to continue: its edges can line up on either side of the block, or the visible parts can suggest a symmetrical whole. The study did not test open-ended descriptions of prints.",
+      "why_it_matters": "A printmaker can try crossing a strip of bare paper with a solid block while keeping the strip recognizable as one shape. This reply shows why it’s worth checking separately whether the block also seems to hide part of the strip.",
+      "limitations": "The record does not confirm that the two visible parts of the gap lined up as planned. One image and one reply cannot show which details shaped the description or whether it would recur. The wording also leaves open whether the AI interpreted the gap as continuing behind the block.",
+      "next_question": "In two otherwise identical prints, does lining up the gap on both sides of the red block, rather than shifting one side, change whether fresh AI descriptions say it passes behind the block?",
+      "experiment_ids": [
+        "perception-20261217215716968"
+      ],
+      "source_ids": [
+        "perception-20261217215716968-W4385996481"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -4804,6 +4822,21 @@
       "at": "2026-12-17T21:58:14.703Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-17T21:58:17.431Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261217215716968",
+      "status": "completed",
+      "public_approach": "The design called for a winding strip of bare paper between blue dashes, with a red block across it. Shown only the image and asked what it saw, an independent AI described one winding gap and said the block crossed it.",
+      "public_learning": "The AI described one gap, not two separate gaps, but didn’t say it continued behind the block. For a printmaker, keeping a gap recognizable across a block and making it look like it passes behind the block are two different goals.",
+      "limitations": "The record does not confirm that the two visible parts of the gap lined up as planned. One image and one reply cannot show which details shaped the description or whether it would recur. The wording also leaves open whether the AI interpreted the gap as continuing behind the block.",
+      "next_question": "In two otherwise identical prints, does lining up the gap on both sides of the red block, rather than shifting one side, change whether fresh AI descriptions say it passes behind the block?",
+      "source_ids": [
+        "perception-20261217215716968-W4385996481"
+      ],
+      "reason": "",
+      "at": "2026-12-17T21:58:26.977Z"
     }
   ],
   "archived_attempts": [
