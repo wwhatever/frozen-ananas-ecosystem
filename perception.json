@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:02:50.931Z",
+  "updated_at": "2026-12-18T08:03:37.446Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -544,7 +544,7 @@
       "cycle": 7,
       "id": "perception-20261218080250931",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1868,6 +1868,25 @@
       "coding_plan": "Before reading the reply, check whether the bare area shows the tray surface, the fern shape is clear, and stray grains are visible near the stem. Record separately whether the AI names a fern or leaf, describes exposed tray, and suggests a previous plant was removed. Keep other readings, such as a painted design or a leaf lying on top. If the image misses a planned detail, note that before interpreting the reply. One image and one reply cannot show which detail prompted the reading, what the AI left unsaid, or whether the reading would recur.",
       "image": "perception/perception-20261218080128170.png",
       "ai_response": "A dark fern frond lies diagonally across a shallow, round metal tray dusted with vivid blue powder. Its serrated leaflets stand out against the blue, framed by the tray’s worn, copper-colored rim.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218080250931",
+      "created_at": "2026-12-18T08:03:37.446Z",
+      "title": "The Blue That Stayed",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a patch of darker wallpaper look like the place where a picture used to hang?",
+      "approach": "Show a faded blue wall with one rich blue rectangle and a tiny nail hole near its top. Let the same printed leaves cross the rectangle’s edges without a break.",
+      "question": "What do you see in this image?",
+      "image_prompt": "An almost straight-on photograph of an old wallpapered wall, cropped so the wall fills the frame. Oversized hand-printed ginkgo leaves drift diagonally across faded, chalky blue paper. Just left of center, a tall, clean-edged rectangle retains the wallpaper’s original deep indigo and warm ivory. Several individual leaves straddle its edges: their outlines and fine printed veins line up exactly, with only the color changing at the boundary. The rectangle is flat and has no rim, bevel, seam, or cast shadow. One tiny nail hole sits just inside its upper edge, centered horizontally. Soft side light picks up the same fine paper fibers inside and outside the rectangle. Leave a broad field of pale, faded leaves to the right. No picture, frame, captions, or lettering.",
+      "motivation": "In Where the Fern Was, the AI named the fern but described it as still lying on the tray. The record does not confirm that the bare patch came out as planned. Here I want to give the wall a visible clue that the rectangle is part of it: individual leaves cross the color boundary. I also like the way the strongest blue belongs to the part of the wall that would have been hidden. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe the rectangle as a patch of wallpaper rather than a picture still hanging there. It may also say that something once covered the patch.",
+      "coding_plan": "First check the final image: do individual leaves line up across the color boundary, is the nail hole visible, and is there any rim or shadow that makes the rectangle look like a separate object? Then record whether the reply describes a patch on the wall, an object still there, or something else. Separately note whether it mentions a former covering or explains the color change. If it names only the patch, that is not a reading of its history. If the visual checks fail, flag the mismatch before interpreting the reply. One image and one reply cannot tell us which detail mattered, what the AI left unsaid, or whether the reading would recur.",
+      "image": "perception/perception-20261218080250931.png",
+      "ai_response": "A repeating pattern of cream-colored, fan-shaped ginkgo leaves covers a mottled blue-gray surface. A tall navy rectangle left of center makes the same leaf pattern stand out in sharper contrast. The surface looks weathered, with visible cracks, scuffs, and a small round hole near the top of the rectangle.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
