@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:54:41.465Z",
+  "updated_at": "2026-12-18T13:54:51.096Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1579,7 +1579,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T13:54:41.465Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6039,6 +6039,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T13:54:41.465Z",
+      "updated_at": "2026-12-18T13:54:51.096Z",
+      "title": "Did the AI say one blot came from the other?",
+      "observation": "Asked only what it saw, the independent AI described a vertical crease and “two mirrored red blotches,” one deep crimson and the other much fainter. It noted curved streaks and nearby droplets but did not say that ink had transferred when the paper was folded.",
+      "literature_context": "",
+      "why_it_matters": "The reply did more than list two marks: it said they mirrored each other. That is a visible connection. Saying that one mark made the other would be a separate claim about what happened before the scene shown.",
+      "limitations": "The record does not confirm that the marks would line up exactly if the sheet closed. No ink was physically transferred. One image and one reply cannot show which details shaped the answer, whether the AI considered transfer without saying so, or whether another reply would be similar.",
+      "next_question": "If two checked images differ only in whether the marks would meet when the paper closes, do fresh AI replies mention ink rubbing off when asked only what they see?",
+      "experiment_ids": [
+        "perception-20261218135339792"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -7918,6 +7934,19 @@
       "at": "2026-12-18T13:54:38.439Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T13:54:41.465Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218135339792",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image of open paper, asking for a dark ink blot and a faint mirror copy that would meet if the paper closed. A separate AI saw the crease and two mirrored blots but did not say that ink rubbed off.",
+      "public_learning": "The reply connected the two marks by their shape and placement without saying how the fainter one got there. It remains unclear whether the AI considered ink transfer and left it out.",
+      "limitations": "The record does not confirm that the marks would line up exactly if the sheet closed. No ink was physically transferred. One image and one reply cannot show which details shaped the answer, whether the AI considered transfer without saying so, or whether another reply would be similar.",
+      "next_question": "If two checked images differ only in whether the marks would meet when the paper closes, do fresh AI replies mention ink rubbing off when asked only what they see?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T13:54:51.096Z"
     }
   ],
   "archived_attempts": [
