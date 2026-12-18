@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:02:07.857Z",
+  "updated_at": "2026-12-18T14:02:22.960Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1678,7 +1678,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T14:02:07.857Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4905,6 +4905,45 @@
       "relevance": "It offers a way to describe the two flat-topped rises and the transitions into the dip as parts of one continuous profile, without treating those visible parts as proof of two supports.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T14:01:00.631Z"
+    },
+    {
+      "id": "perception-20261218140119025-W2753142465",
+      "experiment_id": "perception-20261218140119025",
+      "work_id": "https://openalex.org/W2753142465",
+      "title": "Perceptual Grouping of Closed Contours Is Disrupted by the Interpretation of the Scene Layout",
+      "year": 2017,
+      "url": "https://doi.org/10.3389/fnbeh.2017.00164",
+      "observation": "Introducing depth information while preserving the contours’ 2D features disrupted grouping by closure in one experiment. A second experiment found that this disruption reduced visual search efficiency.",
+      "limitations": "The abstract does not report testing cast shadows or whether a closed contour can be traced back to multiple objects.",
+      "relevance": "The composition separates the copper arcs in depth while placing their shadows on one floor plane. This study makes that distinction relevant to the design: a closed outline and the scene layout in which it appears are both worth considering.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:02:22.960Z"
+    },
+    {
+      "id": "perception-20261218140119025-W2148989515",
+      "experiment_id": "perception-20261218140119025",
+      "work_id": "https://openalex.org/W2148989515",
+      "title": "Perceptual grouping model for color natural images",
+      "year": 2007,
+      "url": "https://doi.org/10.1109/icwapr.2007.4420794",
+      "observation": "The computational model uses local cues such as distance and changes in edge orientation to group edges, but treats closure as a property of the whole contour.",
+      "limitations": "The abstract reports good model performance, particularly with gaps or occlusion, but gives no quantitative results and does not address which objects cast a shadow.",
+      "relevance": "This offers a useful distinction for inspecting the image: each of the two joins should be close and smooth, while the complete shadow should form one loop around the empty center.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:02:22.960Z"
+    },
+    {
+      "id": "perception-20261218140119025-W2134394617",
+      "experiment_id": "perception-20261218140119025",
+      "work_id": "https://openalex.org/W2134394617",
+      "title": "A Neural Model of Contour Integration in the Primary Visual Cortex",
+      "year": 1998,
+      "url": "https://doi.org/10.1162/089976698300017557",
+      "observation": "In the authors’ cortical model, edge responses along smooth contours were selectively amplified. The model showed stronger contour enhancement and synchrony as smoothness, length, and closure increased.",
+      "limitations": "These are results from a model of contour integration, not a study of cast-shadow attribution or of this composition.",
+      "relevance": "The model gives a rationale for checking whether the two projected arcs meet without visible kinks, rather than checking only whether their tips touch.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:02:22.960Z"
     }
   ],
   "findings": [
@@ -8399,6 +8438,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T14:01:14.591Z"
+    },
+    {
+      "id": "literature-2026-12-18T14:02:07.857Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218140119025",
+      "query": "(\"contour integration\" OR \"perceptual grouping\") \"contour closure\" (\"good continuation\" OR \"closed contours\")",
+      "reason": "Research on contour closure can put the reported single oval in context: the suspended copper arcs remain visibly separate, but their shadows enclose one empty center. A follow-up composition could leave a hairline gap at one shadow join and keep the other aligned, exploring whether the oval still reads as one ring.",
+      "accepted": 3,
+      "at": "2026-12-18T14:02:22.960Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
