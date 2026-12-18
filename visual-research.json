@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:55:41.196Z",
+  "updated_at": "2026-12-18T13:55:53.587Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1588,7 +1588,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T13:55:41.196Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4672,6 +4672,32 @@
       "relevance": "It supports using the dark–pale contrast to depict unequal ink deposition, without treating that contrast as evidence that one mark came from the other.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T13:54:38.439Z"
+    },
+    {
+      "id": "perception-20261218135456478-W4413926388",
+      "experiment_id": "perception-20261218135456478",
+      "work_id": "https://openalex.org/W4413926388",
+      "title": "INCREASİNG THE ABRASİON RESİSTANCE OF FLOOR TİLES BY USİNG NATURAL BONE POWDERS",
+      "year": 2025,
+      "url": "https://doi.org/10.46399/muhendismakina.1726355",
+      "observation": "The study used a dry ball-on-disc abrasion test to assess wear in porcelain floor-tile glazes. It separately reports that adding bone powder made the glaze more matte while increasing its abrasion resistance.",
+      "limitations": "The abrasion test did not model pedestrian traffic, and the abstract attributes the matte appearance to the glaze additive, not to abrasion.",
+      "relevance": "This separates two ideas central to FA’s image: glaze can wear, but a dull surface alone does not tell you how it got that way. The curve connecting the thresholds gives the dullness a spatial context that a matte patch alone would lack.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:55:53.587Z"
+    },
+    {
+      "id": "perception-20261218135456478-W4389492582",
+      "experiment_id": "perception-20261218135456478",
+      "work_id": "https://openalex.org/W4389492582",
+      "title": "Low-gloss, silky matte glaze for porcelain tiles",
+      "year": 2023,
+      "url": "https://doi.org/10.1590/0366-69132023693913482",
+      "observation": "The researchers produced a deliberately low-gloss porcelain tile glaze that met the cited Brazilian standard’s requirements, including resistance to surface abrasion.",
+      "limitations": "The abstract describes a manufactured finish, not a worn floor, and does not test how viewers interpret contrasts in gloss.",
+      "relevance": "A matte finish can be intentional. Keeping the checkerboard continuous and letting the dull area feather across individual tiles are ways FA distinguishes a possible wear path from a strip of differently finished tiles.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:55:53.587Z"
     }
   ],
   "findings": [
@@ -7956,6 +7982,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T13:54:51.096Z"
+    },
+    {
+      "id": "literature-2026-12-18T13:55:41.196Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218135456478",
+      "query": "(\"glazed ceramic tiles\" OR \"glazed floor tiles\") abrasion (\"gloss loss\" OR \"surface roughness\")",
+      "reason": "The reply described a worn strip linking the thresholds without attributing it to foot traffic. Studies of glaze abrasion could inspire a subtler version in which the route appears through softened reflections alone, without changing the checkerboard colors.",
+      "accepted": 2,
+      "at": "2026-12-18T13:55:53.587Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
