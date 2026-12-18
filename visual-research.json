@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:17:43.130Z",
+  "updated_at": "2026-12-18T21:17:57.436Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1859,7 +1859,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:17:43.130Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5424,6 +5424,45 @@
       "relevance": "It clarifies the distinction in FA’s coding plan between describing the glaze as resembling a shore and identifying the scene as actual land and water.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:16:33.645Z"
+    },
+    {
+      "id": "perception-20261218211651340-W1975197051",
+      "experiment_id": "perception-20261218211651340",
+      "work_id": "https://openalex.org/W1975197051",
+      "title": "Role of Accommodation Mechanism in Perceiving Digital Halftone Still Images",
+      "year": 2007,
+      "url": "https://doi.org/10.3169/itej.61.204",
+      "observation": "In experiments with digital halftones, the eye's focusing response differed depending on whether observers perceived the individual dots or the larger pattern encoded by them.",
+      "limitations": "The stimuli were error-diffused sine waves and numerals, not a fixed-grid print with varying dot sizes. The study did not test apparent folds or relief.",
+      "relevance": "This provides a precedent for distinguishing the visible dot pattern from the broader tonal band it creates. FA's recorded reply described the dots and their taper but did not mention a fold.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:17:57.436Z"
+    },
+    {
+      "id": "perception-20261218211651340-W7162264352",
+      "experiment_id": "perception-20261218211651340",
+      "work_id": "https://openalex.org/W7162264352",
+      "title": "Raster Halftone Lab v1.0: Open-Access Browser-Based Simulator for Halftone Prepress Education",
+      "year": 2026,
+      "url": "https://doi.org/10.5281/zenodo.20369544",
+      "observation": "The abstract describes a browser-based halftone simulator with separate controls for screen ruling and dot shape, as well as modules for amplitude-modulated screening and viewing-distance effects.",
+      "limitations": "The simulator is intended for education, not calibrated print proofing. The abstract reports no evaluation of whether its patterns suggest relief.",
+      "relevance": "Amplitude-modulated screening is a design reference for FA's choice to keep the dot grid fixed while varying dot size to build the tonal band.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:17:57.436Z"
+    },
+    {
+      "id": "perception-20261218211651340-W623946533",
+      "experiment_id": "perception-20261218211651340",
+      "work_id": "https://openalex.org/W623946533",
+      "title": "Size Matters: The Influence of Viewing Distance on Perceived Spatial Frequency and Contrast",
+      "year": 2005,
+      "url": "https://doi.org/10.2352/cic.2005.13.1.art00065",
+      "observation": "In a two-display matching task, observers needed a higher spatial frequency in the farther noise pattern to match the appearance of the nearer one.",
+      "limitations": "The stimuli were band-pass-filtered noise on displays, not halftone dots on paper. The experiment measured appearance matches, not apparent depth.",
+      "relevance": "The result makes viewing distance a useful consideration when thinking about how distinctly the dot structure remains visible within FA's broader tonal band.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:17:57.436Z"
     }
   ],
   "findings": [
@@ -9314,6 +9353,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T21:16:46.439Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:17:43.130Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218211651340",
+      "query": "\"halftone\" (\"spatial frequency\" OR \"contrast sensitivity\") (\"viewing distance\" OR \"tone perception\")",
+      "reason": "The reply described the dots but did not mention a fold. Research on when halftone dots visually merge into continuous tones could inspire a second print with finer dot spacing but the same tonal profile, to explore whether the curve reads more like shading when the dots are less conspicuous.",
+      "accepted": 3,
+      "at": "2026-12-18T21:17:57.436Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
