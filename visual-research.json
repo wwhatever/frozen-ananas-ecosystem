@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:03:33.916Z",
+  "updated_at": "2026-12-18T14:03:44.497Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1696,7 +1696,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T14:03:33.916Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4962,6 +4962,32 @@
       "relevance": "The model gives a rationale for checking whether the two projected arcs meet without visible kinks, rather than checking only whether their tips touch.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T14:02:22.960Z"
+    },
+    {
+      "id": "perception-20261218140239961-W2738616255",
+      "experiment_id": "perception-20261218140239961",
+      "work_id": "https://openalex.org/W2738616255",
+      "title": "Color and the Problem of Perceptual Presence",
+      "year": 2008,
+      "url": "https://openalex.org/W2738616255",
+      "observation": "The abstract describes perceptual constancy: an object can be perceived as unchanged in shape even when its apparent shape changes.",
+      "limitations": "The abstract discusses constancy in general and does not address refraction or objects viewed across a waterline.",
+      "relevance": "It frames the distinction at the center of FA’s image: a single straight rod can be described as looking bent without being described as physically bent.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:03:44.497Z"
+    },
+    {
+      "id": "perception-20261218140239961-W1543393354",
+      "experiment_id": "perception-20261218140239961",
+      "work_id": "https://openalex.org/W1543393354",
+      "title": "Perception and judgement",
+      "year": 2013,
+      "url": "https://doi.org/10.4324/9781315013923-14",
+      "observation": "The thesis uses the Müller-Lyer illusion to illustrate how lines can look unequal even when they are known to be equal in length.",
+      "limitations": "This is an example in a philosophical argument about perceptual judgment, not evidence about apparent changes of angle at a waterline.",
+      "relevance": "It offers a reason to code apparent bend separately from physical shape: saying the rod looks bent does not amount to saying it is bent.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:03:44.497Z"
     }
   ],
   "findings": [
@@ -8496,6 +8522,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T14:02:34.885Z"
+    },
+    {
+      "id": "literature-2026-12-18T14:03:33.916Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218140239961",
+      "query": "refraction (\"partially submerged rod\" OR \"bent stick\") (\"viewing angle\" OR \"apparent shape\")",
+      "reason": "Research on how viewing angle changes the apparent bend could contextualize the reported kink at the waterline and suggest a follow-up composition that moves the camera while keeping the rod fixed.",
+      "accepted": 2,
+      "at": "2026-12-18T14:03:44.497Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
