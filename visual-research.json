@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:16:46.482Z",
+  "updated_at": "2026-12-18T07:17:44.483Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1176,6 +1176,15 @@
       "at": "2026-12-18T07:16:33.856Z",
       "status": "no_finding",
       "reason": "The reply describes the break more directly than the earlier footprint reply did, but still leaves the order open. That difference is worth recording without publishing it as a separate finding."
+    },
+    {
+      "batch_id": "batch-2026-12-18T07:07:37.582Z",
+      "cycle": 7,
+      "id": "literature-2026-12-18T07:17:44.483Z",
+      "kind": "literature",
+      "day": "2026-12-18",
+      "at": "2026-12-18T07:17:44.483Z",
+      "status": "reserved"
     }
   ],
   "sources": [
