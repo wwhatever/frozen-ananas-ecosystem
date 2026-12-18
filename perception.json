@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:02:47.156Z",
+  "updated_at": "2026-12-18T09:03:28.446Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -593,7 +593,7 @@
       "cycle": 4,
       "id": "perception-20261218090247156",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2050,6 +2050,25 @@
       "coding_plan": "Check the finished print for three separate crossings, the planned over-under order, and any added shading. In the reply, record separately whether the AI names a weave, describes any local crossings, or only lists flat bands and shapes. If it describes the crossings without naming a weave, the reply supports local layering but leaves the overall reading open. One image and one reply cannot show which detail shaped the answer, whether an unmentioned reading occurred, or whether the wording would recur.",
       "image": "perception/perception-20261218090133566.png",
       "ai_response": "It’s an abstract geometric design on a textured cream background. A golden-yellow diagonal runs from upper left to lower right, a red-orange diagonal runs from lower left to upper right, and a deep blue stripe runs horizontally across the middle. The three bands meet around a small, downward-pointing cream triangle.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218090247156",
+      "created_at": "2026-12-18T09:03:28.446Z",
+      "title": "A Shadow with Holes",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can two flat shapes make one look like it’s floating above the other?",
+      "approach": "Print a yellow disk with a bite missing and three small holes. Repeat its outline in plum, shifted down and right, so the bite and holes line up with the shift. Keep both colors flat.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Make a spare, portrait-format screenprint on warm ivory paper, seen straight on. Near the upper left of center, print a large acid-yellow disk with a clean semicircular bite in its upper-right edge and three unequal round holes arranged in a gentle arc. Behind it, print an exact deep-plum copy, including the bite and all three holes, shifted diagonally down and right by about a third of the disk’s width. Draw the yellow ink over the plum wherever the solid shapes overlap, but let the underlying plum or bare paper show through the yellow holes as the geometry dictates. Leave enough of the lower copy exposed to show its matching bite and at least one hole. Use crisp edges, matte ink, and a faint paper grain. Let the two shapes sit in a generous field of ivory, with more breathing room below. No gradients, bevels, lighting effects, extra shadows, captions, or lettering.",
+      "motivation": "In Over, Under, Around, the AI named the three bands but didn’t say which passed over which. The record doesn’t confirm that the planned crossings came out correctly. I want to keep exploring depth in flat ink, but give the whole shape one clear relationship to another. I like the idea that a shadow might give itself away by repeating not just the disk, but the bits missing from it. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a yellow disk floating above the paper and call the plum shape its shadow, even though both shapes have equally sharp edges and flat color.",
+      "coding_plan": "Before showing the image, check that the two outlines match, the shift is consistent, the lower bite and at least one lower hole remain visible, and no extra shading was added. Record separately whether the reply describes two shapes, calls the plum shape a shadow, or says the yellow disk is raised or floating. Naming a shadow without mentioning height would fit only part of the expectation. One image and one reply can’t tell us which detail mattered or whether the description would recur. An unmentioned reading is not a ruled-out reading.",
+      "image": "perception/perception-20261218090247156.png",
+      "ai_response": "Two overlapping, cookie-like circles sit on a textured cream background. The bright yellow circle is in front and to the upper left of the dark purple one. Both have a rounded, bite-like notch at the upper right and a diagonal row of three smaller circles that decrease in size.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
