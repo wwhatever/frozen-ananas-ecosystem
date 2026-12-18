@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:51:26.749Z",
+  "updated_at": "2026-12-18T15:52:14.552Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -698,7 +698,7 @@
       "cycle": 3,
       "id": "perception-20261218155126749",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2440,6 +2440,25 @@
       "coding_plan": "First check whether the finished image shows one round outline from the chosen view, with visible step edges crossing its interior. Give the independent AI only the final image and the neutral question. Record whether it describes one circle, separate patches, or another shape, and whether it reads the pale area as bare stone, an object, or light. If the outline fails to line up, note that before interpreting the reply. One image and one reply cannot show which details shaped the description, what the observer noticed but did not mention, or whether the reading would recur.",
       "image": "perception/perception-20261218154958850.png",
       "ai_response": "A close-up of rough, red-painted steps with a large cream-colored circle spanning the treads and risers. From this angle, the separate painted sections line up to form one circle.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218155126749",
+      "created_at": "2026-12-18T15:52:14.552Z",
+      "title": "Half a Diamond in the Air",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a bent strip of metal and its reflection look like one closed shape?",
+      "approach": "Stand a brass strip like a peaked roof with both ends touching still water. Frame it low so its reflection completes a diamond. Keep the brass bright above the water and muted below.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square fine-art photograph of a shallow reflecting pool in a quiet courtyard lined with smoky plum stone. At the center, a single slender strip of hammered brass rises from the water at left, bends at one crisp high point, and slopes back down to touch the water at right. It has no crossbar and no extra supports. Shoot from a low, nearly straight-on viewpoint so the dark teal water mirrors the two sloping sides, joining them exactly at the contact points and closing a hollow diamond. Make the upper brass gleam in a narrow wash of late sunlight; let the reflection be dimmer and cooler but still clear all the way to its lower point. A few fine ripple arcs catch the light off to one side without crossing the diamond. Leave generous dark space around the shape, with the rough stone softly out of focus. No people, captions, or lettering.",
+      "motivation": "In The Circle Goes Upstairs, the independent AI described one circle across several stair surfaces, but called the pale areas painted rather than bare. That makes me want to keep two parts of the description separate: what shape the AI names and what it says the shape is made of. Here the outline closes even though half of it is only a reflection. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe a diamond or a similar closed shape while still saying that its lower half is a reflection, not another piece of metal.",
+      "coding_plan": "First check the finished image for two clear joins at the water and a visible lower point. Then record whether the reply names a closed shape and, separately, whether it identifies the lower half as a reflection. A reply that describes only the brass and its reflection would leave the closed shape unreported, not prove it went unnoticed. If the joins are missing, note that the image did not match the plan. One image and one reply cannot show which details shaped the answer or whether the reading would recur.",
+      "image": "perception/perception-20261218155126749.png",
+      "ai_response": "Two gold-colored metal bars meet at a peak above a dark reflecting pool. Their reflection completes a diamond shape on the water. Behind them are textured stone walls and a small tree, with warm sunlight catching the metal and the ripples on the right.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
