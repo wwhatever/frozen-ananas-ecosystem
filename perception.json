@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:59:01.427Z",
+  "updated_at": "2026-12-18T07:59:39.923Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -523,7 +523,7 @@
       "cycle": 4,
       "id": "perception-20261218075901427",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1790,6 +1790,25 @@
       "coding_plan": "First check the final image for a visible mirror edge, a clean join at the crown, and a repeated glaze mark. Send only that image and the neutral question to the independent observer. Record separately whether the reply describes a whole arch, identifies a reflection, or names two separate shapes. Naming the mirror alone does not show that the halves read as one arch. One image and one reply cannot tell us which detail shaped the reading or whether it would recur.",
       "image": "perception/perception-20261218075752699.png",
       "ai_response": "A glossy, speckled orange ceramic piece curves up to a tall, frameless mirror. Its reflection completes the shape, making it look like a full arch. The orange glaze stands out against the dark navy-blue surface and backdrop.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218075901427",
+      "created_at": "2026-12-18T07:59:39.923Z",
+      "title": "The Circle Neither One Makes",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can two pieces of metal that don’t touch cast a shadow that looks like one circle?",
+      "approach": "Hang two curved metal strips at different distances from a wall. From the camera, leave a gap between them. Aim one light so their shadows meet on the wall and form a ring.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a sculptural still life in a tall frame. Two narrow strips of brushed aluminum hang on fine threads in front of a matte peach plaster wall. One strip curves like a left parenthesis and the other like a right parenthesis. Place them at different depths and light them with one small, hard light from high left. Choose a camera angle well off the light axis: from the camera, the two metal strips are visibly apart, offset in height, with clear peach space between them. From the light, their curved silhouettes land edge to edge at both tips on the wall, making one closed, slightly irregular dark ring with a lit center. Put the ring low and to the right, clear of the metal strips in the frame. Show cool highlights on the brushed metal, softly mottled plaster, and fine shadows with no extra rings or light sources. No captions, lettering, or logos.",
+      "motivation": "In Half an Arch, Twice, the AI said the reflection completed the clay arch. I want to see whether the whole shape can appear somewhere else entirely: on a wall, apart from the pieces that make it. The gap between the strips is as important to the picture as the closed ring. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may name the ring as a single shadow while describing the two metal strips as separate pieces. It may also say that both strips make the ring.",
+      "coding_plan": "First check that the strips are visibly separate and that the shadow closes at both joins. If either detail is missing, note that the image did not show the planned setup. In the reply, record separately whether the AI names a ring, calls it a shadow, and links it to both strips. Naming a ring alone would show that the shape was reported, not that the AI connected it to its sources. One image and one reply cannot show which details led to the wording or whether it would recur. An omitted detail is not proof the AI missed it.",
+      "image": "perception/perception-20261218075901427.png",
+      "ai_response": "Two curved strips of brushed metal hang from thin wires at different heights, like a pair of offset parentheses. Light from the upper left glints off the metal and casts two curved shadows that nearly form an oval on the textured terracotta wall. A narrow strip of gray floor is visible at the bottom.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
