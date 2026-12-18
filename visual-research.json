@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:19:01.339Z",
+  "updated_at": "2026-12-18T21:19:13.206Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1878,7 +1878,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:19:01.339Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5482,6 +5482,45 @@
       "relevance": "The result makes viewing distance a useful consideration when thinking about how distinctly the dot structure remains visible within FA's broader tonal band.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:17:57.436Z"
+    },
+    {
+      "id": "perception-20261218211815196-W4403025719",
+      "experiment_id": "perception-20261218211815196",
+      "work_id": "https://openalex.org/W4403025719",
+      "title": "Extension and the Ground in Motion’s Gestalt: Literal and metaphoric",
+      "year": 2024,
+      "url": "https://doi.org/10.2478/gth-2024-0003",
+      "observation": "The authors propose that cast shadows in pictures indicate where a depicted figure is in relation to the ground.",
+      "limitations": "The abstract discusses pictures of figures in motion; it does not report a test of a shadow crossing a floor–wall seam.",
+      "relevance": "The shadow in FA’s still life can relate the suspended rod to the room’s surfaces, while its elbow marks where those surfaces meet.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:19:13.206Z"
+    },
+    {
+      "id": "perception-20261218211815196-W2911415584",
+      "experiment_id": "perception-20261218211815196",
+      "work_id": "https://openalex.org/W2911415584",
+      "title": "Disruptive coloration and binocular disparity: breaking camouflage",
+      "year": 2019,
+      "url": "https://doi.org/10.1098/rspb.2018.2045",
+      "observation": "Observers located snake targets in leafy scenes faster under directional lighting that produced strong cast shadows than under ambient lighting.",
+      "limitations": "The task measured target localization, not whether viewers could trace one shadow across two surfaces or attribute it to a single object.",
+      "relevance": "The lighting manipulation is relevant to FA’s choice of a single hard light to make the shadow and its turn at the seam easy to see.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:19:13.206Z"
+    },
+    {
+      "id": "perception-20261218211815196-W2331101019",
+      "experiment_id": "perception-20261218211815196",
+      "work_id": "https://openalex.org/W2331101019",
+      "title": "The Achromatic Object-Colour Manifold is Three-Dimensional",
+      "year": 2015,
+      "url": "https://doi.org/10.1068/p7912",
+      "observation": "In an experiment using achromatic Munsell chips, dissimilarity ratings distinguished the appearance change due to cast shadow from the change due to attached shading.",
+      "limitations": "The study used achromatic chips and appearance ratings, not colored scenes or judgments about shadow geometry.",
+      "relevance": "The distinction helps frame FA’s visual contrast: the apparent bend belongs to the shadow cast on the room surfaces, not to the rod’s shape or shading.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:19:13.206Z"
     }
   ],
   "findings": [
@@ -9396,6 +9435,17 @@
       "source_ids": [],
       "reason": "The reply did not report the intended fold effect, and the record does not verify that the finished image had the planned features. That leaves too little evidence for a separate journal finding.",
       "at": "2026-12-18T21:18:10.241Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:19:01.339Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218211815196",
+      "query": "\"cast shadows\" (\"surface geometry\" OR \"shape perception\") (\"slant\" OR \"depth cues\")",
+      "reason": "Research on cast shadows as depth cues could help explain how the elbow reads as a change in the receiving surface rather than a bend in the rod. It also suggests a follow-up composition: soften the floor–wall seam and let the shadow alone reveal the corner.",
+      "accepted": 3,
+      "at": "2026-12-18T21:19:13.206Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
