@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:17:44.483Z",
+  "updated_at": "2026-12-18T07:17:53.745Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1184,7 +1184,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:17:44.483Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3566,6 +3566,19 @@
       "relevance": "Subtractive reuse is a close analogy for what FA wants the image to convey. The recorded reply says the scrape interrupts the fern imprint, but does not explicitly say that it removed part of an earlier mark.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:16:31.268Z"
+    },
+    {
+      "id": "perception-20261218071650476-W2165087402",
+      "experiment_id": "perception-20261218071650476",
+      "work_id": "https://openalex.org/W2165087402",
+      "title": "Marvels of illusion: illusion and perception in the art of Salvador Dali",
+      "year": 2015,
+      "url": "https://doi.org/10.3389/fnhum.2015.00496",
+      "observation": "The review describes how Salvador Dalí used visual illusions to challenge viewers’ perceptions of reality and encourage them to look beyond what is immediately visible.",
+      "limitations": "The abstract describes an exhibition-focused review. It does not report evidence about mirrored marks, fold lines, or how viewers infer pigment transfer.",
+      "relevance": "The review offers an artistic precedent for the distinction FA explores: the crease and mirrored marks are visible, while the earlier act of folding and transferring pigment is inferred.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:17:53.745Z"
     }
   ],
   "findings": [
@@ -5950,6 +5963,17 @@
       "source_ids": [],
       "reason": "The reply describes the break more directly than the earlier footprint reply did, but still leaves the order open. That difference is worth recording without publishing it as a separate finding.",
       "at": "2026-12-18T07:16:46.482Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:17:44.483Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218071650476",
+      "query": "(decalcomania OR \"folded monotype\") (\"folded paper\" OR \"contact printing\") (\"paint transfer\" OR texture)",
+      "reason": "Research on decalcomania can put the description of the pale mirror mark as transferred paint in the context of an actual printmaking practice. It also suggests a follow-up: keep the fold and mirrored placement fixed, but vary how patchy the lighter mark is to see whether it still reads as a contact print.",
+      "accepted": 1,
+      "at": "2026-12-18T07:17:53.745Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
