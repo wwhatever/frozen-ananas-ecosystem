@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T11:00:02.847Z",
+  "updated_at": "2026-12-18T11:00:21.025Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1534,7 +1534,7 @@
       "kind": "human",
       "day": "2026-12-18",
       "at": "2026-12-18T11:00:02.847Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4501,6 +4501,45 @@
       "relevance": "The distinction clarifies FA's ambiguity: the same bent lines can suggest a change in the printed surface or a clear object above it. The recorded reply describes the former.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T09:04:57.647Z"
+    },
+    {
+      "id": "perception-20261218090513681-W3155764887",
+      "experiment_id": "perception-20261218090513681",
+      "work_id": "https://openalex.org/W3155764887",
+      "title": "Task set and instructions influence the weight of figural priors: A psychophysical study with extremal edges and familiar configuration",
+      "year": 2021,
+      "url": "https://doi.org/10.3758/s13414-021-02282-5",
+      "observation": "In human figure–ground experiments, telling participants that familiar shapes might be present increased how often they saw the familiar side of a border as the figure, although edges that cued relative depth remained the stronger influence.",
+      "limitations": "Participants judged which side looked shaped or nearer in two-region displays. They were not asked to describe an image freely or infer how a shape was made.",
+      "relevance": "The instruction effect helps explain why a neutral question is useful when testing whether viewers spontaneously name a fern shape.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T11:00:21.025Z"
+    },
+    {
+      "id": "perception-20261218090513681-W2148293195",
+      "experiment_id": "perception-20261218090513681",
+      "work_id": "https://openalex.org/W2148293195",
+      "title": "Edge-region grouping in figure-ground organization and depth perception.",
+      "year": 2008,
+      "url": "https://doi.org/10.1037/a0012729",
+      "observation": "Across six experiments, the side that grouped more strongly with a shared edge tended to appear nearer and to be seen as the figure. In a seventh experiment, participants' explicit grouping ratings were strongly correlated with the size of these effects for the same displays.",
+      "limitations": "The experiments concern perceived depth and figure–ground assignment, not whether viewers interpret a powder boundary as evidence that an object was removed.",
+      "relevance": "The findings make it useful to note whether viewers visually associate the powder grains along the boundary with the bare patch or with the surrounding dust.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T11:00:21.025Z"
+    },
+    {
+      "id": "perception-20261218090513681-W774717898",
+      "experiment_id": "perception-20261218090513681",
+      "work_id": "https://openalex.org/W774717898",
+      "title": "Electrophysiological Correlates of the Influences of Past Experience on Conscious and Unconscious Figure-Ground Perception",
+      "year": 2007,
+      "url": "https://openalex.org/W774717898",
+      "observation": "Human observers accurately categorized briefly presented, masked silhouettes as novel even when the outer edges suggested familiar objects. Their responses were faster for those silhouettes than for controls whose outer edges suggested novel shapes, despite no demonstrated awareness of the familiar shapes in that task.",
+      "limitations": "The task used brief, masked presentations and category judgments rather than open-ended descriptions. The response-time difference does not show that observers could name the familiar shapes.",
+      "relevance": "The result illustrates why an explicit shape name and other evidence of sensitivity to a familiar contour should be treated as separate observations.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T11:00:21.025Z"
     }
   ],
   "findings": [
@@ -7655,6 +7694,15 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T09:05:09.662Z"
+    },
+    {
+      "id": "human-2026-12-18T11:00:02.847Z",
+      "kind": "human",
+      "experiment_id": "perception-20261218090513681",
+      "query": "\"figure-ground assignment\" \"object recognition\" (\"shape familiarity\" OR \"familiar configuration\") human psychophysics",
+      "reason": "Human studies of figure–ground perception can help distinguish recognizing a fern-shaped patch from interpreting it as a trace left by a fern. A follow-up could keep the silhouette fixed and vary only the powder buildup along its edges, then score shape naming and reports of a removed object separately.",
+      "accepted": 3,
+      "at": "2026-12-18T11:00:21.025Z"
     }
   ],
   "archived_attempts": [
