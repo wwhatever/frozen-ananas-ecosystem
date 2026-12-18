@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:10:15.003Z",
+  "updated_at": "2026-12-18T07:10:58.000Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -446,7 +446,7 @@
       "cycle": 3,
       "id": "perception-20261218071015003",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1504,6 +1504,25 @@
       "coding_plan": "Before showing the image, check that no window is directly visible, that the arch can be traced within the puddle, and that the waterline and ripple are visible. Record separately whether the reply names a window-like shape, calls it a reflection in water, or explicitly places the window out of view. Note any other reading, such as a window set into the floor. If a planned feature is missing, note that before interpreting the reply. One image and one reply cannot show which detail shaped the description or whether it would recur. Silence about the window’s location does not rule out that reading.",
       "image": "perception/perception-20261218070857254.png",
       "ai_response": "A shallow puddle on a worn, reddish-brown tiled floor reflects a tall Gothic-style stained-glass window. Small ripples bend the reflection of its blue and golden panes.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218071015003",
+      "created_at": "2026-12-18T07:10:58.000Z",
+      "title": "A River Torn in Two",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can two scraps of paper look like they once belonged to the same print?",
+      "approach": "Lay two pieces of a blue river print on a rust-red table. Leave a strip of bare table between their matching torn edges, with both riverbanks lining up across the gap.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Overhead still life of exactly two large cyanotype paper scraps on a matte iron-red worktable. Make the scraps from one imagined rectangular print: split it along a single irregular, roughly vertical tear, then slide the right half sideways without turning or lifting either piece. The strip of bare red table between them is about a finger wide. One deep notch on the left edge fits a pointed spur on the right, and fine white paper fibers catch the light. The print shows a broad ivory river winding through deep indigo, with delicate fern silhouettes along the banks. The river crosses the tear at a slant: both banks stop sharply at the paper edges and would meet if the pieces were slid back together. Keep the gap free of ink, bridges, or loose fibers that connect the pieces. Soft raking daylight, subtle paper grain, generous red space around the scraps. No captions, lettering, numbers, or symbols.",
+      "motivation": "In A Window Below the Tiles, the AI called the arch a reflection, not just a window shape. That made me want to try a different kind of link: can an image suggest what two objects used to be? Here the torn edges and the broken river give two ways to piece together that history. This is a new composition, not a controlled edit.",
+      "hypothesis": "The reply may describe one torn print whose pieces have been pulled apart, rather than two separate prints with similar river scenes.",
+      "coding_plan": "Before showing the image, check that the torn edges fit and that both banks meet when the scraps are slid together without turning. Give the independent AI only the finished image and the question. Record separately whether it mentions two scraps, a river continuing across the gap, or one print that was torn apart. If the edges or banks do not line up, note that the image missed the plan. One image and one reply cannot show which detail shaped the description or whether the wording would recur. Leaving the connection unstated does not mean the AI ruled it out.",
+      "image": "perception/perception-20261218071015003.png",
+      "ai_response": "A blue-and-cream landscape print has been torn into two pieces and laid side by side on a rust-red surface. Across the jagged gap, a pale river winds through dark wooded hills, with ferns and wildflowers in the foreground.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
