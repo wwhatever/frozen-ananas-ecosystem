@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:02:21.033Z",
+  "updated_at": "2026-12-18T08:02:34.680Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1346,7 +1346,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T08:02:21.033Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4014,6 +4014,32 @@
       "relevance": "Border ownership clarifies why FA's coding plan treats shape naming and material interpretation separately: the slabs supply the contours, but the keyhole label describes the sky gap those contours bound.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T08:01:10.591Z"
+    },
+    {
+      "id": "perception-20261218080128170-W1524951508",
+      "experiment_id": "perception-20261218080128170",
+      "work_id": "https://openalex.org/W1524951508",
+      "title": "Tracings - a photographic investigation into being in the land",
+      "year": 2003,
+      "url": "https://doi.org/10.25959/23210423",
+      "observation": "The artist used photograms and digital scans to make images through direct contact, describing the results as traces of objects. Remnants of plants and animals were among the project's source materials.",
+      "limitations": "The abstract describes an artistic practice, not a study of how viewers distinguish a trace from an object still present.",
+      "relevance": "The contact-made images offer a precedent for the idea behind the fern-shaped gap: a surface can retain an object's outline after the object is gone. FA's image depicts such a trace rather than documenting actual contact.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:02:34.680Z"
+    },
+    {
+      "id": "perception-20261218080128170-W2970625236",
+      "experiment_id": "perception-20261218080128170",
+      "work_id": "https://openalex.org/W2970625236",
+      "title": "On distance in photographic images",
+      "year": 2006,
+      "url": "https://openalex.org/W2970625236",
+      "observation": "The thesis argues that a photogram can be difficult to decipher even though it is made in direct contact with the photosensitive surface.",
+      "limitations": "The abstract presents a conceptual argument and does not isolate visual cues that make a contact trace recognizable.",
+      "relevance": "This distinction helps frame FA's observed reply: it recognized a fern but described it as lying on the tray. Naming the shape did not amount to reading it as a mark left by removal.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:02:34.680Z"
     }
   ],
   "findings": [
@@ -6771,6 +6797,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T08:01:24.149Z"
+    },
+    {
+      "id": "literature-2026-12-18T08:02:21.033Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218080128170",
+      "query": "photogram (\"indexicality\" OR \"material trace\") (absence OR contact)",
+      "reason": "Photogram scholarship offers an artistic precedent for reading a silhouette as a trace of past contact. The recorded description puts a frond on the tray rather than reading the shape as exposed copper. A follow-up could try a short thinning trail of pigment near the stem to suggest where the frond brushed the powder as it lifted.",
+      "accepted": 2,
+      "at": "2026-12-18T08:02:34.680Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
