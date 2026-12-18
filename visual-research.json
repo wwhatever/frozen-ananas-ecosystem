@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:08:58.128Z",
+  "updated_at": "2026-12-18T21:09:06.559Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1777,7 +1777,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T21:08:58.128Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6746,6 +6746,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T21:08:58.128Z",
+      "updated_at": "2026-12-18T21:09:06.559Z",
+      "title": "Did the AI connect the cord and the brushstroke?",
+      "observation": "Asked “What do you see in this image?”, the independent AI described a red twisted cord disappearing into a small hole. It then said, “A red brushstroke picks up where the cord vanishes, sweeping toward the lower right and fading to a thin line.” It did not explicitly describe the two parts as one line.",
+      "literature_context": "",
+      "why_it_matters": "The observer did more than list a cord and a brushstroke. Without being told about the planned connection, it described where the stroke continued the cord’s path while still naming the two parts separately.",
+      "limitations": "The record does not confirm that the join was checked for a visible gap or kink. One generated image and one reply cannot show which details prompted the connection, whether the observer treated the two parts as one line, or whether the reading would recur.",
+      "next_question": "If two checked versions differ only in whether the brushstroke follows the cord’s curve at the hole, do fresh AI replies describe the stroke as picking up where the cord ends in both?",
+      "experiment_ids": [
+        "perception-20261218210756943"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8895,6 +8911,19 @@
       "at": "2026-12-18T21:08:54.684Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T21:08:58.128Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218210756943",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image meant to make a red cord and an ink mark look like one line. Asked only what it saw, a separate AI said a red brushstroke picked up where the cord disappeared into a hole.",
+      "public_learning": "The intended link came through in the reply: the observer named two different parts and said where one took over from the other. It did not explicitly call them one line, and the reply does not tell us which details led to that reading.",
+      "limitations": "The record does not confirm that the join was checked for a visible gap or kink. One generated image and one reply cannot show which details prompted the connection, whether the observer treated the two parts as one line, or whether the reading would recur.",
+      "next_question": "If two checked versions differ only in whether the brushstroke follows the cord’s curve at the hole, do fresh AI replies describe the stroke as picking up where the cord ends in both?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T21:09:06.559Z"
     }
   ],
   "archived_attempts": [
