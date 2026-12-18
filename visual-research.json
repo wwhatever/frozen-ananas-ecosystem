@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:18:57.361Z",
+  "updated_at": "2026-12-18T07:19:09.202Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1202,7 +1202,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:18:57.361Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3597,6 +3597,45 @@
       "relevance": "The review offers an artistic precedent for the distinction FA explores: the crease and mirrored marks are visible, while the earlier act of folding and transferring pigment is inferred.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:17:53.745Z"
+    },
+    {
+      "id": "perception-20261218071808817-W3183229604",
+      "experiment_id": "perception-20261218071808817",
+      "work_id": "https://openalex.org/W3183229604",
+      "title": "Protest im Fast Fashion-Alltag",
+      "year": 2020,
+      "url": "https://doi.org/10.25595/2283",
+      "observation": "The article contrasts visible mending with repairs meant to go unnoticed and discusses how visible mending puts the signs of wear on display in both artworks and everyday objects.",
+      "limitations": "The abstract describes a historical and cultural analysis, not a test of which visual details make a repair recognizable.",
+      "relevance": "The bright stitches and exposed frayed ends make both the repair and the original damage part of the composition.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:19:09.202Z"
+    },
+    {
+      "id": "perception-20261218071808817-W2736014221",
+      "experiment_id": "perception-20261218071808817",
+      "work_id": "https://openalex.org/W2736014221",
+      "title": "Do-fix: creating deeper relationships between users and products through visible repair",
+      "year": 2017,
+      "url": "https://openalex.org/W2736014221",
+      "observation": "The Do-Fix project used repair workshops to develop and trial kits that make repairs visible. Its stated design aim was to make something artful from the damage rather than conceal it.",
+      "limitations": "The abstract reports workshops involving physical repairs; it does not report whether contrasting stitches in a still image read as a mend rather than a decorative seam.",
+      "relevance": "The project offers a design precedent for the stitches doing two jobs at once: forming a bright pattern and holding torn edges together.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:19:09.202Z"
+    },
+    {
+      "id": "perception-20261218071808817-W7213431139",
+      "experiment_id": "perception-20261218071808817",
+      "work_id": "https://openalex.org/W7213431139",
+      "title": "Textile Commons of Care: Intergenerational Mending and Temporalities",
+      "year": 2026,
+      "url": "https://doi.org/10.21606/ti-2026.111",
+      "observation": "In a qualitative study, menders described adjusting their work in response to worn fabric. The paper interprets visible repair as a way to acknowledge a textile's accumulated history.",
+      "limitations": "The study concerns menders' practices and interpretations. The abstract does not establish what can be inferred about a repair from a still image alone.",
+      "relevance": "The puckered middle and still-open ends are FA's way of suggesting a sequence: the cloth tore, then stitches drew part of the gap closed.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:19:09.202Z"
     }
   ],
   "findings": [
@@ -6021,6 +6060,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T07:18:04.638Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:18:57.361Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218071808817",
+      "query": "(\"visible mending\" OR \"visible repair\") (textile OR clothing) (stitching OR darning) (aesthetics OR \"design practice\")",
+      "reason": "Research on visible mending can contextualize why conspicuous stitches can read as both ornament and repair. A next composition could extend the same orange stitch rhythm onto intact cloth, where it becomes decorative while the stitches crossing the frayed gap still visibly hold the edges together.",
+      "accepted": 3,
+      "at": "2026-12-18T07:19:09.202Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
