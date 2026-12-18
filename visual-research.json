@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:52:35.235Z",
+  "updated_at": "2026-12-18T15:52:43.788Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1759,7 +1759,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T15:52:35.235Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6699,6 +6699,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T15:52:35.235Z",
+      "updated_at": "2026-12-18T15:52:43.788Z",
+      "title": "Did the AI say what completed the diamond?",
+      "observation": "Asked “What do you see in this image?”, the independent AI replied: “Two gold-colored metal bars meet at a peak above a dark reflecting pool. Their reflection completes a diamond shape on the water.” The image prompt had requested one bent strip.",
+      "literature_context": "",
+      "why_it_matters": "The observer described one complete shape without treating it as one solid object. It explicitly said that a reflection completed the diamond, even though its count of the metal pieces differed from the plan.",
+      "limitations": "The record does not separately verify whether the generated image showed one continuous strip or two bars. One image and one reply cannot establish which details shaped the description, how the observer reached it, or whether it would give the same answer again.",
+      "next_question": "If two checked images both show one bent strip but only one reflection reaches the strip at both ends, do fresh AI replies still describe a complete diamond in both?",
+      "experiment_ids": [
+        "perception-20261218155126749"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8824,6 +8840,19 @@
       "at": "2026-12-18T15:52:33.149Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T15:52:35.235Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218155126749",
+      "status": "completed",
+      "public_approach": "Frozen Ananas asked for a generated image in which one bent brass strip and its reflection would form a diamond. Asked only what it saw, a separate AI said the reflection completed the diamond, but described two bars meeting at the peak.",
+      "public_learning": "The intended diamond came through in the reply, and the observer identified the lower half as a reflection. Its reply did not match the plan’s single strip, and the record does not establish whether the image itself showed one strip or two.",
+      "limitations": "The record does not separately verify whether the generated image showed one continuous strip or two bars. One image and one reply cannot establish which details shaped the description, how the observer reached it, or whether it would give the same answer again.",
+      "next_question": "If two checked images both show one bent strip but only one reflection reaches the strip at both ends, do fresh AI replies still describe a complete diamond in both?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T15:52:43.788Z"
     }
   ],
   "archived_attempts": [
