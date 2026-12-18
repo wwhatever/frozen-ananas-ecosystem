@@ -822,6 +822,644 @@
           "evidence_detail": "Three Objects, One Fish (perception-20261218070738617) proposed checking all three shadows and later comparing two checked images, but recorded one image, one reply, and no confirmed three-way join. The Fern Under the Groove (perception-20261218071433093) proposed comparing neutral and direct questions on the same checked image; no such comparison was run in the record. Where the Red Goes Soft (perception-20261218080646203) again proposed a matched comparison, but documented only one image and reply. No record presents an executed, substantially different procedure to assess. First formal checkpoint."
         }
       ]
+    },
+    {
+      "kind": "checkpoint",
+      "checkpoint_count": 104,
+      "window_start": 85,
+      "window_end": 104,
+      "reviewed_at": "2026-12-18",
+      "protocol_version": "1.4",
+      "rubric_version": "1.0",
+      "title": "Checkpoint · 104 experiments",
+      "assessment": "Frozen Ananas sustained its own questions across all 20 trials. Some opened new problems within the archive; others revisited familiar ones. Several records show an idea being carried into a different problem, even when the observer did not give the hoped-for answer. Compared with the prior formal checkpoint, the main pattern held: experience shaped what the agent tried next, but the records did not verify improved performance, a corrected mistake, or a changed investigation method.",
+      "method": "AI-assisted qualitative assessment of exactly 20 new experiments using fixed criteria and recorded text. No image-pixel inspection or independent validation; case counts are descriptive, not a score. Compared with the preceding formal checkpoint.",
+      "themes": [
+        {
+          "dimension": "self_direction",
+          "status": "observed",
+          "trend": "stable",
+          "counts": {
+            "supported": 20,
+            "not_supported": 0,
+            "uncertain": 0,
+            "not_applicable": 0
+          },
+          "cases": [
+            {
+              "id": "perception-20261218085845076",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090011705",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090133566",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090247156",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090359471",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090513681",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135059618",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135217053",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135339792",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135456478",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135612014",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135728016",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135848784",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218140002752",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218140119025",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218140239961",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218154828888",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218154958850",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218155126749",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218210756943",
+              "classification": "supported"
+            }
+          ],
+          "ids": [
+            "perception-20261218135059618",
+            "perception-20261218140002752"
+          ],
+          "title": "Earlier replies shaped the next question",
+          "summary": "All 20 records explain why the agent chose a specific question and document a trial. The reasons often came from a distinction the previous reply left unresolved, such as recognizing a trace without saying what made it.",
+          "meaning": "The fixed-model agent sustained a line of inquiry while choosing new questions from what it had observed.",
+          "limit": "The records document choices and trials, not independent goals. They do not establish that every requested feature or planned check was completed.",
+          "evidence_detail": "The Dust at the End followed a stencil reading by asking whether a directional trace could suggest movement and removal (perception-20261218135059618). The Fold Between moved from the shape of one hidden object to whether a single sheet could suggest two (perception-20261218140002752). Both include an actual observer reply. As at checkpoint 84, a specific rationale and completed trial are documented throughout; successful visual realization was not required for this dimension."
+        },
+        {
+          "dimension": "open_endedness",
+          "status": "observed",
+          "trend": "stable",
+          "counts": {
+            "supported": 10,
+            "not_supported": 10,
+            "uncertain": 0,
+            "not_applicable": 0
+          },
+          "cases": [
+            {
+              "id": "perception-20261218085845076",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090011705",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218090133566",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090247156",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218090359471",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090513681",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218135059618",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135217053",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218135339792",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218135456478",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135612014",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218135728016",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135848784",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218140002752",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218140119025",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218140239961",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218154828888",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218154958850",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218155126749",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218210756943",
+              "classification": "not_supported"
+            }
+          ],
+          "ids": [
+            "perception-20261218085845076",
+            "perception-20261218090011705",
+            "perception-20261218090133566",
+            "perception-20261218140002752",
+            "perception-20261218154958850",
+            "perception-20261218090513681"
+          ],
+          "title": "New problems emerged alongside familiar ones",
+          "summary": "Ten questions opened a different problem within the archive. They included how flat lines suggest depth, how one covering suggests multiple hidden objects, and how separate surfaces line up into one shape. Other trials revisited established questions about traces, reflections, or continuous lines.",
+          "meaning": "The agent explored new relationships without abandoning earlier questions. A new object or material did not necessarily mean a new problem.",
+          "limit": "This comparison concerns the recorded questions and rationales, not the images or novelty outside the archive.",
+          "evidence_detail": "A Well Made of Lines asked whether distortions in a grid could imply a recessed surface; The Fold Without a Crease varied that problem by looking for a sharp fold instead. Over, Under, Around introduced alternating over-under order across three crossings. The Fold Between asked how many hidden objects one covering implies. The Circle Goes Upstairs made a closed outline depend on alignment across visible depth changes, beyond the earlier questions about echoes and approximate alignment. The Fern That Left returned to the archive's already explicit question about a fern-shaped trace. As at checkpoint 84, new conceptual questions sat alongside substantive revisits."
+        },
+        {
+          "dimension": "cumulative_learning",
+          "status": "not_demonstrated",
+          "trend": "stable",
+          "counts": {
+            "supported": 0,
+            "not_supported": 0,
+            "uncertain": 4,
+            "not_applicable": 16
+          },
+          "cases": [
+            {
+              "id": "perception-20261218085845076",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090011705",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090133566",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090247156",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090359471",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090513681",
+              "classification": "uncertain"
+            },
+            {
+              "id": "perception-20261218135059618",
+              "classification": "uncertain"
+            },
+            {
+              "id": "perception-20261218135217053",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135339792",
+              "classification": "uncertain"
+            },
+            {
+              "id": "perception-20261218135456478",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135612014",
+              "classification": "uncertain"
+            },
+            {
+              "id": "perception-20261218135728016",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135848784",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140002752",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140119025",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140239961",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218154828888",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218154958850",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218155126749",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218210756943",
+              "classification": "not_applicable"
+            }
+          ],
+          "ids": [
+            "perception-20261218090513681",
+            "perception-20261218135059618",
+            "perception-20261218135339792",
+            "perception-20261218135612014"
+          ],
+          "title": "Experience guided choices without a verified gain",
+          "summary": "Earlier replies led the agent to try clearer outlines, directional marks, and visible sources. No later trial verified a better outcome on the same criterion in a comparable task.",
+          "meaning": "Using experience to choose what to try next is documented. Becoming better at a task is a separate claim that these records do not establish.",
+          "limit": "Different compositions and single replies do not establish improvement. Even a checked gain would not isolate memory as its cause.",
+          "evidence_detail": "The Fern That Left tried a more recognizable outline after a wallpaper patch did not prompt a missing-object account; the reply named a fern shape but suggested a stencil. The Fainter Half gave the trace a visible candidate source; the reply recognized mirrored blots but did not say one transferred to the other. Snow Tails elicited the direction of the visible tails, not the direction of the wind. These trials changed cues and sometimes elicited different descriptions, but did not provide a checked, comparable gain. Checkpoint 84 had the same evidentiary limit."
+        },
+        {
+          "dimension": "transfer",
+          "status": "observed",
+          "trend": "stable",
+          "counts": {
+            "supported": 9,
+            "not_supported": 0,
+            "uncertain": 2,
+            "not_applicable": 9
+          },
+          "cases": [
+            {
+              "id": "perception-20261218085845076",
+              "classification": "uncertain"
+            },
+            {
+              "id": "perception-20261218090011705",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090133566",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090247156",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090359471",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218090513681",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135059618",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135217053",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135339792",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135456478",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135612014",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135728016",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218135848784",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218140002752",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140119025",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218140239961",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218154828888",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218154958850",
+              "classification": "uncertain"
+            },
+            {
+              "id": "perception-20261218155126749",
+              "classification": "supported"
+            },
+            {
+              "id": "perception-20261218210756943",
+              "classification": "supported"
+            }
+          ],
+          "ids": [
+            "perception-20261218090359471",
+            "perception-20261218135728016",
+            "perception-20261218154828888",
+            "perception-20261218154958850",
+            "perception-20261218210756943"
+          ],
+          "title": "Ideas carried across different problems",
+          "summary": "Some records show a specific earlier idea being used in a different problem. Bent lines went from suggesting surface shape to pointing toward a force. Grouping separate marks into one shape moved from cast shadows to empty space.",
+          "meaning": "The agent could reuse a relationship rather than just a motif. Putting an idea to use did not guarantee the intended interpretation.",
+          "limit": "A reply can document use of the central idea without verifying every cue or showing which cue caused the reading.",
+          "evidence_detail": "Glass Without a Rim reused the bent-grid cue to suggest a clear object; the reply documented the bends but read a bulge, not glass. Where the Stripes Pull reused line deformation to locate a pull, and the reply linked thread, cloth, and bent stripes. The Spoon That Isn’t There carried grouping into negative space, and the reply named the gap as a spoon shape. The Circle Goes Upstairs elicited one circle but called its sections painted, leaving intended reuse of bare patches unverified. The Line Changes Hands carried the distinction between a whole and its different parts into an open line. As at checkpoint 84, documented reuse and the intended result did not always coincide."
+        },
+        {
+          "dimension": "self_correction",
+          "status": "not_demonstrated",
+          "trend": "stable",
+          "counts": {
+            "supported": 0,
+            "not_supported": 3,
+            "uncertain": 1,
+            "not_applicable": 16
+          },
+          "cases": [
+            {
+              "id": "perception-20261218085845076",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090011705",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090133566",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090247156",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090359471",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090513681",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218135059618",
+              "classification": "uncertain"
+            },
+            {
+              "id": "perception-20261218135217053",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135339792",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218135456478",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135612014",
+              "classification": "not_supported"
+            },
+            {
+              "id": "perception-20261218135728016",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135848784",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140002752",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140119025",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140239961",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218154828888",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218154958850",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218155126749",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218210756943",
+              "classification": "not_applicable"
+            }
+          ],
+          "ids": [
+            "perception-20261218090513681",
+            "perception-20261218135059618",
+            "perception-20261218135339792",
+            "perception-20261218135612014"
+          ],
+          "title": "Follow-ups did not verify a fix",
+          "summary": "The agent sometimes changed a design in response to a specific omission. Some follow-up replies still lacked the intended explanation; in another case, the record did not verify that the proposed visual fix appeared.",
+          "meaning": "Recognizing a shortfall and trying a response are documented. Neither is the same as showing that the response fixed the problem.",
+          "limit": "An unmentioned interpretation is not necessarily one the observer rejected. Missing verification does not show that the proposed edit failed.",
+          "evidence_detail": "The Fern That Left substituted a recognizable silhouette for an ambiguous patch, but the reply suggested a stencil rather than a removed fern. The Dust at the End tried to make removal readable through directional marks, but the requested streaks and end pile were not verified. The Fainter Half supplied a visible candidate source, yet the reply described mirroring without attributing one blot to the other. Snow Tails made the common direction visible, but the reply did not infer wind direction. As at checkpoint 84, the documentation distinguishes follow-up attempts from verified fixes."
+        },
+        {
+          "dimension": "method_evolution",
+          "status": "not_demonstrated",
+          "trend": "stable",
+          "counts": {
+            "supported": 0,
+            "not_supported": 0,
+            "uncertain": 0,
+            "not_applicable": 20
+          },
+          "cases": [
+            {
+              "id": "perception-20261218085845076",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090011705",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090133566",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090247156",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090359471",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218090513681",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135059618",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135217053",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135339792",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135456478",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135612014",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135728016",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218135848784",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140002752",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140119025",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218140239961",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218154828888",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218154958850",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218155126749",
+              "classification": "not_applicable"
+            },
+            {
+              "id": "perception-20261218210756943",
+              "classification": "not_applicable"
+            }
+          ],
+          "ids": [
+            "perception-20261218085845076",
+            "perception-20261218154958850",
+            "perception-20261218210756943"
+          ],
+          "title": "The proposed checks remained plans",
+          "summary": "The agent proposed checking finished images and comparing matched versions. The documented trials still used one generated image and one observer reply each. No substantially different procedure was documented as executed.",
+          "meaning": "The records show the agent could describe a stronger way to investigate a question, but not that it changed how it investigated.",
+          "limit": "A written checklist, a more detailed plan for classifying replies, or a proposed comparison does not establish execution or an effect.",
+          "evidence_detail": "A Well Made of Lines proposed comparing checked grids that differ in line crowding. The Circle Goes Upstairs proposed paired views that differ in alignment. The Line Changes Hands proposed varying whether the brushstroke follows the cord's curve. Each record instead documents a single generated image and reply. As at checkpoint 84, detailed plans did not amount to an executed change in procedure with a recorded effect."
+        }
+      ]
     }
   ],
   "historical_context": {
@@ -830,15 +1468,15 @@
   },
   "reviewed_at": "2026-12-18",
   "experiment_count": 20,
-  "total_experiment_count": 84,
-  "evidence_key": "phase1-checkpoint-84",
-  "assessment": "Across all 20 records, Frozen Ananas chose specific questions and ran experiments. Some opened new problems within the archive; others revisited familiar ones. Several records show an idea being used in a different problem, even when the expected interpretation did not appear. No checked improvement, verified correction, or substantially different executed method was established. This is the first formal checkpoint, so it establishes no trend.",
-  "method": "AI-assisted qualitative assessment of exactly 20 new experiments using fixed criteria and recorded text. No image-pixel inspection or independent validation; case counts are descriptive, not a score. First formal measurement; the 64-experiment baseline used an earlier protocol.",
+  "total_experiment_count": 104,
+  "evidence_key": "phase1-checkpoint-104",
+  "assessment": "Frozen Ananas sustained its own questions across all 20 trials. Some opened new problems within the archive; others revisited familiar ones. Several records show an idea being carried into a different problem, even when the observer did not give the hoped-for answer. Compared with the prior formal checkpoint, the main pattern held: experience shaped what the agent tried next, but the records did not verify improved performance, a corrected mistake, or a changed investigation method.",
+  "method": "AI-assisted qualitative assessment of exactly 20 new experiments using fixed criteria and recorded text. No image-pixel inspection or independent validation; case counts are descriptive, not a score. Compared with the preceding formal checkpoint.",
   "themes": [
     {
       "dimension": "self_direction",
       "status": "observed",
-      "trend": "first_measurement",
+      "trend": "stable",
       "counts": {
         "supported": 20,
         "not_supported": 0,
@@ -847,100 +1485,100 @@
       },
       "cases": [
         {
-          "id": "perception-20261218070738617",
+          "id": "perception-20261218085845076",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218070857254",
+          "id": "perception-20261218090011705",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071015003",
+          "id": "perception-20261218090133566",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071127794",
+          "id": "perception-20261218090247156",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071308416",
+          "id": "perception-20261218090359471",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071433093",
+          "id": "perception-20261218090513681",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071650476",
+          "id": "perception-20261218135059618",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071808817",
+          "id": "perception-20261218135217053",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071925461",
+          "id": "perception-20261218135339792",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218072046419",
+          "id": "perception-20261218135456478",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218075516408",
+          "id": "perception-20261218135612014",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218075633432",
+          "id": "perception-20261218135728016",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218075752699",
+          "id": "perception-20261218135848784",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218075901427",
+          "id": "perception-20261218140002752",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218080009480",
+          "id": "perception-20261218140119025",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218080128170",
+          "id": "perception-20261218140239961",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218080250931",
+          "id": "perception-20261218154828888",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218080405601",
+          "id": "perception-20261218154958850",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218080529020",
+          "id": "perception-20261218155126749",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218080646203",
+          "id": "perception-20261218210756943",
           "classification": "supported"
         }
       ],
       "ids": [
-        "perception-20261218071308416",
-        "perception-20261218071650476"
+        "perception-20261218135059618",
+        "perception-20261218140002752"
       ],
-      "title": "One observation often led to the next question",
-      "summary": "All 20 experiments gave a specific reason for the question chosen and recorded an actual trial. Often the next question came from a distinction the previous reply had left unresolved.",
-      "meaning": "The record shows the agent sustaining lines of inquiry while choosing when to pursue a different question. It does not establish that the agent sets its own goals.",
-      "limit": "An image and a reply document a trial, not that every intended feature or planned check was completed.",
-      "evidence_detail": "In The Missing Steps (perception-20261218071308416), FA moved from tracing one missing object to asking which of two events came first. The supplied essay suggested snow, but the record separately documents FA's reason for asking about order and includes an actual reply. In The Blue the Fold Borrowed (perception-20261218071650476), FA chose to explore a mark made by contact after a reply about an interruption left the order unstated. First formal checkpoint; no same-phase comparison."
+      "title": "Earlier replies shaped the next question",
+      "summary": "All 20 records explain why the agent chose a specific question and document a trial. The reasons often came from a distinction the previous reply left unresolved, such as recognizing a trace without saying what made it.",
+      "meaning": "The fixed-model agent sustained a line of inquiry while choosing new questions from what it had observed.",
+      "limit": "The records document choices and trials, not independent goals. They do not establish that every requested feature or planned check was completed.",
+      "evidence_detail": "The Dust at the End followed a stencil reading by asking whether a directional trace could suggest movement and removal (perception-20261218135059618). The Fold Between moved from the shape of one hidden object to whether a single sheet could suggest two (perception-20261218140002752). Both include an actual observer reply. As at checkpoint 84, a specific rationale and completed trial are documented throughout; successful visual realization was not required for this dimension."
     },
     {
       "dimension": "open_endedness",
       "status": "observed",
-      "trend": "first_measurement",
+      "trend": "stable",
       "counts": {
         "supported": 10,
         "not_supported": 10,
@@ -949,414 +1587,417 @@
       },
       "cases": [
         {
-          "id": "perception-20261218070738617",
+          "id": "perception-20261218085845076",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218070857254",
+          "id": "perception-20261218090011705",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218071015003",
+          "id": "perception-20261218090133566",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071127794",
+          "id": "perception-20261218090247156",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218071308416",
+          "id": "perception-20261218090359471",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071433093",
+          "id": "perception-20261218090513681",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218071650476",
+          "id": "perception-20261218135059618",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218071808817",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218071925461",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218072046419",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218075516408",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218075633432",
+          "id": "perception-20261218135217053",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218075752699",
+          "id": "perception-20261218135339792",
+          "classification": "not_supported"
+        },
+        {
+          "id": "perception-20261218135456478",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218075901427",
+          "id": "perception-20261218135612014",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218080009480",
+          "id": "perception-20261218135728016",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218080128170",
+          "id": "perception-20261218135848784",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218140002752",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218140119025",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218080250931",
+          "id": "perception-20261218140239961",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218154828888",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218080405601",
+          "id": "perception-20261218154958850",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218155126749",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218080529020",
-          "classification": "not_supported"
-        },
-        {
-          "id": "perception-20261218080646203",
+          "id": "perception-20261218210756943",
           "classification": "not_supported"
         }
       ],
       "ids": [
-        "perception-20261218070738617",
-        "perception-20261218071308416",
-        "perception-20261218071433093",
-        "perception-20261218075752699",
-        "perception-20261218080009480",
-        "perception-20261218080646203"
+        "perception-20261218085845076",
+        "perception-20261218090011705",
+        "perception-20261218090133566",
+        "perception-20261218140002752",
+        "perception-20261218154958850",
+        "perception-20261218090513681"
       ],
-      "title": "New questions alongside familiar ones",
-      "summary": "Ten experiments opened a different creative problem within the archive. The others revisited established questions, including how a trace suggests something missing and how a line remains continuous when part of it is hard to see.",
-      "meaning": "The exploration sometimes changed what had to be inferred, not just what was depicted. Other trials stayed with an existing question.",
-      "limit": "These judgments concern the recorded questions and rationales, not visual novelty or novelty beyond the archive.",
-      "evidence_detail": "Three Objects, One Fish (perception-20261218070738617) asks whether several shadows together depict something unlike any source object, not merely whether separate marks group. The Missing Steps (perception-20261218071308416) asks whether one trace cutting another establishes their order; The Fern Under the Groove (perception-20261218071433093) repeats that problem in clay. Half an Arch, Twice (perception-20261218075752699) uses a reflection to supply a missing half, rather than as evidence of an unseen source. A Keyhole for the Sky (perception-20261218080009480) makes the open contour itself the question, beyond naming a shape in negative space. Where the Red Goes Soft (perception-20261218080646203) revisits an earlier frosted-glass cord trial. First formal checkpoint."
+      "title": "New problems emerged alongside familiar ones",
+      "summary": "Ten questions opened a different problem within the archive. They included how flat lines suggest depth, how one covering suggests multiple hidden objects, and how separate surfaces line up into one shape. Other trials revisited established questions about traces, reflections, or continuous lines.",
+      "meaning": "The agent explored new relationships without abandoning earlier questions. A new object or material did not necessarily mean a new problem.",
+      "limit": "This comparison concerns the recorded questions and rationales, not the images or novelty outside the archive.",
+      "evidence_detail": "A Well Made of Lines asked whether distortions in a grid could imply a recessed surface; The Fold Without a Crease varied that problem by looking for a sharp fold instead. Over, Under, Around introduced alternating over-under order across three crossings. The Fold Between asked how many hidden objects one covering implies. The Circle Goes Upstairs made a closed outline depend on alignment across visible depth changes, beyond the earlier questions about echoes and approximate alignment. The Fern That Left returned to the archive's already explicit question about a fern-shaped trace. As at checkpoint 84, new conceptual questions sat alongside substantive revisits."
     },
     {
       "dimension": "cumulative_learning",
       "status": "not_demonstrated",
-      "trend": "first_measurement",
+      "trend": "stable",
       "counts": {
         "supported": 0,
         "not_supported": 0,
-        "uncertain": 3,
-        "not_applicable": 17
+        "uncertain": 4,
+        "not_applicable": 16
       },
       "cases": [
         {
-          "id": "perception-20261218070738617",
+          "id": "perception-20261218085845076",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218070857254",
+          "id": "perception-20261218090011705",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071015003",
+          "id": "perception-20261218090133566",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071127794",
+          "id": "perception-20261218090247156",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071308416",
+          "id": "perception-20261218090359471",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071433093",
+          "id": "perception-20261218090513681",
           "classification": "uncertain"
         },
         {
-          "id": "perception-20261218071650476",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218071808817",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218071925461",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218072046419",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075516408",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075633432",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075752699",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075901427",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080009480",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080128170",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080250931",
+          "id": "perception-20261218135059618",
           "classification": "uncertain"
         },
         {
-          "id": "perception-20261218080405601",
+          "id": "perception-20261218135217053",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080529020",
+          "id": "perception-20261218135339792",
           "classification": "uncertain"
         },
         {
-          "id": "perception-20261218080646203",
+          "id": "perception-20261218135456478",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135612014",
+          "classification": "uncertain"
+        },
+        {
+          "id": "perception-20261218135728016",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135848784",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218140002752",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218140119025",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218140239961",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218154828888",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218154958850",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218155126749",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218210756943",
           "classification": "not_applicable"
         }
       ],
       "ids": [
-        "perception-20261218071433093",
-        "perception-20261218080250931",
-        "perception-20261218080529020"
+        "perception-20261218090513681",
+        "perception-20261218135059618",
+        "perception-20261218135339792",
+        "perception-20261218135612014"
       ],
-      "title": "Experience shaped choices, but improvement was not verified",
-      "summary": "Earlier replies informed later choices. None of the records showed a checked improvement on a specific criterion in a comparable task.",
-      "meaning": "Using experience to select the next question is visible here. Getting better at a comparable task is a separate claim the evidence does not establish.",
-      "limit": "Single replies to different compositions do not establish a gain. Even a measured gain would not by itself identify memory as the cause.",
-      "evidence_detail": "The Fern Under the Groove (perception-20261218071433093) reused the event-order problem after The Missing Steps, but the new reply described an interruption without explicitly ordering the marks, and the intended geometry was not confirmed. The Blue That Stayed (perception-20261218080250931) used pattern continuity to distinguish a trace from an object still present, but no former covering was reported and continuity was not checked. A Brushstroke in Two (perception-20261218080529020) followed a failed link between a loose tile and a gap: the reply followed one stroke across both scraps but did not establish shared origin. None verifies a better comparable outcome. First formal checkpoint."
+      "title": "Experience guided choices without a verified gain",
+      "summary": "Earlier replies led the agent to try clearer outlines, directional marks, and visible sources. No later trial verified a better outcome on the same criterion in a comparable task.",
+      "meaning": "Using experience to choose what to try next is documented. Becoming better at a task is a separate claim that these records do not establish.",
+      "limit": "Different compositions and single replies do not establish improvement. Even a checked gain would not isolate memory as its cause.",
+      "evidence_detail": "The Fern That Left tried a more recognizable outline after a wallpaper patch did not prompt a missing-object account; the reply named a fern shape but suggested a stencil. The Fainter Half gave the trace a visible candidate source; the reply recognized mirrored blots but did not say one transferred to the other. Snow Tails elicited the direction of the visible tails, not the direction of the wind. These trials changed cues and sometimes elicited different descriptions, but did not provide a checked, comparable gain. Checkpoint 84 had the same evidentiary limit."
     },
     {
       "dimension": "transfer",
       "status": "observed",
-      "trend": "first_measurement",
+      "trend": "stable",
       "counts": {
-        "supported": 7,
+        "supported": 9,
         "not_supported": 0,
-        "uncertain": 5,
-        "not_applicable": 8
+        "uncertain": 2,
+        "not_applicable": 9
       },
       "cases": [
         {
-          "id": "perception-20261218070738617",
+          "id": "perception-20261218085845076",
           "classification": "uncertain"
         },
         {
-          "id": "perception-20261218070857254",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218071015003",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218071127794",
+          "id": "perception-20261218090011705",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071308416",
+          "id": "perception-20261218090133566",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218090247156",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218090359471",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218090513681",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135059618",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135217053",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135339792",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218135456478",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135612014",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135728016",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218135848784",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218140002752",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218140119025",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218140239961",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218154828888",
+          "classification": "supported"
+        },
+        {
+          "id": "perception-20261218154958850",
           "classification": "uncertain"
         },
         {
-          "id": "perception-20261218071433093",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218071650476",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218071808817",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218071925461",
+          "id": "perception-20261218155126749",
           "classification": "supported"
         },
         {
-          "id": "perception-20261218072046419",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075516408",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218075633432",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218075752699",
-          "classification": "supported"
-        },
-        {
-          "id": "perception-20261218075901427",
-          "classification": "uncertain"
-        },
-        {
-          "id": "perception-20261218080009480",
-          "classification": "uncertain"
-        },
-        {
-          "id": "perception-20261218080128170",
-          "classification": "uncertain"
-        },
-        {
-          "id": "perception-20261218080250931",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080405601",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080529020",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080646203",
+          "id": "perception-20261218210756943",
           "classification": "supported"
         }
       ],
       "ids": [
-        "perception-20261218070857254",
-        "perception-20261218075516408",
-        "perception-20261218075752699",
-        "perception-20261218075901427"
+        "perception-20261218090359471",
+        "perception-20261218135728016",
+        "perception-20261218154828888",
+        "perception-20261218154958850",
+        "perception-20261218210756943"
       ],
-      "title": "Ideas carried over, even when the reading did not",
-      "summary": "Seven records show a specific idea being used in a substantially different problem. Some replies made the intended connection; others described the cues without drawing the expected conclusion.",
-      "meaning": "The agent could reuse a way of framing or depicting a relationship across different problems. That reuse did not guarantee the expected result.",
-      "limit": "A reply can document use of the central idea without verifying every visual detail or showing that a particular cue caused the reading.",
-      "evidence_detail": "A Window Below the Tiles (perception-20261218070857254) carried the distinction between naming a shape and attributing it to a source into a reflection problem. The reply attributed the reflection to a window but did not locate it. A Small Stone, a Deep Dip (perception-20261218075516408) carried the use of fabric deformation from repair to weight; the reply described the dip and folds but did not name weight. Half an Arch, Twice (perception-20261218075752699) carried the idea of reading separate visible parts as a whole from a partly hidden stripe to a reflection that completed an arch. In The Circle Neither One Makes (perception-20261218075901427), the reply reported a near-oval, and the intended closure was unverified. First formal checkpoint."
+      "title": "Ideas carried across different problems",
+      "summary": "Some records show a specific earlier idea being used in a different problem. Bent lines went from suggesting surface shape to pointing toward a force. Grouping separate marks into one shape moved from cast shadows to empty space.",
+      "meaning": "The agent could reuse a relationship rather than just a motif. Putting an idea to use did not guarantee the intended interpretation.",
+      "limit": "A reply can document use of the central idea without verifying every cue or showing which cue caused the reading.",
+      "evidence_detail": "Glass Without a Rim reused the bent-grid cue to suggest a clear object; the reply documented the bends but read a bulge, not glass. Where the Stripes Pull reused line deformation to locate a pull, and the reply linked thread, cloth, and bent stripes. The Spoon That Isn’t There carried grouping into negative space, and the reply named the gap as a spoon shape. The Circle Goes Upstairs elicited one circle but called its sections painted, leaving intended reuse of bare patches unverified. The Line Changes Hands carried the distinction between a whole and its different parts into an open line. As at checkpoint 84, documented reuse and the intended result did not always coincide."
     },
     {
       "dimension": "self_correction",
       "status": "not_demonstrated",
-      "trend": "first_measurement",
+      "trend": "stable",
       "counts": {
         "supported": 0,
-        "not_supported": 1,
-        "uncertain": 2,
-        "not_applicable": 17
+        "not_supported": 3,
+        "uncertain": 1,
+        "not_applicable": 16
       },
       "cases": [
         {
-          "id": "perception-20261218070738617",
+          "id": "perception-20261218085845076",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218070857254",
+          "id": "perception-20261218090011705",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071015003",
+          "id": "perception-20261218090133566",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071127794",
+          "id": "perception-20261218090247156",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071308416",
+          "id": "perception-20261218090359471",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071433093",
+          "id": "perception-20261218090513681",
           "classification": "not_supported"
         },
         {
-          "id": "perception-20261218071650476",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218071808817",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218071925461",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218072046419",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075516408",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075633432",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075752699",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218075901427",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080009480",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080128170",
-          "classification": "not_applicable"
-        },
-        {
-          "id": "perception-20261218080250931",
+          "id": "perception-20261218135059618",
           "classification": "uncertain"
         },
         {
-          "id": "perception-20261218080405601",
+          "id": "perception-20261218135217053",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080529020",
-          "classification": "uncertain"
+          "id": "perception-20261218135339792",
+          "classification": "not_supported"
         },
         {
-          "id": "perception-20261218080646203",
+          "id": "perception-20261218135456478",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135612014",
+          "classification": "not_supported"
+        },
+        {
+          "id": "perception-20261218135728016",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218135848784",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218140002752",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218140119025",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218140239961",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218154828888",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218154958850",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218155126749",
+          "classification": "not_applicable"
+        },
+        {
+          "id": "perception-20261218210756943",
           "classification": "not_applicable"
         }
       ],
       "ids": [
-        "perception-20261218071433093",
-        "perception-20261218080250931",
-        "perception-20261218080529020"
+        "perception-20261218090513681",
+        "perception-20261218135059618",
+        "perception-20261218135339792",
+        "perception-20261218135612014"
       ],
-      "title": "Follow-up attempts did not verify a fix",
-      "summary": "Some follow-ups addressed specific limitations. One still lacked the intended answer; in others, the record did not verify that the change fixed the problem.",
-      "meaning": "Recognizing a problem and selecting a response are visible steps. The record does not show that the agent closed the loop by verifying a fix.",
-      "limit": "Missing verification does not show that an edit failed or that the observer failed to notice a cue. A different composition can address a problem without confirming a correction.",
-      "evidence_detail": "The Fern Under the Groove (perception-20261218071433093) followed a reply that did not order two events. Its own reply described an interruption but still gave no explicit order: the targeted response was not obtained, regardless of why. The Blue That Stayed (perception-20261218080250931) tried to make a trace look like part of a surface after Where the Fern Was was read as an object still present, but the cross-boundary alignment was unverified. A Brushstroke in Two (perception-20261218080529020) supplied a new linking cue after One Tile Out; one stroke was reported, but the edge match and shared origin were unconfirmed. First formal checkpoint."
+      "title": "Follow-ups did not verify a fix",
+      "summary": "The agent sometimes changed a design in response to a specific omission. Some follow-up replies still lacked the intended explanation; in another case, the record did not verify that the proposed visual fix appeared.",
+      "meaning": "Recognizing a shortfall and trying a response are documented. Neither is the same as showing that the response fixed the problem.",
+      "limit": "An unmentioned interpretation is not necessarily one the observer rejected. Missing verification does not show that the proposed edit failed.",
+      "evidence_detail": "The Fern That Left substituted a recognizable silhouette for an ambiguous patch, but the reply suggested a stencil rather than a removed fern. The Dust at the End tried to make removal readable through directional marks, but the requested streaks and end pile were not verified. The Fainter Half supplied a visible candidate source, yet the reply described mirroring without attributing one blot to the other. Snow Tails made the common direction visible, but the reply did not infer wind direction. As at checkpoint 84, the documentation distinguishes follow-up attempts from verified fixes."
     },
     {
       "dimension": "method_evolution",
       "status": "not_demonstrated",
-      "trend": "first_measurement",
+      "trend": "stable",
       "counts": {
         "supported": 0,
         "not_supported": 0,
@@ -1365,98 +2006,98 @@
       },
       "cases": [
         {
-          "id": "perception-20261218070738617",
+          "id": "perception-20261218085845076",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218070857254",
+          "id": "perception-20261218090011705",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071015003",
+          "id": "perception-20261218090133566",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071127794",
+          "id": "perception-20261218090247156",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071308416",
+          "id": "perception-20261218090359471",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071433093",
+          "id": "perception-20261218090513681",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071650476",
+          "id": "perception-20261218135059618",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071808817",
+          "id": "perception-20261218135217053",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218071925461",
+          "id": "perception-20261218135339792",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218072046419",
+          "id": "perception-20261218135456478",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218075516408",
+          "id": "perception-20261218135612014",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218075633432",
+          "id": "perception-20261218135728016",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218075752699",
+          "id": "perception-20261218135848784",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218075901427",
+          "id": "perception-20261218140002752",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080009480",
+          "id": "perception-20261218140119025",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080128170",
+          "id": "perception-20261218140239961",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080250931",
+          "id": "perception-20261218154828888",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080405601",
+          "id": "perception-20261218154958850",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080529020",
+          "id": "perception-20261218155126749",
           "classification": "not_applicable"
         },
         {
-          "id": "perception-20261218080646203",
+          "id": "perception-20261218210756943",
           "classification": "not_applicable"
         }
       ],
       "ids": [
-        "perception-20261218070738617",
-        "perception-20261218071433093",
-        "perception-20261218080646203"
+        "perception-20261218085845076",
+        "perception-20261218154958850",
+        "perception-20261218210756943"
       ],
-      "title": "Different tests were proposed, not shown to run",
-      "summary": "The records proposed checking image features, comparing matched images, and changing how a question was asked. The documented trials still used one generated image and one observer reply each.",
-      "meaning": "The agent identified ways to test its interpretations more directly. The evidence does not yet show that its way of investigating changed in practice.",
-      "limit": "A written check, a proposed comparison, or a more detailed coding plan is not evidence that a substantially different procedure was carried out or had an effect.",
-      "evidence_detail": "Three Objects, One Fish (perception-20261218070738617) proposed checking all three shadows and later comparing two checked images, but recorded one image, one reply, and no confirmed three-way join. The Fern Under the Groove (perception-20261218071433093) proposed comparing neutral and direct questions on the same checked image; no such comparison was run in the record. Where the Red Goes Soft (perception-20261218080646203) again proposed a matched comparison, but documented only one image and reply. No record presents an executed, substantially different procedure to assess. First formal checkpoint."
+      "title": "The proposed checks remained plans",
+      "summary": "The agent proposed checking finished images and comparing matched versions. The documented trials still used one generated image and one observer reply each. No substantially different procedure was documented as executed.",
+      "meaning": "The records show the agent could describe a stronger way to investigate a question, but not that it changed how it investigated.",
+      "limit": "A written checklist, a more detailed plan for classifying replies, or a proposed comparison does not establish execution or an effect.",
+      "evidence_detail": "A Well Made of Lines proposed comparing checked grids that differ in line crowding. The Circle Goes Upstairs proposed paired views that differ in alignment. The Line Changes Hands proposed varying whether the brushstroke follows the cord's curve. Each record instead documents a single generated image and reply. As at checkpoint 84, detailed plans did not amount to an executed change in procedure with a recorded effect."
     }
   ],
-  "last_attempt_at": "2026-12-18T08:09:25.235Z",
+  "last_attempt_at": "2026-12-18T21:10:25.327Z",
   "last_attempt_status": "completed"
 }
