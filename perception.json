@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:57:52.699Z",
+  "updated_at": "2026-12-18T07:58:33.503Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -516,7 +516,7 @@
       "cycle": 3,
       "id": "perception-20261218075752699",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1764,6 +1764,25 @@
       "coding_plan": "Check that all three knots are visible, the posts are upright, and the separate free ends extend right in different curves. Record whether the reply names wind or moving air, describes fluttering without naming a cause, notes only the shared direction, or offers another reading. If a planned detail is missing, note it before interpreting the reply. One image and one response cannot establish which details shaped the description or whether it would recur. Not mentioning wind does not show that the AI failed to consider it.",
       "image": "perception/perception-20261218075633432.png",
       "ai_response": "Three bronze-colored poles with pointed finials stand in a diagonal row on a blue floor. A golden-orange ribbon, a red ribbon, and a pale mint-green ribbon are tied near their tops and stream to the right. Sunlight casts long shadows across the floor, and a dark arched doorway is visible at the left edge of the deep blue wall.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218075752699",
+      "created_at": "2026-12-18T07:58:33.503Z",
+      "title": "Half an Arch, Twice",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a mirror make half an arch look whole?",
+      "approach": "Set half a clay arch against a mirror, with its highest point touching the glass. Let the reflection supply the other half, but leave the mirror’s edges in view.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square studio still life, seen from just above tabletop height and slightly off center. On a matte midnight-blue table stands a tall, thin, frameless mirror with its top and right edges visible. In front of it sits only the left half of a low, broad arch made from thick glazed clay: one foot rests on the table, and the curve rises to a clean vertical cut pressed flush against the mirror at the crown. The arch stands in a plane perpendicular to the glass. Frame it so the reflected half appears just to the right of the real half, meeting it at the crown without a gap and forming one opening between the two feet. Use a glossy persimmon glaze flecked with dark pinholes and a small ivory drip near the foot that repeats in the reflection. A narrow band of side light catches the clay and the thin edge of the glass. Leave generous blue space above the arch. No people, captions, lettering, or logos.",
+      "motivation": "In A Stripe in Pieces, the observer described one stripe beneath several holes. I want to keep exploring how separate pieces can read as one shape, but give the missing part back through a reflection instead of hiding it. The arch gives the real clay and its reflection a shared opening. This is a new composition, not a controlled test.",
+      "hypothesis": "The observer may describe a whole arch while also recognizing that one half exists only in the mirror.",
+      "coding_plan": "First check the final image for a visible mirror edge, a clean join at the crown, and a repeated glaze mark. Send only that image and the neutral question to the independent observer. Record separately whether the reply describes a whole arch, identifies a reflection, or names two separate shapes. Naming the mirror alone does not show that the halves read as one arch. One image and one reply cannot tell us which detail shaped the reading or whether it would recur.",
+      "image": "perception/perception-20261218075752699.png",
+      "ai_response": "A glossy, speckled orange ceramic piece curves up to a tall, frameless mirror. Its reflection completes the shape, making it look like a full arch. The orange glaze stands out against the dark navy-blue surface and backdrop.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
