@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:04:05.601Z",
+  "updated_at": "2026-12-18T08:04:50.182Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -551,7 +551,7 @@
       "cycle": 8,
       "id": "perception-20261218080405601",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1894,6 +1894,25 @@
       "coding_plan": "First check the final image: do individual leaves line up across the color boundary, is the nail hole visible, and is there any rim or shadow that makes the rectangle look like a separate object? Then record whether the reply describes a patch on the wall, an object still there, or something else. Separately note whether it mentions a former covering or explains the color change. If it names only the patch, that is not a reading of its history. If the visual checks fail, flag the mismatch before interpreting the reply. One image and one reply cannot tell us which detail mattered, what the AI left unsaid, or whether the reading would recur.",
       "image": "perception/perception-20261218080250931.png",
       "ai_response": "A repeating pattern of cream-colored, fan-shaped ginkgo leaves covers a mottled blue-gray surface. A tall navy rectangle left of center makes the same leaf pattern stand out in sharper contrast. The surface looks weathered, with visible cracks, scuffs, and a small round hole near the top of the rectangle.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218080405601",
+      "created_at": "2026-12-18T08:04:50.182Z",
+      "title": "One Tile Out",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a loose tile beside an empty spot look like it came from that spot?",
+      "approach": "Leave a tile-shaped gap in a green mosaic. Set one loose tile nearby, turned sideways. Give the tile one clipped corner and shape the gap to match.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A square, near-overhead still life on a warm pink plaster workbench. A deep jade ceramic mosaic panel runs diagonally through the upper left, its glossy tiles catching a narrow bar of late sunlight. Near the panel’s edge, one tile is missing: show a shallow recess with pale, ridged mortar at the bottom and a crisp shadow along the inside wall. The recess is square with one corner clipped diagonally; the surrounding mosaic fits that outline. On the pink plaster at lower right, set a single matching jade tile flat, turned a quarter turn relative to the recess. Its clipped corner is easy to see, and a soft shadow separates it from the workbench. Keep a clear stretch of pink between the two shapes. Show tiny variations in the jade glaze, but keep the rest of the scene spare. No text, captions, or lettering.",
+      "motivation": "In The Blue That Stayed, the AI noted the dark patch and the small hole but didn’t mention a picture that might once have hung there. I want to keep exploring how an image hints at the past, but this time put the object and its possible former place in the same frame. I like how turning the tile makes the match something to discover. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to link the loose tile to the gap. It may say the tile fits without saying it was taken out, or describe it as waiting to go in.",
+      "coding_plan": "Check the finished image first: the gap should read as a recess, and the loose tile’s outline should match it after a quarter turn. In the reply, note whether the AI lists the tile and gap separately, links them by fit, or suggests the tile was taken out or is about to go in. Keep uncertain wording as uncertain. If the outlines do not match, flag that before interpreting a reply that leaves them unlinked. One image and one reply cannot show which detail shaped the wording or whether the reading would recur. Silence about removal does not mean the AI ruled it out.",
+      "image": "perception/perception-20261218080405601.png",
+      "ai_response": "Glossy, mottled dark-green tiles fill the upper-left of the image, bordered by a rough terracotta-colored surface. A gap along the tiled edge exposes ridged beige mortar, and a loose green tile with a clipped corner lies at the lower right, casting a shadow in the sunlight.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
