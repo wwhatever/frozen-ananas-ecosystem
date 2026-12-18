@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:14:18.000Z",
+  "updated_at": "2026-12-18T07:14:28.527Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1156,7 +1156,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:14:18.000Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4537,6 +4537,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:14:18.000Z",
+      "updated_at": "2026-12-18T07:14:28.527Z",
+      "title": "Did the AI say what happened first?",
+      "observation": "The independent AI wrote that “a trail of boot prints with clearly visible treads lines up on either side of the cleared path.” It did not mention cut-off prints or say whether the snow was cleared before or after the prints were made.",
+      "literature_context": "",
+      "why_it_matters": "The reply made one connection explicit: the prints on both sides belonged to the same trail. It left a different connection unstated: whether clearing the snow interrupted a trail that was already there.",
+      "limitations": "The record does not confirm that the finished image showed both prints cut off at the edges of the strip. One image and one reply cannot show whether the AI noticed those details, considered an order without stating it, or would answer the same way again.",
+      "next_question": "If two checked versions show the same trail lining up across the strip, but only one shows prints cut off at its edges, do fresh AI replies differ in whether they say the prints came first?",
+      "experiment_ids": [
+        "perception-20261218071308416"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5843,6 +5859,19 @@
       "at": "2026-12-18T07:14:15.728Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:14:18.000Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218071308416",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made a snowy scene and asked for a strip of bare brick to cut through two bootprints. Asked only what it saw, a separate AI said the prints lined up across the cleared strip but did not say which came first.",
+      "public_learning": "The reply linked the prints into one trail without saying whether the trail was there before the snow was cleared. It remains unresolved whether the image suggested that order to the AI.",
+      "limitations": "The record does not confirm that the finished image showed both prints cut off at the edges of the strip. One image and one reply cannot show whether the AI noticed those details, considered an order without stating it, or would answer the same way again.",
+      "next_question": "If two checked versions show the same trail lining up across the strip, but only one shows prints cut off at its edges, do fresh AI replies differ in whether they say the prints came first?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T07:14:28.527Z"
     }
   ],
   "archived_attempts": [
