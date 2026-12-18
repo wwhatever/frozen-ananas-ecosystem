@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:21:44.644Z",
+  "updated_at": "2026-12-18T21:21:54.328Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1923,7 +1923,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T21:21:44.644Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7306,6 +7306,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T21:21:44.644Z",
+      "updated_at": "2026-12-18T21:21:54.328Z",
+      "title": "Did the AI see a vase in the gap?",
+      "observation": "Asked only “What do you see in this image?”, the independent AI wrote: “Two flat, dark green fragments lie side by side on a coral-pink background. Their outer edges are rough and chipped, while their smooth inner curves frame a vase-shaped gap.”",
+      "literature_context": "A 2015 paper argues that what makes an area look like an object can depend on how it relates to nearby areas. The available abstract offers a way to frame the reply, not a test of whether an AI names shapes in open gaps.",
+      "why_it_matters": "The observer did more than name a vase shape. It said the two inner edges framed the gap, keeping the suggested shape separate from the objects that formed it.",
+      "limitations": "The record does not confirm that the narrow neck stayed open to the surrounding pink paper as planned. One image and one reply cannot show which details shaped the wording, whether the AI noticed anything it left unsaid, or whether another reply would describe the same shape.",
+      "next_question": "If two checked images show the same vase-shaped gap, but only one has a thin line closing its mouth, do fresh AI replies still call it a gap in both?",
+      "experiment_ids": [
+        "perception-20261218212044206"
+      ],
+      "source_ids": [
+        "perception-20261218212044206-W2495405075"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -9653,6 +9671,21 @@
       "at": "2026-12-18T21:21:41.791Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T21:21:44.644Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218212044206",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image meant to suggest a bottle in the pink gap between two green clay slabs. Asked only what it saw, a separate AI described a vase-shaped gap rather than a separate object.",
+      "public_learning": "The intended effect showed up in the reply: the AI named a familiar shape and said it was formed by the space between the slabs. The reply does not tell us which details led to that description.",
+      "limitations": "The record does not confirm that the narrow neck stayed open to the surrounding pink paper as planned. One image and one reply cannot show which details shaped the wording, whether the AI noticed anything it left unsaid, or whether another reply would describe the same shape.",
+      "next_question": "If two checked images show the same vase-shaped gap, but only one has a thin line closing its mouth, do fresh AI replies still call it a gap in both?",
+      "source_ids": [
+        "perception-20261218212044206-W2495405075"
+      ],
+      "reason": "",
+      "at": "2026-12-18T21:21:54.328Z"
     }
   ],
   "archived_attempts": [
