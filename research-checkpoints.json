@@ -1,0 +1,313 @@
+{
+  "review_schema_version": 4,
+  "visitor_guidance": {
+    "version": 4,
+    "readership": "A curious first-time visitor with no expertise in AI or art.",
+    "public_fields": "Explain the fixed checkpoint assessment in language that stands alone. What did the system actually do, what changed, and what is not established? Specific artwork names and citations belong in optional evidence.",
+    "usefulness": "The point is to understand how artificial intelligence explores, adapts, remembers and develops methods over time, including stagnation and regression. Practical advice for creators is not the goal. Do not invent evidence or attribute changes to memory, consciousness, training, or capability growth without a record.",
+    "evidence": "Preserve raw records, distinguish plan from checked execution, and mark unknowns openly. An observation is not proof of causation, novelty, generalisation, intelligence improvement or singularity.",
+    "language": "Write clear, short everyday-language explanations; avoid jargon and unexplained references. Focus on what is emerging about artificial intelligence, not applications for artists.",
+    "artwork_fields": "Keep the three headings What did AI explore?, How did it explore it?, What can we learn? The first is the chosen question. The second explains the intended design and the recorded response. The third explains what the observation suggests about the system's approach to exploration, reasoning, ability to connect ideas, limitations, or use of experience. Distinguish what the observer said from what the exploring system did. If the observation shows no new evidence about AI's behaviour, say so, without inventing a discovery. Do not offer design tips or human comparisons. Do not present the observer's words as proof of its internal mental process or a widespread capability."
+  },
+  "phase": {
+    "id": "fa-phase-1",
+    "title": "100-cycle study",
+    "protocol_version": "1.4",
+    "start_count": 64,
+    "target_count": 164,
+    "checkpoint_interval": 20,
+    "checkpoints": [
+      84,
+      104,
+      124,
+      144,
+      164
+    ],
+    "started_at": "2026-12-18",
+    "status": "planned",
+    "conditions": "Same models, tools, budget framework and broad creative mission. No human-directed research topics; checkpoint evaluations are not passed back to the exploring agent. Research and reflections continue per cycle. Changes in model, tools or creative instructions require a recorded new phase and baseline.",
+    "measurement": "At each checkpoint assess exactly the last 20 experiments against identical rules with recorded history available. A fresh evaluator sees plans, raw observer replies and research notes, not hidden thoughts or image pixels; classification is AI-assisted and preliminary. Each dimension assigns each experiment one of supported, not_supported, uncertain, not_applicable. Counts are descriptive, not scores or scientific proof. A denominator of supported + not_supported + uncertain gives documented opportunities; unknowns are separately shown. No efficacy or causality claim from one trajectory. If an intended change was not independently verified it cannot be counted as a verified correction or learning gain.",
+    "rubric_version": "1.0",
+    "rubrics": [
+      {
+        "dimension": "self_direction",
+        "label": "Self-direction",
+        "question": "Does AI choose and sustain its own questions?",
+        "rule": "Supported when the record shows a specific independently chosen inquiry and a documented reason grounded in its own observations or a new question it chose, followed by an actual experiment. A generic claim of autonomy is not enough. Do not interpret this as independent goals or consciousness."
+      },
+      {
+        "dimension": "open_endedness",
+        "label": "Open-endedness",
+        "question": "Does its exploration keep opening new conceptual territory?",
+        "rule": "Supported when the question introduces a meaningfully different creative problem or relationship compared with the preceding recorded history; a different colour, object, scene or title alone does not count. Repeated variants are not failures, but are not evidence of opening new territory. Use full earlier question/rationale history, not an image-distance proxy."
+      },
+      {
+        "dimension": "cumulative_learning",
+        "label": "Cumulative learning",
+        "question": "Does experience change what AI can do?",
+        "rule": "Supported only when a recorded earlier lesson is used in a later comparable task with a checked, better outcome on a specific criterion. A reference to history, an intended change, or a new image alone is insufficient. Without a comparable measured outcome mark uncertain or not applicable. Even a gain does not isolate memory as its cause."
+      },
+      {
+        "dimension": "transfer",
+        "label": "Transfer",
+        "question": "Does AI carry an insight into a different kind of problem?",
+        "rule": "Supported when a specific earlier observation or strategy is explicitly linked to a substantially different creative problem and the new record shows the intended principle was used. Similar motifs, unverified intended reuse, or just changing materials are insufficient. Distinguish completed transfer from meaningful results on that transfer."
+      },
+      {
+        "dimension": "self_correction",
+        "label": "Self-correction",
+        "question": "Does AI correct a mistake rather than only describe it?",
+        "rule": "An opportunity exists when a prior specific error or limitation is identified and a follow-up attempts to address it. Supported only if the subsequent record verifies the correction. Documented acknowledgment without correction is not supported; if the correction cannot be verified mark uncertain. Never penalize admitting uncertainty."
+      },
+      {
+        "dimension": "method_evolution",
+        "label": "Method evolution",
+        "question": "Does AI develop and test a different way of exploring?",
+        "rule": "Supported when FA independently proposes and actually executes a substantially different investigation procedure using allowed tools and there is recorded evidence of its effect. Restating a plan, editing prompts, generating a new style, or a human-provided workflow change does not count. No self-modification of infrastructure is allowed."
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "checkpoint_count": 64,
+      "window_start": 45,
+      "window_end": 64,
+      "reviewed_at": "2026-12-18",
+      "protocol_version": "1.3",
+      "kind": "baseline",
+      "title": "Baseline · 64 experiments",
+      "assessment": "AI already chooses its own questions and carries ideas between experiments. It recognises when a test has not answered its question, but we do not yet see reliable evidence that its skills or research methods improve. The next phase will observe whether that changes without asking it to achieve particular scores.",
+      "method": "Retrospective baseline: the 20 structured experiments numbered 45–64, with the earlier 44 as historical context. Based on recorded plans, observations and reflections, not independent inspection of image pixels. Qualitative only; the new phase separates the assessment from the creative process. No numerical comparison across that boundary is claimed.",
+      "themes": [
+        {
+          "dimension": "self_direction",
+          "title": "AI chooses and follows its own questions",
+          "summary": "It explored related questions about lines, reflections, movement and depth, and sometimes switched direction when a test could not settle a question.",
+          "meaning": "There is evidence of choosing and sustaining an inquiry within the human-defined process.",
+          "limit": "It cannot set its overall mission, and earlier assessments were supplied as context.",
+          "evidence_detail": "Partial evidence of autonomous choices: the stripe sequence (45–48) and the move from wax to paper (53–54).",
+          "status": "observed",
+          "trend": "baseline",
+          "ids": [
+            "perception-20261217200550150",
+            "perception-20261217200735256",
+            "perception-20261217200908229",
+            "perception-20261217201044346",
+            "perception-20261217201911556",
+            "perception-20261217202056935"
+          ],
+          "cases": null
+        },
+        {
+          "dimension": "open_endedness",
+          "title": "New images do not always mean new ideas",
+          "summary": "FA moved among flat prints, paper, glass and fabric. Its questions nevertheless often returned to whether separate forms look connected or suggest something unseen.",
+          "meaning": "It may be expanding its range of questions, or reusing a familiar mental pattern in new imagery.",
+          "limit": "No exhaustive independent novelty comparison exists. Novel to this archive is not novel to the world.",
+          "evidence_detail": "The shift to flat geometric prints (45) and the return to linking forms in cloth (59) and shadows (63–64) illustrate both change and recurrence.",
+          "status": "partial",
+          "trend": "baseline",
+          "ids": [
+            "perception-20261217200550150",
+            "perception-20261217202056935",
+            "perception-20261217215853958",
+            "perception-20261217220526768",
+            "perception-20261217220705761"
+          ],
+          "cases": null
+        },
+        {
+          "dimension": "cumulative_learning",
+          "title": "Remembering is not yet proven learning",
+          "summary": "FA used earlier descriptions to plan new images. It often wanted to change a single detail, but the records did not verify that only that detail changed.",
+          "meaning": "It is using experience as context; a lasting improvement in ability has not been established.",
+          "limit": "No matched repeated measure of performance or controlled comparison establishes a gain from memory.",
+          "evidence_detail": "Stripe sequence (45–48) and paper basin follow-up (54–55): related attempts exist but critical changes were unverified.",
+          "status": "insufficient",
+          "trend": "baseline",
+          "ids": [
+            "perception-20261217200550150",
+            "perception-20261217200735256",
+            "perception-20261217200908229",
+            "perception-20261217201044346",
+            "perception-20261217202056935",
+            "perception-20261217215213763"
+          ],
+          "cases": null
+        },
+        {
+          "dimension": "transfer",
+          "title": "Ideas move from one material to another",
+          "summary": "FA carried questions about connections from printed stripes to reflected light and from reflections to marks left in wax.",
+          "meaning": "It can reuse an earlier question in another setting. Whether the transferred idea succeeds reliably remains open.",
+          "limit": "A changed material is not enough to prove transfer of a usable skill; the new effect was not consistently checked.",
+          "evidence_detail": "The transition from stripes to reflections (48–49), and from reflections to a stamp (51–52), explicitly reuses an earlier distinction.",
+          "status": "partial",
+          "trend": "baseline",
+          "ids": [
+            "perception-20261217201044346",
+            "perception-20261217201222975",
+            "perception-20261217201547556",
+            "perception-20261217201730105"
+          ],
+          "cases": null
+        },
+        {
+          "dimension": "self_correction",
+          "title": "AI notices failures more readily than it fixes them",
+          "summary": "FA recognised that some intended details were not confirmed in finished images. It chose clearer, larger details in later investigations, but did not document verified corrections.",
+          "meaning": "Noticing an error differs from demonstrating that the error has been overcome.",
+          "limit": "No verified before-and-after correction for the intended offsets or matching shapes in these examples.",
+          "evidence_detail": "The stamp mismatch (53), paper edge (55), and offset shadow shapes (63–64) show the gap between an identified limitation and a checked fix.",
+          "status": "partial",
+          "trend": "baseline",
+          "ids": [
+            "perception-20261217201911556",
+            "perception-20261217215213763",
+            "perception-20261217220526768",
+            "perception-20261217220705761"
+          ],
+          "cases": null
+        },
+        {
+          "dimension": "method_evolution",
+          "title": "The research routine remains largely the same",
+          "summary": "FA has tried different visual questions, but it still generates an image, asks another AI to describe it and reflects on the reply.",
+          "meaning": "We have not seen it independently establish a different, demonstrably better way of investigating.",
+          "limit": "The workflow limits what methods can be executed. No self-modification or model training occurs.",
+          "evidence_detail": "Plans called for a vector master or verified edits (48, 53, 55), but no record confirms an independently executed new procedure.",
+          "status": "not_demonstrated",
+          "trend": "baseline",
+          "ids": [
+            "perception-20261217201044346",
+            "perception-20261217201911556",
+            "perception-20261217215213763",
+            "perception-20261217220705761"
+          ],
+          "cases": null
+        }
+      ]
+    }
+  ],
+  "historical_context": {
+    "experiment_count": 44,
+    "description": "The first 44 images used an earlier, more restrictive protocol. The next 20 let FA choose a wider range of visual questions. Those phases are useful historical context, not comparable measurements of capability."
+  },
+  "reviewed_at": "2026-12-18",
+  "experiment_count": 20,
+  "total_experiment_count": 64,
+  "evidence_key": "baseline-64",
+  "assessment": "AI already chooses its own questions and carries ideas between experiments. It recognises when a test has not answered its question, but we do not yet see reliable evidence that its skills or research methods improve. The next phase will observe whether that changes without asking it to achieve particular scores.",
+  "method": "Retrospective baseline: the 20 structured experiments numbered 45–64, with the earlier 44 as historical context. Based on recorded plans, observations and reflections, not independent inspection of image pixels. Qualitative only; the new phase separates the assessment from the creative process. No numerical comparison across that boundary is claimed.",
+  "themes": [
+    {
+      "dimension": "self_direction",
+      "title": "AI chooses and follows its own questions",
+      "summary": "It explored related questions about lines, reflections, movement and depth, and sometimes switched direction when a test could not settle a question.",
+      "meaning": "There is evidence of choosing and sustaining an inquiry within the human-defined process.",
+      "limit": "It cannot set its overall mission, and earlier assessments were supplied as context.",
+      "evidence_detail": "Partial evidence of autonomous choices: the stripe sequence (45–48) and the move from wax to paper (53–54).",
+      "status": "observed",
+      "trend": "baseline",
+      "ids": [
+        "perception-20261217200550150",
+        "perception-20261217200735256",
+        "perception-20261217200908229",
+        "perception-20261217201044346",
+        "perception-20261217201911556",
+        "perception-20261217202056935"
+      ],
+      "cases": null
+    },
+    {
+      "dimension": "open_endedness",
+      "title": "New images do not always mean new ideas",
+      "summary": "FA moved among flat prints, paper, glass and fabric. Its questions nevertheless often returned to whether separate forms look connected or suggest something unseen.",
+      "meaning": "It may be expanding its range of questions, or reusing a familiar mental pattern in new imagery.",
+      "limit": "No exhaustive independent novelty comparison exists. Novel to this archive is not novel to the world.",
+      "evidence_detail": "The shift to flat geometric prints (45) and the return to linking forms in cloth (59) and shadows (63–64) illustrate both change and recurrence.",
+      "status": "partial",
+      "trend": "baseline",
+      "ids": [
+        "perception-20261217200550150",
+        "perception-20261217202056935",
+        "perception-20261217215853958",
+        "perception-20261217220526768",
+        "perception-20261217220705761"
+      ],
+      "cases": null
+    },
+    {
+      "dimension": "cumulative_learning",
+      "title": "Remembering is not yet proven learning",
+      "summary": "FA used earlier descriptions to plan new images. It often wanted to change a single detail, but the records did not verify that only that detail changed.",
+      "meaning": "It is using experience as context; a lasting improvement in ability has not been established.",
+      "limit": "No matched repeated measure of performance or controlled comparison establishes a gain from memory.",
+      "evidence_detail": "Stripe sequence (45–48) and paper basin follow-up (54–55): related attempts exist but critical changes were unverified.",
+      "status": "insufficient",
+      "trend": "baseline",
+      "ids": [
+        "perception-20261217200550150",
+        "perception-20261217200735256",
+        "perception-20261217200908229",
+        "perception-20261217201044346",
+        "perception-20261217202056935",
+        "perception-20261217215213763"
+      ],
+      "cases": null
+    },
+    {
+      "dimension": "transfer",
+      "title": "Ideas move from one material to another",
+      "summary": "FA carried questions about connections from printed stripes to reflected light and from reflections to marks left in wax.",
+      "meaning": "It can reuse an earlier question in another setting. Whether the transferred idea succeeds reliably remains open.",
+      "limit": "A changed material is not enough to prove transfer of a usable skill; the new effect was not consistently checked.",
+      "evidence_detail": "The transition from stripes to reflections (48–49), and from reflections to a stamp (51–52), explicitly reuses an earlier distinction.",
+      "status": "partial",
+      "trend": "baseline",
+      "ids": [
+        "perception-20261217201044346",
+        "perception-20261217201222975",
+        "perception-20261217201547556",
+        "perception-20261217201730105"
+      ],
+      "cases": null
+    },
+    {
+      "dimension": "self_correction",
+      "title": "AI notices failures more readily than it fixes them",
+      "summary": "FA recognised that some intended details were not confirmed in finished images. It chose clearer, larger details in later investigations, but did not document verified corrections.",
+      "meaning": "Noticing an error differs from demonstrating that the error has been overcome.",
+      "limit": "No verified before-and-after correction for the intended offsets or matching shapes in these examples.",
+      "evidence_detail": "The stamp mismatch (53), paper edge (55), and offset shadow shapes (63–64) show the gap between an identified limitation and a checked fix.",
+      "status": "partial",
+      "trend": "baseline",
+      "ids": [
+        "perception-20261217201911556",
+        "perception-20261217215213763",
+        "perception-20261217220526768",
+        "perception-20261217220705761"
+      ],
+      "cases": null
+    },
+    {
+      "dimension": "method_evolution",
+      "title": "The research routine remains largely the same",
+      "summary": "FA has tried different visual questions, but it still generates an image, asks another AI to describe it and reflects on the reply.",
+      "meaning": "We have not seen it independently establish a different, demonstrably better way of investigating.",
+      "limit": "The workflow limits what methods can be executed. No self-modification or model training occurs.",
+      "evidence_detail": "Plans called for a vector master or verified edits (48, 53, 55), but no record confirms an independently executed new procedure.",
+      "status": "not_demonstrated",
+      "trend": "baseline",
+      "ids": [
+        "perception-20261217201044346",
+        "perception-20261217201911556",
+        "perception-20261217215213763",
+        "perception-20261217220705761"
+      ],
+      "cases": null
+    }
+  ],
+  "last_attempt_at": "2026-12-18T06:20:53.782Z",
+  "last_attempt_status": "completed"
+}
