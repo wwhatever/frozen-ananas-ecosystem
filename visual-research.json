@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:02:32.473Z",
+  "updated_at": "2026-12-18T09:02:43.125Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1481,7 +1481,8 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T09:02:32.473Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply is recorded, but the crossing details needed to interpret the missing weave description were not verified."
     }
   ],
   "sources": [
@@ -7453,6 +7454,19 @@
       "at": "2026-12-18T09:02:30.071Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T09:02:32.473Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218090133566",
+      "status": "no_finding",
+      "public_approach": "Frozen Ananas asked for a flat print where three colored bands take turns passing over and under each other. Shown only the image and asked what it saw, a separate AI described three bands meeting around a small triangle, without mentioning a weave.",
+      "public_learning": "The reply described where the bands met but did not say which band was on top at any crossing. The record does not confirm that the planned gaps appeared, so it remains unclear whether they would lead the AI to describe a weave.",
+      "limitations": "The record does not confirm that the finished image showed the intended order at all three crossings or that it had no added shading. One reply cannot tell us whether the AI noticed an overlap it did not mention or whether it would answer the same way again.",
+      "next_question": "If two checked versions differ only in whether one band has a gap at each crossing, do fresh AI replies describe which band passes over the other or call the pattern woven?",
+      "source_ids": [],
+      "reason": "The reply is recorded, but the crossing details needed to interpret the missing weave description were not verified.",
+      "at": "2026-12-18T09:02:43.125Z"
     }
   ],
   "archived_attempts": [
