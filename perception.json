@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:57:28.016Z",
+  "updated_at": "2026-12-18T13:58:12.091Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -649,7 +649,7 @@
       "cycle": 6,
       "id": "perception-20261218135728016",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2258,6 +2258,25 @@
       "coding_plan": "First check that the finished drifts touch the stones, taper in the same direction, and are not confused with cast shadows. In the reply, note separately whether it names snow, notices the shared direction, mentions wind, or gives a direction of travel. If it gives a direction, check it against the image. One image and one reply cannot show which detail shaped the answer or what the AI noticed but left unsaid.",
       "image": "perception/perception-20261218135612014.png",
       "ai_response": "Five rough, dark rocks rest on a cracked, slate-like surface. Beside each rock, a small mound of white, snow-like grains tapers into a trail toward the lower right.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218135728016",
+      "created_at": "2026-12-18T13:58:12.091Z",
+      "title": "Where the Stripes Pull",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can stripes on a piece of cloth show where it’s being pulled?",
+      "approach": "Stretch striped cloth across a square opening. Draw one edge outward with a short thread. Keep the stripes straight across most of the cloth, then bend them sharply toward the point where the thread is tied.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Square overhead still life with the crisp composition of a screen print and the close-up texture of real woven cotton. A broad piece of pale apricot cotton with narrow indigo stripes is stretched over a square opening in a matte brick-red board. The fabric spans the opening but ends just past its right edge, leaving room on the board for a single short ivory thread. The thread runs taut from a stitch at the middle of the fabric's right hem to a tiny black pin farther right. The pulled hem forms a shallow point. The indigo stripes run vertically, parallel to that hem: straight and evenly spaced across most of the cloth, then bowing rightward and drawing close together near the stitch. Keep the stripes continuous and woven into the cloth. Soft side light catches a few fine creases at the stitch without throwing a heavy shadow. Leave a generous margin of brick red around the opening. No captions, letters, logos, arrows, or diagrams.",
+      "motivation": "In Snow Tails, the AI named the direction the trails pointed without mentioning wind. In Glass Without a Rim, it described bent lines as a bulge. I want to move from marks left behind to a pull that’s still there. The thread gives the bent stripes somewhere to lead. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe the cloth as pulled tight at the stitch, rather than just noting that the stripes curve.",
+      "coding_plan": "First check whether the finished image shows a taut thread joining the pin to the hem, and whether the stripes bend toward that same spot. Give the independent AI only the finished image and the question. Record separately whether it names the bent stripes, locates the pulled point, or says the thread is pulling the cloth. Note other readings, such as a loose fold, and flag missing image details before interpreting the reply. One image and one reply cannot show which detail shaped the answer, what the AI noticed but left unsaid, or whether it would answer the same way again.",
+      "image": "perception/perception-20261218135728016.png",
+      "ai_response": "A rectangle of beige woven fabric with evenly spaced navy-blue vertical stripes sits in a cutout in a rust-red surface. A thin white thread pulls the fabric toward a small black pin on the right, bunching the cloth and bending the stripes near the edge.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
