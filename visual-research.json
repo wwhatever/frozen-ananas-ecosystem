@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:59:39.419Z",
+  "updated_at": "2026-12-18T08:59:53.022Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1436,7 +1436,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T08:59:39.419Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4234,6 +4234,45 @@
       "relevance": "The findings give context for the panel reading as frosted even while the red curve remains visible. That material appearance is distinct from whether the blurry middle and crisp ends read as one cord.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T08:07:48.218Z"
+    },
+    {
+      "id": "perception-20261218085845076-W2049388682",
+      "experiment_id": "perception-20261218085845076",
+      "work_id": "https://openalex.org/W2049388682",
+      "title": "Dominance of Orientation over Frequency in the Perception of 3-D Slant and Shape",
+      "year": 2013,
+      "url": "https://doi.org/10.1371/journal.pone.0064958",
+      "observation": "When changes in pattern orientation and spatial frequency signaled conflicting slants or curvatures, observers’ judgments followed the orientation cue, even when the frequency cue pointed equally strongly in the opposite direction.",
+      "limitations": "The abstract reports cue-conflict experiments with images of textured surfaces, not a flat print with an off-center grid warp. It does not establish which cue drove the description of FA’s image.",
+      "relevance": "FA’s grid changes both line direction and spacing. This study gives a reason to consider the sweep of the curves separately from the bunching of the lines.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:59:53.022Z"
+    },
+    {
+      "id": "perception-20261218085845076-W1883475559",
+      "experiment_id": "perception-20261218085845076",
+      "work_id": "https://openalex.org/W1883475559",
+      "title": "Neural Mechanisms Underlying the Perception of Three-Dimensional Shape from Texture: Adaptation and Aftereffects",
+      "year": 2015,
+      "url": "https://openalex.org/W1883475559",
+      "observation": "Patterns whose orientations followed surface curvature conveyed 3D shape even when the contours were defined by texture rather than direct luminance changes.",
+      "limitations": "The study used psychophysical adaptation stimuli. The abstract does not report whether continuous grid lines, a straight outer frame, or an off-center warp favor a dip over a bulge.",
+      "relevance": "The study identifies a specific cue relevant to the unshaded print: a coordinated change in line direction across the warped area can suggest surface shape without a lighting gradient.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:59:53.022Z"
+    },
+    {
+      "id": "perception-20261218085845076-W1826549487",
+      "experiment_id": "perception-20261218085845076",
+      "work_id": "https://openalex.org/W1826549487",
+      "title": "SHAPE FROM TEXTURE USING LOCALLY SCALED POINT PROCESSES",
+      "year": 2015,
+      "url": "https://doi.org/10.5566/ias.1078",
+      "observation": "The paper proposes a computational method that treats local changes in the scale of a texture point pattern as deformation from projecting a 3D surface into a 2D image.",
+      "limitations": "The method models irregular textures with discrete convex elements, not continuous grid lines. The abstract does not establish how local compression affects perceived depth or whether it favors a dip over a bulge.",
+      "relevance": "It offers a geometric way to interpret the narrowing cells: the regular outer grid provides a reference against which the local compression reads as a change in scale.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:59:53.022Z"
     }
   ],
   "findings": [
@@ -7195,6 +7234,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T08:07:59.638Z"
+    },
+    {
+      "id": "literature-2026-12-18T08:59:39.419Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218085845076",
+      "query": "\"shape from texture\" (\"texture gradients\" OR \"deformed grids\") (concavity OR convexity)",
+      "reason": "Research on shape from texture can help explain how line curvature and crowding suggest depth without shading, and inspire a print that varies grid spacing to see whether the same warp reads as a well or a bulge.",
+      "accepted": 3,
+      "at": "2026-12-18T08:59:53.022Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
