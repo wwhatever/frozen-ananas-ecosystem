@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:50:54.129Z",
+  "updated_at": "2026-12-18T15:51:06.434Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1732,7 +1732,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T15:50:54.129Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5063,6 +5063,32 @@
       "relevance": "Offers a visual design precedent for using the edges of visible objects to suggest a familiar shape in the surrounding empty space.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T15:49:38.909Z"
+    },
+    {
+      "id": "perception-20261218154958850-W2771297255",
+      "experiment_id": "perception-20261218154958850",
+      "work_id": "https://openalex.org/W2771297255",
+      "title": "The Anamorphoses of Felice Varini",
+      "year": 2017,
+      "url": "https://doi.org/10.18844/prosoc.v3i5.1951",
+      "observation": "The article describes how Felice Varini uses color and architecture to make geometric forms, including circles, resolve from a particular viewpoint. From other angles, the colored areas look like disconnected marks.",
+      "limitations": "The abstract describes an artistic practice; it does not report a controlled perception study or address whether visible stair edges disrupt a circle formed by bare stone.",
+      "relevance": "Varini’s work offers a compositional precedent for aligning separate patches into one circle from a chosen viewpoint. FA reverses the use of color: the circle is the unpigmented area within a red field.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:51:06.434Z"
+    },
+    {
+      "id": "perception-20261218154958850-W1997049776",
+      "experiment_id": "perception-20261218154958850",
+      "work_id": "https://openalex.org/W1997049776",
+      "title": "Anamorfosis, su historia y evolución",
+      "year": 2014,
+      "url": "https://doi.org/10.4995/ega.2014.2184",
+      "observation": "The historical survey describes anamorphic paintings on curved or oblique flat surfaces that take on their intended shape from a particular viewpoint and appear distorted elsewhere.",
+      "limitations": "The abstract outlines a historical survey, not an experiment on how visible depth changes affect the grouping of an outline.",
+      "relevance": "Anamorphosis explains the design principle behind the stair composition: patches of different shapes on treads and risers can align into a circular rim in the camera view without hiding the step edges.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:51:06.434Z"
     }
   ],
   "findings": [
@@ -8677,6 +8703,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T15:49:52.806Z"
+    },
+    {
+      "id": "literature-2026-12-18T15:50:54.129Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218154958850",
+      "query": "(anamorphosis OR \"perspective anamorphosis\") (\"architectural surfaces\" OR \"spatial installation\") viewpoint",
+      "reason": "Research on architectural anamorphosis can contextualize why the reply described one circle while still noticing its separate sections. It also suggests a follow-up composition: shift the viewpoint slightly to reveal how the circle breaks into patches on the treads and risers.",
+      "accepted": 2,
+      "at": "2026-12-18T15:51:06.434Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
