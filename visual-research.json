@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:24:36.093Z",
+  "updated_at": "2026-12-18T07:24:45.659Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1247,7 +1247,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:24:36.093Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4850,6 +4850,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:24:36.093Z",
+      "updated_at": "2026-12-18T07:24:45.659Z",
+      "title": "Did the AI describe one cord through the blur?",
+      "observation": "The independent AI wrote: “A thick, bright red rope curves diagonally from the bottom left to the top right across a dark blue background. A tilted rectangle of frosted glass lies over the rope near the center, making the section underneath look like a soft orange-red stripe.”",
+      "literature_context": "",
+      "why_it_matters": "The observer did more than link the two exposed ends. It described the stripe as part of the same rope and offered the glass as the reason that part looked different, without being asked to explain the blur.",
+      "limitations": "The record does not confirm that the blurred middle met the sharp cord exactly at both glass edges or that the weave disappeared beneath the pane. One image and one reply cannot show which detail shaped the answer, how the AI arrived at it, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in whether the blurred band lines up with the sharp cord at the glass edges, do fresh AI replies still describe one cord in both?",
+      "experiment_ids": [
+        "perception-20261218072046419"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -6278,6 +6294,19 @@
       "at": "2026-12-18T07:24:33.287Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:24:36.093Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218072046419",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image meant to show a red cord staying in one piece even where frosted glass blurred its middle. Asked only what it saw, a separate AI described one rope and said the glass made the part underneath look like a soft stripe.",
+      "public_learning": "The intended effect worked in this reply: the AI treated the blur as a change in how the cord looked, not as a break. The reply does not tell us which details led to that reading.",
+      "limitations": "The record does not confirm that the blurred middle met the sharp cord exactly at both glass edges or that the weave disappeared beneath the pane. One image and one reply cannot show which detail shaped the answer, how the AI arrived at it, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in whether the blurred band lines up with the sharp cord at the glass edges, do fresh AI replies still describe one cord in both?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T07:24:45.659Z"
     }
   ],
   "archived_attempts": [
