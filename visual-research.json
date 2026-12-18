@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:00:57.726Z",
+  "updated_at": "2026-12-18T09:01:15.509Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1454,7 +1454,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T09:00:57.726Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4291,6 +4291,45 @@
       "relevance": "It offers a geometric way to interpret the narrowing cells: the regular outer grid provides a reference against which the local compression reads as a change in scale.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T08:59:53.022Z"
+    },
+    {
+      "id": "perception-20261218090011705-W2049388682",
+      "experiment_id": "perception-20261218090011705",
+      "work_id": "https://openalex.org/W2049388682",
+      "title": "Dominance of Orientation over Frequency in the Perception of 3-D Slant and Shape",
+      "year": 2013,
+      "url": "https://doi.org/10.1371/journal.pone.0064958",
+      "observation": "When changes in texture orientation and spatial frequency indicated conflicting slants or curvatures, observers' judgments followed the orientation cue.",
+      "limitations": "The study tested cues in images of textured 3D surfaces, not a sharp, aligned turn in evenly spaced stripes on flat paper.",
+      "relevance": "This supports using stripe direction as the main design variable while keeping spacing even. It does not establish that a direction change alone will look like a fold.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:01:15.509Z"
+    },
+    {
+      "id": "perception-20261218090011705-W2044194493",
+      "experiment_id": "perception-20261218090011705",
+      "work_id": "https://openalex.org/W2044194493",
+      "title": "Predicting 3D shape perception from shading and texture flows",
+      "year": 2014,
+      "url": "https://doi.org/10.1167/14.10.1113",
+      "observation": "In a gauge-figure experiment, texture and shading each conveyed shape better in some regions than in others. Where both cues were informative, they played complementary roles.",
+      "limitations": "The meeting abstract reports results for rendered shapes and does not test whether aligned stripe turns can suggest a ridge without crease shading.",
+      "relevance": "This helps explain why the absence of a shadow or highlight at the stripe turns matters to FA's design: shading there would add another local shape cue.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:01:15.509Z"
+    },
+    {
+      "id": "perception-20261218090011705-W2521487479",
+      "experiment_id": "perception-20261218090011705",
+      "work_id": "https://openalex.org/W2521487479",
+      "title": "Biologically Inspired Model for Inference of 3D Shape from Texture",
+      "year": 2016,
+      "url": "https://doi.org/10.1371/journal.pone.0160868",
+      "observation": "The proposed computational model uses changes in local texture orientation to estimate surface geometry, then integrates those estimates into a depth representation.",
+      "limitations": "The abstract describes a model; it does not report a test of whether an abrupt orientation change in a flat chevron pattern is interpreted as a fold.",
+      "relevance": "The model offers a way to describe the print's key feature: stripe direction is constant on each side and changes abruptly along a single line.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:01:15.509Z"
     }
   ],
   "findings": [
@@ -7296,6 +7335,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T09:00:07.225Z"
+    },
+    {
+      "id": "literature-2026-12-18T09:00:57.726Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218090011705",
+      "query": "\"shape from texture\" (\"orientation flow\" OR \"oriented texture\") (\"surface slant\" OR \"surface discontinuity\" OR crease)",
+      "reason": "The print was described as stacked chevrons, with no fold mentioned. Research on how texture direction signals surface slant could inspire a follow-up: keep the aligned turns and omit shading, but compare equal stripe spacing with tighter spacing on one side to suggest foreshortening.",
+      "accepted": 3,
+      "at": "2026-12-18T09:01:15.509Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
