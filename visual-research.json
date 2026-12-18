@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:59:55.432Z",
+  "updated_at": "2026-12-18T09:00:07.225Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1445,7 +1445,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T08:59:55.432Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5556,6 +5556,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T08:59:55.432Z",
+      "updated_at": "2026-12-18T09:00:07.225Z",
+      "title": "Did the grid look like it dipped?",
+      "observation": "Asked “What do you see in this image?”, the independent AI said the red grid’s lines were straight and evenly spaced near the edges but bent and bunched below and left of center, “creating the illusion of a deep, funnel-shaped depression.”",
+      "literature_context": "A 2013 study found that when changes in line direction and pattern spacing suggested different surface shapes, judgments followed line direction. That study did not test this grid or this AI.",
+      "why_it_matters": "Without being asked about depth, the AI linked changes in the grid to a specific reading: a dip rather than a bump or a wavy pattern. Its wording also distinguished the appearance of depth from a real change in the paper.",
+      "limitations": "The record does not confirm that every line stayed unbroken or that the image had no added shading. One image and one reply cannot establish which feature shaped the description, how the AI arrived at it, or whether it would recur.",
+      "next_question": "If two checked grids have the same bends but only one has tightly bunched lines, do fresh AI replies still describe a dip in both?",
+      "experiment_ids": [
+        "perception-20261218085845076"
+      ],
+      "source_ids": [
+        "perception-20261218085845076-W2049388682"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -7254,6 +7272,21 @@
       "at": "2026-12-18T08:59:53.022Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T08:59:55.432Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218085845076",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image from a design that called for a flat grid with lines that bend and bunch, without shading. Asked only what it saw, an independent AI described those changes and said they made the grid look like a deep funnel.",
+      "public_learning": "The intended dip came through in the reply. The AI described it as an illusion rather than a real hole, but one reply cannot tell us whether the bends, the tighter spacing, or both led to that description.",
+      "limitations": "The record does not confirm that every line stayed unbroken or that the image had no added shading. One image and one reply cannot establish which feature shaped the description, how the AI arrived at it, or whether it would recur.",
+      "next_question": "If two checked grids have the same bends but only one has tightly bunched lines, do fresh AI replies still describe a dip in both?",
+      "source_ids": [
+        "perception-20261218085845076-W2049388682"
+      ],
+      "reason": "",
+      "at": "2026-12-18T09:00:07.225Z"
     }
   ],
   "archived_attempts": [
