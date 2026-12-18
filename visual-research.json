@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:59:42.457Z",
+  "updated_at": "2026-12-18T07:59:55.190Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1310,7 +1310,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:59:42.457Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3900,6 +3900,45 @@
       "relevance": "It gives a basis for checking the crown join and the repeated glaze mark separately: the first checks alignment, while the second checks whether a distinctive surface detail carries into the reflection.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:58:47.115Z"
+    },
+    {
+      "id": "perception-20261218075901427-W2088683765",
+      "experiment_id": "perception-20261218075901427",
+      "work_id": "https://openalex.org/W2088683765",
+      "title": "A higher-order mechanism beyond good continuation in contour integration",
+      "year": 2005,
+      "url": "https://doi.org/10.1167/5.8.348",
+      "observation": "Two half-circle arcs made of oriented Gabor elements were easier to detect when they enclosed a common area than when the same arcs faced outward. The advantage persisted when the enclosing arcs formed sharp corners, where smooth continuation was unlikely to explain the result.",
+      "limitations": "The experiments measured detection of Gabor contours, not whether a cast shadow was described as a ring or attributed to the objects casting it.",
+      "relevance": "The paired arcs closely match the composition's geometry. The finding gives a reason to check whether the wall shadow encloses an area at both joins, separately from whether the metal strips remain visibly apart.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:59:55.190Z"
+    },
+    {
+      "id": "perception-20261218075901427-W2157526992",
+      "experiment_id": "perception-20261218075901427",
+      "work_id": "https://openalex.org/W2157526992",
+      "title": "How long range is contour integration in human color vision?",
+      "year": 2003,
+      "url": "https://doi.org/10.1017/s0952523803201061",
+      "observation": "In a Gabor-contour detection task, performance declined with increasing element spacing, more steeply for chromatic than for achromatic conditions. For jagged contours, the study found no difference between open and closed contours in how element spacing affected detection.",
+      "limitations": "The spacing manipulation applied across a contour made of discrete elements, not just at two joins between continuous shadow arcs. The abstract does not establish a gap threshold for this image.",
+      "relevance": "The reported near-oval makes the joins worth checking directly: the wording alone cannot establish whether a gap was visible in the image.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:59:55.190Z"
+    },
+    {
+      "id": "perception-20261218075901427-W2151823074",
+      "experiment_id": "perception-20261218075901427",
+      "work_id": "https://openalex.org/W2151823074",
+      "title": "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization.",
+      "year": 2012,
+      "url": "https://doi.org/10.1037/a0029333",
+      "observation": "This review discusses closure, proximity, and good continuation as principles of contour grouping, and separately reviews how figure–ground organization relates to shape and depth perception.",
+      "limitations": "The abstract summarizes a broad review and does not report a test of cast-shadow grouping or source attribution.",
+      "relevance": "The distinction supports recording three separate observations: whether the reply names a ring, identifies it as a shadow, and links it to both strips.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:59:55.190Z"
     }
   ],
   "findings": [
@@ -6573,6 +6612,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T07:58:57.608Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:59:42.457Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218075901427",
+      "query": "\"contour integration\" \"closure\" (\"gap size\" OR \"good continuation\")",
+      "reason": "The reply described two shadows that nearly formed an oval; it did not establish whether the joins were visibly open. Research on contour closure could inspire a follow-up that keeps the metal strips visibly separate while varying the size of a verified gap at just one shadow join.",
+      "accepted": 3,
+      "at": "2026-12-18T07:59:55.190Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
