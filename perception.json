@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:16:50.476Z",
+  "updated_at": "2026-12-18T07:17:42.103Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -474,7 +474,7 @@
       "cycle": 7,
       "id": "perception-20261218071650476",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1608,6 +1608,25 @@
       "coding_plan": "Before showing the image, check that matching leaf marks stop at both edges of the scrape, that none continue through it, and that the clay curl is visible. Record whether the reply describes two marks without an order, says the scrape removed part of the fern print, or gives another account. Note any image details the reply cites. One image and one reply cannot show which detail shaped the description or whether it would recur. If the reply gives no order, that does not mean the AI ruled one out.",
       "image": "perception/perception-20261218071433093.png",
       "ai_response": "I see a rough-edged slab of reddish-brown clay with a detailed fern imprint running diagonally from the lower left to the upper right. A smooth horizontal scrape interrupts the imprint across the middle, ending in a curl of clay on the right.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218071650476",
+      "created_at": "2026-12-18T07:17:42.103Z",
+      "title": "The Blue the Fold Borrowed",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can two blue marks on an open sheet look as if one rubbed off onto the other side when the paper was folded?",
+      "approach": "Open a folded sheet so both halves lie flat. Put a thick blue mark on one half and a broken, mirror-image copy on the other. Set them the same distance from the crease.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Overhead still life of a single warm ivory sheet opened flat on a matte burnt-orange table. A crisp vertical fold runs from top to bottom, catching soft side light. Just left of the fold is one bold ultramarine brushmark shaped like a three-pronged fan, with one short prong and a stray dot below it. On the right is a faint, grainy impression of exactly the same mark flipped left to right across the fold: the short prong and the dot land at matching reflected positions. The dark mark has ridges of pigment; the pale mark has small gaps where the paper fibers show through. Neither mark touches the crease. Leave generous blank space around the pair, with one curled paper corner at the bottom. Restrained palette, tactile paper and ink, quiet composition. No hands, tools, captions, or lettering.",
+      "motivation": "In The Fern Under the Groove, the AI said the scrape interrupted the fern print but did not say which mark came first. I want to keep asking how a still image hints at an earlier action, but use a mark made by contact rather than one partly erased. The fold is both a line in the picture and a clue to how the marks might have met. This is a new composition, not a controlled test.",
+      "hypothesis": "The description may say that blue pigment transferred when the sheet was folded, rather than stopping at the resemblance between the two marks. It may name the transfer without saying which side held the original.",
+      "coding_plan": "Before showing the image, check that the fold is visible, that the short prong and stray dot line up when mirrored across it, and that one mark looks thicker while the other looks patchy. Give the independent AI only the final image and the neutral question. Record separately whether the reply mentions a mirrored pair, pigment transfer, folding as the reason for the transfer, or a direction of transfer. Keep any alternative reading, such as two painted marks. If the image misses a planned clue, note that before interpreting the reply. One image and one reply cannot tell us which detail prompted the wording, whether an unmentioned reading was considered, or whether the result would recur.",
+      "image": "perception/perception-20261218071650476.png",
+      "ai_response": "A cream-colored sheet of paper lies on a rust-orange surface, with a vertical crease down the middle and the lower-right corner curled up. To the left of the crease are three dark blue brushstrokes that fan outward, with a small blue dot below. A faint mirror image appears on the right, as if the paint transferred when the paper was folded.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
