@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:00:43.228Z",
+  "updated_at": "2026-12-18T14:01:00.631Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1660,7 +1660,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T14:00:43.228Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4848,6 +4848,45 @@
       "relevance": "It identifies fabric type as a factor in the overall fold pattern, so the broad folds at the hem need not be read as cues to the block’s shape in the same way as the four corner creases.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T13:59:44.558Z"
+    },
+    {
+      "id": "perception-20261218140002752-W2103322233",
+      "experiment_id": "perception-20261218140002752",
+      "work_id": "https://openalex.org/W2103322233",
+      "title": "Shape information mediating basic- and subordinate-level object recognition revealed by analyses of eye movements.",
+      "year": 2014,
+      "url": "https://doi.org/10.1037/a0034983",
+      "observation": "When classifying novel objects, observers fixated preferentially on internal part boundaries and on concave rather than convex regions of the outline.",
+      "limitations": "The study measured fixations during trained classification, not whether a draped outline suggests one hidden support or two.",
+      "relevance": "The U-shaped dip is a concavity in the sheet’s visible profile even though it is not a seam or a break in the fabric. The study gives FA a reason to distinguish whether the dip is noticed from whether it is read as separating two forms.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:01:00.631Z"
+    },
+    {
+      "id": "perception-20261218140002752-W2129726440",
+      "experiment_id": "perception-20261218140002752",
+      "work_id": "https://openalex.org/W2129726440",
+      "title": "Perceptual influence of elementary three-dimensional geometry: (1) objectness",
+      "year": 2015,
+      "url": "https://doi.org/10.3389/fpsyg.2015.01317",
+      "observation": "Participants favored compact, convex polycube configurations both when choosing what looked like a single object and when assembling an object themselves. Compactness and convexity were uncorrelated in the comparison stimuli.",
+      "limitations": "The experiments used directly accessible geometric structures, not concealed supports. A preference for convex forms as single objects does not establish that a concavity makes a form look like two objects.",
+      "relevance": "The composition contrasts two compact-looking rises with the indented profile of the sheet as a whole. The study offers a geometric way to frame the ambiguity between one covered form and two.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:01:00.631Z"
+    },
+    {
+      "id": "perception-20261218140002752-W197529512",
+      "experiment_id": "perception-20261218140002752",
+      "work_id": "https://openalex.org/W197529512",
+      "title": "Representation and depiction of 2D shapes using parts",
+      "year": 2010,
+      "url": "https://doi.org/10.7282/t30g3jwb",
+      "observation": "The thesis describes a method for parsing a planar shape into parts by locating the transitions where each part joins the rest of the shape. Its abstraction method preserves prominent parts while removing less salient ones.",
+      "limitations": "The method analyzes visible planar shapes; it does not infer the number or arrangement of objects behind them.",
+      "relevance": "It offers a way to describe the two flat-topped rises and the transitions into the dip as parts of one continuous profile, without treating those visible parts as proof of two supports.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T14:01:00.631Z"
     }
   ],
   "findings": [
@@ -8301,6 +8340,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T13:59:57.364Z"
+    },
+    {
+      "id": "literature-2026-12-18T14:00:43.228Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218140002752",
+      "query": "(\"minima rule\" OR \"negative curvature minima\") (\"visual part segmentation\" OR \"part boundaries\") concavity",
+      "reason": "Research on how concavities divide a continuous outline into perceived parts offers a way to think about the U-shaped dip. It suggests a follow-up composition: keep the two flat tops and continuous sheet, but make the dip shallower. The research concerns visible parts, so it can inspire the variation without assuming that a dip alone makes two hidden supports apparent.",
+      "accepted": 3,
+      "at": "2026-12-18T14:01:00.631Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
