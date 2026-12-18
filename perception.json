@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:18:15.196Z",
+  "updated_at": "2026-12-18T21:18:57.959Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -747,7 +747,7 @@
       "cycle": 7,
       "id": "perception-20261218211815196",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2622,6 +2622,25 @@
       "coding_plan": "Before showing the image, check that the full sheet is in frame, its edges look flat, and the dots stay in straight rows while changing size. If the image shows an actual crease or the dots are unreadable, log that mismatch before interpreting the reply. Show the independent AI only the final image and the neutral question. Record separately whether it names the print, mentions a fold or other raised shape, and describes that shape as real, apparent, or unclear. A dots-only reply would not support the expectation that this image draws a fold description. One image and one reply cannot show which details prompted the wording, whether the AI noticed something it left out, or whether the reading would recur.",
       "image": "perception/perception-20261218211651340.png",
       "ai_response": "An off-white sheet of textured paper rests on a rust-orange surface. A sweeping curve made of cobalt-blue dots arcs from the upper left toward the lower right. The dots start large and tightly packed, then shrink and thin out as the curve tapers.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218211815196",
+      "created_at": "2026-12-18T21:18:57.959Z",
+      "title": "The Shadow Has a Hinge",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a straight rod cast a shadow that looks bent?",
+      "approach": "Hang a straight copper rod above the floor near a wall. Aim one light so the rod’s shadow starts on the floor and runs up the wall, changing direction at the corner.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A spare, tactile still-life photograph in portrait format. A single slender copper rod hangs horizontally from two fine, visible threads in a room with a matte lilac plaster wall and a pale lilac floor. The rod is perfectly straight and runs diagonally in the frame, with one end closer to the wall. View the scene from slightly above and off to one side, with space around both ends of the rod. A single hard light from high in front throws a crisp, continuous plum-colored shadow. One part of the shadow lies on the floor; the other climbs the wall. The two parts meet at a clear, sharp elbow exactly at the floor-wall seam. Keep the real rod visibly separate from its shadow. A thin copper glint and a few pits in the plaster give the scene texture. No baseboard, other objects, captions, lettering, or watermark.",
+      "motivation": "In The Circle Goes Upstairs, the AI described one circle across several stair surfaces. Here I want the corner to change the shape rather than let it carry through unchanged. I like the simple tension between a straight piece of copper and a shadow with an elbow. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe the rod as straight and its shadow as bent, and say that the bend is where the floor meets the wall.",
+      "coding_plan": "Before showing the image, check that the rod is straight, that the shadow reads as belonging to it, and that the shadow changes direction at the seam. If those details are missing, flag the image as not showing the planned setup. In the reply, note separately whether the AI names the rod and shadow, describes a bend, and places it at the corner. Calling the shadow bent without mentioning the corner supports only part of the expectation. One image and one reply cannot show which details prompted the description, what the AI noticed but left out, or whether the description would recur.",
+      "image": "perception/perception-20261218211815196.png",
+      "ai_response": "A long, copper-colored rod hangs from two thin white strings in front of a textured lavender wall. It slopes downward from left to right and casts a long shadow that bends where the wall meets the floor.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
