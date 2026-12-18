@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:06:15.841Z",
+  "updated_at": "2026-12-18T08:06:29.935Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1400,7 +1400,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T08:06:15.841Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4133,6 +4133,45 @@
       "relevance": "It motivates checking two things separately in the finished image: whether the tile and recess share the same overall outline, and whether the clipped corner is legible on both.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T08:05:08.247Z"
+    },
+    {
+      "id": "perception-20261218080529020-W2075724496",
+      "experiment_id": "perception-20261218080529020",
+      "work_id": "https://openalex.org/W2075724496",
+      "title": "Contour integration by the human visual system: Evidence for a local “association field”",
+      "year": 1993,
+      "url": "https://doi.org/10.1016/0042-6989(93)90156-q",
+      "observation": "In forced-choice experiments with oriented patches, observers could detect a path even when gaps between patches were larger than the patches themselves. Small changes in alignment made the path harder to detect.",
+      "limitations": "The experiments used isolated patches in a path-detection task, not painted marks on torn paper or judgments about whether fragments shared a source.",
+      "relevance": "The aligned stroke edges and pale bristle streaks give the eye a path to follow across the exposed tabletop. Seeing that path as continuous is distinct from inferring that the scraps once formed one sheet.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:06:29.935Z"
+    },
+    {
+      "id": "perception-20261218080529020-W2090467757",
+      "experiment_id": "perception-20261218080529020",
+      "work_id": "https://openalex.org/W2090467757",
+      "title": "A Bayesian framework for cue integration in multistable grouping: Proximity, collinearity, and orientation priors in zigzag lattices",
+      "year": 2008,
+      "url": "https://doi.org/10.1167/8.7.33",
+      "observation": "In zigzag dot lattices, the results indicated that proximity and good continuation generally contributed independently to judgments about how the dots grouped.",
+      "limitations": "The study varied spacing and alignment in dot lattices. It did not test how gap width, paint alignment, and matching torn edges interact in a still life.",
+      "relevance": "The narrow gap and the aligned brushstroke are two distinct design cues, even though the composition uses both and cannot isolate their contributions.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:06:29.935Z"
+    },
+    {
+      "id": "perception-20261218080529020-W2151823074",
+      "experiment_id": "perception-20261218080529020",
+      "work_id": "https://openalex.org/W2151823074",
+      "title": "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization.",
+      "year": 2012,
+      "url": "https://doi.org/10.1037/a0029333",
+      "observation": "This review discusses how grouping principles such as good continuation contribute to contour integration and completion. It also reviews figure–ground organization.",
+      "limitations": "The abstract summarizes a broad review; it does not report a test of complementary torn edges or inferences about an object's history.",
+      "relevance": "The review offers vocabulary for describing the composition: the dark gap can remain visible while the paint reads as one stroke. Neither observation establishes that the scraps came from the same sheet.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:06:29.935Z"
     }
   ],
   "findings": [
@@ -7014,6 +7053,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T08:05:24.055Z"
+    },
+    {
+      "id": "literature-2026-12-18T08:06:15.841Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218080529020",
+      "query": "\"good continuation\" \"perceptual grouping\" (\"contour integration\" OR \"gap size\")",
+      "reason": "The description treated the paint as one stroke but did not infer that the scraps came from the same sheet. Research on good continuation can contextualize how aligned marks read as one across empty space and inspire a variation that widens the gap while keeping the torn edges and bristle streaks aligned.",
+      "accepted": 3,
+      "at": "2026-12-18T08:06:29.935Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
