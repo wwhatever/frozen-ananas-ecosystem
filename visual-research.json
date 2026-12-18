@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:20:11.469Z",
+  "updated_at": "2026-12-18T21:20:26.325Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1896,7 +1896,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:20:11.469Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5539,6 +5539,45 @@
       "relevance": "The distinction helps frame FA’s visual contrast: the apparent bend belongs to the shadow cast on the room surfaces, not to the rod’s shape or shading.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:19:13.206Z"
+    },
+    {
+      "id": "perception-20261218211928998-W2045583654",
+      "experiment_id": "perception-20261218211928998",
+      "work_id": "https://openalex.org/W2045583654",
+      "title": "New conditions on the role of color in perceptual organization and an extension to how color influences reading",
+      "year": 2014,
+      "url": "https://doi.org/10.2298/psi1403319p",
+      "observation": "The study reports that color strongly influenced visual grouping and perceived shape under the conditions examined.",
+      "limitations": "The abstract does not report a display that alternates painted marks with openings or isolate color from circular placement in such a display.",
+      "relevance": "The shared red gives the painted dots and the sheet visible through the holes a common visual feature. The study supports treating color as a possible grouping cue, not as the established reason the reply named a ring.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:20:26.325Z"
+    },
+    {
+      "id": "perception-20261218211928998-W2148293195",
+      "experiment_id": "perception-20261218211928998",
+      "work_id": "https://openalex.org/W2148293195",
+      "title": "Edge-region grouping in figure-ground organization and depth perception.",
+      "year": 2008,
+      "url": "https://doi.org/10.1037/a0012729",
+      "observation": "Across six tested cues, grouping a boundary with one of its adjacent regions tended to make that region appear nearer and more like the figure, though the strength of the effect varied by cue.",
+      "limitations": "The abstract does not establish how a shaded inner wall affects recognition of a hole or how that cue interacts with matching color.",
+      "relevance": "The narrow inner walls make the openings' boundaries different from those of the flat dots. The study offers a framework for considering those local depth cues separately from the grouping of all twelve spots into a ring.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:20:26.325Z"
+    },
+    {
+      "id": "perception-20261218211928998-W1539744074",
+      "experiment_id": "perception-20261218211928998",
+      "work_id": "https://openalex.org/W1539744074",
+      "title": "Time Course of Perceptual Grouping in User Interface Displays",
+      "year": 2004,
+      "url": "https://openalex.org/W1539744074",
+      "observation": "In pushbutton displays, groupings depicted by larger shapes were more accessible across exposure durations and could be used faster than groupings depicted by smaller shapes when exposure was unlimited.",
+      "limitations": "The experiments measured grouping decisions in interface displays, not open-ended descriptions or distinctions between surface marks and openings.",
+      "relevance": "The study provides a precedent for distinguishing an overall arrangement from local structure. In FA's image, naming the ring and identifying what alternates around it are separate observations; the reply does not show which came first.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:20:26.325Z"
     }
   ],
   "findings": [
@@ -9493,6 +9532,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T21:19:23.510Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:20:11.469Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218211928998",
+      "query": "\"perceptual grouping\" \"color similarity\" (closure OR \"good continuation\") (\"depth cues\" OR stereopsis)",
+      "reason": "Research on Gestalt grouping across depth can contextualize why the alternating painted dots and openings read as one ring while remaining distinguishable. It also suggests a follow-up: vary the visible thickness of the hole walls while keeping the red color and spacing fixed.",
+      "accepted": 3,
+      "at": "2026-12-18T21:20:26.325Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
