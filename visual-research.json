@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:51:49.018Z",
+  "updated_at": "2026-12-18T13:51:58.684Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1534,7 +1534,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T13:51:49.018Z",
-      "status": "reserved"
+      "status": "no_new_evidence"
     }
   ],
   "sources": [
@@ -7703,6 +7703,17 @@
       "reason": "Human studies of figure–ground perception can help distinguish recognizing a fern-shaped patch from interpreting it as a trace left by a fern. A follow-up could keep the silhouette fixed and vary only the powder buildup along its edges, then score shape naming and reports of a removed object separately.",
       "accepted": 3,
       "at": "2026-12-18T11:00:21.025Z"
+    },
+    {
+      "id": "literature-2026-12-18T13:51:49.018Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218135059618",
+      "query": "(\"granular plowing\" OR \"granular bulldozing\") (ridge OR pile-up OR wake) (blade OR scraper)",
+      "reason": "The image was described as a swipe, but the powder clumps were noted along its edges rather than at its endpoint. Research on how blades displace grains could inspire a new composition that contrasts a compact ridge across the stopping point with sparse grains along the sides.",
+      "accepted": 0,
+      "at": "2026-12-18T13:51:58.684Z",
+      "status": "no_new_evidence",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
