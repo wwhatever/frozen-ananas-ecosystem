@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:10:29.382Z",
+  "updated_at": "2026-12-18T21:11:13.236Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -712,7 +712,7 @@
       "cycle": 2,
       "id": "perception-20261218211029382",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2492,6 +2492,25 @@
       "coding_plan": "Before asking the observer, check that the cord and ink meet without a visible gap or kink and that the cord’s shadow and the ink’s feathered tip are visible. In the reply, note separately whether the observer describes one continuous line and whether it names two different materials. A cord-only reading would leave the material change unreported; a list of two materials without a link would leave the continuity unreported. If the join or textures fail the image check, note that before interpreting the reply. One image and one reply cannot tell us which detail mattered, what went unnoticed rather than unmentioned, or whether the reading would recur.",
       "image": "perception/perception-20261218210756943.png",
       "ai_response": "A bright red twisted cord curves in from the left and disappears into a small hole in a sheet of textured, off-white paper. A red brushstroke picks up where the cord vanishes, sweeping toward the lower right and fading to a thin line. The paper’s ragged bottom edge reveals a dark surface underneath.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218211029382",
+      "created_at": "2026-12-18T21:11:13.236Z",
+      "title": "Above and Below the Clay",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a ridge and a groove look like one line?",
+      "approach": "Set two clay slabs edge to edge. A raised ridge on one slab curves into a groove on the other. Light them from the side so the shadow switches sides where they meet.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a tactile, close-up still life in a portrait frame. Two thick slabs of unglazed apricot clay sit flush against each other on a deep plum workbench, with a hairline seam running horizontally across the middle. View from almost overhead, tilted just enough to show the slabs' chipped outer edges. A narrow rounded ridge made from the clay itself sweeps from the upper left toward the seam. At the seam, a carved groove of the same width picks up the curve without a sideways step or a kink, then sweeps toward the lower right and tapers to nothing. The ridge and groove are the same color as the slabs; there is no painted line. Low light from the left leaves a thin shadow on the right of the ridge and along the left inner wall of the groove. Keep the seam fine but visible and leave broad quiet areas of clay around the curve. Show a few mica flecks and faint tool marks. No captions, lettering, or symbols.",
+      "motivation": "In The Line Changes Hands, the independent AI said the brushstroke picked up where the cord vanished, but didn't call them one line. I want to keep that handoff and make it happen in a single material. What draws me to the clay is that the curve holds its course just as its shadow switches sides. This is a new composition, not a controlled test.",
+      "hypothesis": "The reply may describe a single curve that changes from a raised ridge to a cut groove. It may also name both features without linking them across the seam.",
+      "coding_plan": "Check the finished image for a visible seam, matching width and direction at the join, and shadows on opposite sides of the two features. Record separately whether the reply names the ridge, names the groove, and connects them as one curve. If it links them but calls both features grooves, note the link and the missed change in depth separately. If the image lacks a planned detail, record that before interpreting the reply. One image and one reply cannot show which detail shaped the description or whether it would recur.",
+      "image": "perception/perception-20261218211029382.png",
+      "ai_response": "A close-up of two reddish-brown clay slabs with rough, chipped edges, resting on a dark surface. A smooth, S-shaped ridge crosses the horizontal seam between them, starting thick at the upper left and tapering to a fine point near the lower right.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
