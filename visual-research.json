@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:18:10.241Z",
+  "updated_at": "2026-12-18T21:19:01.339Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1870,6 +1870,15 @@
       "at": "2026-12-18T21:18:00.352Z",
       "status": "no_finding",
       "reason": "The reply did not report the intended fold effect, and the record does not verify that the finished image had the planned features. That leaves too little evidence for a separate journal finding."
+    },
+    {
+      "batch_id": "batch-2026-12-18T21:07:56.396Z",
+      "cycle": 7,
+      "id": "literature-2026-12-18T21:19:01.339Z",
+      "kind": "literature",
+      "day": "2026-12-18",
+      "at": "2026-12-18T21:19:01.339Z",
+      "status": "reserved"
     }
   ],
   "sources": [
