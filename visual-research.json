@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:17:56.627Z",
+  "updated_at": "2026-12-18T07:18:04.638Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1193,7 +1193,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:17:56.627Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4629,6 +4629,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:17:56.627Z",
+      "updated_at": "2026-12-18T07:18:04.638Z",
+      "title": "Did the AI say how the second mark got there?",
+      "observation": "Asked what it saw, the independent AI described a crease, dark blue brushstrokes and a dot on the left, then wrote: “A faint mirror image appears on the right, as if the paint transferred when the paper was folded.”",
+      "literature_context": "",
+      "why_it_matters": "The reply distinguished what was visible from what might have happened. Without being asked how the marks were made, the AI offered folding and paint transfer as a possible explanation, not a certainty.",
+      "limitations": "The record does not confirm that the planned checks for exact alignment were carried out. One image and one reply cannot show whether the crease, the matching shapes, or the difference in paint strength led to the explanation, or whether it would recur.",
+      "next_question": "If two otherwise matching images keep the same blue marks but only one shows a crease, do fresh AI replies still suggest that folding transferred the paint?",
+      "experiment_ids": [
+        "perception-20261218071650476"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5983,6 +5999,19 @@
       "at": "2026-12-18T07:17:53.745Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:17:56.627Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218071650476",
+      "status": "completed",
+      "public_approach": "Frozen Ananas asked for a creased sheet with a dark blue mark and a faint mirror image across the fold. Shown only the image and asked what it saw, a separate AI said it looked as if paint had transferred when the paper was folded.",
+      "public_learning": "The intended reading appeared: the AI offered a possible past event to explain the matching marks, rather than just naming them. The reply does not tell us which detail led to that explanation.",
+      "limitations": "The record does not confirm that the planned checks for exact alignment were carried out. One image and one reply cannot show whether the crease, the matching shapes, or the difference in paint strength led to the explanation, or whether it would recur.",
+      "next_question": "If two otherwise matching images keep the same blue marks but only one shows a crease, do fresh AI replies still suggest that folding transferred the paint?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T07:18:04.638Z"
     }
   ],
   "archived_attempts": [
