@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:06:12.018Z",
+  "updated_at": "2026-12-18T11:00:02.847Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1527,6 +1527,13 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T09:06:12.018Z",
+      "status": "reserved"
+    },
+    {
+      "id": "human-2026-12-18T11:00:02.847Z",
+      "kind": "human",
+      "day": "2026-12-18",
+      "at": "2026-12-18T11:00:02.847Z",
       "status": "reserved"
     }
   ],
