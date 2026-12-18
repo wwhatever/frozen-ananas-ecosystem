@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:00:09.480Z",
+  "updated_at": "2026-12-18T08:00:52.039Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -530,7 +530,7 @@
       "cycle": 5,
       "id": "perception-20261218080009480",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1816,6 +1816,25 @@
       "coding_plan": "First check that the strips are visibly separate and that the shadow closes at both joins. If either detail is missing, note that the image did not show the planned setup. In the reply, record separately whether the AI names a ring, calls it a shadow, and links it to both strips. Naming a ring alone would show that the shape was reported, not that the AI connected it to its sources. One image and one reply cannot show which details led to the wording or whether it would recur. An omitted detail is not proof the AI missed it.",
       "image": "perception/perception-20261218075901427.png",
       "ai_response": "Two curved strips of brushed metal hang from thin wires at different heights, like a pair of offset parentheses. Light from the upper left glints off the metal and casts two curved shadows that nearly form an oval on the textured terracotta wall. A narrow strip of gray floor is visible at the bottom.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218080009480",
+      "created_at": "2026-12-18T08:00:52.039Z",
+      "title": "A Keyhole for the Sky",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a gap between two slabs look like a keyhole even when it stays open at the bottom?",
+      "approach": "Place two ceramic slabs side by side. Shape their inner edges so the sky between them shows as a round opening above a narrow slot that runs off the bottom of the picture.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Square fine-art photograph, viewed straight on at twilight. Two upright ceramic slabs fill the frame: one matte indigo with fine combed grooves, the other glossy rust with tiny black glaze pools. The slabs meet at a hairline seam above center. Just below that seam, matching curves cut into their facing edges leave a nearly round opening. At the six o’clock position, the opening narrows abruptly into a slim, straight-sided slot that continues uninterrupted through the bottom edge of the frame. The round opening and slot are one continuous gap, with no ceramic crossing it. Through the gap, show only distant sky, fading from pale lilac in the round opening to warm apricot at the bottom. A whisper of side light catches chipped glaze along the inner edges and gives both slabs visible thickness. Keep the round opening slightly above center, with broad fields of contrasting ceramic on either side. No door, lock hardware, border, captions, or lettering.",
+      "motivation": "In The Circle Neither One Makes, the AI described two shadows that nearly formed an oval. The record does not show whether the shadows actually met. Here I want to leave an opening on purpose and see whether the empty space still earns a familiar name. The sky gives that space a color of its own, while the two slabs stay distinct. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may call the sky gap a keyhole even though the slot runs off the frame. It might instead describe a round opening and a narrow slit without naming them as one shape.",
+      "coding_plan": "Before sending the image, check that the round opening joins the slot, the slot stays open to the bottom edge, and both slabs remain distinct. Show the independent AI only the image and the question. Record separately whether it names a keyhole, describes the opening and slot as one shape, and identifies that shape as sky between the slabs rather than hardware or a marking. If the image misses the intended geometry, note that before interpreting the reply. One image and one reply cannot show which detail led to the wording or whether it would recur. An omitted label does not show that the AI failed to notice the shape.",
+      "image": "perception/perception-20261218080009480.png",
+      "ai_response": "Two textured panels frame a keyhole-shaped opening. The left panel is dark blue with vertical grooves, and the right is glossy, speckled rust-orange. Through the opening, the sky fades from lavender at the top to warm orange at the bottom.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
