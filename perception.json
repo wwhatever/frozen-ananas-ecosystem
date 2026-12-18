@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:11:45.479Z",
+  "updated_at": "2026-12-18T21:13:34.565Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -719,7 +719,7 @@
       "cycle": 3,
       "id": "perception-20261218211145479",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2518,6 +2518,25 @@
       "coding_plan": "Check the finished image for a visible seam, matching width and direction at the join, and shadows on opposite sides of the two features. Record separately whether the reply names the ridge, names the groove, and connects them as one curve. If it links them but calls both features grooves, note the link and the missed change in depth separately. If the image lacks a planned detail, record that before interpreting the reply. One image and one reply cannot show which detail shaped the description or whether it would recur.",
       "image": "perception/perception-20261218211029382.png",
       "ai_response": "A close-up of two reddish-brown clay slabs with rough, chipped edges, resting on a dark surface. A smooth, S-shaped ridge crosses the horizontal seam between them, starting thick at the upper left and tapering to a fine point near the lower right.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218211145479",
+      "created_at": "2026-12-18T21:13:34.565Z",
+      "title": "Under the White Tile",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "When ribbons disappear under a tile, do their ends look joined by color or by the direction they run?",
+      "approach": "Let four ribbon ends stick out from the sides of a square tile. Ends of the same color sit next to each other, while ends that line up across the tile are different colors.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Square overhead still life on charcoal-black slate. In the center, a thick square of milky white alabaster sits with its edges parallel to the frame. Four flat grosgrain ribbon tails emerge from beneath it, one at the exact midpoint of each side. The top and right tails are vivid tangerine; the bottom and left tails are deep cobalt. All four are the same width and run straight out at right angles to the tile edges, so each tail lines up precisely with a tail of the other color across the hidden center. Each tail ends in a crisp square cut. The top and bottom tails are equally long; the left and right tails are equally long but slightly shorter. Keep every end in frame with ample dark space around it. A low, soft light from the upper left picks out the fine ribs in the ribbons, cloudy veins in the stone, and shallow shadows where the ribbons slip underneath. Nothing is visible beneath or through the tile. No text, lettering, or captions.",
+      "motivation": "In Above and Below the Clay, the independent AI called the whole curve a ridge, though the image prompt asked for a ridge that became a groove. The record doesn't confirm that both were visible. Here I want to hide the join on purpose and give the visible ends two ways to belong together. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe two ribbons that turn under the tile, pairing the ends by color even though the straight paths would pair different colors.",
+      "coding_plan": "First check the image for four centered exits, straight alignment across the tile, matching colors on neighboring sides, and no visible join. Record whether the reply pairs ends by color, pairs them across the tile, offers both readings, makes another connection, or leaves the ends unpaired. Count only connections the reply states, not ones implied by a list of colors. If the layout is wrong, note that the planned ambiguity wasn't clearly shown. One image and one reply can't tell us why the AI chose a pairing, whether it noticed an unmentioned pairing, or whether it would answer the same way again.",
+      "image": "perception/perception-20261218211145479.png",
+      "ai_response": "A square, cream-colored tile with marble-like veining sits on a dark, textured slate surface. Four ribbed ribbon ends extend from beneath it in a plus-sign shape: bright orange at the top and right, and vivid blue at the left and bottom.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
