@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:49:19.129Z",
+  "updated_at": "2026-12-18T15:49:38.909Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1714,7 +1714,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T15:49:19.129Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5006,6 +5006,45 @@
       "relevance": "It offers a reason to code apparent bend separately from physical shape: saying the rod looks bent does not amount to saying it is bent.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T14:03:44.497Z"
+    },
+    {
+      "id": "perception-20261218154828888-W2080778775",
+      "experiment_id": "perception-20261218154828888",
+      "work_id": "https://openalex.org/W2080778775",
+      "title": "Using Extremal Edge to Decouple Closeness and Shape in Figure-Ground Perception",
+      "year": 2014,
+      "url": "https://doi.org/10.1167/14.10.253",
+      "observation": "In displays divided by a central border, observers chose the side with an extremal edge less often when judging which side looked shaped than when judging which side looked nearer. The meeting abstract reports that perceived shape and nearness can come apart.",
+      "limitations": "The displays used a shared central border, not an interrupted outline formed by separate fragments on a continuous surface.",
+      "relevance": "Supports distinguishing a spoon-shaped patch of flat plaster from a physical spoon that appears to sit above the table.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:49:38.909Z"
+    },
+    {
+      "id": "perception-20261218154828888-W3155764887",
+      "experiment_id": "perception-20261218154828888",
+      "work_id": "https://openalex.org/W3155764887",
+      "title": "Task set and instructions influence the weight of figural priors: A psychophysical study with extremal edges and familiar configuration",
+      "year": 2021,
+      "url": "https://doi.org/10.3758/s13414-021-02282-5",
+      "observation": "In two-region displays, telling observers that familiar shapes might be present increased reports that the familiar-configuration side was the figure, although the extremal edge remained the stronger cue.",
+      "limitations": "The experiments asked observers to judge shape or nearness across a border. They did not test open-ended descriptions of a still life.",
+      "relevance": "Gives a methodological reason to keep the question neutral and avoid mentioning a spoon or directing attention to the gaps.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:49:38.909Z"
+    },
+    {
+      "id": "perception-20261218154828888-W774717898",
+      "experiment_id": "perception-20261218154828888",
+      "work_id": "https://openalex.org/W774717898",
+      "title": "Electrophysiological Correlates of the Influences of Past Experience on Conscious and Unconscious Figure-Ground Perception",
+      "year": 2007,
+      "url": "https://openalex.org/W774717898",
+      "observation": "The dissertation used silhouettes whose outer edges suggested familiar objects on the background side, while the bounded interiors were designed to read as novel figures.",
+      "limitations": "The design used edges of bounded silhouettes rather than separated tile edges. It does not establish whether a familiar background shape remains recognizable across breaks in its outline.",
+      "relevance": "Offers a visual design precedent for using the edges of visible objects to suggest a familiar shape in the surrounding empty space.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:49:38.909Z"
     }
   ],
   "findings": [
@@ -8580,6 +8619,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T14:03:58.740Z"
+    },
+    {
+      "id": "literature-2026-12-18T15:49:19.129Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218154828888",
+      "query": "\"figure-ground\" (\"object familiarity\" OR \"familiar configuration\") (\"ground side\" OR \"border ownership\")",
+      "reason": "Research on familiarity and figure–ground perception can help contextualize why the reply named a spoon yet described it as empty space. A follow-up composition could rearrange the same shards into an unfamiliar silhouette while keeping the seam widths and lighting similar.",
+      "accepted": 3,
+      "at": "2026-12-18T15:49:38.909Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
