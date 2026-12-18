@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:08:44.616Z",
+  "updated_at": "2026-12-18T21:08:54.684Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1768,7 +1768,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:08:44.616Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5164,6 +5164,19 @@
       "relevance": "It gives context for recording the named shape separately from what each half is said to be: the bright metal and the cooler, dimmer reflection can contribute to the same outline without being described as the same physical material.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T15:52:33.149Z"
+    },
+    {
+      "id": "perception-20261218210756943-W2615763788",
+      "experiment_id": "perception-20261218210756943",
+      "work_id": "https://openalex.org/W2615763788",
+      "title": "An investigation into the interactions of visual texture and shape in human vision",
+      "year": 2015,
+      "url": "https://doi.org/10.4225/23/58b76e8045824",
+      "observation": "In psychophysical studies using radial-frequency patterns, contours defined by either texture contrast or luminance contrast supported judgments of overall shape. A textured contour could convey shape through its overall contrast profile.",
+      "limitations": "The studies used modulated circular patterns. The abstract does not establish whether an open line reads as continuous where cord meets ink, or whether both materials are recognized.",
+      "relevance": "The findings offer a reason to consider the sweep of the line separately from the textures of its parts. In FA’s composition, the curve and width match at the hole, while the cord’s twist and the ink’s feathered tip distinguish the two materials.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:08:54.684Z"
     }
   ],
   "findings": [
@@ -8862,6 +8875,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T15:52:43.788Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:08:44.616Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218210756943",
+      "query": "\"good continuation\" \"contour integration\" (collinearity OR cocircularity) (\"second-order contours\" OR \"texture-defined contours\")",
+      "reason": "Research on good continuation can contextualize why the ink was described as picking up where the cord vanished, even though the two materials were named separately. It also suggests a follow-up composition: keep the join gapless and preserve both materials’ textures, but introduce a slight kink where they meet.",
+      "accepted": 1,
+      "at": "2026-12-18T21:08:54.684Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
