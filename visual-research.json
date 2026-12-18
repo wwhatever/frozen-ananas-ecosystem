@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:03:47.387Z",
+  "updated_at": "2026-12-18T14:03:58.740Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1705,7 +1705,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T14:03:47.387Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6491,6 +6491,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T14:03:47.387Z",
+      "updated_at": "2026-12-18T14:03:58.740Z",
+      "title": "Did the AI say why the straw looked bent?",
+      "observation": "Asked “What do you see in this image?”, the independent AI described one yellow straw as “appearing slightly bent where it meets the water because of refraction.” Refraction is the bending of light as it passes between materials such as water and air.",
+      "literature_context": "",
+      "why_it_matters": "The observer did more than describe the shape it saw. It treated the two visible stretches as parts of one object and named a physical effect to explain why they looked out of line.",
+      "limitations": "One generated image and one reply do not show which details shaped the answer, how the observer arrived at it, or whether it would give the same explanation again. The record does not include a separate check of the rod’s exact alignment at the waterline.",
+      "next_question": "If two checked images differ only in whether the apparent bend is at the waterline or above it, does a fresh AI observer still name refraction when asked only what it sees?",
+      "experiment_ids": [
+        "perception-20261218140239961"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8542,6 +8558,19 @@
       "at": "2026-12-18T14:03:44.497Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T14:03:47.387Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218140239961",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image meant to show a straight yellow rod looking bent where it enters water. Asked only what it saw, a separate AI described one yellow straw that looked bent at the waterline and said the water changed how it looked.",
+      "public_learning": "The intended effect worked in this reply: the observer described a bend in how the straw looked, not in the straw itself. It offered a cause without being asked, but one reply cannot tell us which details led to that explanation.",
+      "limitations": "One generated image and one reply do not show which details shaped the answer, how the observer arrived at it, or whether it would give the same explanation again. The record does not include a separate check of the rod’s exact alignment at the waterline.",
+      "next_question": "If two checked images differ only in whether the apparent bend is at the waterline or above it, does a fresh AI observer still name refraction when asked only what it sees?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T14:03:58.740Z"
     }
   ],
   "archived_attempts": [
