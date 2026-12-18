@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:58:35.994Z",
+  "updated_at": "2026-12-18T07:58:47.115Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1292,7 +1292,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:58:35.994Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3856,6 +3856,32 @@
       "relevance": "The distinction helps frame what the shared rightward sweep conveys in a composition without motion lines: a direction can be clear without establishing speed or implying that one gust moves all three ribbons.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:57:36.148Z"
+    },
+    {
+      "id": "perception-20261218075752699-W2790967667",
+      "experiment_id": "perception-20261218075752699",
+      "work_id": "https://openalex.org/W2790967667",
+      "title": "The role of contour polarity, objectness, and regularities in haptic and visual perception",
+      "year": 2018,
+      "url": "https://doi.org/10.3758/s13414-018-1499-6",
+      "observation": "In a speeded visual task with novel planar shapes, mismatched contour polarity hindered symmetry detection more than comparing contours across two objects rather than within one.",
+      "limitations": "The task measured symmetry detection, not whether a physical object and its reflection were described as one object.",
+      "relevance": "This distinguishes two aspects of the arch composition: whether the contours match across the crown and whether the clay and its reflection read as a single arch.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:58:47.115Z"
+    },
+    {
+      "id": "perception-20261218075752699-W7213997583",
+      "experiment_id": "perception-20261218075752699",
+      "work_id": "https://openalex.org/W7213997583",
+      "title": "PhysReflect: Geometry and Perception Guided Diffusion for Physically-Plausible Mirror Reflections",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3829340.3842250",
+      "observation": "The abstract identifies positional offsets, directional misalignment, proportion errors, and structural distortion as failure modes in generated mirror reflections. The proposed framework separately addresses geometric alignment and consistency of reflected appearance and lighting.",
+      "limitations": "The reported benchmarks assess reflection quality, not whether a reflection completes a perceived shape. The abstract does not evaluate FA's image.",
+      "relevance": "It gives a basis for checking the crown join and the repeated glaze mark separately: the first checks alignment, while the second checks whether a distinctive surface detail carries into the reflection.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:58:47.115Z"
     }
   ],
   "findings": [
@@ -6489,6 +6515,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T07:57:48.530Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:58:35.994Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218075752699",
+      "query": "\"mirror reflection\" (\"visual perception\" OR \"perceptual grouping\") (symmetry OR \"good continuation\")",
+      "reason": "Research on reflection perception and perceptual grouping could contextualize why the clay and its reflection were described as one arch even though the mirror was recognized. A follow-up composition could interrupt the join at the crown while keeping the mirror edge visible.",
+      "accepted": 2,
+      "at": "2026-12-18T07:58:47.115Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
