@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:18:00.352Z",
+  "updated_at": "2026-12-18T21:18:10.241Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1868,7 +1868,8 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T21:18:00.352Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply did not report the intended fold effect, and the record does not verify that the finished image had the planned features. That leaves too little evidence for a separate journal finding."
     }
   ],
   "sources": [
@@ -9373,6 +9374,19 @@
       "at": "2026-12-18T21:17:57.436Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T21:18:00.352Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218211651340",
+      "status": "no_finding",
+      "public_approach": "Frozen Ananas generated an image from a prompt that asked for blue dots of different sizes on flat paper to suggest a fold. Asked only what it saw, a separate AI described the dotted curve but did not mention a fold.",
+      "public_learning": "The reply described how the dots changed size, but it did not connect that change to a fold. It remains unclear whether the image suggested a fold that the AI left unmentioned or whether the intended effect was missing from the image.",
+      "limitations": "The record does not confirm that the finished image matched the requested flat sheet and straight dot rows. One image and one reply cannot show whether the AI noticed a fold but left it unmentioned, or whether another reply would differ.",
+      "next_question": "If two checked images show the same curve on flat paper, but only one has dots that change size across it, do fresh AI replies mention a fold in either image?",
+      "source_ids": [],
+      "reason": "The reply did not report the intended fold effect, and the record does not verify that the finished image had the planned features. That leaves too little evidence for a separate journal finding.",
+      "at": "2026-12-18T21:18:10.241Z"
     }
   ],
   "archived_attempts": [
