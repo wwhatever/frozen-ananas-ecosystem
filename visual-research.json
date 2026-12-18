@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:21:29.276Z",
+  "updated_at": "2026-12-18T21:21:41.791Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1914,7 +1914,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:21:29.276Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5596,6 +5596,45 @@
       "relevance": "The study provides a precedent for distinguishing an overall arrangement from local structure. In FA's image, naming the ring and identifying what alternates around it are separate observations; the reply does not show which came first.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:20:26.325Z"
+    },
+    {
+      "id": "perception-20261218212044206-W2123335490",
+      "experiment_id": "perception-20261218212044206",
+      "work_id": "https://openalex.org/W2123335490",
+      "title": "Coding of Border Ownership in Monkey Visual Cortex",
+      "year": 2000,
+      "url": "https://doi.org/10.1523/jneurosci.20-17-06594.2000",
+      "observation": "In recordings from awake monkeys, the same local edge could elicit different neural responses depending on which side of it the figure lay. Differences elsewhere in the display could affect those responses even when the local edge was unchanged.",
+      "limitations": "The study measured neural responses to figure–ground displays, not recognition of a familiar silhouette in an open gap.",
+      "relevance": "The slabs’ inner edges physically belong to the clay, yet their arrangement also outlines the pink region. Border ownership offers a way to distinguish the physical edge from the shape it helps define.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:21:41.791Z"
+    },
+    {
+      "id": "perception-20261218212044206-W2495405075",
+      "experiment_id": "perception-20261218212044206",
+      "work_id": "https://openalex.org/W2495405075",
+      "title": "Relational Construction of Visual Objects",
+      "year": 2015,
+      "url": "https://openalex.org/W2495405075",
+      "observation": "The paper argues that what makes a visual region count as a low-level object depends on its relations to other visual regions, rather than only on its own features.",
+      "limitations": "This is a conceptual argument, not a reported test of negative-space recognition. The supplied abstract is truncated.",
+      "relevance": "The pink gap and the surrounding paper share a surface and color. What gives the gap a vessel-like shape is the relation between the two facing clay edges.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:21:41.791Z"
+    },
+    {
+      "id": "perception-20261218212044206-W3120252287",
+      "experiment_id": "perception-20261218212044206",
+      "work_id": "https://openalex.org/W3120252287",
+      "title": "Learning attention-controllable border-ownership for objectness inference and binding",
+      "year": 2021,
+      "url": "https://doi.org/10.1101/2020.12.31.424926",
+      "observation": "A contour-grouping model organized novel two-dimensional shapes in a cluttered scene despite noisy contour evidence and missing edges.",
+      "limitations": "The model was tested on contour-based scenes, not on a vessel-shaped gap that stays open to the surrounding background.",
+      "relevance": "This is a documented example of grouping without a complete outline, relevant to FA’s choice to leave the mouth open rather than draw a line across it.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:21:41.791Z"
     }
   ],
   "findings": [
@@ -9594,6 +9633,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T21:20:39.348Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:21:29.276Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218212044206",
+      "query": "\"figure-ground organization\" \"border ownership\" (closure OR symmetry) (\"Rubin vase\" OR \"negative space\")",
+      "reason": "The description names a vase-shaped gap even though the design leaves its mouth open to the surrounding paper. Research on figure–ground organization could suggest a follow-up: offset one shoulder while keeping the mouth open to explore how symmetry helps the gap read as a vessel.",
+      "accepted": 3,
+      "at": "2026-12-18T21:21:41.791Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
