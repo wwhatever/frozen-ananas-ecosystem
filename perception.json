@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:08:57.254Z",
+  "updated_at": "2026-12-18T07:09:42.642Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -439,7 +439,7 @@
       "cycle": 2,
       "id": "perception-20261218070857254",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1478,6 +1478,25 @@
       "coding_plan": "First check the finished image: are the objects separate, does each shadow meet its object, and do the shadows visibly join into one fish outline? If those features are missing, record the mismatch before interpreting the reply. Send only the image and the neutral question, without the title. Record whether the reply names shadows, names a fish, and explicitly links the fish to the joined shadows. Keep the exact wording if the link is unclear. One image and one reply can show what was described, not which feature prompted it, whether the reading would recur, or what went unmentioned.",
       "image": "perception/perception-20261218070738617.png",
       "ai_response": "On a bright yellow surface sit a folded purple card, an empty green cup with a square handle, and a red wedge-shaped block. They cast long, dark shadows, and the shadows of the card and cup merge into a large fish-like silhouette with a forked tail on the left.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218070857254",
+      "created_at": "2026-12-18T07:09:42.642Z",
+      "title": "A Window Below the Tiles",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a puddle make a window feel present even when the window itself is out of view?",
+      "approach": "Frame only a rain-soaked tile floor. Let a shallow puddle hold the image of a bright arched window. Break the arch with a small ripple and let the tile joints show through at the puddle’s edge.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, painterly architectural still life viewed at a low angle toward an old floor after rain. The frame contains only the floor, with no walls, horizon, or direct view of a window. Large, worn oxblood tiles and thin pale grout lines recede toward the top edge. An irregular, shallow puddle spreads diagonally across the lower two-thirds of the frame. In its dark surface, show the luminous reflection of a tall arched window with narrow amber and ice-blue panes. Keep most of the arch legible, but let a single small ripple bend two of its straight dividers. The window image ends at the irregular waterline, not at a tile joint. Near the shallow edge, let a little red tile and a pale grout line show through the water. Set the luminous panes against matte clay, with tiny highlights on chipped tile edges and plenty of quiet floor around the puddle. No people, captions, lettering, or symbols.",
+      "motivation": "In Three Objects, One Fish, the observing AI named the fish shape and traced it to two of the objects, but did not link it to the third. I want to keep that distinction between naming a shape and saying where it comes from. This time the source is deliberately out of view. It’s a new composition, not a controlled edit.",
+      "hypothesis": "I expect the reply to describe a window reflected in water. It may make that link without explicitly saying that the window itself is outside the frame.",
+      "coding_plan": "Before showing the image, check that no window is directly visible, that the arch can be traced within the puddle, and that the waterline and ripple are visible. Record separately whether the reply names a window-like shape, calls it a reflection in water, or explicitly places the window out of view. Note any other reading, such as a window set into the floor. If a planned feature is missing, note that before interpreting the reply. One image and one reply cannot show which detail shaped the description or whether it would recur. Silence about the window’s location does not rule out that reading.",
+      "image": "perception/perception-20261218070857254.png",
+      "ai_response": "A shallow puddle on a worn, reddish-brown tiled floor reflects a tall Gothic-style stained-glass window. Small ripples bend the reflection of its blue and golden panes.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
