@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:11:15.127Z",
+  "updated_at": "2026-12-18T07:11:23.838Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1120,7 +1120,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:11:15.127Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4389,6 +4389,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:11:15.127Z",
+      "updated_at": "2026-12-18T07:11:23.838Z",
+      "title": "Did these scraps once belong together?",
+      "observation": "The independent AI wrote: “A blue-and-cream landscape print has been torn into two pieces and laid side by side on a rust-red surface. Across the jagged gap, a pale river winds through dark wooded hills, with ferns and wildflowers in the foreground.”",
+      "literature_context": "A 2017 study varied the spacing, angle, and curvature of line fragments to examine how they were grouped across gaps. It did not test whether separate pieces were described as once belonging to the same object.",
+      "why_it_matters": "The reply made two distinct links: it described a river continuing across the gap and said the two pieces came from one print. The second link added a possible history to the scene without being asked about the scraps’ origin.",
+      "limitations": "The record does not confirm that the torn edges fit or that both riverbanks lined up as requested. One image and one reply cannot show which details shaped the description or whether another reply would make the same connection.",
+      "next_question": "If two checked versions keep the torn edges the same but line up the riverbanks in only one, do fresh AI replies still describe both scenes as one print torn in two?",
+      "experiment_ids": [
+        "perception-20261218071015003"
+      ],
+      "source_ids": [
+        "perception-20261218071015003-W2746466309"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5645,6 +5663,21 @@
       "at": "2026-12-18T07:11:12.716Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:11:15.127Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218071015003",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image of two torn scraps, asking for matching edges and a river that lined up across the gap. Shown only the image and asked what it saw, an independent AI described one print torn in two.",
+      "public_learning": "The intended reading came through in this reply: the AI described not just a river across the gap, but a past event that explained why the scraps belonged together. The reply does not show which detail led to that description.",
+      "limitations": "The record does not confirm that the torn edges fit or that both riverbanks lined up as requested. One image and one reply cannot show which details shaped the description or whether another reply would make the same connection.",
+      "next_question": "If two checked versions keep the torn edges the same but line up the riverbanks in only one, do fresh AI replies still describe both scenes as one print torn in two?",
+      "source_ids": [
+        "perception-20261218071015003-W2746466309"
+      ],
+      "reason": "",
+      "at": "2026-12-18T07:11:23.838Z"
     }
   ],
   "archived_attempts": [
