@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:11:15.765Z",
+  "updated_at": "2026-12-18T21:11:26.235Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1786,7 +1786,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:11:15.765Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5195,6 +5195,45 @@
       "relevance": "The findings offer a reason to consider the sweep of the line separately from the textures of its parts. In FA’s composition, the curve and width match at the hole, while the cord’s twist and the ink’s feathered tip distinguish the two materials.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:08:54.684Z"
+    },
+    {
+      "id": "perception-20261218211029382-W4414058179",
+      "experiment_id": "perception-20261218211029382",
+      "work_id": "https://openalex.org/W4414058179",
+      "title": "Specific alignments of illumination and anisotropic surface geometry predict failures of shape constancy",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.visres.2026.108816",
+      "observation": "When illumination aligned with the long axis of an elongated feature such as a cylindrical ridge, local shading gradients disappeared and the feature looked flatter. In stimuli with two smoothly intersecting ridges, flattening one made the other look segmented.",
+      "limitations": "The abstract describes intersecting ridges, not a ridge transitioning into a groove across a seam.",
+      "relevance": "The clay curve changes direction relative to the side light. The study gives a reason to check whether relief remains visible along both halves, separately from whether the curve stays aligned at the seam.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:11:26.235Z"
+    },
+    {
+      "id": "perception-20261218211029382-W2008840450",
+      "experiment_id": "perception-20261218211029382",
+      "work_id": "https://openalex.org/W2008840450",
+      "title": "The Shading Cue in Context",
+      "year": 2010,
+      "url": "https://doi.org/10.1068/i0401",
+      "observation": "A simple luminance gradient can be consistent with several surface shapes. In the reported stimuli, changing the outline from circular to square led to reports of cylindrical grooves or ridges.",
+      "limitations": "The study used variations on simple shaded stimuli; the abstract does not address continuity across a seam or a transition from raised to recessed relief.",
+      "relevance": "It supports treating the visible path and its depth as separate design questions: the curve can stay aligned at the seam even if the shading does not clearly distinguish the ridge from the groove.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:11:26.235Z"
+    },
+    {
+      "id": "perception-20261218211029382-W2577796986",
+      "experiment_id": "perception-20261218211029382",
+      "work_id": "https://openalex.org/W2577796986",
+      "title": "Directional Bias in the Perception of Cast Shadows",
+      "year": 2017,
+      "url": "https://doi.org/10.1177/2041669516682267",
+      "observation": "Consistent surface shading helped observers interpret ambiguous cast shadows, but shape judgments from shading were relatively independent of cast-shadow interpretation and judgments of lighting direction.",
+      "limitations": "The abstract does not report a ridge-to-groove transition or test a shadow switching sides at a seam.",
+      "relevance": "The planned shadow reversal is worth recording separately from whether the description identifies which half is raised and which is recessed.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:11:26.235Z"
     }
   ],
   "findings": [
@@ -8933,6 +8972,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T21:09:06.559Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:11:15.765Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218211029382",
+      "query": "\"shape from shading\" (convexity OR concavity) (\"lighting direction\" OR \"shadow polarity\")",
+      "reason": "The reply described one S-shaped ridge across the seam but did not identify a groove. Research on how shading distinguishes raised from recessed forms could inspire a companion piece with the same curve and a different light angle, making the change in relief easier to read without breaking the line.",
+      "accepted": 3,
+      "at": "2026-12-18T21:11:26.235Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
