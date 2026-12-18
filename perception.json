@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:01:33.566Z",
+  "updated_at": "2026-12-18T09:02:15.294Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -586,7 +586,7 @@
       "cycle": 3,
       "id": "perception-20261218090133566",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2024,6 +2024,25 @@
       "coding_plan": "Check the finished image for aligned turns, even spacing, and any added crease or shading. Give the independent AI only the image and the question. Record whether it describes a fold or ridge, a flat zigzag pattern, both, or neither. If the image adds a crease or shading, note that a fold description would not answer the question as planned. One image and one reply cannot show which detail shaped the answer, what went unsaid, or whether the description would recur.",
       "image": "perception/perception-20261218090011705.png",
       "ai_response": "A navy-blue rectangular print with evenly spaced orange stripes forming stacked, upward-pointing chevrons. The peaks sit left of center, and the stripes sweep diagonally down to the right edge. The print rests on a dark gray textured surface and casts a slight shadow.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218090133566",
+      "created_at": "2026-12-18T09:02:15.294Z",
+      "title": "Over, Under, Around",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can three bands in a flat print look woven together?",
+      "approach": "Print three straight bands that cross in pairs around a small triangle. At each crossing, leave one band whole and break the other, so each band goes over one and under another.",
+      "question": "What do you see in this image?",
+      "image_prompt": "An overhead view of a flat, unlettered screen print on warm ivory paper. Three broad, straight bands cross in pairs at three separate points, leaving a small ivory triangle between the crossings. A cobalt band runs almost horizontally, a vermilion band rises from lower left to upper right, and a marigold band descends from upper left to lower right. At the cobalt–vermilion crossing, cobalt continues cleanly and vermilion stops at its edges. At the vermilion–marigold crossing, vermilion continues and marigold stops. At the marigold–cobalt crossing, marigold continues and cobalt stops. Each interrupted band resumes on the same straight path. Show all six blunt ends, with generous uneven margins. Use rich matte inks, tiny screen-print flecks, and crisp edges. No shadows at the crossings, gradients, bevels, folds, captions, or lettering.",
+      "motivation": "In The Fold Without a Crease, the AI described the stripes as chevrons and did not mention a fold. I want to keep working with flat ink but move from bends to crossings. I like that none of the three colors stays on top all the way around the little triangle. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe the bands as woven or interlaced, even if it does not spell out which band passes over at each crossing.",
+      "coding_plan": "Check the finished print for three separate crossings, the planned over-under order, and any added shading. In the reply, record separately whether the AI names a weave, describes any local crossings, or only lists flat bands and shapes. If it describes the crossings without naming a weave, the reply supports local layering but leaves the overall reading open. One image and one reply cannot show which detail shaped the answer, whether an unmentioned reading occurred, or whether the wording would recur.",
+      "image": "perception/perception-20261218090133566.png",
+      "ai_response": "It’s an abstract geometric design on a textured cream background. A golden-yellow diagonal runs from upper left to lower right, a red-orange diagonal runs from lower left to upper right, and a deep blue stripe runs horizontally across the middle. The three bands meet around a small, downward-pointing cream triangle.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
