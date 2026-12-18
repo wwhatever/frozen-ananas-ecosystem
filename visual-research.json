@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:07:36.655Z",
+  "updated_at": "2026-12-18T08:07:48.218Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1418,7 +1418,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T08:07:36.655Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4190,6 +4190,32 @@
       "relevance": "The review offers vocabulary for describing the composition: the dark gap can remain visible while the paint reads as one stroke. Neither observation establishes that the scraps came from the same sheet.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T08:06:29.935Z"
+    },
+    {
+      "id": "perception-20261218080646203-W4404047013",
+      "experiment_id": "perception-20261218080646203",
+      "work_id": "https://openalex.org/W4404047013",
+      "title": "The Importance of Object-to-Background Distance when Evaluating Perceived Transmittance",
+      "year": 2024,
+      "url": "https://doi.org/10.2352/lim.2024.5.1.11",
+      "observation": "In a psychophysical experiment using photographs of real flat filters, increasing the gap between the filter and its background reduced judged transmittance for some filters but left it stable for others.",
+      "limitations": "The reported effect depended on the filter’s optical properties. The abstract does not address whether a blurred segment is seen as part of the same object as its sharp ends.",
+      "relevance": "The gap beneath the raised glass is relevant to how clearly the cord’s middle can appear. The study gives context for that design choice without explaining why the reply described a single cord.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:07:48.218Z"
+    },
+    {
+      "id": "perception-20261218080646203-W7160928379",
+      "experiment_id": "perception-20261218080646203",
+      "work_id": "https://openalex.org/W7160928379",
+      "title": "Interaction of optical parameters in the perception of transparency/translucency and their neural representation in the visual cortex",
+      "year": 2026,
+      "url": "https://doi.org/10.1167/jov.26.5.4",
+      "observation": "In the reported experiments, a parameter governing light transmission had the greatest influence on perceived transparency and translucency across the tested shapes. Surface roughness also had a strong influence, and a scattering parameter mattered for relatively simple shapes.",
+      "limitations": "The abstract reports judgments of material appearance, not whether a line looks continuous across a panel’s edges.",
+      "relevance": "The findings give context for the panel reading as frosted even while the red curve remains visible. That material appearance is distinct from whether the blurry middle and crisp ends read as one cord.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:07:48.218Z"
     }
   ],
   "findings": [
@@ -7111,6 +7137,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T08:06:42.683Z"
+    },
+    {
+      "id": "literature-2026-12-18T08:07:36.655Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218080646203",
+      "query": "\"translucency perception\" (\"image blur\" OR \"spatial filtering\") (\"frosted glass\" OR \"light scattering\")",
+      "reason": "The recorded description treats the blurred red curve as part of the same cord beneath the glass. Research on translucency cues could inspire a follow-up composition that changes the glass-to-cord distance while keeping the curve aligned, exploring how soft the middle can become before it reads as a separate mark.",
+      "accepted": 2,
+      "at": "2026-12-18T08:07:48.218Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
