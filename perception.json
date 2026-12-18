@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:19:28.998Z",
+  "updated_at": "2026-12-18T21:20:08.641Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -754,7 +754,7 @@
       "cycle": 8,
       "id": "perception-20261218211928998",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2648,6 +2648,25 @@
       "coding_plan": "Before showing the image, check that the rod is straight, that the shadow reads as belonging to it, and that the shadow changes direction at the seam. If those details are missing, flag the image as not showing the planned setup. In the reply, note separately whether the AI names the rod and shadow, describes a bend, and places it at the corner. Calling the shadow bent without mentioning the corner supports only part of the expectation. One image and one reply cannot show which details prompted the description, what the AI noticed but left out, or whether the description would recur.",
       "image": "perception/perception-20261218211815196.png",
       "ai_response": "A long, copper-colored rod hangs from two thin white strings in front of a textured lavender wall. It slopes downward from left to right and casts a long shadow that bends where the wall meets the floor.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218211928998",
+      "created_at": "2026-12-18T21:20:08.641Z",
+      "title": "A Ring with Half Its Dots Missing",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can holes and painted dots look like parts of the same ring?",
+      "approach": "Arrange twelve red spots in a ring on a blue panel. Paint every other spot and drill holes for the rest. Set a red sheet beneath the panel so its color shows through the holes.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a tactile still-life photograph, nearly overhead, with a slight tilt that reveals the thickness of a square slate-blue enamel panel. Near its center, place twelve equally spaced round red spots on a single circular path. Alternate exactly between six flat, matte vermilion painted dots and six round holes of the same diameter. A matte vermilion sheet sits just below the panel and shows through each hole, making its red center look much like the paint. Gentle side light reveals a narrow, dark inner wall on one side of each hole; the painted dots sit flat and have no rim or shadow. Leave the center of the ring empty. Let a sliver of the red sheet extend past one chipped edge of the blue panel onto a charcoal tabletop. Keep the composition spare and the enamel lightly worn. No captions, lettering, numerals, or logos.",
+      "motivation": "In The Line Changes Hands, the AI said the brushstroke picked up where the cord vanished, but did not call them one line. Here I want to try a ring with no handoff point: paint and holes take turns all the way around. I like that one red spot sits on the surface while the next is visible through it. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe a ring of red spots and note that some are painted while others are openings.",
+      "coding_plan": "Before showing the image, check that the spots alternate, that red shows through every opening, and that the hole walls are visible without making the painted dots look raised. Give the independent AI only the final image and the question. Record separately whether the reply names a ring and whether it distinguishes paint from openings. Naming the ring alone would support only the first part of the expectation; naming both kinds of spot without a ring would support only the second. If the image does not show the planned details, flag that before interpreting the reply. One image and one reply cannot show what caused the description, what went unmentioned, or whether it would recur.",
+      "image": "perception/perception-20261218211928998.png",
+      "ai_response": "A worn, square blue plate with chipped edges rests on a bright red sheet over a dark, textured surface. Twelve circles form a ring on the plate: six flat red dots alternate with six round holes that reveal the red sheet underneath.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
