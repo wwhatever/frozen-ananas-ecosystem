@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:18:08.817Z",
+  "updated_at": "2026-12-18T07:18:54.676Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -481,7 +481,7 @@
       "cycle": 8,
       "id": "perception-20261218071808817",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1634,6 +1634,25 @@
       "coding_plan": "Before showing the image, check that the fold is visible, that the short prong and stray dot line up when mirrored across it, and that one mark looks thicker while the other looks patchy. Give the independent AI only the final image and the neutral question. Record separately whether the reply mentions a mirrored pair, pigment transfer, folding as the reason for the transfer, or a direction of transfer. Keep any alternative reading, such as two painted marks. If the image misses a planned clue, note that before interpreting the reply. One image and one reply cannot tell us which detail prompted the wording, whether an unmentioned reading was considered, or whether the result would recur.",
       "image": "perception/perception-20261218071650476.png",
       "ai_response": "A cream-colored sheet of paper lies on a rust-orange surface, with a vertical crease down the middle and the lower-right corner curled up. To the left of the crease are three dark blue brushstrokes that fan outward, with a small blue dot below. A faint mirror image appears on the right, as if the paint transferred when the paper was folded.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218071808817",
+      "created_at": "2026-12-18T07:18:54.676Z",
+      "title": "A Little Bridge of Thread",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a few bright stitches make a split in striped cloth look like a tear someone has mended?",
+      "approach": "Show a close-up of striped cloth split along a jagged line. Let orange stitches pull the edges together in the middle, while the split stays open at both ends.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, near-overhead textile still life. A single piece of heavy indigo-and-cream striped cotton fills the frame. The broad stripes run from upper left to lower right; an irregular tear cuts across them. In the middle, five thick vermilion stitches span the tear, each entering the cloth on one side and emerging on the other. Small puckers show where the thread pulls the edges together. Beyond the outermost stitches, both ends of the tear open into narrow dark gaps with frayed cotton edges. The stripes nearly meet across the sewn section but jog slightly where the fabric bunches. Let soft light from the left pick out the matte weave and the raised orange thread. Keep the composition spare and tactile. No hands, tools, captions, or lettering.",
+      "motivation": "In The Blue the Fold Borrowed, the AI described a faint mirror image and suggested that paint had transferred when the paper was folded. I want to follow that interest in what happened before the picture, but move from an accidental mark to a deliberate repair. The stitches give me a line that can read as both a bright pattern and something holding the cloth together. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe the orange thread as mending a tear, rather than simply naming a split and a row of stitches.",
+      "coding_plan": "Before showing the image, check that the stitches visibly cross the tear and that the gap stays open beyond them. If either detail is missing, revise the image first. Record whether the reply names the tear and stitches separately, says the stitches hold the edges together, or describes the cloth as mended. Also note other readings, such as a decorative seam. One image and one reply cannot tell us which detail prompted the wording, whether the AI left a reading unstated, or whether it would give the same answer again.",
+      "image": "perception/perception-20261218071808817.png",
+      "ai_response": "A close-up of coarse woven fabric with wide navy-blue and cream stripes. Five thick rust-red stitches pull the middle of a diagonal tear together, leaving frayed gaps open at both ends.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
