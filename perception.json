@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:05:29.020Z",
+  "updated_at": "2026-12-18T08:06:13.019Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -558,7 +558,7 @@
       "cycle": 9,
       "id": "perception-20261218080529020",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1920,6 +1920,25 @@
       "coding_plan": "Check the finished image first: the gap should read as a recess, and the loose tile’s outline should match it after a quarter turn. In the reply, note whether the AI lists the tile and gap separately, links them by fit, or suggests the tile was taken out or is about to go in. Keep uncertain wording as uncertain. If the outlines do not match, flag that before interpreting a reply that leaves them unlinked. One image and one reply cannot show which detail shaped the wording or whether the reading would recur. Silence about removal does not mean the AI ruled it out.",
       "image": "perception/perception-20261218080405601.png",
       "ai_response": "Glossy, mottled dark-green tiles fill the upper-left of the image, bordered by a rough terracotta-colored surface. A gap along the tiled edge exposes ridged beige mortar, and a loose green tile with a clipped corner lies at the lower right, casting a shadow in the sunlight.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218080529020",
+      "created_at": "2026-12-18T08:06:13.019Z",
+      "title": "A Brushstroke in Two",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a brushstroke make two scraps of paper look like they came from the same sheet?",
+      "approach": "Lay two torn scraps close together on a dark table. Leave a thin gap between their matching edges. Let a single orange brushstroke line up across the gap, down to the pale streaks left by the bristles.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Overhead still life on a deep aubergine tabletop with a fine matte grain. Two scraps of thick ivory cotton paper sit just apart, forming a broad rectangle tilted slightly in the frame. Their facing edges follow the same uneven tear, with one deep kink and a fringe of fine white fibers. A narrow strip of dark tabletop stays visible from end to end between them. One broad vermilion gouache stroke sweeps diagonally across the paper, starting in a wet, rounded pool on one scrap and ending in a dry fan of bristle marks on the other. Where the stroke crosses the gap, its width, angle, and two pale streaks line up precisely. No paint on the table. Soft light from the left catches the torn fibers and gives each scrap a faint contact shadow. Plenty of dark breathing room around the paper. No captions, symbols, or lettering.",
+      "motivation": "In One Tile Out, the AI described both the loose tile and the gap but didn’t say they fit, and the record doesn’t confirm that their outlines matched. I want to give the eye another way to connect two pieces: follow a mark from one to the other. I like that the dark gap cuts the brightest part of the picture without stopping the sweep of the paint. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe one orange stroke split by a gap and suggest that the scraps were once part of the same sheet. It might connect the paint without saying anything about the paper’s past.",
+      "coding_plan": "First check the finished image: is the tabletop visible through the whole gap, do the torn edges match, and do the stroke and its pale streaks line up? Record any missed detail. Then note separately whether the reply describes two scraps, one stroke across both, and a sheet that was torn apart. Keep guesses separate from firm statements. If the AI connects the stroke but says nothing about a former sheet, record that distinction rather than treating silence as rejection. One image and one reply cannot show which detail shaped the wording or whether another reply would give the same reading.",
+      "image": "perception/perception-20261218080529020.png",
+      "ai_response": "Two pieces of torn, cream-colored paper sit side by side on a dark burgundy background. A bold red-orange brushstroke runs diagonally across both pieces, interrupted by the jagged gap between them. The stroke is thick and rounded at the lower left and tapers into fine streaks at the upper right.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
