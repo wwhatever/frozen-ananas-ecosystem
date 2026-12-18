@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:03:59.471Z",
+  "updated_at": "2026-12-18T09:04:42.397Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -600,7 +600,7 @@
       "cycle": 5,
       "id": "perception-20261218090359471",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2076,6 +2076,25 @@
       "coding_plan": "Before showing the image, check that the two outlines match, the shift is consistent, the lower bite and at least one lower hole remain visible, and no extra shading was added. Record separately whether the reply describes two shapes, calls the plum shape a shadow, or says the yellow disk is raised or floating. Naming a shadow without mentioning height would fit only part of the expectation. One image and one reply can’t tell us which detail mattered or whether the description would recur. An unmentioned reading is not a ruled-out reading.",
       "image": "perception/perception-20261218090247156.png",
       "ai_response": "Two overlapping, cookie-like circles sit on a textured cream background. The bright yellow circle is in front and to the upper left of the dark purple one. Both have a rounded, bite-like notch at the upper right and a diagonal row of three smaller circles that decrease in size.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218090359471",
+      "created_at": "2026-12-18T09:04:42.397Z",
+      "title": "Glass Without a Rim",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can bent lines make a clear glass disk visible without an outline?",
+      "approach": "Run fine blue lines across warm white paper. Inside an off-center circle, bend the lines as if seen through thick glass. Leave the spaces between the lines untouched, with no rim, shine, or shadow to mark the circle.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a spare, portrait-format print with the warmth of uncoated ivory paper and fine cobalt-blue ink. Straight, evenly spaced parallel lines run diagonally from lower left to upper right and extend beyond the frame. In a palm-sized circular area just above and right of center, the lines bow into smooth arcs, spreading slightly near the middle and crowding gently near the sides, as if magnified through a round glass lens. At the edge of that area, each bowed line joins its own straight stretch without a gap. Keep the distortion strong enough that the round footprint can be traced from the blue lines alone. The warm paper grain and color stay the same inside and outside. Do not draw the disk itself: no outline, rim, shine, tint, shadow, or extra object. No captions, lettering, or symbols.",
+      "motivation": "In Where the Red Goes Soft, the AI described both the rope and the frosted glass, whose edges and supports were visible. In A Well Made of Lines, it described a bent grid as a dip. I want to bring those ideas together: let the lines change shape, but leave it open whether the change belongs to the paper or to something clear above it. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a clear disk or lens over the lines, rather than just a round bulge in the pattern.",
+      "coding_plan": "Check that the lines stay connected, that the bends form a round footprint, and that no rim, tint, shine, or shadow gives the disk away. Record separately whether the AI names a round area, describes a dip or bulge in the paper, or names a clear object above it. If the image adds an edge or shadow, a glass reading would not answer the question as planned. One image and one reply cannot show what drove the wording, what the AI noticed but left unsaid, or whether another reply would agree.",
+      "image": "perception/perception-20261218090359471.png",
+      "ai_response": "An abstract pattern of evenly spaced blue diagonal lines on a cream background. Near the upper right, the lines bend and ripple into an oval, creating the illusion of a bulge in the surface.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
