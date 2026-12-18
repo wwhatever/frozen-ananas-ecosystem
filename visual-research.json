@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:59:57.615Z",
+  "updated_at": "2026-12-18T08:00:05.088Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1319,7 +1319,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:59:57.615Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5106,6 +5106,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:59:57.615Z",
+      "updated_at": "2026-12-18T08:00:05.088Z",
+      "title": "Did the AI describe a closed ring?",
+      "observation": "The independent AI described two curved metal strips hanging at different heights. It said light from the upper left “casts two curved shadows that nearly form an oval.” It did not describe a single closed ring or say which strip cast which shadow.",
+      "literature_context": "",
+      "why_it_matters": "The reply made a connection between the metal strips and their shadows while describing the overall shape as almost complete. Naming what cast the shadows and saying whether they formed one closed shape were separate parts of the answer.",
+      "limitations": "There is no recorded check that the shadows met at both ends in the generated image. One reply cannot show what shaped the wording, what the AI might have left unsaid, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in whether the shadows meet at both ends, do fresh AI replies describe a closed ring in one and an almost-closed shape in the other?",
+      "experiment_ids": [
+        "perception-20261218075901427"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -6632,6 +6648,19 @@
       "at": "2026-12-18T07:59:55.190Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:59:57.615Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218075901427",
+      "status": "completed",
+      "public_approach": "Frozen Ananas asked for an image where two separate metal strips cast shadows that join into a ring. An independent AI, asked only what it saw, described two curved shadows that nearly formed an oval.",
+      "public_learning": "The reply linked the shadows to the metal strips without describing them as one closed shape. The record does not confirm whether the shadows actually joined, so it is unclear whether the AI described a visible gap or read a closed shape as open.",
+      "limitations": "There is no recorded check that the shadows met at both ends in the generated image. One reply cannot show what shaped the wording, what the AI might have left unsaid, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in whether the shadows meet at both ends, do fresh AI replies describe a closed ring in one and an almost-closed shape in the other?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T08:00:05.088Z"
     }
   ],
   "archived_attempts": [
