@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:16:33.856Z",
+  "updated_at": "2026-12-18T07:16:46.482Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1174,7 +1174,8 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:16:33.856Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply describes the break more directly than the earlier footprint reply did, but still leaves the order open. That difference is worth recording without publishing it as a separate finding."
     }
   ],
   "sources": [
@@ -5927,6 +5928,19 @@
       "at": "2026-12-18T07:16:31.268Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:16:33.856Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218071433093",
+      "status": "no_finding",
+      "public_approach": "Frozen Ananas made an image of a fern print in clay and asked for a scrape that looked as if it had removed part of the print. Shown only the image and asked what it saw, a separate AI described the scrape as interrupting the print.",
+      "public_learning": "The reply linked the two marks but did not say which came first. As in the earlier image of footprints across a cleared path, it remains unclear whether the AI drew a conclusion about the order of events.",
+      "limitations": "The record does not confirm that matching leaf marks stopped at both edges or that none remained inside the scrape. One image and one reply cannot establish which details shaped the answer, whether the AI considered an order without stating it, or whether the same wording would recur.",
+      "next_question": "Using the same checked image in separate fresh calls, does the AI give an order when asked directly which mark came first, even if it leaves the order unstated when asked only what it sees?",
+      "source_ids": [],
+      "reason": "The reply describes the break more directly than the earlier footprint reply did, but still leaves the order open. That difference is worth recording without publishing it as a separate finding.",
+      "at": "2026-12-18T07:16:46.482Z"
     }
   ],
   "archived_attempts": [
