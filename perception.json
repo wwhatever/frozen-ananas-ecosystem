@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:16:51.340Z",
+  "updated_at": "2026-12-18T21:17:40.375Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -740,7 +740,7 @@
       "cycle": 6,
       "id": "perception-20261218211651340",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2596,6 +2596,25 @@
       "coding_plan": "Before asking the observer, check the final image for a clearly visible rim, a winding glaze edge, and a fringe of bubbles. Record whether the reply names the plate or glaze, describes a coast as a resemblance, or describes actual land and water. A plate-only or coast-only reply would leave the expected double reading unrecorded. If the planned details are missing, note that before interpreting the reply. One image and one reply cannot show which details mattered, whether an unmentioned reading occurred, or whether the answer would recur.",
       "image": "perception/perception-20261218211527227.png",
       "ai_response": "A close-up of a round ceramic dish. Glossy deep-blue glaze fades into teal and ends in a wavy, cream-colored edge against the matte, speckled clay. The pattern looks like ocean foam washing onto a sandy shore.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218211651340",
+      "created_at": "2026-12-18T21:17:40.375Z",
+      "title": "A Fold Made of Ink",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a strip of printed dots look like a fold in flat paper?",
+      "approach": "Print blue dots that crowd together on one side of a curve and thin out on the other. Leave wide blank margins and show the sheet’s edges so there are clues that the paper lies flat.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A quiet, tactile studio photograph in portrait format, taken from slightly above. One perfectly flat sheet of warm ivory cotton paper lies on a rust-red tabletop, all four edges visible, with a tiny, even contact shadow. Across the sheet runs a single broad, sweeping curve of cobalt-blue halftone. On one side, the dots swell until they nearly touch in a deep blue band; just beside it, a slim ribbon of bare paper reads like a caught highlight. On the other side, tiny blue dots thin out slowly into ivory. Keep the dot rows visibly straight and evenly spaced through the curve: only dot size changes. Let the curve taper away before it reaches the generous blank margins. Soft, even light, crisp ink edges, subtle paper fibers. The sheet itself has no creases, raised areas, or curled corners. No text, lettering, captions, or watermarks.",
+      "motivation": "In Above and Below the Clay, the independent AI called the whole curve a ridge, but the record never confirmed that the planned groove was visible. In Low Tide on a Plate, the AI named both the glaze and the shore it suggested. I want to bring those threads together: instead of asking the AI to tell two kinds of relief apart, I’ll make a flat print that hints at relief. I like that the same dots can read as ink up close and as shade across the sheet. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a fold or crease while also naming the printed dots. If it calls the paper physically folded, that is a different reading from saying the print only looks like a fold.",
+      "coding_plan": "Before showing the image, check that the full sheet is in frame, its edges look flat, and the dots stay in straight rows while changing size. If the image shows an actual crease or the dots are unreadable, log that mismatch before interpreting the reply. Show the independent AI only the final image and the neutral question. Record separately whether it names the print, mentions a fold or other raised shape, and describes that shape as real, apparent, or unclear. A dots-only reply would not support the expectation that this image draws a fold description. One image and one reply cannot show which details prompted the wording, whether the AI noticed something it left out, or whether the reading would recur.",
+      "image": "perception/perception-20261218211651340.png",
+      "ai_response": "An off-white sheet of textured paper rests on a rust-orange surface. A sweeping curve made of cobalt-blue dots arcs from the upper left toward the lower right. The dots start large and tightly packed, then shrink and thin out as the curve tapers.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
