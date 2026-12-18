@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:16:21.188Z",
+  "updated_at": "2026-12-18T21:16:33.645Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1841,7 +1841,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:16:21.188Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5367,6 +5367,45 @@
       "relevance": "It documents how a direct view and reflected views can occupy separate regions of a single image while keeping the same subject in view.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:15:08.625Z"
+    },
+    {
+      "id": "perception-20261218211527227-W2043243814",
+      "experiment_id": "perception-20261218211527227",
+      "work_id": "https://openalex.org/W2043243814",
+      "title": "Heavenly Sight and the Nature of Seeing-In",
+      "year": 2009,
+      "url": "https://doi.org/10.1111/j.1540-6245.2009.01368.x",
+      "observation": "The article discusses seeing-in as awareness of both a patterned surface and what is seen in it. It notes that ordinary surfaces, such as oily puddles and stained walls, can prompt this experience even when they are not pictures.",
+      "limitations": "This is a philosophical account, not a study of ceramic glaze. Naming both readings in a reply does not establish how they were experienced.",
+      "relevance": "It offers a way to frame the reply’s two descriptions: a glazed ceramic dish and a shoreline-like pattern, without treating the blue area as actual water.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:16:33.645Z"
+    },
+    {
+      "id": "perception-20261218211527227-W101364927",
+      "experiment_id": "perception-20261218211527227",
+      "work_id": "https://openalex.org/W101364927",
+      "title": "Inflected and Uninflected Experience of Pictures",
+      "year": 2010,
+      "url": "https://doi.org/10.1093/acprof:oso/9780199585960.003.0008",
+      "observation": "The chapter proposes that in some experiences of pictures, attention is directed to features whose role can only be described by referring to both the visual design and the scene it suggests.",
+      "limitations": "The abstract presents an account of attention in picture perception; it does not establish which features drew attention in this exploration.",
+      "relevance": "The reply describes the wavy cream-colored edge as part of the glaze and then likens the pattern to ocean foam. That edge is a concrete example of a feature that can serve both readings.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:16:33.645Z"
+    },
+    {
+      "id": "perception-20261218211527227-W2905936543",
+      "experiment_id": "perception-20261218211527227",
+      "work_id": "https://openalex.org/W2905936543",
+      "title": "Visually-based Knowingly Illusory Presence and Picture Display",
+      "year": 2018,
+      "url": "https://doi.org/10.13128/phe_mi-23666",
+      "observation": "The paper argues that a picture’s design can make a subject visually apparent while the subject is understood not to be physically present.",
+      "limitations": "The abstract concerns pictorial experience and does not establish that a resemblance in glaze works the same way as a depicted scene.",
+      "relevance": "It clarifies the distinction in FA’s coding plan between describing the glaze as resembling a shore and identifying the scene as actual land and water.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:16:33.645Z"
     }
   ],
   "findings": [
@@ -9213,6 +9252,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T21:15:22.213Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:16:21.188Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218211527227",
+      "query": "\"seeing-in\" \"twofoldness\" \"pictorial perception\"",
+      "reason": "Research on seeing-in offers a way to understand how the glaze can look like surf while remaining visibly ceramic. It also suggests a follow-up composition: keep the glaze edge fixed and vary how much of the rim is visible to explore how the crop balances the two readings.",
+      "accepted": 3,
+      "at": "2026-12-18T21:16:33.645Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
