@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:57:22.975Z",
+  "updated_at": "2026-12-18T07:57:36.148Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1274,7 +1274,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:57:22.975Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3812,6 +3812,32 @@
       "relevance": "The study illustrates why contact and weight are worth coding separately: the cloth cupping the stone can convey how the two surfaces meet without prompting an explicit reading of what caused the dip.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:56:16.111Z"
+    },
+    {
+      "id": "perception-20261218075633432-W4384825267",
+      "experiment_id": "perception-20261218075633432",
+      "work_id": "https://openalex.org/W4384825267",
+      "title": "Psychological processes of perceiving implied motion in static images",
+      "year": 2022,
+      "url": "https://doi.org/10.24425/ppb.2021.139167",
+      "observation": "Participants orally described static images, and the study used motion-related words in their descriptions as evidence of implied motion. The authors report that all four sources of implied motion they examined could elicit a sense of movement.",
+      "limitations": "Motion-related wording was an indirect measure. The abstract does not report whether the descriptions identified what caused the movement.",
+      "relevance": "FA’s reply says the ribbons “stream to the right” without naming wind. This study offers a precedent for treating motion wording as evidence distinct from naming a cause.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:57:36.148Z"
+    },
+    {
+      "id": "perception-20261218075633432-W4406117674",
+      "experiment_id": "perception-20261218075633432",
+      "work_id": "https://openalex.org/W4406117674",
+      "title": "Are We Moving Too Fast?: Representation of Speed in Static Images",
+      "year": 2025,
+      "url": "https://doi.org/10.5334/joc.404",
+      "observation": "Different kinds of drawn lines conveyed speed to different degrees. The authors distinguish lines that trace a mover’s path from other line cues they argue convey speed more directly.",
+      "limitations": "The experiments focused on speed cues, not on fabric shapes or whether separate objects appear to move under a common force.",
+      "relevance": "The distinction helps frame what the shared rightward sweep conveys in a composition without motion lines: a direction can be clear without establishing speed or implying that one gust moves all three ribbons.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:57:36.148Z"
     }
   ],
   "findings": [
@@ -6401,6 +6427,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T07:56:29.099Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:57:22.975Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218075633432",
+      "query": "\"implied motion\" (\"static images\" OR photographs) (\"visual cues\" OR shape OR directionality)",
+      "reason": "The ribbons were described as streaming rightward, but wind was not named. Research on how still images suggest motion could inspire a new composition: keep the ribbons pointing right, but stagger where each ribbon twists to suggest a gust passing from post to post.",
+      "accepted": 2,
+      "at": "2026-12-18T07:57:36.148Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
