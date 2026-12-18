@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:54:25.078Z",
+  "updated_at": "2026-12-18T13:54:38.439Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1570,7 +1570,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T13:54:25.078Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4615,6 +4615,45 @@
       "relevance": "This gives FA a reason to keep the residue reading separate from the water-level reading: multiple rings can result from drying without recording several distinct fill levels.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T13:53:18.653Z"
+    },
+    {
+      "id": "perception-20261218135339792-W4391870722",
+      "experiment_id": "perception-20261218135339792",
+      "work_id": "https://openalex.org/W4391870722",
+      "title": "Structure and Behaviour of a Paper’s Surface in Printing",
+      "year": 1973,
+      "url": "https://doi.org/10.15376/frc.1973.2.544",
+      "observation": "The abstract discusses how ink coverage, immobilization, and splitting affect the resulting ink film, and examines how the distribution of paper roughness relates to coverage.",
+      "limitations": "This is a discussion of printing, not a study of ink transfer between folded paper halves or of how such marks are interpreted.",
+      "relevance": "It gives a material rationale for depicting the pale mark with gaps in coverage rather than as a uniformly lighter copy.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:54:38.439Z"
+    },
+    {
+      "id": "perception-20261218135339792-W2757642484",
+      "experiment_id": "perception-20261218135339792",
+      "work_id": "https://openalex.org/W2757642484",
+      "title": "Print mottle of wood-containing paper, the effect of fines and formation",
+      "year": 1999,
+      "url": "https://openalex.org/W2757642484",
+      "observation": "In simulated offset printing on wood-containing papers, the study identified the uniformity of ink penetration as the main factor in print mottle, or local unevenness in print density.",
+      "limitations": "The study does not establish how carmine ink would behave when transferred by folding laid paper, or whether mottling would suggest transfer.",
+      "relevance": "It provides a physical analogue for the patchy density within the faint blot, separate from the mirrored placement that aligns the two marks.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:54:38.439Z"
+    },
+    {
+      "id": "perception-20261218135339792-W2259062398",
+      "experiment_id": "perception-20261218135339792",
+      "work_id": "https://openalex.org/W2259062398",
+      "title": "Influence of roughness and chemical surface properties on print quality of coated papers",
+      "year": 2012,
+      "url": "https://openalex.org/W2259062398",
+      "observation": "On the coated papers tested with cyan offset ink, print density and measured lightness were strongly correlated with the square root of the amount of ink transferred.",
+      "limitations": "The results are specific to the tested coated papers and offset ink; they do not establish the expected tonal difference on laid paper after folded contact.",
+      "relevance": "It supports using the dark–pale contrast to depict unequal ink deposition, without treating that contrast as evidence that one mark came from the other.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:54:38.439Z"
     }
   ],
   "findings": [
@@ -7859,6 +7898,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T13:53:34.696Z"
+    },
+    {
+      "id": "literature-2026-12-18T13:54:25.078Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218135339792",
+      "query": "(\"ink transfer\" OR \"ink set-off\") paper (roughness OR topography) (\"contact pressure\" OR \"print density\")",
+      "reason": "The description noted the mirror symmetry and unequal ink density without naming transfer. Print-science research on how paper texture and contact pressure shape transferred ink could suggest a more specific visual cue: gaps in the pale mark where the sheets made poor contact.",
+      "accepted": 3,
+      "at": "2026-12-18T13:54:38.439Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
