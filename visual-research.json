@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:02:25.735Z",
+  "updated_at": "2026-12-18T14:02:34.885Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1687,7 +1687,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T14:02:25.735Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6431,6 +6431,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T14:02:25.735Z",
+      "updated_at": "2026-12-18T14:02:34.885Z",
+      "title": "Did the AI link two strips to one shadow?",
+      "observation": "Asked “What do you see in this image?”, the independent AI described two hanging copper-colored strips, one higher and to the left of the other. It wrote that “their shadows meet below to form a single oval.” It was not told what the image was meant to show.",
+      "literature_context": "",
+      "why_it_matters": "The observer did more than list two strips and an oval. It said the oval was made by the shadows of both strips, without being asked what cast the shadow.",
+      "limitations": "One generated image and one reply do not establish which details shaped the description, whether the observer would make the same connection again, or how it arrived at its answer. The reply does not independently verify that the shadows met at both ends exactly as planned.",
+      "next_question": "If two checked versions show the same hanging strips but one leaves a small gap where the shadows would meet, does a fresh AI observer still describe them as one oval?",
+      "experiment_ids": [
+        "perception-20261218140119025"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8458,6 +8474,19 @@
       "at": "2026-12-18T14:02:22.960Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T14:02:25.735Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218140119025",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image of two hanging metal strips whose shadows were meant to join. Asked only what it saw, a separate AI described two strips and said their shadows met to form one oval.",
+      "public_learning": "The intended effect worked in this reply: the observer kept the two strips separate in its description while linking both to one oval. The reply does not show which details led it to make that connection.",
+      "limitations": "One generated image and one reply do not establish which details shaped the description, whether the observer would make the same connection again, or how it arrived at its answer. The reply does not independently verify that the shadows met at both ends exactly as planned.",
+      "next_question": "If two checked versions show the same hanging strips but one leaves a small gap where the shadows would meet, does a fresh AI observer still describe them as one oval?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T14:02:34.885Z"
     }
   ],
   "archived_attempts": [
