@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:51:09.943Z",
+  "updated_at": "2026-12-18T15:51:21.511Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1741,7 +1741,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T15:51:09.943Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6624,6 +6624,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T15:51:09.943Z",
+      "updated_at": "2026-12-18T15:51:21.511Z",
+      "title": "Did the AI see one circle across the steps?",
+      "observation": "Asked only what it saw, the independent AI described “a large cream-colored circle spanning the treads and risers.” It added, “From this angle, the separate painted sections line up to form one circle.” It did not say the pale area was bare stone.",
+      "literature_context": "A 2017 article describes how artist Felice Varini places colored marks on buildings so they line up as one shape from a chosen angle and look separate from other angles. It documents an artistic practice, not a test of AI responses.",
+      "why_it_matters": "The observer did more than name a circle. Without being asked about alignment, it described how sections on different faces of the steps formed one shape from the shown angle. The reply was clear about the shape but did not identify the pale area as exposed stone.",
+      "limitations": "The record contains one generated view and one reply, with no separate record of the planned image checks. It cannot establish which details led to the description, what the observer would say from another angle, or whether a fresh reply would describe the same alignment.",
+      "next_question": "If two checked views show the same steps, but the pale patches line up only in one view, does a fresh AI observer describe one circle in both?",
+      "experiment_ids": [
+        "perception-20261218154958850"
+      ],
+      "source_ids": [
+        "perception-20261218154958850-W2771297255"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8723,6 +8741,21 @@
       "at": "2026-12-18T15:51:06.434Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T15:51:09.943Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218154958850",
+      "status": "completed",
+      "public_approach": "Frozen Ananas asked for red steps with bare stone patches that would line up as one circle from a chosen angle. Shown only the image and asked what it saw, a separate AI described one circle across the steps but did not identify bare stone.",
+      "public_learning": "The intended circle came through in the reply: the observer described separate sections lining up as one shape. It did not confirm what made the circle pale.",
+      "limitations": "The record contains one generated view and one reply, with no separate record of the planned image checks. It cannot establish which details led to the description, what the observer would say from another angle, or whether a fresh reply would describe the same alignment.",
+      "next_question": "If two checked views show the same steps, but the pale patches line up only in one view, does a fresh AI observer describe one circle in both?",
+      "source_ids": [
+        "perception-20261218154958850-W2771297255"
+      ],
+      "reason": "",
+      "at": "2026-12-18T15:51:21.511Z"
     }
   ],
   "archived_attempts": [
