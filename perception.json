@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:52:48.933Z",
+  "updated_at": "2026-12-18T20:57:19.451Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -699,13 +699,6 @@
       "id": "perception-20261218155126749",
       "day": "2026-12-18",
       "status": "completed"
-    },
-    {
-      "batch_id": "batch-2026-12-18T15:48:28.056Z",
-      "cycle": 4,
-      "id": "perception-20261218155248933",
-      "day": "2026-12-18",
-      "status": "reserved"
     }
   ],
   "experiments": [
@@ -2497,6 +2490,14 @@
       "day": "2026-12-16",
       "status": "abandoned",
       "archive_reason": "Previous batch stopped at cycle 19; user preparing a new batch. No completed experiment record exists."
+    },
+    {
+      "batch_id": "batch-2026-12-18T15:48:28.056Z",
+      "cycle": 4,
+      "id": "perception-20261218155248933",
+      "day": "2026-12-18",
+      "status": "abandoned",
+      "archive_reason": "User reported that the batch stopped due to an API spending limit, now corrected. No experiment record or published image exists for this attempt. Released unfinished reservation before retry; all completed records preserved."
     }
   ]
 }
