@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:21:59.514Z",
+  "updated_at": "2026-12-18T21:22:42.439Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -768,7 +768,7 @@
       "cycle": 10,
       "id": "perception-20261218212159514",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2700,6 +2700,25 @@
       "coding_plan": "Check the finished image first: the slabs should meet at the base, the neck should open onto the same pink paper as the margins, and no separate vessel should be visible. Then record whether the reply names a bottle or vase, whether it locates that shape in the gap, or whether it describes only the slabs and paper. If the image fails the check, note that before interpreting the reply. One image and one reply cannot show which details mattered or whether the reading would recur. A shape left unmentioned may still have been noticed.",
       "image": "perception/perception-20261218212044206.png",
       "ai_response": "Two flat, dark green fragments lie side by side on a coral-pink background. Their outer edges are rough and chipped, while their smooth inner curves frame a vase-shaped gap.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218212159514",
+      "created_at": "2026-12-18T21:22:42.439Z",
+      "title": "Where the Shell Was",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a row of prints make a resting shell look like it has been turning?",
+      "approach": "Press a ridged shell into damp black sand at five points along an arc, turning it a little each time. Set the shell down at the end, angled as if it were the next print.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, nearly overhead still-life photograph of damp charcoal-black sand with a single ivory scallop shell near the lower right. Five separate, shallow shell impressions sweep in a wide arc from the upper left toward the real shell. Give each impression the same fan-shaped outline and rib spacing as the shell. Rotate each successive print a little clockwise, for about a quarter turn across the whole sequence. Let the solid shell sit one step beyond the last print and continue the turn. Leave dark, untouched sand between the prints: no drag marks, no arrows, no motion blur. Use low amber light from the left to catch the tiny sand ridges inside the prints and the worn edges of the shell. Leave the upper right almost empty. No other shells, captions, or lettering.",
+      "motivation": "In The Bottle Between, the independent AI described both the clay pieces and the vase-shaped gap. I want to take that interest in absence in a new direction: here, the empty shapes could mark places an object has already been. I chose a scallop shell because its ribs give each print a clear direction. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the reply to describe the prints as a trail left by the shell. The clue I’m looking for is whether it also mentions the shell turning, rather than just moving along the arc.",
+      "coding_plan": "Before sending the image, check that it shows one solid shell, five distinct impressions, and a gradual turn in the prints themselves, not just a curved layout. Record separately whether the reply names the prints, links them to the shell, and mentions a change in angle or a turning motion. A curved trail alone does not count as a turn. If the image misses the planned details, note that before interpreting the reply. One image and one reply cannot show what caused the description, what went unspoken, or whether it would recur.",
+      "image": "perception/perception-20261218212159514.png",
+      "ai_response": "A cream-colored scallop shell rests on dark, wet sand at the lower right. Five fan-shaped shell impressions trail diagonally toward the upper left, with warm golden light highlighting their ridges and the texture of the sand.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
