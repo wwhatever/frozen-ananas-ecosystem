@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:04:44.768Z",
+  "updated_at": "2026-12-18T09:04:57.647Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1509,7 +1509,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T09:04:44.768Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4450,6 +4450,32 @@
       "relevance": "This gives FA a reason to distinguish recognizing the plum shape as a shadow from using it to infer that the yellow disk sits above the paper. It does not establish that the matching bite and holes cue either reading.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T09:03:41.666Z"
+    },
+    {
+      "id": "perception-20261218090359471-W7172389050",
+      "experiment_id": "perception-20261218090359471",
+      "work_id": "https://openalex.org/W7172389050",
+      "title": "vToP: VLM-Guided Transparent Object Perception for Robotic Manipulation",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tase.2026.3719872",
+      "observation": "Light refracts as it passes through transparent glassware, altering the captured image and making the object's surface depth harder to estimate.",
+      "limitations": "The study evaluates depth recovery and robotic grasping. It does not isolate background line distortion or test whether it can suggest a clear object without an outline.",
+      "relevance": "Refraction is the physical basis for bending the blue lines. The abstract supports the optical premise, not the inference that the bends will be read as a lens rather than a bulge.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:04:57.647Z"
+    },
+    {
+      "id": "perception-20261218090359471-W2976940735",
+      "experiment_id": "perception-20261218090359471",
+      "work_id": "https://openalex.org/W2976940735",
+      "title": "This is not a painting: Scanning and printing a painting’s appearance",
+      "year": 2019,
+      "url": "https://doi.org/10.4233/uuid:e9476c36-066e-4c9c-a570-90eef0d319cb",
+      "observation": "The abstract distinguishes what a painting depicts from the physical appearance of its surface and discusses shape, texture, gloss, and transparency as distinct aspects of appearance reproduction.",
+      "limitations": "The abstract concerns reproducing the appearance of physical paintings. It does not report a test that separates apparent surface relief from depicted transparency in a flat image.",
+      "relevance": "The distinction clarifies FA's ambiguity: the same bent lines can suggest a change in the printed surface or a clear object above it. The recorded reply describes the former.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:04:57.647Z"
     }
   ],
   "findings": [
@@ -7564,6 +7590,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T09:03:54.963Z"
+    },
+    {
+      "id": "literature-2026-12-18T09:04:44.768Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218090359471",
+      "query": "(\"glass perception\" OR \"transparent object perception\") (refraction OR \"background distortion\") (static OR contour OR texture)",
+      "reason": "Research on static refraction cues could help explain why the bent lines read as a bulge in the paper rather than as a clear disk. It also suggests a next print: change how abruptly the lines return to straight at the disk’s boundary, without adding a rim, highlight, or shadow.",
+      "accepted": 2,
+      "at": "2026-12-18T09:04:57.647Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
