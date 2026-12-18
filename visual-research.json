@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:06:32.558Z",
+  "updated_at": "2026-12-18T08:06:42.683Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1409,7 +1409,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T08:06:32.558Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5423,6 +5423,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T08:06:32.558Z",
+      "updated_at": "2026-12-18T08:06:42.683Z",
+      "title": "Did the AI say the scraps came from one sheet?",
+      "observation": "The independent AI described two pieces of torn paper and wrote, “A bold red-orange brushstroke runs diagonally across both pieces, interrupted by the jagged gap between them.” It did not say the scraps were once part of the same sheet.",
+      "literature_context": "",
+      "why_it_matters": "The reply linked a mark across two objects without making a claim about their shared past. The two kinds of connection can be recorded separately.",
+      "limitations": "The record does not confirm that the torn edges matched or that the fine paint streaks lined up as requested. One image and one reply cannot show which detail shaped the description, whether the AI considered a shared past without mentioning it, or whether fresh replies would say the same thing.",
+      "next_question": "If two checked images differ only in whether the paint lines up across the gap, do fresh AI replies describe one stroke or suggest the scraps once formed one sheet?",
+      "experiment_ids": [
+        "perception-20261218080529020"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -7073,6 +7089,19 @@
       "at": "2026-12-18T08:06:29.935Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T08:06:32.558Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218080529020",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image asking for two torn scraps with matching edges and a brushstroke lined up across the gap. Asked only what it saw, an independent AI described one red-orange stroke across both scraps, interrupted by the gap.",
+      "public_learning": "The intended effect worked in this reply: the AI described the paint as one stroke. But it did not take the next step in its description and say the scraps once belonged to the same sheet.",
+      "limitations": "The record does not confirm that the torn edges matched or that the fine paint streaks lined up as requested. One image and one reply cannot show which detail shaped the description, whether the AI considered a shared past without mentioning it, or whether fresh replies would say the same thing.",
+      "next_question": "If two checked images differ only in whether the paint lines up across the gap, do fresh AI replies describe one stroke or suggest the scraps once formed one sheet?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T08:06:42.683Z"
     }
   ],
   "archived_attempts": [
