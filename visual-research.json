@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:12:39.143Z",
+  "updated_at": "2026-12-18T07:12:52.938Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1129,7 +1129,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:12:39.143Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3407,6 +3407,45 @@
       "relevance": "The distinction between grouping a pattern and grouping parts of an object is useful for FA's coding: seeing one river across the gap is not the same as describing one print that was torn apart.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:11:12.716Z"
+    },
+    {
+      "id": "perception-20261218071127794-W7133605109",
+      "experiment_id": "perception-20261218071127794",
+      "work_id": "https://openalex.org/W7133605109",
+      "title": "In the Shadow of Photography: Indexicality, Death, and Family Memory of the Second World War",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/h15030040",
+      "observation": "The essay distinguishes what a photograph depicts from how it can function as a trace. It compares the imprint of light in a photograph to a trace in snow.",
+      "limitations": "The essay focuses on photography, comics, and family memory. The abstract does not report tests of how viewers interpret dust marks or infer when an object was removed.",
+      "relevance": "The distinction separates two readings of the drawer: the patch resembles scissors, and the surrounding dust makes it look like a trace of where scissors once lay.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:12:52.938Z"
+    },
+    {
+      "id": "perception-20261218071127794-W1972269984",
+      "experiment_id": "perception-20261218071127794",
+      "work_id": "https://openalex.org/W1972269984",
+      "title": "Casts, Imprints, and the Deathliness of Things: Artifacts at the Edge",
+      "year": 2014,
+      "url": "https://doi.org/10.1080/00043079.2014.899146",
+      "observation": "The article examines how casts of faces and other body parts can make an absence perceptible through a form derived from a negative mold.",
+      "limitations": "The abstract concerns three-dimensional casts, not flat patches or the visual cues that distinguish a trace from an object.",
+      "relevance": "The cast offers a material analogy for making something absent legible through its shape. In the drawer, the shape is registered by missing dust rather than by added volume.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:12:52.938Z"
+    },
+    {
+      "id": "perception-20261218071127794-W280244120",
+      "experiment_id": "perception-20261218071127794",
+      "work_id": "https://openalex.org/W280244120",
+      "title": "Tracing Shadows : The “analogue” and the indexical sign-status of the photographic object",
+      "year": 2012,
+      "url": "https://openalex.org/W280244120",
+      "observation": "The essay discusses footprints and stencils as analogies for a direct link between an image and its source, and connects the material properties of traces to their ability to evoke time and loss.",
+      "limitations": "This is an interpretive essay about selected photographic artworks. The abstract does not establish which surface details make a depicted mark read as the result of an earlier event.",
+      "relevance": "The footprint analogy clarifies how the clean felt can suggest a prior state of the drawer without showing the scissors or the act of taking them away.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:12:52.938Z"
     }
   ],
   "findings": [
@@ -5687,6 +5726,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T07:11:23.838Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:12:39.143Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218071127794",
+      "query": "(indexicality OR \"indexical sign\") (imprint OR \"material trace\") absence (\"visual art\" OR photography)",
+      "reason": "Research on material traces in art can help explain why the clean patch reads as evidence that scissors once lay there, rather than simply as a scissors-shaped design. It could also inspire a version with a less recognizable outline that still suggests something was removed.",
+      "accepted": 3,
+      "at": "2026-12-18T07:12:52.938Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
