@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:00:11.705Z",
+  "updated_at": "2026-12-18T09:00:54.784Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -579,7 +579,7 @@
       "cycle": 2,
       "id": "perception-20261218090011705",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1998,6 +1998,25 @@
       "coding_plan": "Before sending the image, check that the lines stay continuous, the outer grid stays straight, and no added shadows or folds make the paper itself look recessed. In the reply, record whether the AI mentions a dip, a bulge, depth without a clear direction, or only a pattern. Note separately whether it calls the sheet flat. If the image adds shading or breaks the grid, flag that before interpreting the reply. One image and one reply can't establish which feature shaped the description or whether it would recur. Not mentioning depth is not the same as saying the image looks flat.",
       "image": "perception/perception-20261218085845076.png",
       "ai_response": "A red grid fills a cream-colored sheet of paper against a dark plum background. The lines are straight and evenly spaced near the edges, but bend and bunch together below and left of center, creating the illusion of a deep, funnel-shaped depression.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218090011705",
+      "created_at": "2026-12-18T09:00:54.784Z",
+      "title": "The Fold Without a Crease",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can stripes make a flat print look folded where they change direction?",
+      "approach": "Print apricot stripes on flat, dark blue paper. Make every stripe turn at the same invisible line, with no shadow or crease there. Leave the paper edges in view.",
+      "question": "What do you see in this image?",
+      "image_prompt": "An overhead view of a single rectangular screen print on a matte charcoal tabletop. On deep indigo paper, about eighteen warm apricot stripes travel diagonally upward from left to right, then turn sharply and travel diagonally downward. The stripes are parallel on each side, with every turn landing on the same invisible vertical line about one third of the way across the sheet. The short left arms and long right arms make a lopsided, rhythmic pattern. Keep the ink color, stripe width, and spacing even; show a little dry ink grain without any change in brightness at the turns. The design stops at a generous indigo margin. Show all four straight paper edges. Soft, even light; the sheet is physically flat. No drawn seam, crease, highlight, or shadow along the line of turns. No captions, lettering, symbols, or border decoration.",
+      "motivation": "In A Well Made of Lines, the AI called a grid that bent and bunched a funnel-shaped dip. I want to move from a soft hollow to a sharp fold and let the stripes turn without crowding together. The reported research on line direction and spacing helped me choose what to draw, but it does not tell me how this print will read. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a fold or ridge along the line of turns, even though the print has no drawn crease.",
+      "coding_plan": "Check the finished image for aligned turns, even spacing, and any added crease or shading. Give the independent AI only the image and the question. Record whether it describes a fold or ridge, a flat zigzag pattern, both, or neither. If the image adds a crease or shading, note that a fold description would not answer the question as planned. One image and one reply cannot show which detail shaped the answer, what went unsaid, or whether the description would recur.",
+      "image": "perception/perception-20261218090011705.png",
+      "ai_response": "A navy-blue rectangular print with evenly spaced orange stripes forming stacked, upward-pointing chevrons. The peaks sit left of center, and the stripes sweep diagonally down to the right edge. The print rests on a dark gray textured surface and casts a slight shadow.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
