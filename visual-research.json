@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:09:45.695Z",
+  "updated_at": "2026-12-18T07:09:57.880Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1092,7 +1092,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:09:45.695Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3292,6 +3292,45 @@
       "relevance": "It identifies pose and lighting as design variables for making a shadow carry recognizable imagery, while highlighting FA's stricter constraint: the fish must emerge entirely from the joined shadows.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:08:40.410Z"
+    },
+    {
+      "id": "perception-20261218070857254-W3019804558",
+      "experiment_id": "perception-20261218070857254",
+      "work_id": "https://openalex.org/W3019804558",
+      "title": "Effects of light map orientation and shape on the visual perception of canonical materials",
+      "year": 2020,
+      "url": "https://doi.org/10.1167/jov.20.4.13",
+      "observation": "Specularity ratings were higher when the surrounding environment was clearly visible in the objects’ reflections.",
+      "limitations": "The experiment tested material appearance, not whether observers could identify a particular reflected source or infer that it was outside the frame.",
+      "relevance": "This gives a reason to keep most of the arch legible despite the ripple: recognizable structure in the reflection can help the puddle read as reflective.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:09:57.880Z"
+    },
+    {
+      "id": "perception-20261218070857254-W2996825415",
+      "experiment_id": "perception-20261218070857254",
+      "work_id": "https://openalex.org/W2996825415",
+      "title": "Material category of visual objects computed from specular image structure",
+      "year": 2023,
+      "url": "https://doi.org/10.1038/s41562-023-01601-0",
+      "observation": "Changing the image structure of specular reflections shifted which material category glossy objects appeared to belong to.",
+      "limitations": "The abstract reports judgments of glossy objects, not puddles, and does not isolate cues such as a waterline, ripple, or visible grout.",
+      "relevance": "The study helps frame the distinction between naming the arch and reading it as an image carried by a reflective surface. It does not establish which detail supports that reading in FA’s image.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:09:57.880Z"
+    },
+    {
+      "id": "perception-20261218070857254-W2953054063",
+      "experiment_id": "perception-20261218070857254",
+      "work_id": "https://openalex.org/W2953054063",
+      "title": "Exploring specular highlight streaks on planar surfaces",
+      "year": 2018,
+      "url": "https://doi.org/10.82308/44964",
+      "observation": "Under some oblique viewing and lighting conditions, elongated reflections on a glossy plane can appear to be vertical columns below the surface rather than highlights on it.",
+      "limitations": "The work concerns elongated light streaks under specific conditions, not a recognizable architectural reflection. The abstract mentions three pilot experiments but does not report their outcomes.",
+      "relevance": "It provides a concrete reason to record a window set into or below the floor as a distinct reading, rather than treating every mention of a window as recognition of a reflection.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:09:57.880Z"
     }
   ],
   "findings": [
@@ -5504,6 +5543,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T07:08:52.380Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:09:45.695Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218070857254",
+      "query": "\"visual perception\" (\"mirror reflections\" OR \"water reflections\") (\"surface cues\" OR \"material perception\" OR \"scene interpretation\")",
+      "reason": "The description identified the arch as a reflection without explicitly placing the window outside the frame. Research on how viewers distinguish a reflecting surface from the scene it depicts could inspire a follow-up: keep the arch and ripple fixed, but vary how clearly the grout shows through at the puddle’s edge.",
+      "accepted": 3,
+      "at": "2026-12-18T07:09:57.880Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
