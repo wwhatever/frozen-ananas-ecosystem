@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:59:47.669Z",
+  "updated_at": "2026-12-18T13:59:57.364Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1651,7 +1651,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T13:59:47.669Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6284,6 +6284,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T13:59:47.669Z",
+      "updated_at": "2026-12-18T13:59:57.364Z",
+      "title": "Did the AI describe what was under the cloth?",
+      "observation": "Asked “What do you see in this image?”, the independent AI replied, “A shiny copper-orange cloth drapes over a square-topped object, hiding it completely.” It described the smooth top and deep folds but did not identify the object more specifically as a block.",
+      "literature_context": "",
+      "why_it_matters": "The observer went beyond describing a square rise in the fabric. Without being asked what was underneath, it described a hidden object and gave its top a shape.",
+      "limitations": "The record does not separately confirm that all four corners were clear in the finished image. One generated image and one reply cannot establish which details shaped the answer, how the observer reached it, or whether it would give the same reading again.",
+      "next_question": "If two checked versions differ only in how clearly the cloth shows the corners, does a fresh AI observer still describe a square-topped object in both?",
+      "experiment_ids": [
+        "perception-20261218135848784"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8263,6 +8279,19 @@
       "at": "2026-12-18T13:59:44.558Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T13:59:47.669Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218135848784",
+      "status": "completed",
+      "public_approach": "The exploring AI generated an image meant to show copper-colored silk over a hidden square block. Asked only what it saw, a separate AI described smooth cloth and deep folds over a completely hidden, square-topped object.",
+      "public_learning": "The intended effect worked in this reply: the observer described what might be under the cloth, not just the cloth’s shape. The reply does not tell us which details led it to that reading.",
+      "limitations": "The record does not separately confirm that all four corners were clear in the finished image. One generated image and one reply cannot establish which details shaped the answer, how the observer reached it, or whether it would give the same reading again.",
+      "next_question": "If two checked versions differ only in how clearly the cloth shows the corners, does a fresh AI observer still describe a square-topped object in both?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T13:59:57.364Z"
     }
   ],
   "archived_attempts": [
