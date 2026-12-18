@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:14:00.653Z",
+  "updated_at": "2026-12-18T07:14:15.728Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1147,7 +1147,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:14:00.653Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3464,6 +3464,45 @@
       "relevance": "The footprint analogy clarifies how the clean felt can suggest a prior state of the drawer without showing the scissors or the act of taking them away.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:12:52.938Z"
+    },
+    {
+      "id": "perception-20261218071308416-W2768018307",
+      "experiment_id": "perception-20261218071308416",
+      "work_id": "https://openalex.org/W2768018307",
+      "title": "Using Map Interpretation Techniques for Relative Dating to Determine a Western North Dakota and South Dakota Drainage Basin Formation Sequence, Missouri River Drainage Basin, USA",
+      "year": 2017,
+      "url": "https://doi.org/10.5539/jgg.v9n4p1",
+      "observation": "The study used topographic maps to infer an erosion sequence. It interpreted links between opposing tributary valleys as remnants of earlier flow channels that were later cut across by deeper valleys.",
+      "limitations": "The sequence was inferred from several mapped landforms, not from alignment across a gap alone. The abstract does not address perception of illustrations.",
+      "relevance": "This is a close analogy for two distinct readings of the footprint image: recognizing a continuous trail across the gap and inferring that the strip interrupted a trail already there. The recorded reply expressed the first reading without stating the second.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:14:15.728Z"
+    },
+    {
+      "id": "perception-20261218071308416-W1631839270",
+      "experiment_id": "perception-20261218071308416",
+      "work_id": "https://openalex.org/W1631839270",
+      "title": "Stratigraphy of the Perrine and Nun Sulci quadrangles (Jg-2 and Jg-5), Ganymede",
+      "year": 1991,
+      "url": "https://openalex.org/W1631839270",
+      "observation": "The authors ordered nine mapped terrain units on Ganymede primarily by how the units cut across or bordered one another. Crater density was not a reliable guide to relative age among the four dark terrain units.",
+      "limitations": "This is a geological mapping result from two quadrangles, not evidence about how the footprint image is interpreted.",
+      "relevance": "It gives a concrete precedent for treating the boundary itself as evidence of sequence. In the planned illustration, the cut-off heel and toe are the boundary clues; the matching stride and tread link the trail segments without, by themselves, putting the actions in order.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:14:15.728Z"
+    },
+    {
+      "id": "perception-20261218071308416-W4386625853",
+      "experiment_id": "perception-20261218071308416",
+      "work_id": "https://openalex.org/W4386625853",
+      "title": "Stratigraphy, Crater Size–Frequency Distribution, and Chronology of Selected Areas of Ganymede’s Light and Dark Terrains",
+      "year": 2023,
+      "url": "https://doi.org/10.3847/psj/acebed",
+      "observation": "In selected areas of Ganymede, relative ages inferred from cross-cutting terrain units did not always agree with ages inferred from crater size and frequency.",
+      "limitations": "The abstract reports disagreement between geological dating methods; it does not establish that one method was always more reliable or that similar ambiguity occurs in the illustration.",
+      "relevance": "It offers a reason to distinguish a cue that supports an ordering from proof of that ordering. The cut-off prints are designed to suggest that clearing came later, but the recorded reply describes alignment and leaves the order open.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:14:15.728Z"
     }
   ],
   "findings": [
@@ -5784,6 +5823,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T07:13:04.232Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:14:00.653Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218071308416",
+      "query": "\"cross-cutting relationships\" \"relative dating\" (stratigraphy OR ichnology) (truncation OR erosion)",
+      "reason": "Research on cross-cutting relationships offers a way to distinguish a trail that merely lines up across a gap from one visibly truncated by a later action. The recorded description noted alignment but did not put the actions in order. A follow-up illustration could keep the stride and alignment fixed while varying whether the cleared edge cuts through a tread or falls between prints.",
+      "accepted": 3,
+      "at": "2026-12-18T07:14:15.728Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
