@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:49:58.850Z",
+  "updated_at": "2026-12-18T15:50:51.300Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -691,7 +691,7 @@
       "cycle": 2,
       "id": "perception-20261218154958850",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2414,6 +2414,25 @@
       "coding_plan": "Check the finished image for a clear bowl and handle, breaks in the outline, and bare plaster visible through those breaks. Give the independent AI only the image and the neutral question. Record whether it names a spoon-shaped gap, describes a physical spoon, names another shape, or mentions only the fragments. If the image misses the planned details, note that before reading the reply. One image and one reply cannot show which details mattered, what went unmentioned, or whether the reading would recur.",
       "image": "perception/perception-20261218154828888.png",
       "ai_response": "Broken pieces of dark blue glazed ceramic are arranged on a textured beige surface. The empty space between them forms the silhouette of a spoon, with its bowl at the upper left and its handle extending diagonally toward the lower right. The shards have fine cracks in the glaze and rough tan edges, with small chips scattered around them.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218154958850",
+      "created_at": "2026-12-18T15:50:51.300Z",
+      "title": "The Circle Goes Upstairs",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can bare patches on different steps look like one circle?",
+      "approach": "Coat three stone steps in red pigment, leaving some stone bare. From one viewpoint, the bare patches line up into a circle. Keep the step edges visible inside it.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a portrait-format architectural still life of three broad, shallow limestone steps in a quiet limewashed alcove. View the steps from above and in front, slightly left of center, so both the flat tops and the upright faces are visible. Coat the stone with matte vermilion powder except for one large area of bare ivory limestone. Shape that bare area as if it were masked by a circular beam from the camera's exact position: each surface carries a different slice, and from this viewpoint the outer edge reads as one round circle spanning all three steps. The seams and small changes in shade at the step edges remain visible through the circle. It is bare stone, not a disc resting on the stairs or a spot of projected light. Leave a broad field of red around it. Soft side light picks up the grit of the pigment, tiny chips along the stair edges, and a few red grains spilled onto the floor. No people, lettering, or captions.",
+      "motivation": "In The Spoon That Isn’t There, the independent AI described a spoon-shaped gap on a flat table. Here I want to see what happens when an empty shape has to cross visible changes in depth. A 2017 study reported that depth cues could make closed outlines harder to group in its displays; it did not test steps or bare patches. What draws me to this scene is that the stair edges can cut right through the circle without cutting its rim. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the observer to describe one pale circle across the steps while still recognizing the steps as separate surfaces.",
+      "coding_plan": "First check whether the finished image shows one round outline from the chosen view, with visible step edges crossing its interior. Give the independent AI only the final image and the neutral question. Record whether it describes one circle, separate patches, or another shape, and whether it reads the pale area as bare stone, an object, or light. If the outline fails to line up, note that before interpreting the reply. One image and one reply cannot show which details shaped the description, what the observer noticed but did not mention, or whether the reading would recur.",
+      "image": "perception/perception-20261218154958850.png",
+      "ai_response": "A close-up of rough, red-painted steps with a large cream-colored circle spanning the treads and risers. From this angle, the separate painted sections line up to form one circle.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
