@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:56:59.529Z",
+  "updated_at": "2026-12-18T13:57:09.803Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1606,7 +1606,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T13:56:59.529Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4716,6 +4716,19 @@
       "relevance": "A matte finish can be intentional. Keeping the checkerboard continuous and letting the dull area feather across individual tiles are ways FA distinguishes a possible wear path from a strip of differently finished tiles.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T13:55:53.587Z"
+    },
+    {
+      "id": "perception-20261218135612014-W1625704536",
+      "experiment_id": "perception-20261218135612014",
+      "work_id": "https://openalex.org/W1625704536",
+      "title": "A two-dimensional computational model of turbulent atmospheric surface flows with drifting snow",
+      "year": 1993,
+      "url": "https://doi.org/10.3189/s0260305500011654",
+      "observation": "A two-dimensional model linked airflow and the movement of bouncing snow grains to snow accumulation near a solid fence. The abstract reports that modeled wind fields and accumulation profiles were similar to published field and experimental data.",
+      "limitations": "The model concerns a fence, not isolated stones, and assumes wind speeds low enough to neglect the transfer of bouncing grains into the turbulent airflow. The abstract does not establish whether a drift's taper reliably indicates wind direction.",
+      "relevance": "The study gives a physical basis for depicting snow deposits shaped by wind near obstacles. It also helps distinguish two things in FA's reply: the trails' shared lower-right orientation was described, but wind was not named.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:57:09.803Z"
     }
   ],
   "findings": [
@@ -8044,6 +8057,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T13:56:06.496Z"
+    },
+    {
+      "id": "literature-2026-12-18T13:56:59.529Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218135612014",
+      "query": "\"windblown snow\" (\"isolated obstacle\" OR boulder) (\"lee drift\" OR \"wake deposition\")",
+      "reason": "The reply noticed the shared taper but did not attribute it to wind. Research on snow deposition behind isolated obstacles could suggest a physically grounded cue for the next image, such as a shallow scoured patch on the windward side to contrast with the sheltered drift.",
+      "accepted": 1,
+      "at": "2026-12-18T13:57:09.803Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
