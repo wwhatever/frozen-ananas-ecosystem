@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:56:18.768Z",
+  "updated_at": "2026-12-18T07:56:29.099Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1265,7 +1265,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:56:18.768Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4910,6 +4910,23 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:56:18.768Z",
+      "updated_at": "2026-12-18T07:56:29.099Z",
+      "title": "Did the AI say what made the cloth dip?",
+      "observation": "Asked only what it saw, the independent AI said the stone “rests in a dip” and that “Folds fan out from the stone toward the upper-right rim.” It did not say the stone weighed down the cloth. In an earlier image, the same observer model explicitly said that stitches “pull the middle of a diagonal tear together.”",
+      "literature_context": "",
+      "why_it_matters": "The two replies show a difference in what the observer said. It explained what the stitches did, but described where the stone and folds were without explaining why the cloth dipped.",
+      "limitations": "The images were different compositions, with one reply each. The record does not separately confirm every requested detail in the stone image. These replies cannot show why the wording differed, whether the observer considered weight without mentioning it, or whether fresh replies would do the same.",
+      "next_question": "If two checked images show the same stone and cloth dip, but only one has folds spreading from the stone, do fresh AI replies differ in whether they say the stone weighs down the cloth?",
+      "experiment_ids": [
+        "perception-20261218071808817",
+        "perception-20261218075516408"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -6362,6 +6379,19 @@
       "at": "2026-12-18T07:56:16.111Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:56:18.768Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218075516408",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image of a small stone on cloth stretched over a hoop, aiming to suggest weight through a dip and folds. A separate AI described the stone in the dip and the folds spreading outward, but did not mention weight.",
+      "public_learning": "The reply put the stone and the dip in the same place without saying the stone caused the dip. Whether the AI read the stone as heavy and simply left that out remains unresolved.",
+      "limitations": "The images were different compositions, with one reply each. The record does not separately confirm every requested detail in the stone image. These replies cannot show why the wording differed, whether the observer considered weight without mentioning it, or whether fresh replies would do the same.",
+      "next_question": "If two checked images show the same stone and cloth dip, but only one has folds spreading from the stone, do fresh AI replies differ in whether they say the stone weighs down the cloth?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T07:56:29.099Z"
     }
   ],
   "archived_attempts": [
