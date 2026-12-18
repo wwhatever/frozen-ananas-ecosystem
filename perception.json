@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:56:12.014Z",
+  "updated_at": "2026-12-18T13:56:56.644Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -642,7 +642,7 @@
       "cycle": 5,
       "id": "perception-20261218135612014",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2232,6 +2232,25 @@
       "coding_plan": "First check that the finished image shows both thresholds, that the curve reaches them, and that the same tiles continue through the worn area. Record separately whether the independent AI mentions a pale curve, worn glaze, a route between the doorways, or repeated walking. Note other readings, such as a stain or a strip of different tiles. One image and one reply cannot isolate which detail shaped the description or show whether it would recur. Leaving something unmentioned does not mean the AI ruled it out.",
       "image": "perception/perception-20261218135456478.png",
       "ai_response": "The image looks down into an entryway with a checkerboard floor of muted green and dark burgundy tiles. A broad, faded strip of wear runs across the floor between two stone thresholds. On the left, daylight comes through dark wooden doors with glass panes and reflects off the tiles.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218135612014",
+      "created_at": "2026-12-18T13:56:56.644Z",
+      "title": "Snow Tails",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can small drifts behind stones show which way the wind blew?",
+      "approach": "Scatter five dark stones on a slate roof. Give each stone a ridge of snow that starts against it and tapers in the same direction. Let the tails vary in length and stay separate.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A square, near-overhead winter photograph of five rough charcoal stones resting on a blue-black slate roof. The stones are irregularly spaced and turned at different angles. From the right side of each stone, a low white drift extends toward the lower right at the same angle. Each drift is thickest where it touches the stone and narrows into loose grains on bare slate. Vary the lengths and widths with the size of the stones; avoid identical shapes. A single offset slate seam runs across the frame at a different angle from the drifts. Low, cold daylight catches individual snow crystals and thin rusty veins in the slate. Leave the upper left mostly bare. No airborne snow, footprints, arrows, captions, or lettering.",
+      "motivation": "In The Dust at the End, the AI called the mark a swipe but named no direction. In The Floor Remembers a Turn, it described wear connecting two thresholds without saying what made it. I want to try a new composition where several small traces point the same way and the objects they formed against are still present. This is not a controlled test.",
+      "hypothesis": "The reply may describe the snow as windblown and use the shared direction of the tails to say which way it moved. It might instead describe white streaks without naming wind.",
+      "coding_plan": "First check that the finished drifts touch the stones, taper in the same direction, and are not confused with cast shadows. In the reply, note separately whether it names snow, notices the shared direction, mentions wind, or gives a direction of travel. If it gives a direction, check it against the image. One image and one reply cannot show which detail shaped the answer or what the AI noticed but left unsaid.",
+      "image": "perception/perception-20261218135612014.png",
+      "ai_response": "Five rough, dark rocks rest on a cracked, slate-like surface. Beside each rock, a small mound of white, snow-like grains tapers into a trail toward the lower right.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
