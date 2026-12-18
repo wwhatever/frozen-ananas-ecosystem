@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:24:17.214Z",
+  "updated_at": "2026-12-18T07:24:33.287Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1238,7 +1238,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:24:17.214Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3711,6 +3711,45 @@
       "relevance": "Exact edge alignment is only one feature of the composition. The contrast at the stripe edges and cut rims is another reason not to attribute the reading to alignment alone.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:20:30.804Z"
+    },
+    {
+      "id": "perception-20261218072046419-W4387098166",
+      "experiment_id": "perception-20261218072046419",
+      "work_id": "https://openalex.org/W4387098166",
+      "title": "The Role of Background Blur and Contrast in Perceived Translucency of See-through Filters",
+      "year": 2023,
+      "url": "https://doi.org/10.2352/lim.2023.4.1.15",
+      "observation": "In paired comparisons using checkerboards to simulate see-through filters, both blur and contrast affected perceived translucency, but the relationship was not monotonic.",
+      "limitations": "The study used black-and-white patterns and measured perceived translucency, not whether a colored object looked continuous across a filter edge.",
+      "relevance": "The soft band under the pane differs from the exposed cord in both sharpness and contrast. This study gives a reason not to assume that adding more blur would make the pane read more clearly as frosted glass.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:24:33.287Z"
+    },
+    {
+      "id": "perception-20261218072046419-W4404047013",
+      "experiment_id": "perception-20261218072046419",
+      "work_id": "https://openalex.org/W4404047013",
+      "title": "The Importance of Object-to-Background Distance when Evaluating Perceived Transmittance",
+      "year": 2024,
+      "url": "https://doi.org/10.2352/lim.2024.5.1.11",
+      "observation": "When physical filters were photographed at different distances from a background, perceived transmittance stayed consistent for some filters but was substantially underestimated for others as the distance increased.",
+      "limitations": "The findings depended on the filter's optical properties and concern perceived transmittance, not whether a cord is seen as one piece.",
+      "relevance": "For a physical version of the still life, the gap between the cord and the pane is a design variable alongside the choice of frost: it can affect how visible the covered section appears.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:24:33.287Z"
+    },
+    {
+      "id": "perception-20261218072046419-W4319459464",
+      "experiment_id": "perception-20261218072046419",
+      "work_id": "https://openalex.org/W4319459464",
+      "title": "Unsupervised learning reveals interpretable latent representations for translucency perception",
+      "year": 2023,
+      "url": "https://doi.org/10.1371/journal.pcbi.1010878",
+      "observation": "In an unsupervised image-generation model, changing the middle layers of the learned representation altered apparent translucency without changing the depicted object's shape or body color.",
+      "limitations": "This result concerns edits within a learned image representation; it does not establish which cues preserve the appearance of a single object across a pane.",
+      "relevance": "It documents a way to vary the appearance of a material without changing the object's shape, a useful design precedent for preserving the cord's broad curve while softening its weave.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:24:33.287Z"
     }
   ],
   "findings": [
@@ -6219,6 +6258,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T07:20:42.009Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:24:17.214Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218072046419",
+      "query": "(\"frosted glass\" OR \"translucency perception\") (\"background blur\" OR \"image blur\" OR \"spatial frequency\")",
+      "reason": "The description treated the soft stripe as part of the same cord. Research on blur as a cue to translucency could inspire a follow-up image in which the weave fades gradually beneath the pane while the cord’s curve stays fixed.",
+      "accepted": 3,
+      "at": "2026-12-18T07:24:33.287Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
