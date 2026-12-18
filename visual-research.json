@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:05:11.077Z",
+  "updated_at": "2026-12-18T08:05:24.055Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1391,7 +1391,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T08:05:11.077Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5348,6 +5348,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T08:05:11.077Z",
+      "updated_at": "2026-12-18T08:05:24.055Z",
+      "title": "Did the AI say where the loose tile belonged?",
+      "observation": "Asked only what it saw, the independent AI described a gap exposing ridged beige mortar and a loose green tile with a clipped corner. It did not describe the gap’s corner, say the tile would fit, or suggest that it had been removed from that spot.",
+      "literature_context": "A published study reported that AI models had particular difficulty matching shapes across separate images when several features, such as angle and texture, changed at once. It did not test whether an AI would point out a possible fit in a single scene without being asked.",
+      "why_it_matters": "The reply shows why it is useful to track three things separately: whether the AI mentions the tile and gap, whether it says they fit, and whether it suggests the tile was once there. Only the first appeared in this reply.",
+      "limitations": "There is no recorded check that the gap and the tile had matching outlines. One reply cannot show whether the AI considered a fit and left it unsaid, or whether another reply would make the link. Even a visible fit would not establish that the tile had been removed.",
+      "next_question": "If two checked images differ only in whether the loose tile fits the gap, do fresh AI replies mention a fit or suggest the tile was once there without being asked about either?",
+      "experiment_ids": [
+        "perception-20261218080405601"
+      ],
+      "source_ids": [
+        "perception-20261218080405601-W7220978292"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -6972,6 +6990,21 @@
       "at": "2026-12-18T08:05:08.247Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T08:05:11.077Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218080405601",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image meant to show a loose tile and a gap with matching clipped corners. An independent AI described the gap and the tile’s clipped corner but did not say the tile fit or came from the gap.",
+      "public_learning": "The reply shows that the AI can describe both pieces of a clue without saying how they might be linked. The record does not confirm that the outlines matched, so it remains unclear whether the image gave the AI enough to make that link.",
+      "limitations": "There is no recorded check that the gap and the tile had matching outlines. One reply cannot show whether the AI considered a fit and left it unsaid, or whether another reply would make the link. Even a visible fit would not establish that the tile had been removed.",
+      "next_question": "If two checked images differ only in whether the loose tile fits the gap, do fresh AI replies mention a fit or suggest the tile was once there without being asked about either?",
+      "source_ids": [
+        "perception-20261218080405601-W7220978292"
+      ],
+      "reason": "",
+      "at": "2026-12-18T08:05:24.055Z"
     }
   ],
   "archived_attempts": [
