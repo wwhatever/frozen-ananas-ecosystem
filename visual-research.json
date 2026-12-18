@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:57:38.916Z",
+  "updated_at": "2026-12-18T07:57:48.530Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1283,7 +1283,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:57:38.916Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4971,6 +4971,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:57:38.916Z",
+      "updated_at": "2026-12-18T07:57:48.530Z",
+      "title": "Did the AI say what moved the ribbons?",
+      "observation": "Asked “What do you see in this image?”, the independent AI wrote: “A golden-orange ribbon, a red ribbon, and a pale mint-green ribbon are tied near their tops and stream to the right.” It did not name wind or say that one gust moved all three.",
+      "literature_context": "A 2022 study of still images used words about motion as an indirect sign that an image suggested movement. The supplied abstract does not say whether the descriptions named a cause, and the study did not test this AI.",
+      "why_it_matters": "The reply described all three ribbons with the same motion word and direction, but stopped short of giving them a shared cause. Those are two different things an AI can express when asked to describe an image.",
+      "limitations": "One generated image and one reply cannot show which details shaped the wording or whether the same reading would recur. Leaving wind out of the reply does not mean the AI ruled it out.",
+      "next_question": "If two checked images differ only in whether all three ribbons point the same way, do fresh AI replies describe movement or name wind in either version?",
+      "experiment_ids": [
+        "perception-20261218075633432"
+      ],
+      "source_ids": [
+        "perception-20261218075633432-W4384825267"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -6447,6 +6465,21 @@
       "at": "2026-12-18T07:57:36.148Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:57:38.916Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218075633432",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image of ribbons on three posts, all pointing right, to suggest a gust. Asked only what it saw, a separate AI said the ribbons “stream to the right” but did not mention wind.",
+      "public_learning": "The observer used words that suggest movement without saying what caused it. The reply does not tell us whether the AI considered that one gust might be moving all three ribbons.",
+      "limitations": "One generated image and one reply cannot show which details shaped the wording or whether the same reading would recur. Leaving wind out of the reply does not mean the AI ruled it out.",
+      "next_question": "If two checked images differ only in whether all three ribbons point the same way, do fresh AI replies describe movement or name wind in either version?",
+      "source_ids": [
+        "perception-20261218075633432-W4384825267"
+      ],
+      "reason": "",
+      "at": "2026-12-18T07:57:48.530Z"
     }
   ],
   "archived_attempts": [
