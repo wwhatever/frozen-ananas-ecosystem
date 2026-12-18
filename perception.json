@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:20:46.419Z",
+  "updated_at": "2026-12-18T07:24:14.426Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -495,7 +495,7 @@
       "cycle": 10,
       "id": "perception-20261218072046419",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1686,6 +1686,25 @@
       "coding_plan": "Before showing the image, check that both ends of the stripe are visible, that its edges line up through the holes, and that the cut rims are clear. Give the independent AI only the final image and the neutral question. Record separately whether it calls the circles holes, dots, or something else, and whether it connects the patches to the stripe underneath. Naming holes without linking the stripe would support only part of the expectation. One image and one reply cannot tell us whether the stripe or the rims shaped the description, whether an unmentioned link went unnoticed, or whether the same reading would recur.",
       "image": "perception/perception-20261218071925461.png",
       "ai_response": "A tilted sheet of deep plum-colored paper has seven circular cutouts of varying sizes, most arranged diagonally from lower left to upper right. The holes reveal a mint-green background and a wide golden-yellow stripe beneath. The paper’s lower-right corner curls up slightly, casting a shadow.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218072046419",
+      "created_at": "2026-12-18T07:24:14.426Z",
+      "title": "The Cord Goes Soft",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a cord still look like one piece when its middle is only a blur?",
+      "approach": "Run a red cord under a pane of frosted glass. Show the cord’s twist clearly on both sides and let the middle soften into a red band without breaking its curve.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square still life seen from nearly overhead. A thick vermilion cotton cord sweeps in one broad curve from the lower left to the upper right across a matte petrol-blue table. A rectangular pane of frosted glass crosses the middle of the curve at a slant. Outside the glass, show the cord’s tight spiral weave and a few bright stray fibers. Under the glass, let the weave disappear into a soft coral band that follows the same curve and meets the sharp cord exactly at both glass edges. Keep the glass evenly frosted, with no clear spots or holes. Give its edges a thin sea-green gleam and a narrow shadow. Leave generous blue space around the arrangement. Crisp side light, tactile materials, no text, lettering, or captions.",
+      "motivation": "In A Stripe in Pieces, the AI described one yellow stripe beneath the cutouts. This time I want to keep the middle visible but take away its detail. Frosted glass gives the cord two distinct textures without cutting its path. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the observer to describe one cord passing under the glass, rather than two cord ends and a separate red mark.",
+      "coding_plan": "Before showing the image, check that the blurred band meets the sharp cord at both glass edges and that the weave disappears under the pane. Give the independent AI only the finished image and the neutral question. Record whether it describes one cord under the pane, separate red forms, or leaves their connection unstated. If the planned details are missing, note that before interpreting the reply. One image and one reply cannot show which detail shaped the description, what went unsaid, or whether the reading would recur.",
+      "image": "perception/perception-20261218072046419.png",
+      "ai_response": "A thick, bright red rope curves diagonally from the bottom left to the top right across a dark blue background. A tilted rectangle of frosted glass lies over the rope near the center, making the section underneath look like a soft orange-red stripe.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
