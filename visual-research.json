@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:02:43.125Z",
+  "updated_at": "2026-12-18T09:03:30.709Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1483,6 +1483,15 @@
       "at": "2026-12-18T09:02:32.473Z",
       "status": "no_finding",
       "reason": "The reply is recorded, but the crossing details needed to interpret the missing weave description were not verified."
+    },
+    {
+      "batch_id": "batch-2026-12-18T08:58:44.593Z",
+      "cycle": 4,
+      "id": "literature-2026-12-18T09:03:30.709Z",
+      "kind": "literature",
+      "day": "2026-12-18",
+      "at": "2026-12-18T09:03:30.709Z",
+      "status": "reserved"
     }
   ],
   "sources": [
