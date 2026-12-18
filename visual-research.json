@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:01:04.245Z",
+  "updated_at": "2026-12-18T14:01:14.591Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1669,7 +1669,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T14:01:04.245Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6357,6 +6357,23 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T14:01:04.245Z",
+      "updated_at": "2026-12-18T14:01:14.591Z",
+      "title": "Did the AI describe two objects under the sheet?",
+      "observation": "Asked “What do you see in this image?”, the independent AI replied, “A pale lavender sheet is draped over two tall, flat-topped objects. It dips in a deep U between them and pools in loose folds on the dark purple floor.” In the preceding exploration, it described one hidden, square-topped object under a cloth.",
+      "literature_context": "",
+      "why_it_matters": "The exploring AI used the earlier reply to shift its question from the shape of a hidden object to the number of hidden objects. In the new reply, the observer described two objects without being asked what lay beneath the sheet or how many things were there.",
+      "limitations": "The record does not include a separate check that every requested image detail appeared as planned. The two images differed in several ways, so the replies do not show whether the dip, the flat tops, or another detail led to the two-object description. One reply per image cannot show whether the reading would recur.",
+      "next_question": "If two checked versions keep the flat tops the same but make the dip shallower in one, does a fresh AI observer still describe two objects when asked only what it sees?",
+      "experiment_ids": [
+        "perception-20261218135848784",
+        "perception-20261218140002752"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8360,6 +8377,19 @@
       "at": "2026-12-18T14:01:00.631Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T14:01:04.245Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218140002752",
+      "status": "completed",
+      "public_approach": "The exploring AI made an image meant to show one sheet sagging between two hidden supports. Asked only what it saw, a separate AI described a deep U-shaped dip between two flat-topped objects under the sheet, matching the intended effect.",
+      "public_learning": "The exploring AI moved from asking what shape was under a cloth to asking how many objects were under it. The separate AI named two objects rather than just two rises in the sheet, but its reply does not show which detail guided that reading.",
+      "limitations": "The record does not include a separate check that every requested image detail appeared as planned. The two images differed in several ways, so the replies do not show whether the dip, the flat tops, or another detail led to the two-object description. One reply per image cannot show whether the reading would recur.",
+      "next_question": "If two checked versions keep the flat tops the same but make the dip shallower in one, does a fresh AI observer still describe two objects when asked only what it sees?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T14:01:14.591Z"
     }
   ],
   "archived_attempts": [
