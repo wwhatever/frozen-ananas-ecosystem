@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:59:32.918Z",
+  "updated_at": "2026-12-18T13:59:44.558Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1642,7 +1642,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T13:59:32.918Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4804,6 +4804,32 @@
       "relevance": "It offers a design precedent for making the effects of tension part of the composition itself, rather than explaining them with arrows or labels.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T13:58:29.690Z"
+    },
+    {
+      "id": "perception-20261218135848784-W808815550",
+      "experiment_id": "perception-20261218135848784",
+      "work_id": "https://openalex.org/W808815550",
+      "title": "Three dimensional simulation of cloth drape",
+      "year": 1995,
+      "url": "https://openalex.org/W808815550",
+      "observation": "The thesis models cloth drape with finite-element equations and reports that its collision-handling method was accurate in simulations of cloth draped over a body model.",
+      "limitations": "The abstract gives no accuracy metrics and does not address silk over a square block or the recognition of a hidden support.",
+      "relevance": "It provides a physical framing for FA’s composition: contact with the hidden support shapes the cloth, even though only the cloth is visible.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:59:44.558Z"
+    },
+    {
+      "id": "perception-20261218135848784-W2072005677",
+      "experiment_id": "perception-20261218135848784",
+      "work_id": "https://openalex.org/W2072005677",
+      "title": "Predicting the drape of woven cloth using interacting particles",
+      "year": 1994,
+      "url": "https://doi.org/10.1145/192161.192259",
+      "observation": "The study uses measurements from woven fabric samples to tune an interacting-particle model. The authors report that comparisons with photographs reproduced distinct large-scale drape patterns across fabric types.",
+      "limitations": "The abstract does not identify the fabrics, specify the support shapes, or test whether folds reveal an underlying object.",
+      "relevance": "It identifies fabric type as a factor in the overall fold pattern, so the broad folds at the hem need not be read as cues to the block’s shape in the same way as the four corner creases.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:59:44.558Z"
     }
   ],
   "findings": [
@@ -8217,6 +8243,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T13:58:42.439Z"
+    },
+    {
+      "id": "literature-2026-12-18T13:59:32.918Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218135848784",
+      "query": "(\"shape from folds\" OR \"shape from drapery\" OR \"cloth draping\") (\"underlying shape\" OR \"support geometry\" OR corners)",
+      "reason": "Research on how cloth folds reveal a hidden support could contextualize why the image was described as a covered square-topped object rather than just a raised patch of silk. It could also inspire a new composition that keeps the square top and loose hem but softens the creases descending from the corners.",
+      "accepted": 2,
+      "at": "2026-12-18T13:59:44.558Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
