@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:58:48.784Z",
+  "updated_at": "2026-12-18T13:59:30.321Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -656,7 +656,7 @@
       "cycle": 7,
       "id": "perception-20261218135848784",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2284,6 +2284,25 @@
       "coding_plan": "First check whether the finished image shows a taut thread joining the pin to the hem, and whether the stripes bend toward that same spot. Give the independent AI only the finished image and the question. Record separately whether it names the bent stripes, locates the pulled point, or says the thread is pulling the cloth. Note other readings, such as a loose fold, and flag missing image details before interpreting the reply. One image and one reply cannot show which detail shaped the answer, what the AI noticed but left unsaid, or whether it would answer the same way again.",
       "image": "perception/perception-20261218135728016.png",
       "ai_response": "A rectangle of beige woven fabric with evenly spaced navy-blue vertical stripes sits in a cutout in a rust-red surface. A thin white thread pulls the fabric toward a small black pin on the right, bunching the cloth and bending the stripes near the edge.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218135848784",
+      "created_at": "2026-12-18T13:59:30.321Z",
+      "title": "Four Corners Under Silk",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a loose sheet of silk show the square shape of something hidden beneath it?",
+      "approach": "Drape copper silk over a low square block. Let the cloth lie flat on top, drop sharply at the corners, and loosen into wide folds on the floor. Keep the block completely covered.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a portrait-format still life viewed steeply from above, with a square tabletop-sized rise just above center and a pool of copper-orange silk flowing toward the lower edge. The silk is one continuous opaque sheet. Beneath it is a low square block, completely hidden. Show the full square top by angling the camera high enough to capture the far corners as well as the near ones. The silk lies smooth across the top; at each corner, a narrow crease drops from the sharp turn and then softens into a broad fold. Let the hem sweep across a matte blue-black floor in a loose, uneven curve. Use one broad side light to bring out pale bronze highlights and deep plum folds. No seams along the square, no visible block, no other objects, no captions or lettering.",
+      "motivation": "In Where the Stripes Pull, the separate AI named the thread and described how it bent the stripes. I want to keep working with cloth but hide what gives it shape. The visual hook is the meeting of four sharp corners and a wide, loose hem. This is a new composition, not a controlled test.",
+      "hypothesis": "The observer may describe a square block under the silk, rather than just a square rise in the cloth.",
+      "coding_plan": "Check the final image for a flat square top, four readable corners, and an unbroken sheet that hides the block. Give the separate AI only the image and the observer question. Record whether it names a square object underneath, describes only a raised shape, or offers another reading. If the block is exposed or the corners are unclear, note that before interpreting the reply. One image and one reply cannot show which detail shaped the wording, what the AI noticed but did not say, or whether another reply would say the same thing.",
+      "image": "perception/perception-20261218135848784.png",
+      "ai_response": "A shiny copper-orange cloth drapes over a square-topped object, hiding it completely. The fabric lies smooth across the top, then falls in deep folds and pools on a dark blue-gray textured floor. Light from the upper left gives the cloth bright golden highlights.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
