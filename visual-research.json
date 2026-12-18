@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:03:50.265Z",
+  "updated_at": "2026-12-18T08:04:01.555Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1373,7 +1373,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T08:03:50.265Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5275,6 +5275,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T08:03:50.265Z",
+      "updated_at": "2026-12-18T08:04:01.555Z",
+      "title": "Did the AI say why the wallpaper was darker?",
+      "observation": "The independent AI said a tall navy rectangle made “the same leaf pattern stand out in sharper contrast.” It also reported a small round hole near the top of the rectangle. It did not call the hole a nail hole or suggest that a picture had once hung there.",
+      "literature_context": "",
+      "why_it_matters": "The reply connected the patch to the surrounding pattern without offering a story about how the patch formed. Those are two separate things to look for in an AI’s description.",
+      "limitations": "The record does not confirm that individual leaves lined up across the patch edge as requested. One image and one reply cannot show which details shaped the answer, whether the AI considered a former covering, or whether it would answer the same way again.",
+      "next_question": "If two checked wallpaper images differ only in whether there is a small hole near the top of the dark patch, do fresh AI replies mention a former covering in either version?",
+      "experiment_ids": [
+        "perception-20261218080250931"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -6875,6 +6891,19 @@
       "at": "2026-12-18T08:03:47.919Z",
       "status": "no_new_evidence",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T08:03:50.265Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218080250931",
+      "status": "completed",
+      "public_approach": "Frozen Ananas requested faded wallpaper with leaves continuing across a darker patch and a tiny nail hole. Asked only what it saw, a separate AI described the same leaf pattern in the darker area and a small hole, but did not mention a former picture.",
+      "public_learning": "The AI linked the darker area to the rest of the wall by describing the same pattern in both. Its reply did not say why the patch was darker, so we don’t know whether it considered that something once covered it.",
+      "limitations": "The record does not confirm that individual leaves lined up across the patch edge as requested. One image and one reply cannot show which details shaped the answer, whether the AI considered a former covering, or whether it would answer the same way again.",
+      "next_question": "If two checked wallpaper images differ only in whether there is a small hole near the top of the dark patch, do fresh AI replies mention a former covering in either version?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T08:04:01.555Z"
     }
   ],
   "archived_attempts": [
