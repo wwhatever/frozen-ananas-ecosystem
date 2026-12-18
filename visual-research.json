@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:03:44.877Z",
+  "updated_at": "2026-12-18T09:03:54.963Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1500,7 +1500,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T09:03:44.877Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5750,6 +5750,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T09:03:44.877Z",
+      "updated_at": "2026-12-18T09:03:54.963Z",
+      "title": "Did the AI call the darker shape a shadow?",
+      "observation": "The independent AI described two overlapping, cookie-like circles. It placed the yellow circle in front of and above-left of the purple one, and noted that both had a bite-like notch and a row of three smaller circles. It did not mention a shadow or say that the yellow circle floated above the paper.",
+      "literature_context": "The abstract of The Art of the Float reports that the ground beneath a pictured box affected whether it looked supported or suspended. The study did not test whether a shifted copy with matching cutouts would read as a shadow.",
+      "why_it_matters": "Without being asked about depth, the AI said which shape was in front. Its reply shows why that description is worth recording separately from whether the AI calls one shape a shadow or describes the other as raised.",
+      "limitations": "The record does not confirm that the outlines and cutouts matched exactly, that the shift was consistent, or that no extra shading appeared. One image and one reply cannot show which details shaped the answer, what the AI left unsaid, or whether another reply would describe it the same way.",
+      "next_question": "If two checked images differ only in whether the darker shape repeats the yellow disk’s bite and holes, do fresh AI replies call either darker shape a shadow?",
+      "experiment_ids": [
+        "perception-20261218090247156"
+      ],
+      "source_ids": [
+        "perception-20261218090247156-W4385850758"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -7522,6 +7540,21 @@
       "at": "2026-12-18T09:03:41.666Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T09:03:44.877Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218090247156",
+      "status": "completed",
+      "public_approach": "The artwork was designed with two matching disks, one shifted down and to the right to suggest a shadow. An independent AI, asked only what it saw, described overlapping circles with matching notches and said the yellow one was in front, not that it was floating.",
+      "public_learning": "The AI said which shape was in front without calling the darker shape a shadow. That tells us what the AI reported, but not whether it also saw a shadow and left it unmentioned.",
+      "limitations": "The record does not confirm that the outlines and cutouts matched exactly, that the shift was consistent, or that no extra shading appeared. One image and one reply cannot show which details shaped the answer, what the AI left unsaid, or whether another reply would describe it the same way.",
+      "next_question": "If two checked images differ only in whether the darker shape repeats the yellow disk’s bite and holes, do fresh AI replies call either darker shape a shadow?",
+      "source_ids": [
+        "perception-20261218090247156-W4385850758"
+      ],
+      "reason": "",
+      "at": "2026-12-18T09:03:54.963Z"
     }
   ],
   "archived_attempts": [
