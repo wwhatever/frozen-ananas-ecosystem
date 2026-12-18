@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:07:51.411Z",
+  "updated_at": "2026-12-18T08:07:59.638Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1427,7 +1427,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T08:07:51.411Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5483,6 +5483,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T08:07:51.411Z",
+      "updated_at": "2026-12-18T08:07:59.638Z",
+      "title": "Did the AI describe one cord under the glass?",
+      "observation": "Asked “What do you see in this image?”, the independent AI described a red rope passing beneath frosted glass. It added, “The rope is visible through it as a blurred red curve.”",
+      "literature_context": "",
+      "why_it_matters": "The reply did more than list a rope, glass, and a blurry mark. It linked the blurry curve to the rope and said where the rope was in relation to the glass, without being asked about either connection.",
+      "limitations": "The record does not separately verify that the cord and the blurry curve lined up at both edges of the glass as requested. One generated image and one reply cannot show which details mattered, how the AI reached its answer, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in whether the blurry curve lines up with the cord at the glass edges, do fresh AI replies describe one cord passing beneath the glass in both?",
+      "experiment_ids": [
+        "perception-20261218080646203"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -7157,6 +7173,19 @@
       "at": "2026-12-18T08:07:48.218Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T08:07:51.411Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218080646203",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image intended to show a red cord with a blurry middle under frosted glass. A separate AI saw only the image and was asked what it saw; it described one cord passing beneath the glass.",
+      "public_learning": "The intended effect worked in this reply: the AI described the blurry curve as part of the same cord and placed it beneath the glass. The reply does not tell us which details led to that reading.",
+      "limitations": "The record does not separately verify that the cord and the blurry curve lined up at both edges of the glass as requested. One generated image and one reply cannot show which details mattered, how the AI reached its answer, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in whether the blurry curve lines up with the cord at the glass edges, do fresh AI replies describe one cord passing beneath the glass in both?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T08:07:59.638Z"
     }
   ],
   "archived_attempts": [
