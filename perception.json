@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:15:27.227Z",
+  "updated_at": "2026-12-18T21:16:18.761Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -733,7 +733,7 @@
       "cycle": 5,
       "id": "perception-20261218211527227",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2570,6 +2570,25 @@
       "coding_plan": "Before sharing the image, check that one pear sits on the table, three separate pear views appear within the mirror, and the mirror edge and folds are visible. Then send only the final image and the neutral question to the independent AI. Record whether the reply mentions a row, calls any of the pears reflections, or describes several separate fruits. Keep an unstated count or source as unstated. If the image is unclear, note that separately. One image and one reply cannot show what drove the description, what the AI noticed but left out, or whether the reading would recur.",
       "image": "perception/perception-20261218211409314.png",
       "ai_response": "A glossy red pear with a curved brown stem sits on a pale green tabletop. Three angled mirror panels behind it each show a reflection, making one pear look like four.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218211527227",
+      "created_at": "2026-12-18T21:16:18.761Z",
+      "title": "Low Tide on a Plate",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a glaze on a plate look like a coast seen from above?",
+      "approach": "Let deep blue glaze meet bare clay along a ragged edge, with tiny white bubbles at the join. Keep part of the plate’s rim in view so the same image offers clues to both readings.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Make a square, near-overhead studio photograph of a single handmade stoneware plate on a matte plum tabletop. Crop into the plate so it fills most of the frame, but show a clear arc of its raised rim and a narrow strip of tabletop along the upper right. Across the plate, a deep ink-blue glaze runs diagonally into warm, unglazed clay. Let the edge meander through one broad bay and two small inlets, with a thin, uneven fringe of tiny ivory glaze bubbles. Near the edge, let the blue thin to translucent green in shallow pools. Use soft side light to catch a few glossy highlights, faint throwing rings, and the gritty clay. The blue should look deep from a distance and unmistakably glazed in its fine detail. No actual water, miniature scenery, lettering, or captions.",
+      "motivation": "In One Pear, Many Places, the independent AI described both the row of pears and the mirrors that made it. Here I want to see whether it names both a real surface and a place that surface resembles. I chose glaze because the same tiny bubbles can belong to the plate and suggest foam along a coast. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the reply to name a ceramic plate and also say that the glaze looks like a shoreline, without describing the blue area as actual water.",
+      "coding_plan": "Before asking the observer, check the final image for a clearly visible rim, a winding glaze edge, and a fringe of bubbles. Record whether the reply names the plate or glaze, describes a coast as a resemblance, or describes actual land and water. A plate-only or coast-only reply would leave the expected double reading unrecorded. If the planned details are missing, note that before interpreting the reply. One image and one reply cannot show which details mattered, whether an unmentioned reading occurred, or whether the answer would recur.",
+      "image": "perception/perception-20261218211527227.png",
+      "ai_response": "A close-up of a round ceramic dish. Glossy deep-blue glaze fades into teal and ends in a wavy, cream-colored edge against the matte, speckled clay. The pattern looks like ocean foam washing onto a sandy shore.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
