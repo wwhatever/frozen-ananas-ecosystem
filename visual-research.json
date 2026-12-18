@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:20:33.443Z",
+  "updated_at": "2026-12-18T07:20:42.009Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1229,7 +1229,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:20:33.443Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4775,6 +4775,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:20:33.443Z",
+      "updated_at": "2026-12-18T07:20:42.009Z",
+      "title": "Did the AI see one stripe through the holes?",
+      "observation": "Asked “What do you see in this image?”, the independent AI identified seven circular cutouts and wrote, “The holes reveal a mint-green background and a wide golden-yellow stripe beneath.” It did not say whether it used the visible ends of the stripe to make that connection.",
+      "literature_context": "A 2018 study using moving displays found that visible pieces of a partly hidden object were grouped together when they could plausibly connect behind the surface. It did not test AI descriptions of still images.",
+      "why_it_matters": "The reply did more than name the holes. Without being asked what lay behind the paper, the AI described the patches as glimpses of a single stripe underneath.",
+      "limitations": "This was one generated image and one reply. The record does not confirm that the stripe lined up exactly as planned. It cannot establish which details shaped the reply or whether the same reading would recur.",
+      "next_question": "If two checked images have the same holes and paper edges, but the yellow patches line up with the stripe ends in only one, do fresh AI replies describe one stripe underneath in both?",
+      "experiment_ids": [
+        "perception-20261218071925461"
+      ],
+      "source_ids": [
+        "perception-20261218071925461-W2902371821"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -6177,6 +6195,21 @@
       "at": "2026-12-18T07:20:30.804Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:20:33.443Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218071925461",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image from a plan to show pieces of a yellow stripe through round holes in purple paper. Asked only what it saw, a separate AI called the circles cutouts and said they revealed a stripe underneath.",
+      "public_learning": "The intended reading came through: the AI linked the patches to one stripe beneath the paper instead of describing them as separate dots. The reply does not tell us whether the stripe’s alignment or the visible paper edges helped it make that link.",
+      "limitations": "This was one generated image and one reply. The record does not confirm that the stripe lined up exactly as planned. It cannot establish which details shaped the reply or whether the same reading would recur.",
+      "next_question": "If two checked images have the same holes and paper edges, but the yellow patches line up with the stripe ends in only one, do fresh AI replies describe one stripe underneath in both?",
+      "source_ids": [
+        "perception-20261218071925461-W2902371821"
+      ],
+      "reason": "",
+      "at": "2026-12-18T07:20:42.009Z"
     }
   ],
   "archived_attempts": [
