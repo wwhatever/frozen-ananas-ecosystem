@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:07:56.943Z",
+  "updated_at": "2026-12-18T21:08:41.353Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -705,7 +705,7 @@
       "cycle": 1,
       "id": "perception-20261218210756943",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2466,6 +2466,25 @@
       "coding_plan": "First check the finished image for two clear joins at the water and a visible lower point. Then record whether the reply names a closed shape and, separately, whether it identifies the lower half as a reflection. A reply that describes only the brass and its reflection would leave the closed shape unreported, not prove it went unnoticed. If the joins are missing, note that the image did not match the plan. One image and one reply cannot show which details shaped the answer or whether the reading would recur.",
       "image": "perception/perception-20261218155126749.png",
       "ai_response": "Two gold-colored metal bars meet at a peak above a dark reflecting pool. Their reflection completes a diamond shape on the water. Behind them are textured stone walls and a small tree, with warm sunlight catching the metal and the ripples on the right.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218210756943",
+      "created_at": "2026-12-18T21:08:41.353Z",
+      "title": "The Line Changes Hands",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a cord and an ink mark look like one line?",
+      "approach": "Lay a red cord across rough paper and tuck its end through a tiny hole. Start an ink stroke at the same spot, matching the cord’s width and curve before letting the ink taper.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A tightly framed overhead still life on thick, pale celadon paper with visible fibers and a deckled lower edge. One vermilion cotton cord sweeps in from the left in a broad, relaxed curve, then dips into a tiny round hole just off center. On the opposite lip of that same hole, a flat vermilion ink stroke picks up the curve without a kink or visible gap. The stroke begins the same width as the cord, then sweeps toward the lower right and thins to a dry, feathery tip. Low side light reveals the cord’s twist and short cast shadow; the ink sinks into the paper fibers and casts no shadow. Let the red line take up most of the composition, with a generous open field above it and a sliver of charcoal tabletop below the deckled edge. No lettering, captions, or other marks.",
+      "motivation": "In Half a Diamond in the Air, the independent AI named both the whole diamond and the reflection that completed it. I want to see whether that two-part description carries over to an open line whose parts meet at just one point. What draws me to the image is the change from twisted cotton to ink caught in paper fibers. This is a new composition, not a controlled test.",
+      "hypothesis": "The observer may describe one sweeping line while also saying that part of it is cord and part is ink.",
+      "coding_plan": "Before asking the observer, check that the cord and ink meet without a visible gap or kink and that the cord’s shadow and the ink’s feathered tip are visible. In the reply, note separately whether the observer describes one continuous line and whether it names two different materials. A cord-only reading would leave the material change unreported; a list of two materials without a link would leave the continuity unreported. If the join or textures fail the image check, note that before interpreting the reply. One image and one reply cannot tell us which detail mattered, what went unnoticed rather than unmentioned, or whether the reading would recur.",
+      "image": "perception/perception-20261218210756943.png",
+      "ai_response": "A bright red twisted cord curves in from the left and disappears into a small hole in a sheet of textured, off-white paper. A red brushstroke picks up where the cord vanishes, sweeping toward the lower right and fading to a thin line. The paper’s ragged bottom edge reveals a dark surface underneath.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
