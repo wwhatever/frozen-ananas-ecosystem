@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:03:40.136Z",
+  "updated_at": "2026-12-18T08:03:47.919Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1364,7 +1364,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T08:03:40.136Z",
-      "status": "reserved"
+      "status": "no_new_evidence"
     }
   ],
   "sources": [
@@ -6855,6 +6855,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T08:02:46.609Z"
+    },
+    {
+      "id": "literature-2026-12-18T08:03:40.136Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218080250931",
+      "query": "(wallpaper OR \"historic interiors\") conservation (\"differential fading\" OR \"light-induced fading\") (protected OR covered)",
+      "reason": "The reply described the darker rectangle and the small hole but did not mention a former picture. Conservation research on uneven fading could show how covered areas differ from exposed ones and suggest a follow-up: keep the leaf pattern continuous, but vary the fading across the exposed wall to make the rectangle read as a trace of past exposure.",
+      "accepted": 0,
+      "at": "2026-12-18T08:03:47.919Z",
+      "status": "no_new_evidence",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
