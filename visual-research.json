@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:12:54.947Z",
+  "updated_at": "2026-12-18T07:13:04.232Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1138,7 +1138,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:12:54.947Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4464,6 +4464,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:12:54.947Z",
+      "updated_at": "2026-12-18T07:13:04.232Z",
+      "title": "Can a mark in dust suggest what used to be there?",
+      "observation": "Asked “What do you see in this image?”, the independent AI described a dusty sewing drawer and wrote, “A large, scissors-shaped outline in the dust suggests where a pair once lay.” It did not say when the scissors were removed.",
+      "literature_context": "",
+      "why_it_matters": "The description went beyond naming the shape. Without being asked about the drawer’s past, the AI used the outline to describe an earlier state of the scene: a pair of scissors had once been there.",
+      "limitations": "The record does not confirm that all the planned image details were checked before the image was shown. One image and one reply cannot show which details led to the answer, how the AI arrived at it, or whether it would answer the same way again.",
+      "next_question": "If two otherwise matching images show the same scissors-shaped mark, but only one has sewing tools nearby, do fresh AI replies still say scissors once lay there?",
+      "experiment_ids": [
+        "perception-20261218071127794"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5746,6 +5762,19 @@
       "at": "2026-12-18T07:12:52.938Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:12:54.947Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218071127794",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image of a dusty sewing drawer, aiming to show a clean patch in the shape of scissors rather than the scissors themselves. Shown only the image and asked what it saw, a separate AI said the outline suggested where scissors once lay.",
+      "public_learning": "The intended effect came through in the reply: the AI described the mark as a clue to what had been there, not just as a shape. The reply does not tell us which details led to that reading.",
+      "limitations": "The record does not confirm that all the planned image details were checked before the image was shown. One image and one reply cannot show which details led to the answer, how the AI arrived at it, or whether it would answer the same way again.",
+      "next_question": "If two otherwise matching images show the same scissors-shaped mark, but only one has sewing tools nearby, do fresh AI replies still say scissors once lay there?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T07:13:04.232Z"
     }
   ],
   "archived_attempts": [
