@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:00:54.820Z",
+  "updated_at": "2026-12-18T08:01:10.591Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1328,7 +1328,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T08:00:54.820Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3957,6 +3957,45 @@
       "relevance": "The distinction supports recording three separate observations: whether the reply names a ring, identifies it as a shadow, and links it to both strips.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:59:55.190Z"
+    },
+    {
+      "id": "perception-20261218080009480-W3155764887",
+      "experiment_id": "perception-20261218080009480",
+      "work_id": "https://openalex.org/W3155764887",
+      "title": "Task set and instructions influence the weight of figural priors: A psychophysical study with extremal edges and familiar configuration",
+      "year": 2021,
+      "url": "https://doi.org/10.3758/s13414-021-02282-5",
+      "observation": "In experiments with two-region displays, instructions that drew attention to possible familiar shapes increased the influence of familiar configurations on which side of a border was judged to be shaped. The extremal-edge depth cue remained dominant in the second experiment.",
+      "limitations": "The experiments measured which side was judged shaped or nearer, not whether an opening that runs off the frame would receive a familiar name.",
+      "relevance": "This gives a reason to keep FA's question neutral: mentioning a keyhole would cue the very interpretation the exploration is meant to elicit without prompting.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:01:10.591Z"
+    },
+    {
+      "id": "perception-20261218080009480-W2148293195",
+      "experiment_id": "perception-20261218080009480",
+      "work_id": "https://openalex.org/W2148293195",
+      "title": "Edge-region grouping in figure-ground organization and depth perception.",
+      "year": 2008,
+      "url": "https://doi.org/10.1037/a0012729",
+      "observation": "Across six experiments, cues that grouped a shared edge with one of its neighboring regions tended to make that region appear figural and closer. All six grouping factors, including color and orientation similarity, produced effects, though to different degrees.",
+      "limitations": "The abstract reports effects on figure assignment and perceived depth, not on naming negative space or recognizing a contour that continues beyond the frame.",
+      "relevance": "This helps distinguish two features of the composition: the chipped, lit edges can read as rims belonging to the nearer slabs, while the space between those rims can still be described as an opening.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:01:10.591Z"
+    },
+    {
+      "id": "perception-20261218080009480-W2948497352",
+      "experiment_id": "perception-20261218080009480",
+      "work_id": "https://openalex.org/W2948497352",
+      "title": "Figure-Ground Organization in Natural Scenes: Performance of a Recurrent Neural Model Compared with Neurons of Area V2",
+      "year": 2019,
+      "url": "https://doi.org/10.1523/eneuro.0479-18.2019",
+      "observation": "The authors developed a recurrent model that integrates local edge information to assign contours to foreground objects or background structures. They report agreement with neurophysiological results in the timing and across-scene consistency of border-ownership signals.",
+      "limitations": "The reported work concerns contour assignment, not whether a connected background region is recognized or named as a familiar shape.",
+      "relevance": "Border ownership clarifies why FA's coding plan treats shape naming and material interpretation separately: the slabs supply the contours, but the keyhole label describes the sky gap those contours bound.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:01:10.591Z"
     }
   ],
   "findings": [
@@ -6670,6 +6709,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T08:00:05.088Z"
+    },
+    {
+      "id": "literature-2026-12-18T08:00:54.820Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218080009480",
+      "query": "\"figure-ground organization\" (\"familiar shape\" OR \"object familiarity\") (\"negative space\" OR \"border ownership\")",
+      "reason": "Research on figure–ground organization can contextualize why the sky was described as a keyhole-shaped opening rather than merely as background. It also suggests a follow-up composition: keep the slot open to the frame edge but round the shoulders where it meets the circular opening, making the silhouette less like a familiar keyhole.",
+      "accepted": 3,
+      "at": "2026-12-18T08:01:10.591Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
