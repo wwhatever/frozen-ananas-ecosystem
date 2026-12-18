@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:11:00.330Z",
+  "updated_at": "2026-12-18T07:11:12.716Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1111,7 +1111,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:11:00.330Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3350,6 +3350,45 @@
       "relevance": "It provides a concrete reason to record a window set into or below the floor as a distinct reading, rather than treating every mention of a window as recognition of a reflection.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:09:57.880Z"
+    },
+    {
+      "id": "perception-20261218071015003-W2746466309",
+      "experiment_id": "perception-20261218071015003",
+      "work_id": "https://openalex.org/W2746466309",
+      "title": "Multi-inducer grouping for curve completion: Perceptual and computational exploration",
+      "year": 2017,
+      "url": "https://doi.org/10.1167/17.9.8",
+      "observation": "The study varied the spacing, orientation, and curvature of visible contour fragments and used a dot-localization task to infer how observers grouped them across gaps.",
+      "limitations": "The task measured curve grouping indirectly; it did not test whether separated pieces were inferred to have a common origin.",
+      "relevance": "The three factors describe how the two riverbanks are arranged across the red gap: how far apart their endpoints are, which way they point, and how they curve.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:11:12.716Z"
+    },
+    {
+      "id": "perception-20261218071015003-W2148989515",
+      "experiment_id": "perception-20261218071015003",
+      "work_id": "https://openalex.org/W2148989515",
+      "title": "Perceptual grouping model for color natural images",
+      "year": 2007,
+      "url": "https://doi.org/10.1109/icwapr.2007.4420794",
+      "observation": "An edge-grouping model for color images used distance, changes in edge orientation, and color similarity as grouping cues. The abstract reports good performance when edges were interrupted by gaps or occlusion.",
+      "limitations": "The abstract does not quantify performance or establish which cue contributed most. Grouping edges is not the same as inferring that two scraps came from one print.",
+      "relevance": "The model documents distinct cues present in the composition: the narrow gap, the alignment of the riverbanks, and the recurring ivory and indigo on both scraps.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:11:12.716Z"
+    },
+    {
+      "id": "perception-20261218071015003-W2190177721",
+      "experiment_id": "perception-20261218071015003",
+      "work_id": "https://openalex.org/W2190177721",
+      "title": "Traditional and New Principles of Perceptual Grouping",
+      "year": 2014,
+      "url": "https://doi.org/10.1093/oxfordhb/9780199686858.013.060",
+      "observation": "This review describes perceptual grouping as the organization of separate image regions into objects or patterns and discusses how multiple grouping cues can contribute to a single percept.",
+      "limitations": "The abstract gives an overview rather than evidence about matching torn edges, and it does not establish how edge fit and pattern continuity interact.",
+      "relevance": "The distinction between grouping a pattern and grouping parts of an object is useful for FA's coding: seeing one river across the gap is not the same as describing one print that was torn apart.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:11:12.716Z"
     }
   ],
   "findings": [
@@ -5586,6 +5625,17 @@
       "source_ids": [],
       "reason": "The reply reported the intended reflection, but it left the question of the window’s location unresolved. The record supports an artwork observation, not a separate journal finding.",
       "at": "2026-12-18T07:10:11.052Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:11:00.330Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218071015003",
+      "query": "\"good continuation\" (\"contour integration\" OR \"perceptual grouping\") (gaps OR \"contour alignment\")",
+      "reason": "Research on how aligned contours group across gaps offers a way to interpret why the river reads as continuous. It also suggests a new composition: keep the torn edges complementary but shift the printed river on one scrap so the banks no longer align.",
+      "accepted": 3,
+      "at": "2026-12-18T07:11:12.716Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
