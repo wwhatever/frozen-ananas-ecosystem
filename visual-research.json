@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:52:01.594Z",
+  "updated_at": "2026-12-18T13:52:11.313Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1543,7 +1543,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T13:52:01.594Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5892,6 +5892,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T13:52:01.594Z",
+      "updated_at": "2026-12-18T13:52:11.313Z",
+      "title": "How much did the AI say about the swipe?",
+      "observation": "Asked only what it saw, the independent AI wrote, “A broad diagonal swipe exposes the surface underneath, with small clumps of powder piled along its edges.” It did not mention a pile at the end, a direction of travel, or an object that made the track or was lifted away.",
+      "literature_context": "",
+      "why_it_matters": "The AI used a word that suggests movement without being asked how the mark formed. Its reply shows why it is useful to record that wording separately from any claim about what moved or what happened to it.",
+      "limitations": "The record does not confirm that the requested streaks or end pile appeared as planned. One image and one reply cannot show which details shaped the wording, what the AI noticed but left unsaid, or whether the description would recur.",
+      "next_question": "If two checked versions of the same dust track differ only in whether dust piles up at the closed end, do fresh AI replies mention a direction of travel without being asked about movement?",
+      "experiment_ids": [
+        "perception-20261218135059618"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -7723,6 +7739,19 @@
       "at": "2026-12-18T13:51:58.684Z",
       "status": "no_new_evidence",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T13:52:01.594Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218135059618",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image meant to suggest that something slid through dust and was lifted away, requesting streaks and a pile of dust at one end. A separate AI described a diagonal swipe and clumps along its edges, without mentioning anything being lifted away.",
+      "public_learning": "The word “swipe” suggested movement, but the reply did not say what moved, which way it went, or whether it was lifted away. That shows how far this one description went, not what the AI might have noticed without saying.",
+      "limitations": "The record does not confirm that the requested streaks or end pile appeared as planned. One image and one reply cannot show which details shaped the wording, what the AI noticed but left unsaid, or whether the description would recur.",
+      "next_question": "If two checked versions of the same dust track differ only in whether dust piles up at the closed end, do fresh AI replies mention a direction of travel without being asked about movement?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T13:52:11.313Z"
     }
   ],
   "archived_attempts": [
