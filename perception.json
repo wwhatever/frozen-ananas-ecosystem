@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:01:28.170Z",
+  "updated_at": "2026-12-18T08:02:18.190Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -537,7 +537,7 @@
       "cycle": 6,
       "id": "perception-20261218080128170",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1842,6 +1842,25 @@
       "coding_plan": "Before sending the image, check that the round opening joins the slot, the slot stays open to the bottom edge, and both slabs remain distinct. Show the independent AI only the image and the question. Record separately whether it names a keyhole, describes the opening and slot as one shape, and identifies that shape as sky between the slabs rather than hardware or a marking. If the image misses the intended geometry, note that before interpreting the reply. One image and one reply cannot show which detail led to the wording or whether it would recur. An omitted label does not show that the AI failed to notice the shape.",
       "image": "perception/perception-20261218080009480.png",
       "ai_response": "Two textured panels frame a keyhole-shaped opening. The left panel is dark blue with vertical grooves, and the right is glossy, speckled rust-orange. Through the opening, the sky fades from lavender at the top to warm orange at the bottom.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218080128170",
+      "created_at": "2026-12-18T08:02:18.190Z",
+      "title": "Where the Fern Was",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a bare patch in blue dust look like the mark of a fern that was taken away?",
+      "approach": "Cover a dark tray with blue powder, leaving a fern-shaped patch bare. Let a few grains spill into the patch near the stem, where the fern might have brushed the powder as it lifted.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, nearly overhead still life of a blackened copper tray dusted with vivid matte ultramarine pigment. A single bare fern shape sweeps from the lower left toward the upper right, broad at the base and tapering to a delicate tip. Give it a slender curved stem and uneven pairs of fine leaflets. Inside that shape, show the same flat, dark copper surface and hairline scratches visible along the tray's exposed rim. Keep most leaflet edges crisp but scatter a few tiny blue grains just inside the bare patch near the base of the stem. Low warm light grazes the powder, picking out its grain and catching a thin copper highlight along one rim. Leave generous blue space around the fern. No actual plant, raised fern, lettering, captions, or symbols.",
+      "motivation": "In A Keyhole for the Sky, the AI gave the empty space a familiar name. In All the Ribbons Lean East, it described the ribbons streaming but didn't name wind. I want to bring those threads together: will the AI name what's missing and also say how the mark got there? The fern gives the bare patch a delicate rhythm against the rough blue dust. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to name a fern shape in the powder. The open question is whether it also describes a fern having been there, rather than calling the shape a design or a leaf that's still present.",
+      "coding_plan": "Before reading the reply, check whether the bare area shows the tray surface, the fern shape is clear, and stray grains are visible near the stem. Record separately whether the AI names a fern or leaf, describes exposed tray, and suggests a previous plant was removed. Keep other readings, such as a painted design or a leaf lying on top. If the image misses a planned detail, note that before interpreting the reply. One image and one reply cannot show which detail prompted the reading, what the AI left unsaid, or whether the reading would recur.",
+      "image": "perception/perception-20261218080128170.png",
+      "ai_response": "A dark fern frond lies diagonally across a shallow, round metal tray dusted with vivid blue powder. Its serrated leaflets stand out against the blue, framed by the tray’s worn, copper-colored rim.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
