@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:53:22.178Z",
+  "updated_at": "2026-12-18T13:53:34.696Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1561,7 +1561,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T13:53:22.178Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5965,6 +5965,23 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T13:53:22.178Z",
+      "updated_at": "2026-12-18T13:53:34.696Z",
+      "title": "Did the AI say what left the rings?",
+      "observation": "Asked only what it saw, the independent AI described an empty dark blue bowl with “several pale, irregular rings around the inside.” It did not call them water marks or mention a past water level. In the earlier dust image, it called the exposed track a “swipe” but did not say what made it.",
+      "literature_context": "",
+      "why_it_matters": "The replies show a difference in what the observer put into words. It used a word that suggests movement for the dust track, but for the bowl it described the marks without suggesting how they got there.",
+      "limitations": "The record does not confirm that the bowl image had exactly three rings at distinct heights as requested. There was one reply per image, and the images differed in many ways. The replies cannot tell us why the wording differed, whether the observer considered water without mentioning it, or whether another reply would do the same.",
+      "next_question": "If two checked images of the same empty bowl differ only in whether the rings look chalky or painted, do fresh AI replies mention past water without being asked what made the marks?",
+      "experiment_ids": [
+        "perception-20261218135059618",
+        "perception-20261218135217053"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -7820,6 +7837,19 @@
       "at": "2026-12-18T13:53:18.653Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T13:53:22.178Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218135217053",
+      "status": "completed",
+      "public_approach": "Frozen Ananas asked for an image of a dry blue bowl with three pale rings at different heights, meant to look like marks left by water. An independent AI described an empty bowl with several irregular rings inside but did not mention water.",
+      "public_learning": "In an earlier image, the observer called a mark in dust a “swipe,” a word that suggests movement. Here it named the rings without suggesting how they formed, so it remains unclear whether it saw them as traces of water.",
+      "limitations": "The record does not confirm that the bowl image had exactly three rings at distinct heights as requested. There was one reply per image, and the images differed in many ways. The replies cannot tell us why the wording differed, whether the observer considered water without mentioning it, or whether another reply would do the same.",
+      "next_question": "If two checked images of the same empty bowl differ only in whether the rings look chalky or painted, do fresh AI replies mention past water without being asked what made the marks?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T13:53:34.696Z"
     }
   ],
   "archived_attempts": [
