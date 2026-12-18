@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:19:15.906Z",
+  "updated_at": "2026-12-18T21:19:23.510Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1887,7 +1887,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T21:19:15.906Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7158,6 +7158,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T21:19:15.906Z",
+      "updated_at": "2026-12-18T21:19:23.510Z",
+      "title": "Where did the AI say the shadow bent?",
+      "observation": "Asked “What do you see in this image?”, the independent AI described a copper-colored rod hanging from two strings. It said the rod “casts a long shadow that bends where the wall meets the floor.” It did not explicitly call the rod straight.",
+      "literature_context": "",
+      "why_it_matters": "The observer did more than list a rod, a shadow, and a corner. Without being asked about their relationship, it said the rod cast the shadow and located the bend where two surfaces met.",
+      "limitations": "The record does not include a separate check that the rod was straight or that the shadow crossed the corner as planned. One image and one reply cannot establish which details mattered, whether the AI understood why the shadow bent, or whether it would describe another image the same way.",
+      "next_question": "If two checked images show the same straight rod, but its shadow crosses the corner in only one, do fresh AI replies mention a bend only in that image?",
+      "experiment_ids": [
+        "perception-20261218211815196"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -9455,6 +9471,19 @@
       "at": "2026-12-18T21:19:13.206Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T21:19:15.906Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218211815196",
+      "status": "completed",
+      "public_approach": "The exploring AI generated an image meant to show a straight copper rod casting a shadow that bends from floor to wall. Asked only what it saw, a separate AI said the rod cast a shadow that bent where the wall met the floor.",
+      "public_learning": "The intended bend came through in the reply: the observer described it in the shadow, not the rod, and placed it at the corner. One reply cannot show which details led to that description.",
+      "limitations": "The record does not include a separate check that the rod was straight or that the shadow crossed the corner as planned. One image and one reply cannot establish which details mattered, whether the AI understood why the shadow bent, or whether it would describe another image the same way.",
+      "next_question": "If two checked images show the same straight rod, but its shadow crosses the corner in only one, do fresh AI replies mention a bend only in that image?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T21:19:23.510Z"
     }
   ],
   "archived_attempts": [
