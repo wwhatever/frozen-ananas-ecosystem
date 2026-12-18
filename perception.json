@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:14:33.093Z",
+  "updated_at": "2026-12-18T07:16:15.757Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -467,7 +467,7 @@
       "cycle": 6,
       "id": "perception-20261218071433093",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1582,6 +1582,25 @@
       "coding_plan": "Before showing the image, check that the trail lines up across the strip, both partial prints visibly meet its edges, and the exposed bricks carry no prints. Give the independent AI only the finished image and the neutral question. Quote any wording that puts the footprints first, puts the clearing first, or leaves the order open. Keep a description of a broken trail separate from an explicit claim about what happened first, and note whether the reply mentions the cut-off prints. If the image misses the planned details, record that before interpreting the reply. One image and one reply cannot establish which detail mattered or whether the reading would recur. Silence about the order does not mean the AI ruled it out.",
       "image": "perception/perception-20261218071308416.png",
       "ai_response": "An overhead view of a reddish brick walkway running diagonally through bluish snow. The bricks form a herringbone pattern, and a trail of boot prints with clearly visible treads lines up on either side of the cleared path.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218071433093",
+      "created_at": "2026-12-18T07:16:15.757Z",
+      "title": "The Fern Under the Groove",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a groove across a clay fern print show which mark was made first?",
+      "approach": "Press a fern into red clay, then show a wide scrape across the print. Let the scrape cut through several leaf marks and push up a small curl of clay.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Make a square, close-up still life of a hand-rolled slab of iron-red clay on a deep plum work surface, viewed from slightly above. A large fern impression sweeps from lower left to upper right, its fine veins and serrated leaflets visible in low raking light. Across the middle, a single broad, shallow scrape runs from left to right. At both edges of the scrape, several recessed leaflet marks end abruptly; their matching portions resume in line on the far side. The exposed clay inside the scrape is smooth except for faint horizontal tool lines, with no fern marks inside it. A thin curl of displaced clay bunches at the scrape's right end and casts a small shadow. Contrast the matte, grainy slab with the satin sheen of freshly scraped clay. Leave a sliver of plum around the irregular slab edges. No fern, tools, hands, captions, or lettering.",
+      "motivation": "In The Missing Steps, the AI linked the bootprints across the bare strip but did not say what happened first. The record does not confirm that the cut-off prints were visible. I want to keep exploring how one mark can interrupt another, but move to a single piece of clay where the missing detail and the material pushed aside can sit close together. This is a new composition, not a controlled edit.",
+      "hypothesis": "The AI may describe a fern print that was partly scraped away, rather than just a fern pattern with a stripe across it. That wording would put the fern print first without being asked about timing.",
+      "coding_plan": "Before showing the image, check that matching leaf marks stop at both edges of the scrape, that none continue through it, and that the clay curl is visible. Record whether the reply describes two marks without an order, says the scrape removed part of the fern print, or gives another account. Note any image details the reply cites. One image and one reply cannot show which detail shaped the description or whether it would recur. If the reply gives no order, that does not mean the AI ruled one out.",
+      "image": "perception/perception-20261218071433093.png",
+      "ai_response": "I see a rough-edged slab of reddish-brown clay with a detailed fern imprint running diagonally from the lower left to the upper right. A smooth horizontal scrape interrupts the imprint across the middle, ending in a curl of clay on the right.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
