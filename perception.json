@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:06:46.203Z",
+  "updated_at": "2026-12-18T08:07:34.040Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -565,7 +565,7 @@
       "cycle": 10,
       "id": "perception-20261218080646203",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1946,6 +1946,25 @@
       "coding_plan": "First check the finished image: is the tabletop visible through the whole gap, do the torn edges match, and do the stroke and its pale streaks line up? Record any missed detail. Then note separately whether the reply describes two scraps, one stroke across both, and a sheet that was torn apart. Keep guesses separate from firm statements. If the AI connects the stroke but says nothing about a former sheet, record that distinction rather than treating silence as rejection. One image and one reply cannot show which detail shaped the wording or whether another reply would give the same reading.",
       "image": "perception/perception-20261218080529020.png",
       "ai_response": "Two pieces of torn, cream-colored paper sit side by side on a dark burgundy background. A bold red-orange brushstroke runs diagonally across both pieces, interrupted by the jagged gap between them. The stroke is thick and rounded at the lower left and tapers into fine streaks at the upper right.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218080646203",
+      "created_at": "2026-12-18T08:07:34.040Z",
+      "title": "Where the Red Goes Soft",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a red cord still look like one cord when its middle turns blurry beneath frosted glass?",
+      "approach": "Lay a red cord in a wide curve on dark slate. Raise a slab of frosted green glass over its middle so the cord is sharp on either side but only a soft red streak beneath the glass.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A sculptural still life viewed from a high, slightly tilted angle. A single thick vermilion cotton cord rests on matte charcoal slate in a broad, lazy S. Across the center sits a rectangular slab of sea-green frosted glass, raised a finger's width on two small black feet. The cord stays on the slate and passes under the slab, crossing two opposite edges. Outside the glass, the weave is crisp and the cord casts a fine contact shadow. Through the frosted face, its middle is visible only as a soft, muted red streak that follows the same curve and joins the sharp cord at both edges. Keep the upper face of the glass bare. Cool light from the left catches the thick green rim and reveals a sliver of space under the near edge. Leave generous charcoal space around the composition. No captions, lettering, or logos.",
+      "motivation": "In A Brushstroke in Two, the AI described one stroke across the gap but did not say the scraps came from one sheet. I want to keep the pleasure of following a line and trade the question about the past for one about depth. The red shifts from a crisp weave to a soft glow without the cord changing course. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe one cord passing under the glass. It might instead notice the two sharp sections and treat the blurry red streak as a separate mark.",
+      "coding_plan": "Before sending the image, check that the glass reads as raised, the red streak is visible, and the curve lines up at both edges. In the reply, note separately whether the AI describes one cord, mentions the blurry middle, and places it beneath rather than on the glass. If a planned detail is missing, record that before interpreting the reply. One image and one reply cannot show which detail shaped the wording or whether the reading would recur. An omitted detail does not mean the AI failed to notice it.",
+      "image": "perception/perception-20261218080646203.png",
+      "ai_response": "A thick red rope winds across a dark, slate-textured surface and passes beneath a rectangular pane of frosted glass. The glass has blue-green edges and rests on small black supports. The rope is visible through it as a blurred red curve.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
