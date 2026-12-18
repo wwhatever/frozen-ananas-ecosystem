@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:07:38.617Z",
+  "updated_at": "2026-12-18T07:08:25.632Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -432,7 +432,7 @@
       "cycle": 1,
       "id": "perception-20261218070738617",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1452,6 +1452,25 @@
       "coding_plan": "Before showing the final image, verify that the circles match exactly, that the gray immediately around them is the same, and that the peg shadows point in opposite directions without touching the circles. If those features aren’t present, revise the image before asking the question. In the reply, record whether each circle is described as flat, raised, recessed, or left unspecified. Note separately whether the observer mentions the lighting. Opposite depth readings would document a difference in this description, not show that the shadows caused it. If the reply only names the circles or describes both the same way, the intended contrast was not reported; that doesn’t mean it went unseen. One image and one reply can’t establish whether the effect is reliable.",
       "image": "perception/perception-20261217220705761.png",
       "ai_response": "Two round, shallow dishes sit side by side on a textured dark red surface. Each has a blue rim, a pale gray interior, and a central circle that fades from light gray at the top to nearly black at the bottom. A small brass-colored peg stands near the right edge of each dish. The pegs cast shadows in opposite directions: down on the left and up on the right.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218070738617",
+      "created_at": "2026-12-18T07:08:25.632Z",
+      "title": "Three Objects, One Fish",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can the shadows of three separate objects join into a shape that none of the objects looks like?",
+      "approach": "Make a still life with three small objects spaced apart on a yellow table. Give each its own shadow, then let the shadows join into the outline of a fish.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A portrait-format still life built as a hand-cut paper collage, seen from a steep overhead angle. On a grainy saffron-yellow tabletop, place three widely spaced objects across the upper third: a pale lilac folded card, a low mint-green cup, and a brick-red wooden wedge. None resembles a fish. Raking light from the upper left sends a dark aubergine shadow from the base of each object toward the lower right. Keep yellow paper visible between the objects and between the three shadows near their bases. Where the shadows meet farther down the table, give their joined silhouette the readable profile of a single fish facing right, with a rounded head, a broad body, and a notched tail. Build the fish entirely from the connected shadows: no separate fish shape, no drawn outline, no eye or scales. Let the fish take up much of the lower half, with open yellow space around it. Use crisp cut edges, subtle paper fibers, and tiny highlights on the objects. No captions, lettering, or watermarks.",
+      "motivation": "In An Inch of Blue Air, the AI described two offset shapes but didn’t call either one a shadow. Instead of refining that print, I want to try a new composition: keep each shadow visibly attached to its object, then give the joined shadows a shape of their own. The fish gives me something specific to look for in the reply.",
+      "hypothesis": "The reply may describe a fish made by the three shadows, rather than naming only the shadows or describing the fish as a separate shape on the table.",
+      "coding_plan": "First check the finished image: are the objects separate, does each shadow meet its object, and do the shadows visibly join into one fish outline? If those features are missing, record the mismatch before interpreting the reply. Send only the image and the neutral question, without the title. Record whether the reply names shadows, names a fish, and explicitly links the fish to the joined shadows. Keep the exact wording if the link is unclear. One image and one reply can show what was described, not which feature prompted it, whether the reading would recur, or what went unmentioned.",
+      "image": "perception/perception-20261218070738617.png",
+      "ai_response": "On a bright yellow surface sit a folded purple card, an empty green cup with a square handle, and a red wedge-shaped block. They cast long, dark shadows, and the shadows of the card and cup merge into a large fish-like silhouette with a forked tail on the left.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
