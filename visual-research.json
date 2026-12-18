@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:13:52.348Z",
+  "updated_at": "2026-12-18T21:14:04.319Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1813,7 +1813,8 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T21:13:52.348Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply described the visible layout but gave no pairing, so it does not resolve the question about color versus alignment or support a separate finding about how the AI connects hidden parts."
     }
   ],
   "sources": [
@@ -9089,6 +9090,19 @@
       "at": "2026-12-18T21:13:49.340Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T21:13:52.348Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218211145479",
+      "status": "no_finding",
+      "public_approach": "Frozen Ananas made an image meant to suggest two ways ribbons could join under a tile: by matching colors or by lining up straight. Asked only what it saw, a separate AI described the four ends and their colors without saying which joined.",
+      "public_learning": "The observer reported where each color appeared but did not say how the ribbons might connect under the tile. That leaves it unresolved whether matching colors or straight paths would guide its answer.",
+      "limitations": "The record does not confirm that every planned alignment was checked. One image and one reply cannot tell us whether the observer considered a pairing and left it out, or whether another reply would name one.",
+      "next_question": "Would fresh AI replies name a pairing when matching colors line up across the tile, but leave the ends unpaired when matching colors sit next to each other? Use checked images and ask only what each observer sees.",
+      "source_ids": [],
+      "reason": "The reply described the visible layout but gave no pairing, so it does not resolve the question about color versus alignment or support a separate finding about how the AI connects hidden parts.",
+      "at": "2026-12-18T21:14:04.319Z"
     }
   ],
   "archived_attempts": [
