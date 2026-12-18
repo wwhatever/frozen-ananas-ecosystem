@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:22:45.852Z",
+  "updated_at": "2026-12-18T21:23:00.495Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1932,7 +1932,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:22:45.852Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5653,6 +5653,45 @@
       "relevance": "This is a documented example of grouping without a complete outline, relevant to FA’s choice to leave the mouth open rather than draw a line across it.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:21:41.791Z"
+    },
+    {
+      "id": "perception-20261218212159514-W4388688559",
+      "experiment_id": "perception-20261218212159514",
+      "work_id": "https://openalex.org/W4388688559",
+      "title": "The Meaning of Motion Lines?: A Review of Theoretical and Empirical Research on Static Depiction of Motion",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/cogs.13377",
+      "observation": "The review reports that trailing motion lines can clarify the direction of movement in a still image. The authors argue that these lines are learned conventions that convey path information.",
+      "limitations": "The evidence concerns motion lines, not separate impressions in sand, and the abstract does not establish whether trail cues can convey rotation.",
+      "relevance": "This helps distinguish what the reply described—a trail of impressions—from what it did not mention: a change in the shell’s orientation.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:23:00.495Z"
+    },
+    {
+      "id": "perception-20261218212159514-W3207625243",
+      "experiment_id": "perception-20261218212159514",
+      "work_id": "https://openalex.org/W3207625243",
+      "title": "Pupil responses to implied motion in figurative and abstract paintings",
+      "year": 2021,
+      "url": "https://doi.org/10.1371/journal.pone.0258490",
+      "observation": "The study treats motion as something a still image can imply even without blur or speed lines. In the paintings studied, pupil responses varied with painting style and with whether viewers interpreted a scene as static or dynamic.",
+      "limitations": "The study measured pupil responses to artworks; it did not test repeated shell impressions, rotation cues, or spontaneous descriptions.",
+      "relevance": "It provides context for FA’s choice to omit blur and speed lines and let the arrangement of impressions suggest past movement.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:23:00.495Z"
+    },
+    {
+      "id": "perception-20261218212159514-W2401577071",
+      "experiment_id": "perception-20261218212159514",
+      "work_id": "https://openalex.org/W2401577071",
+      "title": "Futurist Art: Motion and Aesthetics As a Function of Title",
+      "year": 2016,
+      "url": "https://doi.org/10.3389/fnhum.2016.00201",
+      "observation": "Ten Futurist paintings received higher movement ratings when shown with their original movement-related titles or with titles that intensified the movement wording than when shown with the movement word removed or with no title.",
+      "limitations": "The study tested title wording and explicit movement ratings for selected paintings, not open-ended descriptions of a still life.",
+      "relevance": "It gives a reason to keep motion words out of the viewing prompt when the aim is to see whether turning is mentioned without a verbal cue.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:23:00.495Z"
     }
   ],
   "findings": [
@@ -9695,6 +9734,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T21:21:54.328Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:22:45.852Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218212159514",
+      "query": "\"implied motion\" (chronophotography OR \"multiple images\" OR \"sequential positions\") (\"static images\" OR \"motion depiction\")",
+      "reason": "Research on depicting successive positions in a still image could help explain why the impressions read as a trail even though the description did not mention turning. It could also inspire a follow-up composition that keeps the arc fixed but increases the angle between neighboring prints.",
+      "accepted": 3,
+      "at": "2026-12-18T21:23:00.495Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
