@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:01:19.025Z",
+  "updated_at": "2026-12-18T14:02:05.194Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -670,7 +670,7 @@
       "cycle": 9,
       "id": "perception-20261218140119025",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2336,6 +2336,25 @@
       "coding_plan": "First check whether the finished image shows two flat tops, an uninterrupted sheet, a clear dip, and no exposed supports. Then record whether the AI describes two hidden forms, one form, or no form beneath the cloth, and whether it mentions the dip. If the dip is visible and named but the reply still describes one object, that gives me a different reading to work with. One image and one reply cannot show what led to the wording, what went unsaid, or whether the reading would recur.",
       "image": "perception/perception-20261218140002752.png",
       "ai_response": "A pale lavender sheet is draped over two tall, flat-topped objects. It dips in a deep U between them and pools in loose folds on the dark purple floor. Soft light from the left highlights the fabric’s wrinkles against the plain purple wall.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218140119025",
+      "created_at": "2026-12-18T14:02:05.194Z",
+      "title": "A Ring Made of Two Shadows",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can two pieces of metal look separate while their shadows look like one ring?",
+      "approach": "Hang two curved metal strips with a clear gap between them. Shine a hard light from the side so their shadows meet at both ends and make a thin ring on the floor.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a portrait-format sculptural still life seen from a high, three-quarter angle. Two slender semicircular strips of brushed copper hang on nearly invisible wires above a matte pale lilac floor. The arcs lie parallel to the floor at different heights. Offset them sideways so the copper pieces are visibly separate from the camera, with a generous gap between their nearest tips. One hard light from the upper left shifts the higher arc’s shadow farther across the floor than the lower arc’s shadow. Align their projections so the two shadow arcs meet tip to tip at both ends, forming one thin, unbroken oval in the lower half of the frame. Keep the oval’s center empty. A narrow amber glint catches each metal edge; the shadows are crisp and plum-gray. Leave generous open space around the arrangement. No drawn ring, extra objects, captions, lettering, or watermarks.",
+      "motivation": "In The Fold Between, the separate AI described two hidden objects beneath one continuous sheet. I want to turn that idea around: leave both objects in plain sight and let their shadows join. The part I most want to draw is the empty center, which only becomes enclosed on the floor. This is a new composition, not a controlled test.",
+      "hypothesis": "The observer may describe two separate metal arcs but one closed shadow. It might notice the ring without saying that both pieces helped make it.",
+      "coding_plan": "Before showing the image, check that the copper arcs are visibly separate and that the shadow tips meet at both ends. Show only the final image and the neutral question. Record whether the reply names two metal pieces, describes one closed shadow, and links that shadow to both pieces. If either join is missing, note that the image did not realize the plan. One image and one reply cannot show which details shaped the wording, what went unmentioned, or whether the reading would recur.",
+      "image": "perception/perception-20261218140119025.png",
+      "ai_response": "Two curved, copper-colored metal strips hang from thin wires against a pale lavender background. The larger strip is higher and to the left, and the smaller one hangs lower and to the right. Warm light catches their edges, and their shadows meet below to form a single oval.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
