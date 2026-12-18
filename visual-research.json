@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:23:04.282Z",
+  "updated_at": "2026-12-18T21:23:13.590Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1941,7 +1941,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T21:23:04.282Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7381,6 +7381,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T21:23:04.282Z",
+      "updated_at": "2026-12-18T21:23:13.590Z",
+      "title": "Did the AI describe a trail or a turn?",
+      "observation": "Shown only the image and asked “What do you see in this image?”, the independent AI described a scallop shell and said, “Five fan-shaped shell impressions trail diagonally toward the upper left.” It did not say the shell left the prints or that the prints changed angle.",
+      "literature_context": "",
+      "why_it_matters": "The reply grouped the five prints into a trail without telling a story about how the shell moved. Describing a path is not the same as describing a turn along that path.",
+      "limitations": "There is no recorded check that the prints changed angle as requested. One image and one reply cannot show whether the AI noticed a turn, what led it to describe a trail, or whether it would answer the same way again.",
+      "next_question": "If two checked images place the prints in the same spots, but only one shows the prints turning a little at each step, do fresh AI replies mention turning only in that image?",
+      "experiment_ids": [
+        "perception-20261218212159514"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -9754,6 +9770,19 @@
       "at": "2026-12-18T21:23:00.495Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T21:23:04.282Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218212159514",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image of a shell and five prints in sand. It asked for each print to turn a little from the last; an independent AI described the prints as a trail but did not mention any turning.",
+      "public_learning": "The reply described where the prints led, but not whether their angles changed. It remains unclear whether the planned turn was visible in the image or whether the AI simply left it out.",
+      "limitations": "There is no recorded check that the prints changed angle as requested. One image and one reply cannot show whether the AI noticed a turn, what led it to describe a trail, or whether it would answer the same way again.",
+      "next_question": "If two checked images place the prints in the same spots, but only one shows the prints turning a little at each step, do fresh AI replies mention turning only in that image?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T21:23:13.590Z"
     }
   ],
   "archived_attempts": [
