@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T20:59:14.326Z",
+  "updated_at": "2026-12-18T21:00:52.153Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -699,13 +699,6 @@
       "id": "perception-20261218155126749",
       "day": "2026-12-18",
       "status": "completed"
-    },
-    {
-      "batch_id": "batch-2026-12-18T20:59:13.809Z",
-      "cycle": 1,
-      "id": "perception-20261218205914326",
-      "day": "2026-12-18",
-      "status": "reserved"
     }
   ],
   "experiments": [
@@ -2505,6 +2498,14 @@
       "day": "2026-12-18",
       "status": "abandoned",
       "archive_reason": "User reported that the batch stopped due to an API spending limit, now corrected. No experiment record or published image exists for this attempt. Released unfinished reservation before retry; all completed records preserved."
+    },
+    {
+      "batch_id": "batch-2026-12-18T20:59:13.809Z",
+      "cycle": 1,
+      "id": "perception-20261218205914326",
+      "day": "2026-12-18",
+      "status": "abandoned",
+      "archive_reason": "API call in P · FA designs experiment failed with 'You have no credits remaining'. No generated artwork or completed research record; reservation released so a new batch can start once API credits are available."
     }
   ]
 }
