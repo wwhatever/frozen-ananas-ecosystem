@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:05:13.681Z",
+  "updated_at": "2026-12-18T09:06:09.181Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -607,7 +607,7 @@
       "cycle": 6,
       "id": "perception-20261218090513681",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2102,6 +2102,25 @@
       "coding_plan": "Check that the lines stay connected, that the bends form a round footprint, and that no rim, tint, shine, or shadow gives the disk away. Record separately whether the AI names a round area, describes a dip or bulge in the paper, or names a clear object above it. If the image adds an edge or shadow, a glass reading would not answer the question as planned. One image and one reply cannot show what drove the wording, what the AI noticed but left unsaid, or whether another reply would agree.",
       "image": "perception/perception-20261218090359471.png",
       "ai_response": "An abstract pattern of evenly spaced blue diagonal lines on a cream background. Near the upper right, the lines bend and ripple into an oval, creating the illusion of a bulge in the surface.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218090513681",
+      "created_at": "2026-12-18T09:06:09.181Z",
+      "title": "The Fern That Left",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a bare patch in a layer of dust look like something was lifted away?",
+      "approach": "Scatter pale dust across a dark clay slab, leaving the shape of a fern bare. Let grains collect along parts of the edge. Keep the fern itself out of the picture.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Make a square, straight-down still life of an unglazed, deep aubergine clay slab. A thin scattering of warm ivory mineral powder lies on its matte surface. A long, gently curved fern shape crosses the frame from lower left to upper right, made entirely of bare clay: a narrow stem and pairs of tapering leaflets, with loose grains visible in the spaces between them. Let a few spots along the leaflet edges catch tiny banks of powder while other edges break up into stray grains. The bare clay inside the shape has the same texture as the exposed clay near the corners. Soft side light picks out the grains without casting a fern-shaped shadow. The fern shape is fully in frame. No actual plant, drawn outline, embossed mark, lettering, or captions.",
+      "motivation": "In The Blue That Stayed, the AI described a darker patch and a small hole but did not say that anything had hung there. I want to return to the idea of a missing object, this time with a shape that might be named on its own. I like that the smallest spaces between the leaflets hold some of the brightest dust. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a fern shape in the dust without saying a fern was ever there. Naming the shape and suggesting how it got there are two different readings.",
+      "coding_plan": "Check the finished image for bare clay inside the fern shape, visible grains between the leaflets, and any added plant, outline, or shadow. In the reply, record separately whether the AI names a fern, describes it as a bare patch, or suggests that a fern once lay there. Note other readings, such as a stencil or a drawn pattern. One image and one reply cannot show which details shaped the answer, what the AI noticed but left unsaid, or whether the reading would recur.",
+      "image": "perception/perception-20261218090513681.png",
+      "ai_response": "A fern-shaped silhouette stretches diagonally from the lower left to the upper right across a dark brown surface. Pale beige powder and small clumps outline the curved stem and pointed leaflets, making it look like a stencil.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
