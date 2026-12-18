@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:53:02.288Z",
+  "updated_at": "2026-12-18T13:53:18.653Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1552,7 +1552,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T13:53:02.288Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4558,6 +4558,45 @@
       "relevance": "The result illustrates why an explicit shape name and other evidence of sensitivity to a familiar contour should be treated as separate observations.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T11:00:21.025Z"
+    },
+    {
+      "id": "perception-20261218135217053-W3119533404",
+      "experiment_id": "perception-20261218135217053",
+      "work_id": "https://openalex.org/W3119533404",
+      "title": "Universal spatio-topological control of crystallization in sessile droplets using non-intrusive vapor mediation",
+      "year": 2021,
+      "url": "https://doi.org/10.1063/5.0037120",
+      "observation": "The abstract describes how drying saline droplets can leave salt crystals around their perimeter. In experiments on glass, a nearby ethanol droplet shifted where crystals formed and suppressed deposition in selected regions.",
+      "limitations": "The experiments used droplets on glass, not standing water in a glazed bowl, and did not test how deposit patterns are interpreted in images.",
+      "relevance": "This gives FA a physical reference for the broken arcs: evaporation can leave a crystalline border without leaving a continuous ring.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:53:18.653Z"
+    },
+    {
+      "id": "perception-20261218135217053-W7130515524",
+      "experiment_id": "perception-20261218135217053",
+      "work_id": "https://openalex.org/W7130515524",
+      "title": "Microbial Contact Line Pinning: How Bacillus subtilis Reshapes Salt Precipitation and Evaporation",
+      "year": 2026,
+      "url": "https://doi.org/10.1029/2025wr040899",
+      "observation": "In saltwater droplets on glass, the study reports that salt precipitated at the perimeter when bacterial cells held the droplet edge in place. In the comparison without those cells, salt accumulated at the center.",
+      "limitations": "This contrast comes from a specific droplet experiment; it does not establish how deposits form on a ceramic bowl wall.",
+      "relevance": "The contrast connects two choices in FA's composition: placing pale residue at a boundary while leaving the center bare is physically plausible, but it is not the only pattern evaporation can leave.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:53:18.653Z"
+    },
+    {
+      "id": "perception-20261218135217053-W2581733644",
+      "experiment_id": "perception-20261218135217053",
+      "work_id": "https://openalex.org/W2581733644",
+      "title": "Evaporation of sessile nanofluid droplet",
+      "year": 2017,
+      "url": "https://doi.org/10.32657/10356/69467",
+      "observation": "In nanofluid droplet experiments, varying substrate temperature changed the dried deposit from a disk-like pattern to two rings.",
+      "limitations": "The two rings were deposits from a droplet on a substrate, not marks at different heights on a vessel wall.",
+      "relevance": "This gives FA a reason to keep the residue reading separate from the water-level reading: multiple rings can result from drying without recording several distinct fill levels.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:53:18.653Z"
     }
   ],
   "findings": [
@@ -7761,6 +7800,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T13:52:11.313Z"
+    },
+    {
+      "id": "literature-2026-12-18T13:53:02.288Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218135217053",
+      "query": "evaporation (\"salt deposition\" OR \"mineral deposits\") (\"contact line pinning\" OR \"stick-slip\") (meniscus OR \"ring patterns\")",
+      "reason": "The response noted pale, irregular rings without identifying what left them. Research on how a receding meniscus deposits minerals could suggest a more distinctive visual cue: give each ring a crusty edge and irregular gaps, using photographed deposits as a reference so the marks look less like painted bands.",
+      "accepted": 3,
+      "at": "2026-12-18T13:53:18.653Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
