@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:13:36.965Z",
+  "updated_at": "2026-12-18T21:13:49.340Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1804,7 +1804,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:13:36.965Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5252,6 +5252,45 @@
       "relevance": "The planned shadow reversal is worth recording separately from whether the description identifies which half is raised and which is recessed.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:11:26.235Z"
+    },
+    {
+      "id": "perception-20261218211145479-W2090598785",
+      "experiment_id": "perception-20261218211145479",
+      "work_id": "https://openalex.org/W2090598785",
+      "title": "AMODAL COMPLETION OF BOUNDARIES IN COLOURED SURFACES",
+      "year": 2012,
+      "url": "https://doi.org/10.2117/psysoc.2012.227",
+      "observation": "In a study where participants marked the apparent location of a hidden boundary between two colored regions, both color and spatial cues influenced where they placed it.",
+      "limitations": "The task was to locate a boundary within one partially hidden rectangle, not to decide which of four visible ends belonged together.",
+      "relevance": "This supports treating hue and spatial arrangement as distinct cues in the tile composition, without predicting which ends will be paired.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:13:49.340Z"
+    },
+    {
+      "id": "perception-20261218211145479-W2952047106",
+      "experiment_id": "perception-20261218211145479",
+      "work_id": "https://openalex.org/W2952047106",
+      "title": "The Limiting Case of Amodal Completion: The Phenomenal Salience and the Role of Contrast Polarity",
+      "year": 2019,
+      "url": "https://doi.org/10.3390/brainsci9060149",
+      "observation": "In the authors’ limiting-case displays, contrast polarity (whether a region is lighter or darker than its surround) outweighed good continuation, T-junctions, and regularity in amodal completion.",
+      "limitations": "Contrast polarity is not the same as hue similarity. The abstract does not establish that matching ribbon colors would outweigh straight alignment.",
+      "relevance": "The findings give a precedent for a contrast cue overriding straight continuation in some occlusion displays, while highlighting the distinction between hue and light–dark contrast in the ribbon design.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:13:49.340Z"
+    },
+    {
+      "id": "perception-20261218211145479-W4396972447",
+      "experiment_id": "perception-20261218211145479",
+      "work_id": "https://openalex.org/W4396972447",
+      "title": "Editorial: Perceptual organization in computer and biological vision",
+      "year": 2024,
+      "url": "https://doi.org/10.3389/fcomp.2024.1419831",
+      "observation": "The editorial summarizes psychophysical results in which color and contour geometry worked together to support the grouping of fragments into object boundaries.",
+      "limitations": "This is an editorial summary, and the supplied text does not establish which cue would prevail when hue similarity and straight alignment favor different connections.",
+      "relevance": "It identifies the two cues the tile composition sets in opposition. The recorded reply names the colors and the plus-sign layout but does not state a connection beneath the tile.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:13:49.340Z"
     }
   ],
   "findings": [
@@ -9030,6 +9069,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T21:11:39.443Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:13:36.965Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218211145479",
+      "query": "\"amodal completion\" occlusion (\"color similarity\" OR chromatic) (collinearity OR \"good continuation\")",
+      "reason": "Research on how viewers connect fragments behind an occluder can inform a follow-up that keeps the ribbon positions fixed and swaps only their colors, so color and alignment reinforce each other in one version and compete in the other. The recorded description identified all four ends but did not state how they joined.",
+      "accepted": 3,
+      "at": "2026-12-18T21:13:49.340Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
