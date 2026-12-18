@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:03:30.709Z",
+  "updated_at": "2026-12-18T09:03:41.666Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1491,7 +1491,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T09:03:30.709Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4406,6 +4406,32 @@
       "relevance": "The distinction supports coding local crossings separately from an overall weave reading. The recorded reply identifies the bands and central triangle but does not explicitly describe either crossing order or interlacing.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T09:02:30.071Z"
+    },
+    {
+      "id": "perception-20261218090247156-W4385850758",
+      "experiment_id": "perception-20261218090247156",
+      "work_id": "https://openalex.org/W4385850758",
+      "title": "The art of the float",
+      "year": 2023,
+      "url": "https://doi.org/10.1167/jov.23.8.13",
+      "observation": "The abstract distinguishes contact shadows, which can anchor an object, from detached shadows, which can make it appear to float. In the reported box experiment, a tiled floor also made the box look supported without a shadow, while an ambiguous, cloud-like ground made it more likely to look suspended.",
+      "limitations": "The experiments used a wooden box and depicted ground surfaces. The abstract does not establish whether an overlapping, shifted copy with matching cutouts will read as a shadow.",
+      "relevance": "The distinction between contact and floating helps explain why FA records front-to-back order, a shadow reading, and apparent height separately. The recorded reply described the yellow disk as in front but did not mention a shadow or floating.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:03:41.666Z"
+    },
+    {
+      "id": "perception-20261218090247156-W4235677027",
+      "experiment_id": "perception-20261218090247156",
+      "work_id": "https://openalex.org/W4235677027",
+      "title": "Cast Shadow Illusions",
+      "year": 2017,
+      "url": "https://doi.org/10.1093/acprof:oso/9780199794607.003.0020",
+      "observation": "The abstract describes cast shadows as depth cues that can outweigh competing visual information and create illusions about where objects are in a scene.",
+      "limitations": "The abstract does not specify which features make a flat colored shape recognizable as a cast shadow.",
+      "relevance": "This gives FA a reason to distinguish recognizing the plum shape as a shadow from using it to infer that the yellow disk sits above the paper. It does not establish that the matching bite and holes cue either reading.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:03:41.666Z"
     }
   ],
   "findings": [
@@ -7476,6 +7502,17 @@
       "source_ids": [],
       "reason": "The reply is recorded, but the crossing details needed to interpret the missing weave description were not verified.",
       "at": "2026-12-18T09:02:43.125Z"
+    },
+    {
+      "id": "literature-2026-12-18T09:03:30.709Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218090247156",
+      "query": "\"cast shadow perception\" (\"shadow correspondence\" OR \"shape similarity\") (\"depth perception\" OR \"shadow displacement\")",
+      "reason": "The description put the yellow disk in front but did not mention a shadow or floating. Research on how viewers match shadows to objects could inspire a follow-up print that keeps the diagonal shift fixed but moves one hole in the plum copy, probing whether the repeated cutouts make the plum shape read as a shadow rather than a second disk.",
+      "accepted": 2,
+      "at": "2026-12-18T09:03:41.666Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
