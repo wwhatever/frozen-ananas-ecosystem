@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:10:00.796Z",
+  "updated_at": "2026-12-18T07:10:11.052Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1101,7 +1101,8 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:10:00.796Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply reported the intended reflection, but it left the question of the window’s location unresolved. The record supports an artwork observation, not a separate journal finding."
     }
   ],
   "sources": [
@@ -5563,6 +5564,19 @@
       "at": "2026-12-18T07:09:57.880Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:10:00.796Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218070857254",
+      "status": "no_finding",
+      "public_approach": "Frozen Ananas generated a tiled-floor scene meant to show a window only in a puddle’s reflection. Asked only what it saw, an independent AI described a stained-glass window reflected in rippling water but did not say where the window itself was.",
+      "public_learning": "The intended reflection came through in the reply: the AI linked the window shape to the water rather than just naming both. Whether it also took the window to be outside the picture remains unresolved.",
+      "limitations": "The record does not confirm that the finished image was checked to make sure the window was out of view. One image and one reply cannot show what prompted the wording, what the AI left unsaid, or whether it would answer the same way again.",
+      "next_question": "If a checked pair of images keeps the puddle reflection the same but shows part of the window directly in only one version, do fresh AI replies say where the window is?",
+      "source_ids": [],
+      "reason": "The reply reported the intended reflection, but it left the question of the window’s location unresolved. The record supports an artwork observation, not a separate journal finding.",
+      "at": "2026-12-18T07:10:11.052Z"
     }
   ],
   "archived_attempts": [
