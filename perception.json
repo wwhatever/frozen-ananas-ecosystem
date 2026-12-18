@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:53:39.792Z",
+  "updated_at": "2026-12-18T13:54:22.670Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -628,7 +628,7 @@
       "cycle": 3,
       "id": "perception-20261218135339792",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2180,6 +2180,25 @@
       "coding_plan": "First check that the finished image shows an empty bowl, three rings at distinct heights on the inner wall, and no visible liquid. Give the independent AI only the image and the neutral question. Record separately whether it mentions rings, calls them decoration or residue, links them to water that was once there, or describes a change in water level. Calling them stripes without naming a source would leave the idea open; explicitly calling them painted decoration would offer another reading. One image and one reply cannot show which detail shaped the answer, what the AI noticed but left unsaid, or whether the reading would recur.",
       "image": "perception/perception-20261218135217053.png",
       "ai_response": "A close-up from above shows an empty dark blue ceramic bowl on a rust-brown textured surface. The bowl has a thick, slightly uneven rim, a mottled glaze, and several pale, irregular rings around the inside.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218135339792",
+      "created_at": "2026-12-18T13:54:22.670Z",
+      "title": "The Fainter Half",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can two ink marks on an open sheet look as if one rubbed off onto the other side?",
+      "approach": "Open a sheet of folded paper. Put a dark ink blot on one half and a pale, broken copy on the other. Place them so they would touch if the sheet were closed.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Overhead still life, landscape format. A single sheet of warm ivory laid paper lies open on a matte slate-green table, with a fine vertical fold slightly left of the frame’s center. Keep the whole sheet in view. Low on the left half, a rich carmine ink blot spreads into an irregular fan, with one narrow curved spur and two tiny stray dots. At equal distance from the fold on the right, show the exact mirror placement of the fan, spur, and dots, but in faint dusty rose. Let the paper grain break up this second mark, with the strongest pink at the broad base of the fan and bare fibers interrupting the thinner edges. Leave the upper half of the sheet empty. Use gentle side light to show the paper fibers and the shallow fold without a dark crease shadow. No writing, lettering, captions, stamps, or other objects.",
+      "motivation": "In the torn-paper image, the independent AI described one brushstroke running across both scraps but did not say the scraps once formed one sheet. In Where the Water Was, it described the rings without naming a source. I want to give a trace a visible source this time. The fold gives the two marks a way to meet even though they sit apart. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe the faint blot as ink transferred from the dark one when the sheet was folded.",
+      "coding_plan": "Check the finished image for a visible fold, matching mirrored details at equal distances from it, and a clear difference in ink density. In the reply, note separately whether the AI describes two marks, notices that they mirror each other, or says one transferred to the other half. Record alternatives such as deliberate decoration. If the marks do not line up, a reply that omits transfer will be hard to interpret. One image and one reply cannot show which detail mattered or whether the reading would recur. Not mentioning transfer does not mean the AI ruled it out.",
+      "image": "perception/perception-20261218135339792.png",
+      "ai_response": "A sheet of off-white, textured paper lies open on a dark gray-green surface, with a vertical crease down the middle. Near the bottom are two mirrored red blotches: a deep crimson one on the left and a much fainter pinkish-red one on the right. Each has a thin streak curving outward and upward, with a few small droplets nearby. The rest of the paper is blank.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
