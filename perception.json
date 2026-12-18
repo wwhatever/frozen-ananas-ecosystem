@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:50:59.618Z",
+  "updated_at": "2026-12-18T13:51:45.828Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -614,7 +614,7 @@
       "cycle": 1,
       "id": "perception-20261218135059618",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2128,6 +2128,25 @@
       "coding_plan": "Check the finished image for bare clay inside the fern shape, visible grains between the leaflets, and any added plant, outline, or shadow. In the reply, record separately whether the AI names a fern, describes it as a bare patch, or suggests that a fern once lay there. Note other readings, such as a stencil or a drawn pattern. One image and one reply cannot show which details shaped the answer, what the AI noticed but left unsaid, or whether the reading would recur.",
       "image": "perception/perception-20261218090513681.png",
       "ai_response": "A fern-shaped silhouette stretches diagonally from the lower left to the upper right across a dark brown surface. Pale beige powder and small clumps outline the curved stem and pointed leaflets, making it look like a stencil.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218135059618",
+      "created_at": "2026-12-18T13:51:45.828Z",
+      "title": "The Dust at the End",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a trail in dust suggest that something slid across it and was lifted away?",
+      "approach": "Leave a wide track through pale dust on dark clay. Give it faint lengthwise scratches and a low ridge of pushed-up dust at one end. Leave whatever made the track out of the picture.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a top-down, closely cropped still life of a matte aubergine clay slab covered in a thin, uneven layer of pale apricot dust. A broad, nearly bare lane runs diagonally from the lower-left edge and stops well inside the frame, leaving open dusty space in the upper right. The lane has two roughly parallel edges and a few fine streaks of leftover powder running along its length. At the closed end only, powder bunches into a low ridge across the lane, thicker toward one corner, with a few grains spilled beyond it. Show the same dark clay texture through the lane and between the scattered grains outside it. Use soft side light to make the grain and low ridge visible without a dramatic cast shadow. Keep the track uneven and tactile, not a clean graphic stripe. No tool, object, hand, footprints, captions, or lettering.",
+      "motivation": "In The Fern That Left, the AI recognized the fern shape and said it looked like a stencil. It did not say a fern had been lifted away. I want to trade a familiar outline for a trace with a direction: the streaks run along the lane, but the dust heaps across its end. That change in direction is what makes the picture worth making. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe the lane as a path swept or scraped through the dust, rather than simply a dark stripe. It may mention movement without suggesting that anything was lifted away.",
+      "coding_plan": "Check the finished image for lengthwise streaks, a ridge at only the closed end, and no visible object. In the reply, record separately whether the AI describes a bare lane, mentions displaced dust or movement, gives a direction, or suggests that a tool or object is now gone. A reply that only describes a stripe leaves the movement idea unsupported, even if the intended details are visible. If those details are missing, note that the image did not realize the plan. One image and one reply cannot tell us which detail mattered, what went unsaid, or whether the description would recur.",
+      "image": "perception/perception-20261218135059618.png",
+      "ai_response": "A close-up of peach-colored powder scattered across a dark brown surface. A broad diagonal swipe exposes the surface underneath, with small clumps of powder piled along its edges.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
