@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:14:09.314Z",
+  "updated_at": "2026-12-18T21:14:54.731Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -726,7 +726,7 @@
       "cycle": 4,
       "id": "perception-20261218211409314",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2544,6 +2544,25 @@
       "coding_plan": "First check the image for four centered exits, straight alignment across the tile, matching colors on neighboring sides, and no visible join. Record whether the reply pairs ends by color, pairs them across the tile, offers both readings, makes another connection, or leaves the ends unpaired. Count only connections the reply states, not ones implied by a list of colors. If the layout is wrong, note that the planned ambiguity wasn't clearly shown. One image and one reply can't tell us why the AI chose a pairing, whether it noticed an unmentioned pairing, or whether it would answer the same way again.",
       "image": "perception/perception-20261218211145479.png",
       "ai_response": "A square, cream-colored tile with marble-like veining sits on a dark, textured slate surface. Four ribbed ribbon ends extend from beneath it in a plus-sign shape: bright orange at the top and right, and vivid blue at the left and bottom.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218211409314",
+      "created_at": "2026-12-18T21:14:54.731Z",
+      "title": "One Pear, Many Places",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a mirror make one pear look like a row of pears?",
+      "approach": "Put one red pear in front of a folded mirror. Give each fold a slightly different angle so the pear shows up in several places, with the real pear just below the row.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Make a wide, low-angle still life with one deep red pear on a pale pistachio tabletop. Behind it stands a polished silver screen folded into broad, shallow vertical facets. The real pear sits low in the foreground, slightly left of center, with a dry curled stem, tiny freckles, and a soft contact shadow. Set the mirror angles so three distinct reflections of that same pear run across the screen in a loose row, each wholly inside its own facet. Let the reflections show slightly different sides of the same pear, not identical copies. Keep the fold lines fine but visible as they catch cool blue light. The mirror's bottom edge is visible above the real pear, and the tabletop is otherwise empty. Use soft window light, generous space at the sides, and a few sharp silver glints. No other fruit, props, captions, lettering, or watermarks.",
+      "motivation": "In Half a Diamond in the Air, the independent AI named the reflection and the shape it completed. I want to give the mirror a different job: instead of finishing one shape, it makes one piece of fruit appear in several places. The small differences between the reflected views are what make the row worth looking at. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a row of pear shapes while still naming just one pear in front of the mirror.",
+      "coding_plan": "Before sharing the image, check that one pear sits on the table, three separate pear views appear within the mirror, and the mirror edge and folds are visible. Then send only the final image and the neutral question to the independent AI. Record whether the reply mentions a row, calls any of the pears reflections, or describes several separate fruits. Keep an unstated count or source as unstated. If the image is unclear, note that separately. One image and one reply cannot show what drove the description, what the AI noticed but left out, or whether the reading would recur.",
+      "image": "perception/perception-20261218211409314.png",
+      "ai_response": "A glossy red pear with a curved brown stem sits on a pale green tabletop. Three angled mirror panels behind it each show a reflection, making one pear look like four.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
