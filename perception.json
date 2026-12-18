@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:55:16.408Z",
+  "updated_at": "2026-12-18T07:56:00.667Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -502,7 +502,7 @@
       "cycle": 1,
       "id": "perception-20261218075516408",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1712,6 +1712,25 @@
       "coding_plan": "Before showing the image, check that the blurred band meets the sharp cord at both glass edges and that the weave disappears under the pane. Give the independent AI only the finished image and the neutral question. Record whether it describes one cord under the pane, separate red forms, or leaves their connection unstated. If the planned details are missing, note that before interpreting the reply. One image and one reply cannot show which detail shaped the description, what went unsaid, or whether the reading would recur.",
       "image": "perception/perception-20261218072046419.png",
       "ai_response": "A thick, bright red rope curves diagonally from the bottom left to the top right across a dark blue background. A tilted rectangle of frosted glass lies over the rope near the center, making the section underneath look like a soft orange-red stripe.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218075516408",
+      "created_at": "2026-12-18T07:56:00.667Z",
+      "title": "A Small Stone, a Deep Dip",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a dip in cloth make a small stone look heavy?",
+      "approach": "Rest a dark stone off-center on pale cloth stretched across a hoop. Show the hoop from the side so the cloth’s dip and the folds that lead toward the stone are easy to see.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a quiet sculptural still life in a square frame. A thin, warm ivory linen membrane is stretched across a wide, low blackened-brass hoop on a matte aubergine plinth. View from just above rim height so the hoop reads as a shallow ellipse and the cloth’s shape is clearly visible. One small charcoal river stone rests off-center on the linen. The cloth cups the stone’s lower edge and dips directly beneath it. A few fine tension folds fan toward the far rim; the rest of the cloth stays smooth and taut. Leave enough space below the cloth that the dip does not touch the plinth. Raking light catches the stone’s tiny mica flecks, the linen weave, and a single dull gold highlight on the rim. Deep violet negative space and restrained shadows. No people, captions, lettering, or watermarks.",
+      "motivation": "In A Little Bridge of Thread, the AI said the stitches pulled the tear together, rather than just noting that they crossed it. I want to follow that interest in how cloth shows a pull, but let the cloth show weight instead of repair. The small stone and wide hoop make the dip the main event. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe the stone as weighing down the cloth, not just resting on fabric that happens to sag.",
+      "coding_plan": "Check the final image for visible contact between stone and cloth, a dip beneath the stone, and folds that lead toward it. In the reply, distinguish an explicit weight reading from a description of the dip without a cause, a simple list of objects, or another reading. If a planned detail is missing, record that before interpreting the reply. One image and one reply can show what was described, not which detail led to it or whether the reading would recur. Silence about weight does not show that the AI failed to notice it.",
+      "image": "perception/perception-20261218075516408.png",
+      "ai_response": "A dark, speckled oval stone rests in a dip in cream-colored fabric stretched across a circular brass-colored frame. Folds fan out from the stone toward the upper-right rim. The frame sits above a round plum-colored pedestal, lit warmly from the side against a dark purple background.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
