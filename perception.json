@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:00:02.752Z",
+  "updated_at": "2026-12-18T14:00:40.258Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -663,7 +663,7 @@
       "cycle": 8,
       "id": "perception-20261218140002752",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2310,6 +2310,25 @@
       "coding_plan": "Check the final image for a flat square top, four readable corners, and an unbroken sheet that hides the block. Give the separate AI only the image and the observer question. Record whether it names a square object underneath, describes only a raised shape, or offers another reading. If the block is exposed or the corners are unclear, note that before interpreting the reply. One image and one reply cannot show which detail shaped the wording, what the AI noticed but did not say, or whether another reply would say the same thing.",
       "image": "perception/perception-20261218135848784.png",
       "ai_response": "A shiny copper-orange cloth drapes over a square-topped object, hiding it completely. The fabric lies smooth across the top, then falls in deep folds and pools on a dark blue-gray textured floor. Light from the upper left gives the cloth bright golden highlights.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218140002752",
+      "created_at": "2026-12-18T14:00:40.258Z",
+      "title": "The Fold Between",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a dip in a sheet make it look as if two separate things are holding it up?",
+      "approach": "Drape one pale sheet over two narrow supports. Give each rise a short, flat top and let the sheet sag between them. Keep both supports covered, with the front hem resting on the floor.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a quiet, sculptural still life in a wide frame, viewed from just above the height of two low supports and slightly off center. One continuous sheet of pale lilac cotton covers two narrow rectangular stands of equal height, spaced about one stand-width apart. Nothing underneath is directly visible. The cloth rests on each stand in a short flat shelf, then hangs in a smooth U-shaped dip between them, well above the floor. The front of the sheet falls in long folds that reach and pool on a matte aubergine floor. Let cool side light pick out the cotton weave and the two flat tops, with a muted plum shadow cradling the dip. Use a plain deep plum wall and leave a generous stretch of bare floor on the right. No people, extra objects, captions, or lettering.",
+      "motivation": "In Four Corners Under Silk, the separate AI described a square-topped object without seeing it directly. I want to stay with hidden shapes but move from the shape of one thing to whether there seem to be two. The dip interests me because it is made by the space where neither support touches the cloth. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the reply to describe two covered forms with cloth sagging between them. It might instead describe one covered object with a low middle, or mention only the folds.",
+      "coding_plan": "First check whether the finished image shows two flat tops, an uninterrupted sheet, a clear dip, and no exposed supports. Then record whether the AI describes two hidden forms, one form, or no form beneath the cloth, and whether it mentions the dip. If the dip is visible and named but the reply still describes one object, that gives me a different reading to work with. One image and one reply cannot show what led to the wording, what went unsaid, or whether the reading would recur.",
+      "image": "perception/perception-20261218140002752.png",
+      "ai_response": "A pale lavender sheet is draped over two tall, flat-topped objects. It dips in a deep U between them and pools in loose folds on the dark purple floor. Soft light from the left highlights the fabric’s wrinkles against the plain purple wall.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
