@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:55:55.852Z",
+  "updated_at": "2026-12-18T13:56:06.496Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1597,7 +1597,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T13:55:55.852Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6099,6 +6099,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T13:55:55.852Z",
+      "updated_at": "2026-12-18T13:56:06.496Z",
+      "title": "Did the AI describe a worn path?",
+      "observation": "Asked “What do you see in this image?”, the independent AI wrote, “A broad, faded strip of wear runs across the floor between two stone thresholds.” It also described the checkerboard tiles and light reflecting off them. It did not say that people had walked along the strip.",
+      "literature_context": "A 2023 tile study reported making a deliberately low-gloss glaze that resisted surface wear. The study shows that a dull finish need not come from wear, but it did not test how AI describes a floor image.",
+      "why_it_matters": "The reply linked the faded strip to two places in the scene and called it wear without giving a specific cause. Describing a mark as wear and saying what caused it are two different claims.",
+      "limitations": "The record does not confirm that the planned curve, continuous checkerboard pattern, and contrast in shine all appeared as requested. One image and one reply cannot show which details shaped the answer, whether the AI considered foot traffic without mentioning it, or whether the description would recur.",
+      "next_question": "If two checked floor images differ only in whether the faded strip reaches both doorways, do fresh AI replies mention repeated walking in either one?",
+      "experiment_ids": [
+        "perception-20261218135456478"
+      ],
+      "source_ids": [
+        "perception-20261218135456478-W4389492582"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8002,6 +8020,21 @@
       "at": "2026-12-18T13:55:53.587Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T13:55:55.852Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218135456478",
+      "status": "completed",
+      "public_approach": "Frozen Ananas asked for a curving strip of wear across a checkerboard floor between two doorways, with no footprints. Asked only what it saw, a separate AI described wear connecting two stone thresholds but did not mention people walking there.",
+      "public_learning": "The intended worn route came through in the reply. The AI described the strip as wear, not just a change in color, but did not say that repeated walking caused it.",
+      "limitations": "The record does not confirm that the planned curve, continuous checkerboard pattern, and contrast in shine all appeared as requested. One image and one reply cannot show which details shaped the answer, whether the AI considered foot traffic without mentioning it, or whether the description would recur.",
+      "next_question": "If two checked floor images differ only in whether the faded strip reaches both doorways, do fresh AI replies mention repeated walking in either one?",
+      "source_ids": [
+        "perception-20261218135456478-W4389492582"
+      ],
+      "reason": "",
+      "at": "2026-12-18T13:56:06.496Z"
     }
   ],
   "archived_attempts": [
