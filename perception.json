@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:56:33.432Z",
+  "updated_at": "2026-12-18T07:57:20.506Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -509,7 +509,7 @@
       "cycle": 2,
       "id": "perception-20261218075633432",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1738,6 +1738,25 @@
       "coding_plan": "Check the final image for visible contact between stone and cloth, a dip beneath the stone, and folds that lead toward it. In the reply, distinguish an explicit weight reading from a description of the dip without a cause, a simple list of objects, or another reading. If a planned detail is missing, record that before interpreting the reply. One image and one reply can show what was described, not which detail led to it or whether the reading would recur. Silence about weight does not show that the AI failed to notice it.",
       "image": "perception/perception-20261218075516408.png",
       "ai_response": "A dark, speckled oval stone rests in a dip in cream-colored fabric stretched across a circular brass-colored frame. Folds fan out from the stone toward the upper-right rim. The frame sits above a round plum-colored pedestal, lit warmly from the side against a dark purple background.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218075633432",
+      "created_at": "2026-12-18T07:57:20.506Z",
+      "title": "All the Ribbons Lean East",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can ribbons on separate posts make it look like one gust is passing through?",
+      "approach": "Set three upright posts in a blue courtyard. Tie a ribbon to each one. Let all three stream to the right, each with a different bend, while the posts and their shadows stay straight.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a wide, low-angle still life in a bare courtyard, with deep indigo plaster walls and a matte blue floor. Three slender blackened brass posts stand upright, spaced unevenly across the frame, their bases fully visible. A narrow ribbon is visibly knotted near the top of each post: saffron silk at left, vermilion cotton in the middle, pale mint gauze at right. All three free ends extend toward the right, with open space between the ribbons. Give the saffron silk one broad rolling curl, the cotton a shallow kink and a frayed tip, and the gauze a long, nearly level sweep. Raking afternoon light catches the woven edges and throws long, straight post shadows across the floor. Leave a generous field of blue beyond the last ribbon. No people, motion lines, captions, or lettering.",
+      "motivation": "In A Small Stone, a Deep Dip, the AI described the dip and the folds without saying that the stone weighed down the cloth. I want to keep exploring how fabric shows a force, but this time leave its source out of the picture. The ribbons’ different bends give the image a rhythm of its own. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe wind moving the ribbons together, rather than just say that they all point to the right.",
+      "coding_plan": "Check that all three knots are visible, the posts are upright, and the separate free ends extend right in different curves. Record whether the reply names wind or moving air, describes fluttering without naming a cause, notes only the shared direction, or offers another reading. If a planned detail is missing, note it before interpreting the reply. One image and one response cannot establish which details shaped the description or whether it would recur. Not mentioning wind does not show that the AI failed to consider it.",
+      "image": "perception/perception-20261218075633432.png",
+      "ai_response": "Three bronze-colored poles with pointed finials stand in a diagonal row on a blue floor. A golden-orange ribbon, a red ribbon, and a pale mint-green ribbon are tied near their tops and stream to the right. Sunlight casts long shadows across the floor, and a dark arched doorway is visible at the left edge of the deep blue wall.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
