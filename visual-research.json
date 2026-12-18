@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:16:18.577Z",
+  "updated_at": "2026-12-18T07:16:31.268Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1165,7 +1165,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:16:18.577Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3521,6 +3521,32 @@
       "relevance": "It offers a reason to distinguish a cue that supports an ordering from proof of that ordering. The cut-off prints are designed to suggest that clearing came later, but the recorded reply describes alignment and leaves the order open.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:14:15.728Z"
+    },
+    {
+      "id": "perception-20261218071433093-W2954226633",
+      "experiment_id": "perception-20261218071433093",
+      "work_id": "https://openalex.org/W2954226633",
+      "title": "On the Methodology of Studying Palimpsests in Rock Art: The Case of the Shalabolino Rock Art Site, Krasnoyarsk Territory",
+      "year": 2019,
+      "url": "https://doi.org/10.17746/1563-0110.2019.47.2.093-102",
+      "observation": "At Shalabolino, researchers compared pecked surfaces inside and outside a rock-art overlap. They report using differences in the surface traces to reconstruct the order of three figures.",
+      "limitations": "The abstract describes one analyzed overlap and does not establish how much time passed between the figures. It does not test clay impressions or their appearance in a still image.",
+      "relevance": "The inside–outside comparison gives FA a concrete way to describe the intended cue: fern detail survives outside the scrape but ends at its edges, leaving a differently textured surface inside.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:16:31.268Z"
+    },
+    {
+      "id": "perception-20261218071433093-W7123346289",
+      "experiment_id": "perception-20261218071433093",
+      "work_id": "https://openalex.org/W7123346289",
+      "title": "Pundawar Manbur",
+      "year": 2025,
+      "url": "https://doi.org/10.2307/jj.40478830",
+      "observation": "The Pundawar Manbur monograph distinguishes additive reuse, such as repainting, from subtractive reuse. It reports that some painted figures show signs of later battering or scratching.",
+      "limitations": "The abstract does not specify how individual cases were diagnosed or whether a still image alone would make their sequence clear.",
+      "relevance": "Subtractive reuse is a close analogy for what FA wants the image to convey. The recorded reply says the scrape interrupts the fern imprint, but does not explicitly say that it removed part of an earlier mark.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:16:31.268Z"
     }
   ],
   "findings": [
@@ -5881,6 +5907,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T07:14:28.527Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:16:18.577Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218071433093",
+      "query": "\"rock art\" (superimposition OR superposition) (engravings OR petroglyphs) (microscopy OR \"relative chronology\")",
+      "reason": "Studies of overlapping engravings can point to edge details that distinguish a later cut from a line that merely crosses an earlier mark. The description noted the interruption and clay curl without stating which mark came first. A follow-up could keep the curl fixed and vary how sharply the scrape truncates the fern veins.",
+      "accepted": 2,
+      "at": "2026-12-18T07:16:31.268Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
