@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:08:42.959Z",
+  "updated_at": "2026-12-18T07:08:52.380Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1083,7 +1083,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T07:08:42.959Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4256,6 +4256,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T07:08:42.959Z",
+      "updated_at": "2026-12-18T07:08:52.380Z",
+      "title": "Which shadows made the fish?",
+      "observation": "The independent AI said all three objects cast long, dark shadows, then wrote that “the shadows of the card and cup merge into a large fish-like silhouette with a forked tail on the left.” It did not say the red wedge’s shadow joined the fish.",
+      "literature_context": "A published account describes an installation in which books cast a combined shadow in the profile of Dante. It does not report whether each book’s contribution could be traced.",
+      "why_it_matters": "The reply did more than name a fish-like shape: it said how two shadows formed it. Naming the combined shape and accounting for every part were separate in this description.",
+      "limitations": "The record does not confirm that the finished image clearly joined all three shadows. One image and one reply cannot tell us why the wedge was left out, whether the AI noticed a connection it did not mention, or whether another reply would make the same link.",
+      "next_question": "If two checked versions keep the fish outline the same but differ in whether the wedge’s shadow visibly joins it, do fresh AI replies name the wedge as part of the fish?",
+      "experiment_ids": [
+        "perception-20261218070738617"
+      ],
+      "source_ids": [
+        "perception-20261218070738617-W4318821437"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -5462,6 +5480,21 @@
       "at": "2026-12-18T07:08:40.410Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T07:08:42.959Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218070738617",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image meant to show three objects whose shadows join into a fish. Asked only what it saw, a separate AI described a fish-like outline made by the card and cup shadows, without linking the third shadow to the fish.",
+      "public_learning": "The intended fish effect came through in the reply, but the planned three-shadow link was only partly reported. The AI named the overall shape and linked it to two shadows, leaving the third shadow’s role unresolved.",
+      "limitations": "The record does not confirm that the finished image clearly joined all three shadows. One image and one reply cannot tell us why the wedge was left out, whether the AI noticed a connection it did not mention, or whether another reply would make the same link.",
+      "next_question": "If two checked versions keep the fish outline the same but differ in whether the wedge’s shadow visibly joins it, do fresh AI replies name the wedge as part of the fish?",
+      "source_ids": [
+        "perception-20261218070738617-W4318821437"
+      ],
+      "reason": "",
+      "at": "2026-12-18T07:08:52.380Z"
     }
   ],
   "archived_attempts": [
