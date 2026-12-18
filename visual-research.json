@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:14:57.144Z",
+  "updated_at": "2026-12-18T21:15:08.625Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1823,7 +1823,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T21:14:57.144Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5310,6 +5310,45 @@
       "relevance": "It identifies the two cues the tile composition sets in opposition. The recorded reply names the colors and the plus-sign layout but does not state a connection beneath the tile.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:13:49.340Z"
+    },
+    {
+      "id": "perception-20261218211409314-W2981215987",
+      "experiment_id": "perception-20261218211409314",
+      "work_id": "https://openalex.org/W2981215987",
+      "title": "Full-surface 3-D reconstruction based on surround structured lighting",
+      "year": 2019,
+      "url": "https://doi.org/10.1117/12.2548032",
+      "observation": "A system with one camera and two planar mirrors captured three perspectives of the same object at once: one direct view and two reflected views.",
+      "limitations": "The setup used structured light for 3D reconstruction. It did not test how viewers interpret repeated views in a still life.",
+      "relevance": "This is a direct optical precedent for showing one object and several distinct views of it in the same image, rather than repeating an identical copy.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:15:08.625Z"
+    },
+    {
+      "id": "perception-20261218211409314-W7163210196",
+      "experiment_id": "perception-20261218211409314",
+      "work_id": "https://openalex.org/W7163210196",
+      "title": "Dual-View Stereo Vision Sensor Based on Single Camera and Planar Mirror for 3-D Measurement",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/jsen.2026.3696981",
+      "observation": "The sensor design uses a planar mirror assembly to create virtual viewpoints. Changing the mirror geometry adjusts the angles from which the scene is seen.",
+      "limitations": "The abstract describes a calibrated measurement system, not a folded backdrop, and does not specify angles for a row of reflections.",
+      "relevance": "This supports the design choice to vary the facet angles so the reflected pears can show slightly different sides of the same fruit.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:15:08.625Z"
+    },
+    {
+      "id": "perception-20261218211409314-W2076452017",
+      "experiment_id": "perception-20261218211409314",
+      "work_id": "https://openalex.org/W2076452017",
+      "title": "Monocular multi-view stereo imaging system",
+      "year": 2011,
+      "url": "https://doi.org/10.2971/jeos.2011.11051",
+      "observation": "A single fisheye camera recorded a direct view in the center of the image and reflected views in surrounding regions. The authors describe positioning the mirrors to maximize the viewing area shared across those views.",
+      "limitations": "The system used mirrors around a fisheye lens for stereo reconstruction. Its layout differs from the pear composition, and the abstract does not assess whether viewers recognize the reflected views as one object.",
+      "relevance": "It documents how a direct view and reflected views can occupy separate regions of a single image while keeping the same subject in view.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T21:15:08.625Z"
     }
   ],
   "findings": [
@@ -9112,6 +9151,17 @@
       "source_ids": [],
       "reason": "The reply described the visible layout but gave no pairing, so it does not resolve the question about color versus alignment or support a separate finding about how the AI connects hidden parts.",
       "at": "2026-12-18T21:14:04.319Z"
+    },
+    {
+      "id": "literature-2026-12-18T21:14:57.144Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218211409314",
+      "query": "(\"planar mirror\" OR \"multiple mirrors\") \"virtual cameras\" (\"mirror calibration\" OR \"3D reconstruction\")",
+      "reason": "Research on mirrors as virtual cameras explains how each facet can show a different side of the same pear. It could guide a follow-up composition that uses the pear’s curled stem as a landmark, letting its changing silhouette reveal the shift in viewpoint across the row.",
+      "accepted": 3,
+      "at": "2026-12-18T21:15:08.625Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
