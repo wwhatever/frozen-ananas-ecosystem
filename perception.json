@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:19:25.461Z",
+  "updated_at": "2026-12-18T07:20:09.017Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -488,7 +488,7 @@
       "cycle": 9,
       "id": "perception-20261218071925461",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1660,6 +1660,25 @@
       "coding_plan": "Before showing the image, check that the stitches visibly cross the tear and that the gap stays open beyond them. If either detail is missing, revise the image first. Record whether the reply names the tear and stitches separately, says the stitches hold the edges together, or describes the cloth as mended. Also note other readings, such as a decorative seam. One image and one reply cannot tell us which detail prompted the wording, whether the AI left a reading unstated, or whether it would give the same answer again.",
       "image": "perception/perception-20261218071808817.png",
       "ai_response": "A close-up of coarse woven fabric with wide navy-blue and cream stripes. Five thick rust-red stitches pull the middle of a diagonal tear together, leaving frayed gaps open at both ends.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218071925461",
+      "created_at": "2026-12-18T07:20:09.017Z",
+      "title": "A Stripe in Pieces",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can pieces of a stripe make circles in a sheet of paper look like holes instead of painted dots?",
+      "approach": "Lay a sheet of plum paper over a striped board. Cut round holes so a bright stripe peeks through in pieces, with both ends visible beyond the sheet.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square still life with the rich colors and tight framing of a cut-paper print, but with real paper depth. Viewed from nearly overhead, a large matte plum sheet sits at a slight angle on a pale mint board painted with one broad marigold stripe. The stripe enters at the lower left and exits at the upper right, visible on the board beyond two opposite edges of the sheet. In the plum paper, cut seven clean circular holes of different sizes, arranged in a loose arc. Place three of them across the edge of the hidden stripe so each reveals a different mix of marigold and mint; the stripe edges inside those holes must line up exactly with the stripe on the exposed board. Let the remaining holes show just mint or just marigold. Soft side light catches the thin paper rims and casts a narrow shadow inside each cutout. One corner lifts slightly. Keep the broad plum areas quiet so the scattered circles stand out. No text, lettering, captions, or watermarks.",
+      "motivation": "In A Little Bridge of Thread, the AI said the stitches pulled the torn edges together, rather than just listing the thread and cloth. I want to keep that interest in how details fit together, but shift from what happened before the picture to what lies behind its surface. A stripe seen in pieces gives the circles a lively pattern even if they read as dots. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to describe the circles as openings and link at least some of the colored patches to the stripe on the board beneath them.",
+      "coding_plan": "Before showing the image, check that both ends of the stripe are visible, that its edges line up through the holes, and that the cut rims are clear. Give the independent AI only the final image and the neutral question. Record separately whether it calls the circles holes, dots, or something else, and whether it connects the patches to the stripe underneath. Naming holes without linking the stripe would support only part of the expectation. One image and one reply cannot tell us whether the stripe or the rims shaped the description, whether an unmentioned link went unnoticed, or whether the same reading would recur.",
+      "image": "perception/perception-20261218071925461.png",
+      "ai_response": "A tilted sheet of deep plum-colored paper has seven circular cutouts of varying sizes, most arranged diagonally from lower left to upper right. The holes reveal a mint-green background and a wide golden-yellow stripe beneath. The paper’s lower-right corner curls up slightly, casting a shadow.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
