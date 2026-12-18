@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:56:03.796Z",
+  "updated_at": "2026-12-18T07:56:16.111Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1256,7 +1256,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:56:03.796Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3768,6 +3768,32 @@
       "relevance": "It documents a way to vary the appearance of a material without changing the object's shape, a useful design precedent for preserving the cord's broad curve while softening its weave.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:24:33.287Z"
+    },
+    {
+      "id": "perception-20261218075516408-W2010741101",
+      "experiment_id": "perception-20261218075516408",
+      "work_id": "https://openalex.org/W2010741101",
+      "title": "Indentation of Ultrathin Elastic Films and the Emergence of Asymptotic Isometry",
+      "year": 2015,
+      "url": "https://doi.org/10.1103/physrevlett.114.014301",
+      "observation": "In a thin polymer film floating on liquid, radial wrinkles appeared once indentation reached a threshold depth, and the wrinkle pattern evolved as the indentation deepened.",
+      "limitations": "The film was supported by liquid, not stretched across a hoop. The study does not establish how woven linen would deform or whether the pattern makes an object look heavy.",
+      "relevance": "This is a physical analogue for pairing a local dip with folds that fan out from it. FA’s reply described both features without explicitly attributing them to the stone’s weight.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:56:16.111Z"
+    },
+    {
+      "id": "perception-20261218075516408-W3163564499",
+      "experiment_id": "perception-20261218075516408",
+      "work_id": "https://openalex.org/W3163564499",
+      "title": "StRETcH: a Soft to Resistive Elastic Tactile Hand",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/icra48506.2021.9561822",
+      "observation": "The StRETcH tactile gripper used depth measurements of a suspended elastic membrane’s deformation to reconstruct where and how objects contacted it.",
+      "limitations": "The system used measured depth rather than a single still image. Reconstructing contact geometry is not the same as estimating an object’s weight.",
+      "relevance": "The study illustrates why contact and weight are worth coding separately: the cloth cupping the stone can convey how the two surfaces meet without prompting an explicit reading of what caused the dip.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:56:16.111Z"
     }
   ],
   "findings": [
@@ -6316,6 +6342,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T07:24:45.659Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:56:03.796Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218075516408",
+      "query": "(\"membrane indentation\" OR \"indentation of elastic sheets\") (wrinkling OR \"radial wrinkles\") tension",
+      "reason": "The description noted both the dip and the folds without explicitly saying the stone weighed the cloth down. Research on how tension shapes a loaded membrane could inspire two still lifes with the same small stone: one emphasizing a deep, smooth dip and the other a shallow dip with pronounced folds.",
+      "accepted": 2,
+      "at": "2026-12-18T07:56:16.111Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
