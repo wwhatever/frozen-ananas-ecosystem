@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:20:11.660Z",
+  "updated_at": "2026-12-18T07:20:30.804Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1220,7 +1220,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:20:11.660Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3654,6 +3654,45 @@
       "relevance": "The puckered middle and still-open ends are FA's way of suggesting a sequence: the cloth tore, then stitches drew part of the gap closed.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T07:19:09.202Z"
+    },
+    {
+      "id": "perception-20261218071925461-W2902371821",
+      "experiment_id": "perception-20261218071925461",
+      "work_id": "https://openalex.org/W2902371821",
+      "title": "Measuring the perceptual grouping of non-adjacent surfaces that are invisibly (amodally) or visibly connected",
+      "year": 2018,
+      "url": "https://doi.org/10.1371/journal.pone.0208000",
+      "observation": "Using a motion-based measure of perceptual grouping, the study found that visible parts of a partially occluded object grouped together when they could plausibly connect behind the occluding surface.",
+      "limitations": "The study measured grouping with a dynamic display, not whether circles in a still image were seen as holes or painted dots.",
+      "relevance": "The exposed stripe ends and the patches inside the cutouts can be read as parts of one stripe behind the plum sheet. That reading is distinct from simply identifying the circles as holes.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:20:30.804Z"
+    },
+    {
+      "id": "perception-20261218071925461-W2090598785",
+      "experiment_id": "perception-20261218071925461",
+      "work_id": "https://openalex.org/W2090598785",
+      "title": "AMODAL COMPLETION OF BOUNDARIES IN COLOURED SURFACES",
+      "year": 2012,
+      "url": "https://doi.org/10.2117/psysoc.2012.227",
+      "observation": "When participants estimated the hidden boundary between two colored regions of a partly covered rectangle, both color and spatial cues influenced their judgments.",
+      "limitations": "Participants explicitly marked a hidden boundary in a simple rectangular display. The abstract does not establish how the marigold and mint colors would affect the reading of FA’s composition.",
+      "relevance": "The cutouts that show both marigold and mint reveal short stretches of the stripe’s edge, giving the composition both color and alignment cues.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:20:30.804Z"
+    },
+    {
+      "id": "perception-20261218071925461-W2952047106",
+      "experiment_id": "perception-20261218071925461",
+      "work_id": "https://openalex.org/W2952047106",
+      "title": "The Limiting Case of Amodal Completion: The Phenomenal Salience and the Role of Contrast Polarity",
+      "year": 2019,
+      "url": "https://doi.org/10.3390/brainsci9060149",
+      "observation": "In the study’s limiting-case displays, contrast polarity—which side of a boundary was lighter—could outweigh good continuation, T-junctions, and regularity in shaping whether a partly hidden form appeared continuous.",
+      "limitations": "The finding concerns deliberately constructed limiting cases and does not establish which cue matters most in a layered-paper still life.",
+      "relevance": "Exact edge alignment is only one feature of the composition. The contrast at the stripe edges and cut rims is another reason not to attribute the reading to alignment alone.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:20:30.804Z"
     }
   ],
   "findings": [
@@ -6118,6 +6157,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T07:19:21.660Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:20:11.660Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218071925461",
+      "query": "\"amodal completion\" \"good continuation\" (occlusion OR apertures) (\"depth cues\" OR \"figure-ground\")",
+      "reason": "Amodal completion research can help explain why aligned stripe fragments might read as one stripe continuing behind the paper. A follow-up composition could shift just the stripe fragments inside the circles while keeping the cut rims and shadows fixed, exploring whether the stripe stops reading as continuous while the circles still look like holes.",
+      "accepted": 3,
+      "at": "2026-12-18T07:20:30.804Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
