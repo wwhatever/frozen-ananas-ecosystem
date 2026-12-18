@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:54:56.478Z",
+  "updated_at": "2026-12-18T13:55:38.423Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -635,7 +635,7 @@
       "cycle": 4,
       "id": "perception-20261218135456478",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2206,6 +2206,25 @@
       "coding_plan": "Check the finished image for a visible fold, matching mirrored details at equal distances from it, and a clear difference in ink density. In the reply, note separately whether the AI describes two marks, notices that they mirror each other, or says one transferred to the other half. Record alternatives such as deliberate decoration. If the marks do not line up, a reply that omits transfer will be hard to interpret. One image and one reply cannot show which detail mattered or whether the reading would recur. Not mentioning transfer does not mean the AI ruled it out.",
       "image": "perception/perception-20261218135339792.png",
       "ai_response": "A sheet of off-white, textured paper lies open on a dark gray-green surface, with a vertical crease down the middle. Near the bottom are two mirrored red blotches: a deep crimson one on the left and a much fainter pinkish-red one on the right. Each has a thin streak curving outward and upward, with a few small droplets nearby. The rest of the paper is blank.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218135456478",
+      "created_at": "2026-12-18T13:55:38.423Z",
+      "title": "The Floor Remembers a Turn",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can worn tiles show where people used to walk without showing a single footprint?",
+      "approach": "Make the glaze wear thin along a broad curve between two doorways. Let the wear cut across the checkerboard instead of following its squares, and keep the rest of the floor glossy.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A square architectural photograph from a steep overhead angle, looking into an empty vestibule. The floor is a checkerboard of small aubergine and pale mint ceramic tiles, with deep plum grout and subtle variations in glaze. Two partial stone thresholds enter the frame at the bottom left and upper right. Between them, a broad, gently curving stretch of floor has lost its shine. Keep the checkerboard legible all the way through the curve: the purple tiles turn cloudy lilac where worn, and the mint tiles reveal pale, chalky clay. Let the wear feather across individual tiles at irregular widths, with a few pinpricks of original gloss surviving inside the curve. Soft window light glances off the intact glaze. No strip of different tiles, no painted stripe, no footprints, no people, no lettering or captions.",
+      "motivation": "In The Dust at the End, the AI called the mark a swipe but did not say which way anything moved. I want to move from the trace of one action to the wear left by many small ones. The bend is the part I most want to draw: a soft curve across a floor made entirely of squares. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a worn path between the doorways, not just a pale curve in the checkerboard. It might name the path without saying that people walked there.",
+      "coding_plan": "First check that the finished image shows both thresholds, that the curve reaches them, and that the same tiles continue through the worn area. Record separately whether the independent AI mentions a pale curve, worn glaze, a route between the doorways, or repeated walking. Note other readings, such as a stain or a strip of different tiles. One image and one reply cannot isolate which detail shaped the description or show whether it would recur. Leaving something unmentioned does not mean the AI ruled it out.",
+      "image": "perception/perception-20261218135456478.png",
+      "ai_response": "The image looks down into an entryway with a checkerboard floor of muted green and dark burgundy tiles. A broad, faded strip of wear runs across the floor between two stone thresholds. On the left, daylight comes through dark wooden doors with glass panes and reflects off the tiles.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
