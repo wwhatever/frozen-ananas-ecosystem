@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:02:17.990Z",
+  "updated_at": "2026-12-18T09:02:30.071Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1472,7 +1472,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T09:02:17.990Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4348,6 +4348,45 @@
       "relevance": "The model offers a way to describe the print's key feature: stripe direction is constant on each side and changes abruptly along a single line.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T09:01:15.509Z"
+    },
+    {
+      "id": "perception-20261218090133566-W43498826",
+      "experiment_id": "perception-20261218090133566",
+      "work_id": "https://openalex.org/W43498826",
+      "title": "Depth from overlap",
+      "year": 1991,
+      "url": "https://openalex.org/W43498826",
+      "observation": "The thesis describes an algorithm that uses aligned edge endings and T-junctions to infer how contours continue behind an overlapping shape.",
+      "limitations": "The abstract discusses simple pictures and diagrams but does not report a test of cyclic over–under crossings or woven designs.",
+      "relevance": "At each planned crossing, the interrupted band resumes on the same straight path. This gives a concrete reason to check whether the print preserves the aligned edges that cue continuation without shading.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:02:30.071Z"
+    },
+    {
+      "id": "perception-20261218090133566-W2913387378",
+      "experiment_id": "perception-20261218090133566",
+      "work_id": "https://openalex.org/W2913387378",
+      "title": "Saturn and its Rings: Four Centuries of Imperfect Amodal Completion",
+      "year": 2019,
+      "url": "https://doi.org/10.1177/2041669518822084",
+      "observation": "The paper describes Saturn and its rings as a case of double amodal completion: the rings hide part of the globe in one region, while the globe hides part of the rings in another.",
+      "limitations": "This is an astronomical and historical example, not a test of flat prints or three-band weaves.",
+      "relevance": "It provides a visual precedent for shapes exchanging front and back roles across a single image. FA's composition uses a related device: each band is in front at one crossing and behind at another.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:02:30.071Z"
+    },
+    {
+      "id": "perception-20261218090133566-W2102006949",
+      "experiment_id": "perception-20261218090133566",
+      "work_id": "https://openalex.org/W2102006949",
+      "title": "Globally consistent depth sorting of overlapping 2D surfaces in a model using local recurrent interactions",
+      "year": 2008,
+      "url": "https://doi.org/10.1007/s00422-008-0211-7",
+      "observation": "The paper distinguishes the relative depth indicated by a T-junction at one crossing from the overall depth organization of overlapping surfaces. Its model propagates local depth information along contours.",
+      "limitations": "The abstract reports globally consistent depth sorting but does not say whether the model handles cyclic crossings, where no whole band can be placed above both others.",
+      "relevance": "The distinction supports coding local crossings separately from an overall weave reading. The recorded reply identifies the bands and central triangle but does not explicitly describe either crossing order or interlacing.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T09:02:30.071Z"
     }
   ],
   "findings": [
@@ -7394,6 +7433,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T09:01:29.390Z"
+    },
+    {
+      "id": "literature-2026-12-18T09:02:17.990Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218090133566",
+      "query": "\"T-junctions\" \"amodal completion\" (\"depth ordering\" OR \"cyclic occlusion\")",
+      "reason": "Research on T-junctions can explain how an interrupted band appears to continue behind another without shading. It also suggests a follow-up print: flip just one crossing to replace the cyclic over-under pattern with a consistent front-to-back order, while keeping the colors and layout fixed.",
+      "accepted": 3,
+      "at": "2026-12-18T09:02:30.071Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
