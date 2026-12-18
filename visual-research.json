@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:58:14.614Z",
+  "updated_at": "2026-12-18T13:58:29.690Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1624,7 +1624,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T13:58:14.614Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4747,6 +4747,45 @@
       "relevance": "The study gives a physical basis for depicting snow deposits shaped by wind near obstacles. It also helps distinguish two things in FA's reply: the trails' shared lower-right orientation was described, but wind was not named.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T13:57:09.803Z"
+    },
+    {
+      "id": "perception-20261218135728016-W3111480287",
+      "experiment_id": "perception-20261218135728016",
+      "work_id": "https://openalex.org/W3111480287",
+      "title": "Comparison of Point and Snow Load Deflections in Design and Analysis of Tensile Membrane Structures",
+      "year": 2020,
+      "url": "https://doi.org/10.1155/2020/8810085",
+      "observation": "In numerical models of square-based tensile membranes, a concentrated load produced greater deflection than a distributed snow load in many cases.",
+      "limitations": "The models represent architectural membranes, not cotton pulled sideways at a hem. The abstract does not describe stripe deformation or how it is perceived.",
+      "relevance": "This gives a mechanical precedent for the composition’s central idea: a pull applied at one point can visibly change the shape of a tensioned surface.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:58:29.690Z"
+    },
+    {
+      "id": "perception-20261218135728016-W1544269245",
+      "experiment_id": "perception-20261218135728016",
+      "work_id": "https://openalex.org/W1544269245",
+      "title": "A continuum constitutive model for the mechanical behavior of woven fabrics including slip and failure",
+      "year": 2006,
+      "url": "https://openalex.org/W1544269245",
+      "observation": "The authors propose a model that links the overall deformation of woven fabric to the behavior of its yarns and weave, including a case for in-plane loading without yarn slip.",
+      "limitations": "The planar case concerns plain-weave Kevlar, not striped cotton. The abstract does not establish how stripes curve or change spacing near a stitch.",
+      "relevance": "The model provides a material rationale for depicting the stripes as part of the weave: their paths can show how the cloth changes shape near the pull.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:58:29.690Z"
+    },
+    {
+      "id": "perception-20261218135728016-W2101577458",
+      "experiment_id": "perception-20261218135728016",
+      "work_id": "https://openalex.org/W2101577458",
+      "title": "Erratic - The Material Simulacra of Pliable Surfaces",
+      "year": 2014,
+      "url": "https://doi.org/10.52842/conf.ecaade.2014.2.145",
+      "observation": "The paper uses Frei Otto’s tensioned membranes as an example of deliberate material control and documents an installation that combined physical experiments with digital simulations to explore form and relief.",
+      "limitations": "The installation used polyurethane foam, and the abstract does not report a perception study or test whether surface markings communicate tension.",
+      "relevance": "It offers a design precedent for making the effects of tension part of the composition itself, rather than explaining them with arrows or labels.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T13:58:29.690Z"
     }
   ],
   "findings": [
@@ -8119,6 +8158,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T13:57:21.812Z"
+    },
+    {
+      "id": "literature-2026-12-18T13:58:14.614Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218135728016",
+      "query": "(\"woven fabric\" OR \"tensioned membrane\") (\"point load\" OR \"localized loading\") (\"displacement field\" OR \"strain field\" OR wrinkling)",
+      "reason": "Research on localized pulling can help distinguish where the stripes should bend, where their spacing should change, and where wrinkles should form. That suggests a follow-up composition: move the stitch toward a corner and use the resulting asymmetry to make the off-center pull visible even with the thread hidden.",
+      "accepted": 3,
+      "at": "2026-12-18T13:58:29.690Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
