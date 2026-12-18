@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:02:39.961Z",
+  "updated_at": "2026-12-18T14:03:31.089Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -677,7 +677,7 @@
       "cycle": 10,
       "id": "perception-20261218140239961",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2362,6 +2362,25 @@
       "coding_plan": "Before showing the image, check that the copper arcs are visibly separate and that the shadow tips meet at both ends. Show only the final image and the neutral question. Record whether the reply names two metal pieces, describes one closed shadow, and links that shadow to both pieces. If either join is missing, note that the image did not realize the plan. One image and one reply cannot show which details shaped the wording, what went unmentioned, or whether the reading would recur.",
       "image": "perception/perception-20261218140119025.png",
       "ai_response": "Two curved, copper-colored metal strips hang from thin wires against a pale lavender background. The larger strip is higher and to the left, and the smaller one hangs lower and to the right. Warm light catches their edges, and their shadows meet below to form a single oval.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218140239961",
+      "created_at": "2026-12-18T14:03:31.089Z",
+      "title": "A Bend Made of Water",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can water make a straight rod look bent right where it goes under?",
+      "approach": "Set a straight yellow rod at a slant in a half-full glass tank. Look through the front at a slight angle so the rod appears to change direction at the waterline.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a tall, portrait-format still life with the tactile detail of a studio photograph. A small rectangular tank of clear glass stands on a chalky plum plinth against a matte lilac wall. Inside is one perfectly straight, slender, sunflower-yellow enamel rod with flat tips, leaning from the lower left toward the upper right. The tank is half full of clear water; the rod crosses the water surface near the middle of the composition. View through the broad front pane from slightly off-center and just above the waterline. Show two crisp, straight stretches of the same rod, with a noticeable change in apparent angle exactly at the waterline. The rod itself has no hinge, crack, seam, or actual bend. Make the waterline legible as a fine silver edge, with a small rise where water touches the rod. Let hard afternoon light cast a pale net of rippled light onto the plinth, away from the crossing. Keep the crossing free of glare and keep both rod tips visible. No other objects, lettering, captions, labels, or logos.",
+      "motivation": "In A Ring Made of Two Shadows, the independent AI described two separate strips whose shadows formed one oval. I want to turn that idea around: keep the object in one piece, but let water break the line it seems to follow. This is a new composition, not a controlled test.",
+      "hypothesis": "The observer may describe one yellow rod that looks bent at the waterline, rather than a rod with a physical bend or two separate pieces.",
+      "coding_plan": "Check the finished image for two visible tips, a clear waterline, and two straight stretches that change angle at that line. Record whether the reply describes one rod or two pieces, mentions a bend or shift, and links it to the water. If the crossing is unclear, note that before interpreting the reply. One image and one reply cannot show which detail shaped the description, what the observer noticed but left unsaid, or whether the reading would recur.",
+      "image": "perception/perception-20261218140239961.png",
+      "ai_response": "A clear rectangular glass tank sits on a mauve pedestal against a lavender wall. It’s partly filled with water, and a bright yellow straw leans diagonally across it, appearing slightly bent where it meets the water because of refraction. Sunlight casts rippling patterns across the pedestal and soft diagonal shadows on the wall.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
