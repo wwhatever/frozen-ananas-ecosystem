@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:58:45.076Z",
+  "updated_at": "2026-12-18T08:59:37.184Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -572,7 +572,7 @@
       "cycle": 1,
       "id": "perception-20261218085845076",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1972,6 +1972,25 @@
       "coding_plan": "Before sending the image, check that the glass reads as raised, the red streak is visible, and the curve lines up at both edges. In the reply, note separately whether the AI describes one cord, mentions the blurry middle, and places it beneath rather than on the glass. If a planned detail is missing, record that before interpreting the reply. One image and one reply cannot show which detail shaped the wording or whether the reading would recur. An omitted detail does not mean the AI failed to notice it.",
       "image": "perception/perception-20261218080646203.png",
       "ai_response": "A thick red rope winds across a dark, slate-textured surface and passes beneath a rectangular pane of frosted glass. The glass has blue-green edges and rests on small black supports. The rope is visible through it as a blurred red curve.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218085845076",
+      "created_at": "2026-12-18T08:59:37.184Z",
+      "title": "A Well Made of Lines",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a flat grid of lines look like it dips into a well?",
+      "approach": "Draw a straight grid on pale paper, then bend and bunch its lines around one off-center spot. Keep the ink the same color throughout, so there’s no shadow inside the grid to suggest depth.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A square, straight-down view of a flat screen print on warm ivory paper. A fine vermilion grid sits inside broad blank margins, with all four straight paper edges visible against a deep aubergine surface. Near the margins, the grid is regular and square. Just below and left of center, its cells progressively narrow into curved slivers around an oval patch of tightly packed lines, as if the grid were draped into a deep, sloping well. Every line runs unbroken through the warp and back into the regular grid. Use one matte ink color and a consistent line weight. Keep the paper grain uniform through the warped area and the margins. No shading, gradients, highlights, folds, embossing, or actual hole in the paper. Let the straight outer grid frame the off-center sweep of the curves. No captions, letters, numbers, logos, or watermarks.",
+      "motivation": "In Where the Red Goes Soft, the AI described one rope passing under frosted glass. I want to keep the unbroken line but take away the glass and ask whether the lines themselves can suggest depth. I chose a grid because its straight outer rows give the bent lines something to play against. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe the warped area as a dip or well, even if it also calls the image a flat print. It might instead describe a bulge or simply a wavy pattern.",
+      "coding_plan": "Before sending the image, check that the lines stay continuous, the outer grid stays straight, and no added shadows or folds make the paper itself look recessed. In the reply, record whether the AI mentions a dip, a bulge, depth without a clear direction, or only a pattern. Note separately whether it calls the sheet flat. If the image adds shading or breaks the grid, flag that before interpreting the reply. One image and one reply can't establish which feature shaped the description or whether it would recur. Not mentioning depth is not the same as saying the image looks flat.",
+      "image": "perception/perception-20261218085845076.png",
+      "ai_response": "A red grid fills a cream-colored sheet of paper against a dark plum background. The lines are straight and evenly spaced near the edges, but bend and bunch together below and left of center, creating the illusion of a deep, funnel-shaped depression.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
