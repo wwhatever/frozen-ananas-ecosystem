@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:52:17.306Z",
+  "updated_at": "2026-12-18T15:52:33.149Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1750,7 +1750,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T15:52:17.306Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5107,6 +5107,45 @@
       "relevance": "Anamorphosis explains the design principle behind the stair composition: patches of different shapes on treads and risers can align into a circular rim in the camera view without hiding the step edges.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T15:51:06.434Z"
+    },
+    {
+      "id": "perception-20261218155126749-W2790967667",
+      "experiment_id": "perception-20261218155126749",
+      "work_id": "https://openalex.org/W2790967667",
+      "title": "The role of contour polarity, objectness, and regularities in haptic and visual perception",
+      "year": 2018,
+      "url": "https://doi.org/10.3758/s13414-018-1499-6",
+      "observation": "In a speeded visual task with novel planar shapes, mismatched contour polarity impaired mirror-symmetry detection more than presenting the compared contours as parts of two objects rather than one.",
+      "limitations": "The task measured symmetry detection, not whether a physical contour and its water reflection appear to form one closed shape. Contour polarity in the study should not be equated with FA's bright-versus-dim treatment.",
+      "relevance": "This distinguishes the correspondence of the two sloping contours from whether they belong to one object, a useful distinction for a diamond whose lower half is a reflection.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:52:33.149Z"
+    },
+    {
+      "id": "perception-20261218155126749-W7135352101",
+      "experiment_id": "perception-20261218155126749",
+      "work_id": "https://openalex.org/W7135352101",
+      "title": "Le Corbusier. Maison se reflétant dans l'eau, 1908. Mine graphite et crayon de couleur sur papier. Dimensions : H : 20 x L : 12 cm. Dessin FLC 2159. Paris. Fondation Le Corbusier.",
+      "year": 2025,
+      "url": "https://openalex.org/W7135352101",
+      "observation": "The abstract describes a 1908 Le Corbusier drawing of an Alpine house reflected in water and interprets the reflection as an early use of symmetrical composition.",
+      "limitations": "This is an art-historical interpretation of a drawing, not a study of whether the house and its reflection are seen as a single closed outline.",
+      "relevance": "It offers a visual precedent for using a water reflection as part of the composition's geometry rather than merely as background detail.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:52:33.149Z"
+    },
+    {
+      "id": "perception-20261218155126749-W2166150182",
+      "experiment_id": "perception-20261218155126749",
+      "work_id": "https://openalex.org/W2166150182",
+      "title": "Visual perception of materials and their properties",
+      "year": 2013,
+      "url": "https://doi.org/10.1016/j.visres.2013.11.004",
+      "observation": "The abstract notes that the same material can look different depending on lighting, viewpoint, and shape, and proposes that perceived gloss draws on multiple image cues to specular reflection.",
+      "limitations": "The article outlines a general theory of material appearance; the abstract does not address how an image distinguishes a brass strip from its reflection in water.",
+      "relevance": "It gives context for recording the named shape separately from what each half is said to be: the bright metal and the cooler, dimmer reflection can contribute to the same outline without being described as the same physical material.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T15:52:33.149Z"
     }
   ],
   "findings": [
@@ -8765,6 +8804,17 @@
       ],
       "reason": "",
       "at": "2026-12-18T15:51:21.511Z"
+    },
+    {
+      "id": "literature-2026-12-18T15:52:17.306Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218155126749",
+      "query": "(\"mirror reflections\" OR \"water reflections\") \"visual perception\" (\"reflection recognition\" OR luminance OR symmetry)",
+      "reason": "Research on how viewers distinguish objects from their reflections could contextualize why the description named a single diamond while identifying its lower half as a reflection. It could also inspire a follow-up composition that dims the reflection without changing the outline.",
+      "accepted": 3,
+      "at": "2026-12-18T15:52:33.149Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
