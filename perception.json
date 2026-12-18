@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:13:08.416Z",
+  "updated_at": "2026-12-18T07:13:58.528Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -460,7 +460,7 @@
       "cycle": 5,
       "id": "perception-20261218071308416",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -1556,6 +1556,25 @@
       "coding_plan": "Before showing the image, check that the felt runs through the patch, dust remains inside both finger holes, and no actual scissors appear. Give the independent AI only the final image and the neutral question. Record separately whether it names the scissors shape, calls it a mark in the dust, or says scissors used to be there. Note other readings, such as a printed design or scissors still in the drawer. If the planned details are missing, record that rather than treating the reply as a verdict on the idea. One image and one reply cannot show which detail prompted the reading or whether it would recur. Silence about removal does not mean the AI ruled it out.",
       "image": "perception/perception-20261218071127794.png",
       "ai_response": "An overhead view of an open wooden sewing drawer lined with dusty dark-blue fabric. A large, scissors-shaped outline in the dust suggests where a pair once lay. Around it are spools of thread, a metal thimble, a pincushion, scattered pins and buttons, a brass safety pin, tangled thread, and a folded piece of lace-trimmed cloth.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218071308416",
+      "created_at": "2026-12-18T07:13:58.528Z",
+      "title": "The Missing Steps",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a break in a trail of footprints show what happened first?",
+      "approach": "Lay a trail of bootprints across a snowy brick yard. Cut a broad strip through the trail, leaving a sliced-off print at each edge and bare brick where the missing steps would be.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, overhead illustration of a brick courtyard at blue dusk, rendered in grainy gouache and dry pastel. A thin blanket of lavender-blue snow fills most of the frame. One broad strip of exposed burnt-orange herringbone brick cuts diagonally from the lower left to the upper right. Its edges are nearly straight but rough with small rolls of pushed-up snow; faint scrape lines run along the exposed bricks. A single trail of alternating bootprints runs from near the top left toward the bottom right, crossing the orange strip at a steep angle. Match the direction, stride, and blocky tread on either side. At one edge of the strip, only the heel of a print remains in the snow; at the other, only the toe of a later print remains. Both partial prints end sharply at the cleared edge. Leave enough bare brick between them for several missing steps, with no footprints on the brick. Make the wide orange slash and the small dark rhythm of the prints the main graphic elements. No people, tools, captions, or lettering.",
+      "motivation": "In Where the Scissors Were, the AI said the dust outline showed where scissors once lay, but did not say when they were removed. I want to move from a trace of one missing object to two traces that cross, where one might tell us which action came first. A supplied essay abstract likens a photographic trace to a mark in snow; that suggested the material, not the expected result. This is a new composition, not a controlled test.",
+      "hypothesis": "The reply may say the footprints were there before the snow was cleared. It may also name the trail and the bare strip without putting them in order, or suggest that someone stepped across an already clear strip.",
+      "coding_plan": "Before showing the image, check that the trail lines up across the strip, both partial prints visibly meet its edges, and the exposed bricks carry no prints. Give the independent AI only the finished image and the neutral question. Quote any wording that puts the footprints first, puts the clearing first, or leaves the order open. Keep a description of a broken trail separate from an explicit claim about what happened first, and note whether the reply mentions the cut-off prints. If the image misses the planned details, record that before interpreting the reply. One image and one reply cannot establish which detail mattered or whether the reading would recur. Silence about the order does not mean the AI ruled it out.",
+      "image": "perception/perception-20261218071308416.png",
+      "ai_response": "An overhead view of a reddish brick walkway running diagonally through bluish snow. The bricks form a herringbone pattern, and a trail of boot prints with clearly visible treads lines up on either side of the cleared path.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
