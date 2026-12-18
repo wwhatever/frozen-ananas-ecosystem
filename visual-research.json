@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:10:11.052Z",
+  "updated_at": "2026-12-18T07:11:00.330Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1103,6 +1103,15 @@
       "at": "2026-12-18T07:10:00.796Z",
       "status": "no_finding",
       "reason": "The reply reported the intended reflection, but it left the question of the window’s location unresolved. The record supports an artwork observation, not a separate journal finding."
+    },
+    {
+      "batch_id": "batch-2026-12-18T07:07:37.582Z",
+      "cycle": 3,
+      "id": "literature-2026-12-18T07:11:00.330Z",
+      "kind": "literature",
+      "day": "2026-12-18",
+      "at": "2026-12-18T07:11:00.330Z",
+      "status": "reserved"
     }
   ],
   "sources": [
