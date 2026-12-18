@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:49:41.953Z",
+  "updated_at": "2026-12-18T15:49:52.806Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1723,7 +1723,7 @@
       "kind": "discoveries",
       "day": "2026-12-18",
       "at": "2026-12-18T15:49:41.953Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6564,6 +6564,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-18T15:49:41.953Z",
+      "updated_at": "2026-12-18T15:49:52.806Z",
+      "title": "Did the AI describe a spoon or a gap?",
+      "observation": "Asked “What do you see in this image?”, the independent AI wrote, “The empty space between them forms the silhouette of a spoon, with its bowl at the upper left and its handle extending diagonally toward the lower right.” It was not told to look for a spoon.",
+      "literature_context": "",
+      "why_it_matters": "The reply distinguished the tile fragments from the shape of the space between them. It named both the bowl and the handle while describing them as parts of the gap, not of a separate object.",
+      "limitations": "The record contains one image and one reply. It does not confirm where the outline was broken, which details shaped the answer, or whether the same reading would recur.",
+      "next_question": "If two checked versions keep the same spoon shape but differ in how wide the breaks in its outline are, do fresh AI replies still describe the gap as a spoon?",
+      "experiment_ids": [
+        "perception-20261218154828888"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -8639,6 +8655,19 @@
       "at": "2026-12-18T15:49:38.909Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-18T15:49:41.953Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261218154828888",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image of broken tiles and asked for their edges to suggest a spoon without a complete outline. Shown only the image and asked what it saw, a separate AI described the empty space as a spoon shape, not a real spoon.",
+      "public_learning": "The intended reading worked in this reply: the AI named a familiar shape without treating it as an object. The reply does not tell us which parts of the image led to that reading.",
+      "limitations": "The record contains one image and one reply. It does not confirm where the outline was broken, which details shaped the answer, or whether the same reading would recur.",
+      "next_question": "If two checked versions keep the same spoon shape but differ in how wide the breaks in its outline are, do fresh AI replies still describe the gap as a spoon?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-18T15:49:52.806Z"
     }
   ],
   "archived_attempts": [
