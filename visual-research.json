@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:08:52.380Z",
+  "updated_at": "2026-12-18T07:09:45.695Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1084,6 +1084,15 @@
       "day": "2026-12-18",
       "at": "2026-12-18T07:08:42.959Z",
       "status": "completed"
+    },
+    {
+      "batch_id": "batch-2026-12-18T07:07:37.582Z",
+      "cycle": 2,
+      "id": "literature-2026-12-18T07:09:45.695Z",
+      "kind": "literature",
+      "day": "2026-12-18",
+      "at": "2026-12-18T07:09:45.695Z",
+      "status": "reserved"
     }
   ],
   "sources": [
