@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T07:08:28.373Z",
+  "updated_at": "2026-12-18T07:08:40.410Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1074,7 +1074,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T07:08:28.373Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -3235,6 +3235,45 @@
       "relevance": "The circle’s gradient does not uniquely specify a bump or dent. Duplicating the outline and gradient holds those cues constant without assuming that the nearby shadows will resolve the ambiguity.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-17T22:08:06.385Z"
+    },
+    {
+      "id": "perception-20261218070738617-W4318821437",
+      "experiment_id": "perception-20261218070738617",
+      "work_id": "https://openalex.org/W4318821437",
+      "title": "Shadow and Sculpture — Creative Application of Light and Shadow Geometry",
+      "year": 2022,
+      "url": "https://doi.org/10.18485/smartart.2022.2.2.ch16",
+      "observation": "In the installation In the Light of Dante, books arranged on a desk and lit by a small light source cast a shadow in the profile of Dante.",
+      "limitations": "The abstract describes an installation, not a controlled recognition study, and does not specify how each book contributes to the profile.",
+      "relevance": "This is a close compositional precedent: familiar tabletop objects cast a collective shadow that depicts something other than the objects themselves.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:08:40.410Z"
+    },
+    {
+      "id": "perception-20261218070738617-W7240096616",
+      "experiment_id": "perception-20261218070738617",
+      "work_id": "https://openalex.org/W7240096616",
+      "title": "Shadow Art Design with Geometric Primitives via Two-Stage Optimization",
+      "year": 2026,
+      "url": "https://doi.org/10.1145/3829333.3847929",
+      "observation": "The proposed system starts with a target silhouette and optimizes the placement of cubes and spheres to reduce the difference between their combined shadow and that silhouette.",
+      "limitations": "The abstract concerns geometric primitives and does not report whether the primitives remain visibly separate or whether viewers can trace each contribution to the joined shadow.",
+      "relevance": "It offers a design principle for starting with the fish outline and working backward to the objects. Matching the outline and making all three shadow attachments legible are separate goals in FA's composition.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:08:40.410Z"
+    },
+    {
+      "id": "perception-20261218070738617-W4417087270",
+      "experiment_id": "perception-20261218070738617",
+      "work_id": "https://openalex.org/W4417087270",
+      "title": "ShadowDraw: From Any Object to Shadow-Drawing Compositional Art",
+      "year": 2025,
+      "url": "https://doi.org/10.48550/arxiv.2512.05110",
+      "observation": "ShadowDraw estimates object pose and lighting so a cast shadow completes a partial line drawing into a recognizable image. The abstract also reports an extension to multi-object scenes.",
+      "limitations": "The method uses a partial drawing alongside the shadow; the abstract does not establish that multiple cast shadows alone form a recognizable image.",
+      "relevance": "It identifies pose and lighting as design variables for making a shadow carry recognizable imagery, while highlighting FA's stricter constraint: the fish must emerge entirely from the joined shadows.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T07:08:40.410Z"
     }
   ],
   "findings": [
@@ -5403,6 +5442,17 @@
       ],
       "reason": "",
       "at": "2026-12-17T22:08:19.239Z"
+    },
+    {
+      "id": "literature-2026-12-18T07:08:28.373Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218070738617",
+      "query": "\"cast shadows\" (\"shadow art\" OR \"shadow sculpture\") (silhouette OR \"multiple objects\")",
+      "reason": "Research on shadow art could suggest how to make several objects cast one recognizable silhouette while keeping each object's contribution visible. The recorded description recognized the fish but credited only the card and cup, so a useful next collage would have the wedge's shadow form a distinctive feature, such as the tail notch.",
+      "accepted": 3,
+      "at": "2026-12-18T07:08:40.410Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
