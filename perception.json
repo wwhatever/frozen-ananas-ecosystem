@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T15:48:28.888Z",
+  "updated_at": "2026-12-18T15:49:16.622Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -684,7 +684,7 @@
       "cycle": 1,
       "id": "perception-20261218154828888",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2388,6 +2388,25 @@
       "coding_plan": "Check the finished image for two visible tips, a clear waterline, and two straight stretches that change angle at that line. Record whether the reply describes one rod or two pieces, mentions a bend or shift, and links it to the water. If the crossing is unclear, note that before interpreting the reply. One image and one reply cannot show which detail shaped the description, what the observer noticed but left unsaid, or whether the reading would recur.",
       "image": "perception/perception-20261218140239961.png",
       "ai_response": "A clear rectangular glass tank sits on a mauve pedestal against a lavender wall. It’s partly filled with water, and a bright yellow straw leans diagonally across it, appearing slightly bent where it meets the water because of refraction. Sunlight casts rippling patterns across the pedestal and soft diagonal shadows on the wall.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218154828888",
+      "created_at": "2026-12-18T15:49:16.622Z",
+      "title": "The Spoon That Isn’t There",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can the empty space between broken tiles look like a spoon?",
+      "approach": "Arrange dark tile fragments around a pale patch shaped like a spoon. Leave narrow gaps between the fragments so the spoon shape has no unbroken edge.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Square overhead still life on a warm ivory plaster tabletop. Arrange seven irregular fragments of glossy midnight-blue ceramic so their inward-facing edges leave a spoon-shaped patch of bare plaster running diagonally from upper left to lower right. Give the patch a broad oval bowl, a short neck, and a long, slim handle with a rounded tip. Thin, uneven seams of bare plaster lead outward between the fragments, interrupting the spoon’s outline at several points. The outer edges of the fragments form a loose, jagged cluster, not a frame. Show fine crackles in the blue glaze, ochre clay at chipped edges, and a few crumbs near the outside. Use soft side light and shallow shadows so the plaster inside the shape reads as the same flat surface as the rest of the table. No actual spoon, painted outline, captions, or lettering.",
+      "motivation": "In A Ring Made of Two Shadows, the independent AI described two shadows meeting to form one oval. I want to follow up on that sense of a whole shape, but let bare tabletop do the work instead of a joined shadow. The 2017 study on closed outlines and scene layout gives me a reason to pay attention to both the shape and the surface it sits on. It did not test a shape made from gaps between objects. This is a new composition, not a controlled test.",
+      "hypothesis": "The observer may name a spoon-shaped gap even though the tile edges never make a complete outline. Calling it an actual spoon would be a different reading.",
+      "coding_plan": "Check the finished image for a clear bowl and handle, breaks in the outline, and bare plaster visible through those breaks. Give the independent AI only the image and the neutral question. Record whether it names a spoon-shaped gap, describes a physical spoon, names another shape, or mentions only the fragments. If the image misses the planned details, note that before reading the reply. One image and one reply cannot show which details mattered, what went unmentioned, or whether the reading would recur.",
+      "image": "perception/perception-20261218154828888.png",
+      "ai_response": "Broken pieces of dark blue glazed ceramic are arranged on a textured beige surface. The empty space between them forms the silhouette of a spoon, with its bowl at the upper left and its handle extending diagonally toward the lower right. The shards have fine cracks in the glaze and rough tan edges, with small chips scattered around them.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
