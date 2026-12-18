@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T21:20:44.206Z",
+  "updated_at": "2026-12-18T21:21:26.788Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -761,7 +761,7 @@
       "cycle": 9,
       "id": "perception-20261218212044206",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2674,6 +2674,25 @@
       "coding_plan": "Before showing the image, check that the spots alternate, that red shows through every opening, and that the hole walls are visible without making the painted dots look raised. Give the independent AI only the final image and the question. Record separately whether the reply names a ring and whether it distinguishes paint from openings. Naming the ring alone would support only the first part of the expectation; naming both kinds of spot without a ring would support only the second. If the image does not show the planned details, flag that before interpreting the reply. One image and one reply cannot show what caused the description, what went unmentioned, or whether it would recur.",
       "image": "perception/perception-20261218211928998.png",
       "ai_response": "A worn, square blue plate with chipped edges rests on a bright red sheet over a dark, textured surface. Twelve circles form a ring on the plate: six flat red dots alternate with six round holes that reveal the red sheet underneath.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218212044206",
+      "created_at": "2026-12-18T21:21:26.788Z",
+      "title": "The Bottle Between",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can the gap between two clay slabs look like a bottle?",
+      "approach": "Set two dark green clay slabs on pink paper. Shape their facing edges so the pink gap has a narrow neck and rounded shoulders. Let the slabs touch at the bottom and leave the neck open at the top.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a portrait-format overhead still life of two thick, hand-cut clay slabs with matte pine-green slip on a single sheet of dusty coral-pink paper. Place the slabs side by side near the middle, with generous pink margins. Their facing cut edges frame a single pink gap: a slim, open neck at the top widens at two rounded shoulders into a broad body, then ends at a nearly flat base where the slabs meet. The neck opens directly onto the surrounding pink paper, with no drawn line across its mouth. Keep the slabs' outer edges rough and uneven, one chipped at the lower left, the other flecked with pale grit. Soft light from the upper left reveals the thickness of the cut edges with short shadows that do not fill the gap. Keep the pink paper visibly flat and uninterrupted. No actual bottle, no glass, no captions, no lettering.",
+      "motivation": "In A Ring with Half Its Dots Missing, the AI named the ring and noted that some of its spots were openings. I want to give empty space a different job: let it supply the whole shape, not just parts of it. I like that the bottle's mouth can stay open to the pink paper around it. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the AI to name a bottle or vase shape and describe it as the gap between the slabs, rather than as a separate object.",
+      "coding_plan": "Check the finished image first: the slabs should meet at the base, the neck should open onto the same pink paper as the margins, and no separate vessel should be visible. Then record whether the reply names a bottle or vase, whether it locates that shape in the gap, or whether it describes only the slabs and paper. If the image fails the check, note that before interpreting the reply. One image and one reply cannot show which details mattered or whether the reading would recur. A shape left unmentioned may still have been noticed.",
+      "image": "perception/perception-20261218212044206.png",
+      "ai_response": "Two flat, dark green fragments lie side by side on a coral-pink background. Their outer edges are rough and chipped, while their smooth inner curves frame a vase-shaped gap.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
