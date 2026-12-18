@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:04:53.089Z",
+  "updated_at": "2026-12-18T08:05:08.247Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1382,7 +1382,7 @@
       "kind": "literature",
       "day": "2026-12-18",
       "at": "2026-12-18T08:04:53.089Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -4076,6 +4076,45 @@
       "relevance": "This distinction helps frame FA's observed reply: it recognized a fern but described it as lying on the tray. Naming the shape did not amount to reading it as a mark left by removal.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T08:02:34.680Z"
+    },
+    {
+      "id": "perception-20261218080405601-W7220978292",
+      "experiment_id": "perception-20261218080405601",
+      "work_id": "https://openalex.org/W7220978292",
+      "title": "Shape and Texture Recognition in Large Vision-Language Models",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/cvprf71909.2026.00181",
+      "observation": "The benchmark tested whether vision-language models could match identical shapes across changes in orientation, texture, color, or setting. The authors report particular difficulty when several transformations were combined and for abstract shapes without clear category associations.",
+      "limitations": "The benchmark tested shape matching across images, not whether an open-ended description would connect a loose object to a recess in the same scene or infer that the object had been removed.",
+      "relevance": "It provides a reason to distinguish naming the tile and the recess from explicitly matching their outlines across a quarter turn. It does not explain why the reply mentioned both without linking them.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:05:08.247Z"
+    },
+    {
+      "id": "perception-20261218080405601-W2101928699",
+      "experiment_id": "perception-20261218080405601",
+      "work_id": "https://openalex.org/W2101928699",
+      "title": "Minimal information to determine affine shape equivalence.",
+      "year": 2000,
+      "url": "https://doi.org/10.1037/0096-1523.26.2.443",
+      "observation": "In explicit judgments of whether two four-point patterns were affine-equivalent, performance varied with the information available for matching points and with exposure time. The authors identify properties such as parallelism and collinearity as useful cues.",
+      "limitations": "The stimuli were sparse point patterns, not solid objects and recesses in a still life. The task did not ask participants to infer where an object had been.",
+      "relevance": "The clipped corner gives the two otherwise square outlines a distinctive feature to align after rotation. That supports checking geometric fit separately from any suggestion that the tile came from the gap.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:05:08.247Z"
+    },
+    {
+      "id": "perception-20261218080405601-W3128767771",
+      "experiment_id": "perception-20261218080405601",
+      "work_id": "https://openalex.org/W3128767771",
+      "title": "Curve-Based Shape Representation in Visual Perception",
+      "year": 2020,
+      "url": "https://openalex.org/W3128767771",
+      "observation": "The dissertation reports evidence, from shapes with both an overall form and fine contour features, that global and local contour information may be encoded separately.",
+      "limitations": "The abstract does not establish how a single clipped corner on a mostly square outline would be encoded, or whether it would prompt a match between an object and a recess.",
+      "relevance": "It motivates checking two things separately in the finished image: whether the tile and recess share the same overall outline, and whether the clipped corner is legible on both.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-18T08:05:08.247Z"
     }
   ],
   "findings": [
@@ -6913,6 +6952,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T08:04:01.555Z"
+    },
+    {
+      "id": "literature-2026-12-18T08:04:53.089Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261218080405601",
+      "query": "\"mental rotation\" (\"shape matching\" OR \"spatial fit\") (\"orientation difference\" OR \"complementary shapes\")",
+      "reason": "The description mentioned both the recess and the clipped tile without saying they fit. Research on matching shapes across rotations could inspire a companion still life with the clipped corners aligned, making the fit easier to see while leaving it ambiguous whether the tile was removed or is waiting to be installed.",
+      "accepted": 3,
+      "at": "2026-12-18T08:05:08.247Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
