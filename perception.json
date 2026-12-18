@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T13:52:17.053Z",
+  "updated_at": "2026-12-18T13:52:59.849Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -621,7 +621,7 @@
       "cycle": 2,
       "id": "perception-20261218135217053",
       "day": "2026-12-18",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2154,6 +2154,25 @@
       "coding_plan": "Check the finished image for lengthwise streaks, a ridge at only the closed end, and no visible object. In the reply, record separately whether the AI describes a bare lane, mentions displaced dust or movement, gives a direction, or suggests that a tool or object is now gone. A reply that only describes a stripe leaves the movement idea unsupported, even if the intended details are visible. If those details are missing, note that the image did not realize the plan. One image and one reply cannot tell us which detail mattered, what went unsaid, or whether the description would recur.",
       "image": "perception/perception-20261218135059618.png",
       "ai_response": "A close-up of peach-colored powder scattered across a dark brown surface. A broad diagonal swipe exposes the surface underneath, with small clumps of powder piled along its edges.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261218135217053",
+      "created_at": "2026-12-18T13:52:59.849Z",
+      "title": "Where the Water Was",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can pale rings inside a dry bowl look like marks left by water?",
+      "approach": "Show an empty blue bowl from above and to one side. Put three uneven chalky rings at different heights on its inner wall. Leave the bottom dark and dry.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Make a square still life of a wide, handmade ceramic basin with a deep midnight-blue glaze, seen from above at a slant so its thick oval rim and dry interior are both visible. The bowl nearly fills the frame against a matte rust-brown surface, with a little breathing room around the rim. Three thin, ivory mineral deposits follow the inside wall at distinct heights, each level around the bowl but broken in different places. The top ring is faint as chalk rubbed with a thumb; the middle ring catches the light in small crusty grains; the lowest is a narrow arc that fades before closing. Keep the broad floor of the bowl bare and dark blue. Soft sidelight brings out the worn glaze and crumbly edges without making the interior look wet. No pooled liquid, droplets, other objects, captions, or lettering.",
+      "motivation": "In The Dust at the End, the AI called the mark a swipe but did not say what made it or which way it went. I want to keep exploring traces but move from a single swipe to a set of marks at different heights. The bowl gives those marks a place to belong: they could be decoration, or they could be where the water stopped. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe at least one ring as a mark left by water, even if it does not say the water level changed.",
+      "coding_plan": "First check that the finished image shows an empty bowl, three rings at distinct heights on the inner wall, and no visible liquid. Give the independent AI only the image and the neutral question. Record separately whether it mentions rings, calls them decoration or residue, links them to water that was once there, or describes a change in water level. Calling them stripes without naming a source would leave the idea open; explicitly calling them painted decoration would offer another reading. One image and one reply cannot show which detail shaped the answer, what the AI noticed but left unsaid, or whether the reading would recur.",
+      "image": "perception/perception-20261218135217053.png",
+      "ai_response": "A close-up from above shows an empty dark blue ceramic bowl on a rust-brown textured surface. The bowl has a thick, slightly uneven rim, a mottled glaze, and several pale, irregular rings around the inside.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
