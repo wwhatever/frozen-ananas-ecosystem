@@ -3061,13 +3061,49 @@
     "id": "v21-20261220143819126-020749",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:38:19.127Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether the circles in “A Stripe in Pieces” look like holes because of their rims, because the stripe aligns across them, or both.",
+    "actions": [
+      {
+        "id": "v21-20261220143819126-020749-a1",
+        "action": "inspect",
+        "objective": "Find out whether the circles in “A Stripe in Pieces” look like holes because of their rims, because the stripe aligns across them, or both.",
+        "reason": "An aligned stripe can suggest a surface behind the paper, but the same alignment could be printed. Checking the rims separately will show whether the image offers a local cue to depth.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:38:26.473Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Pick one circle where a stripe fragment is visible and, if present, one without a stripe fragment. Locate each circle in the image. At its rim, describe any visible paper thickness, inner wall, or shadow; say which details are too faint to judge. Separately, trace the visible stripe fragments: could their edges be extended across the intervening paper as one band of consistent width and direction? Report the visible features before saying what they suggest.",
+          "asset_id": "perception-20261218071925461"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Circle with a stripe fragment:** The medium circle just above and right of the largest opening shows a yellow strip with mint green on both sides. A fine purplish cut edge is visible along the rim, and a dark crescent just inside the upper-left arc fades onto the surface below. The lower-right rim is much less shaded. The cut edge is too thin to separate a distinct inner wall from the shadow or to judge the paper’s thickness reliably.\n\n**Circle without a stripe fragment:** The small circle nearest the upper-right corner shows only mint green. It also has a dark crescent along the upper-left interior and a narrow rim, with little shadow at the lower right. Any separate inner wall is too faint to make out.\n\n**Stripe alignment:** The yellow–green boundaries rise from lower left to upper right. The medium opening shows two nearly parallel edges, and its upper-left edge roughly lines up with the boundary in the largest opening. But the boundary in the next smaller opening down-left is offset from that line. The exposed yellow at the bottom-left and top-right corners follows the same general diagonal, but its edges don’t both line up with the edges visible through the circles. The fragments suggest a common diagonal direction, but they don’t trace one straight band of consistent width across the covered areas.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCLL8dFwKP0XLnKp2baBuOMIgs6M",
+            "prompt_tokens": 3580,
+            "completion_tokens": 550,
+            "total_tokens": 4130
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:38:37.480Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCLF4SAFZj646iOlQHkR1D3b2HT3",
+        "prompt_tokens": 15639,
+        "completion_tokens": 254,
+        "total_tokens": 15893
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -3109,7 +3145,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:38:15.368Z",
+  "updated_at": "2026-12-20T14:38:37.511Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
