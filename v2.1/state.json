@@ -2906,7 +2906,7 @@
     "id": "v21-20261220143738780-129594",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:37:38.781Z",
-    "objective": "Find out whether “Glass Without a Rim” has a visible outline or whether the boundary is inferred from bends in the printed lines.",
+    "objective": "Check whether the apparent boundary of “Glass Without a Rim” leaves a visible mark between the blue lines.",
     "actions": [
       {
         "id": "v21-20261220143738780-129594-a1",
@@ -2961,6 +2961,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:37:58.642Z"
+      },
+      {
+        "id": "v21-20261220143738780-129594-a3",
+        "action": "inspect",
+        "objective": "Check whether the apparent boundary of “Glass Without a Rim” leaves a visible mark between the blue lines.",
+        "reason": "The first inspection found no distinct outline but noted faint wisps (v21-20261220143738780-129594-a1). The second described arcs crossing gaps while also reporting no separate stroke or change in paper tone (v21-20261220143738780-129594-a2). Checking individual gaps can distinguish a visible mark from a curve inferred across blank paper.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:38:04.995Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Look at two or three gaps between adjacent blue lines along the right side of the distorted region. Locate each gap by its position in the image. Between the two blue strokes, is there a visible mark or change in paper tone that you can trace without mentally connecting the bends? If so, describe its color and how far it extends across the gap. If the paper looks unmarked or the detail is too faint to judge, say which.",
+          "asset_id": "perception-20261218090359471"
+        },
+        "result": {
+          "status": "observed",
+          "text": "- **Upper-right shoulder, just below the first shallow bends:** A thin blue dash sits between two strokes. It runs mostly along the gap and stops short of both strokes.\n- **Just above that dash, between the two flatter blue strokes:** The paper looks evenly cream-colored. I don’t see a distinct mark crossing the gap.\n- **Lower on the right edge, between the two steeply curving strokes:** There’s a short, pale blue-gray smudge. It extends only partway across the gap and fades before reaching the neighboring stroke.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCKzNKRwcsy1nhJGUpFAeqt1gArq",
+            "prompt_tokens": 3578,
+            "completion_tokens": 188,
+            "total_tokens": 3766
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:38:09.362Z"
       }
     ],
     "decision_calls": [
@@ -2977,12 +3004,19 @@
         "prompt_tokens": 16251,
         "completion_tokens": 227,
         "total_tokens": 16478
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCKuYXMXSdMFvH8BgH5grE3Bx2g9",
+        "prompt_tokens": 16868,
+        "completion_tokens": 268,
+        "total_tokens": 17136
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 2,
-      "consults": 2,
+      "decisions": 3,
+      "consults": 3,
       "searches": 0,
       "images": 0
     },
@@ -3024,7 +3058,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:37:58.663Z",
+  "updated_at": "2026-12-20T14:38:09.384Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
