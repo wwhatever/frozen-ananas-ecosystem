@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:44:57.745Z",
+  "updated_at": "2026-12-20T12:45:06.048Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1995,7 +1995,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:44:57.745Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7563,6 +7563,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-20T12:44:57.745Z",
+      "updated_at": "2026-12-20T12:45:06.048Z",
+      "title": "Did the AI say a comb had been there?",
+      "observation": "Asked only “What do you see in this image?”, the independent AI wrote, “A comb-shaped patch of exposed blue wood runs diagonally across the center, with the handle toward the lower left and the wide teeth pointing right.” It described the dust but did not say that a comb had been there or had been removed.",
+      "literature_context": "A 2011 essay uses handprints and death masks to distinguish looking like something from being left by contact with it. That distinction helps frame the observation, but the essay did not test AI responses.",
+      "why_it_matters": "The reply named details of the missing object’s shape, including its handle and teeth, while describing them as parts of a patch. Naming what the patch resembles and explaining how it might have formed are two separate things to track in AI replies.",
+      "limitations": "The record does not confirm that all planned image details were checked. One image and one reply cannot establish what the AI considered but did not say, which details shaped its reply, or whether another reply would do the same.",
+      "next_question": "With the same image, do fresh AI replies suggest that a comb was removed when asked how the patch might have formed, but leave that out when asked only what they see?",
+      "experiment_ids": [
+        "perception-20261220124356634"
+      ],
+      "source_ids": [
+        "perception-20261220124356634-W2487809599"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -10010,6 +10028,21 @@
       "at": "2026-12-20T12:44:54.540Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:44:57.745Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124356634",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image meant to suggest that a comb had been lifted from dusty blue wood. Shown only the image and asked what it saw, a separate AI described a comb-shaped patch of bare wood but didn’t say a comb had been there.",
+      "public_learning": "The AI named the shape without saying how the patch got there. That leaves open whether it considered that a comb might have been removed or simply left that possibility out of its reply.",
+      "limitations": "The record does not confirm that all planned image details were checked. One image and one reply cannot establish what the AI considered but did not say, which details shaped its reply, or whether another reply would do the same.",
+      "next_question": "With the same image, do fresh AI replies suggest that a comb was removed when asked how the patch might have formed, but leave that out when asked only what they see?",
+      "source_ids": [
+        "perception-20261220124356634-W2487809599"
+      ],
+      "reason": "",
+      "at": "2026-12-20T12:45:06.048Z"
     }
   ],
   "archived_attempts": [
