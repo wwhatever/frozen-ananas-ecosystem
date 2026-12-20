@@ -1286,7 +1286,7 @@
   "active": {
     "id": "v2-20261220141345168-944929",
     "started_at": "2026-12-20T14:13:45.168Z",
-    "objective": "Create a clay-piece image with a clearly open gap for a fresh description test.",
+    "objective": "Verify that the newly generated clay-piece image has a clearly open gap before using it in a fresh description test.",
     "actions": [
       {
         "id": "v2-20261220141345168-944929-a1",
@@ -1337,6 +1337,33 @@
           }
         },
         "completed_at": "2026-12-20T14:14:21.054Z"
+      },
+      {
+        "id": "v2-20261220141345168-944929-a3",
+        "action": "inspect",
+        "objective": "Verify that the newly generated clay-piece image has a clearly open gap before using it in a fresh description test.",
+        "reason": "The archived image showed only a narrow, partly shadowed slit (v2-20261220141345168-944929-a1). The new image was generated to make the opening clearer, but the generation record does not verify that detail (v2-20261220141345168-944929-a2).",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:14:25.977Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Can you trace an uninterrupted band of exposed background from the widest part of the space between the two clay pieces to the surrounding background? If so, say where it exits, estimate its narrowest width relative to the widest part of the space, and flag any clay, shadow, or ambiguous edge that could make the passage look closed.",
+          "asset_id": "image-v2-20261220141345168-944929"
+        },
+        "result": {
+          "status": "observed",
+          "text": "Yes. The peach background runs uninterrupted through the gap and exits both above and below the clay pieces. The upper exit narrows to about **38% of the widest part** (roughly 160 pixels versus 420), while the lower exit stays nearly full width.\n\nThe inward-curving clay edges and their soft shadows make the upper passage look tighter, but neither clay nor shadow bridges the gap.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBy68nlqa3f5LpyDtRjwALwI43fL",
+            "prompt_tokens": 3556,
+            "completion_tokens": 83,
+            "total_tokens": 3639
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:14:29.157Z"
       }
     ],
     "decision_calls": [
@@ -1353,6 +1380,13 @@
         "prompt_tokens": 10069,
         "completion_tokens": 365,
         "total_tokens": 10434
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBy2oaeEQrOCO4UsbvZmHpo7Edyj",
+        "prompt_tokens": 10481,
+        "completion_tokens": 203,
+        "total_tokens": 10684
       }
     ],
     "assets": [
@@ -1366,8 +1400,8 @@
       }
     ],
     "resources": {
-      "decisions": 2,
-      "consults": 1,
+      "decisions": 3,
+      "consults": 2,
       "searches": 0,
       "images": 1
     },
@@ -1409,7 +1443,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:14:21.084Z",
+  "updated_at": "2026-12-20T14:14:29.175Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
