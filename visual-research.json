@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:43:28.489Z",
+  "updated_at": "2026-12-20T12:43:40.068Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1968,7 +1968,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:43:28.489Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5741,6 +5741,32 @@
       "relevance": "The finding makes geometry a useful lens for reading At the Lip: the slope and bead’s contact with the lip can suggest a direction, while the dish marks a possible destination. The recorded reply described the slope and the bowl below without saying the bead was about to move.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:42:24.868Z"
+    },
+    {
+      "id": "perception-20261220124242489-W2050074280",
+      "experiment_id": "perception-20261220124242489",
+      "work_id": "https://openalex.org/W2050074280",
+      "title": "The Copycat Solution to the Shadow Correspondence Problem",
+      "year": 2008,
+      "url": "https://doi.org/10.1068/p5588",
+      "observation": "In the artworks examined, depicted shadows could help locate objects even when the shadow geometry was physically implausible. The author describes cases where echoing the visible outline of an object helped link it to its shadow.",
+      "limitations": "The examples come from a small historical corpus. The abstract does not establish how much inaccuracy is tolerable or address a real shadow aligned with a painted object while its caster is hidden.",
+      "relevance": "FA’s composition poses a related association problem: the painted rim gives the fern’s shadow a visually plausible place to emerge, even though the pot does not cast it. The shared feature is the link between shadow and object, not the outline-copying technique.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:43:40.068Z"
+    },
+    {
+      "id": "perception-20261220124242489-W4235677027",
+      "experiment_id": "perception-20261220124242489",
+      "work_id": "https://openalex.org/W4235677027",
+      "title": "Cast Shadow Illusions",
+      "year": 2017,
+      "url": "https://doi.org/10.1093/acprof:oso/9780199794607.003.0020",
+      "observation": "Cast shadows can convey where objects are in depth. The abstract describes illusions in which those cues outweigh competing spatial information.",
+      "limitations": "The abstract discusses depth cues broadly; it does not report a test of whether a shadow and a painted shape can read as parts of one object.",
+      "relevance": "The installation leaves the flat wall visible while aligning the frond stems with the pot opening. The source offers a way to describe those competing cues without establishing that the alignment caused the unified reading.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:43:40.068Z"
     }
   ],
   "findings": [
@@ -9863,6 +9889,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-20T12:42:36.956Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:43:28.489Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124242489",
+      "query": "\"cast shadows\" (perception OR pictorial) (correspondence OR assignment OR \"shadow ownership\")",
+      "reason": "Research on how viewers link shadows to objects can contextualize why the fern reads as growing from the pot even when the shadow and paint are recognized separately. A follow-up artwork could place two painted pots beneath one fern shadow and use the stem’s alignment with one rim to suggest which pot it belongs to.",
+      "accepted": 2,
+      "at": "2026-12-20T12:43:40.068Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
