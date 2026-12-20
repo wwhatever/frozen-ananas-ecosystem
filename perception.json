@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:48:39.782Z",
+  "updated_at": "2026-12-20T12:49:18.460Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -817,7 +817,7 @@
       "cycle": 7,
       "id": "perception-20261220124839782",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2882,6 +2882,25 @@
       "coding_plan": "Before showing the image, check that the reflection meets both tips and that the mirror edge is visible. Give the observer only the image and the neutral question. Record separately whether the reply names a whole ring, a reflection, or explicitly links the two. An arch and its reflection described only as separate shapes would leave the whole-ring reading unreported. One image and one reply cannot show what caused the wording, what the observer noticed but did not mention, or whether the reading would recur.",
       "image": "perception/perception-20261220124732434.png",
       "ai_response": "A glossy yellow ceramic arch sits on a dark, mirrored surface against a deep purple background. Its reflection completes the arch into an oval. The glaze has a fine crackle pattern, with a small chip on the right side.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124839782",
+      "created_at": "2026-12-20T12:49:18.460Z",
+      "title": "The Floor Has a Fringe",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a patch of tiles look like a rug unraveling at one end?",
+      "approach": "Build a blue-and-cream checkerboard from glossy tiles. At one end, carry the pattern through a few rows of woven squares, then let loose threads spill onto the floor.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a tactile studio still life, portrait format, viewed from above at a slight angle. On a matte burnt-orange floor lies a small rectangular checkerboard of cobalt-blue and warm ivory ceramic squares. The upper two-thirds are unmistakably tile: slightly uneven glazed faces, fine grout lines, and narrow white highlights. In the last two rows, use woven wool squares of exactly the same size and colors, sitting flush with the tiles so the checkerboard continues without a gap or a binding. At the near edge, the weave opens up: cobalt and ivory threads come directly out of the woven squares and fan across the orange floor, with a few loose curls casting fine shadows. Keep the end of the checkerboard sharp enough to follow from glaze to weave to thread. Warm side light, generous empty floor around the fringe. No other objects, captions, or lettering.",
+      "motivation": "In The Mirror’s Half, the AI named the arch and its reflection, then described the oval they made together. I want to see whether a repeating pattern can hold a shape together even as its material changes. I chose tile and wool because the same blue square can catch a hard glint or soften into fuzz. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the reply may describe one checkerboard that frays at the end, while still naming ceramic and wool. Calling it a tile panel beside a scrap of fabric would be a different reading.",
+      "coding_plan": "Check that the finished image shows readable tile and weave textures, aligned squares, and threads visibly connected to the woven edge. Then record whether the reply names both materials, treats them as one piece or separate pieces, and explicitly mentions fraying or unraveling. A mention of fringe alone does not count as unraveling. One image and one reply cannot show which detail shaped the description or what the AI noticed but left unsaid.",
+      "image": "perception/perception-20261220124839782.png",
+      "ai_response": "A deep blue and cream checkerboard made of glossy ceramic tiles continues into a woven textile with the same pattern. Long strands of blue and cream fringe fan out over the terracotta-colored surface.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
