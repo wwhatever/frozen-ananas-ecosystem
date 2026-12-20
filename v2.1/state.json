@@ -5030,137 +5030,165 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:47:58.868Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144804182-370967",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:48:04.182Z",
+      "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
+      "actions": [
+        {
+          "id": "v21-20261220144804182-370967-a1",
+          "action": "inspect",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
+          "reason": "A dent and a bump can look different because of shading inside their rims. Checking the interiors separately from the surrounding marks will show whether this image actually isolates the intended cue.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:48:13.562Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Label the two circles by position. First compare only their interiors and rims: do their size, color, and shading look alike, or is there a visible difference that could suggest depth on its own? Then describe the marks just outside each rim. Does either circle appear raised or recessed, and what specific visible cue supports that reading? Flag anything too subtle to judge by eye.",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Left circle and right circle:** Looking only at the two central gray circles and their edges, they appear the same size and color, with the same smooth gradient from light gray at the top to dark gray at the bottom. Neither edge has an obvious bevel or shadow that distinguishes it from the other. Any slight differences are too subtle to judge by eye.\n\n**Just outside the circles:** Each has a small gold peg to its right. The left peg’s long shadow extends **downward**, suggesting light from above; the right peg’s long shadow extends **upward**, suggesting light from below.\n\nThat reversal makes the **left circle look raised** and the **right circle look recessed**. The bright top of the gradient reads as a lit upper surface on the left, but as a lit inner wall on the right. The depth impression comes from the nearby shadows, not from a clear difference between the circles themselves.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCUoMsgKL0r7DtmdjujT7awFaRef",
+              "prompt_tokens": 3565,
+              "completion_tokens": 186,
+              "total_tokens": 3751
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:48:17.916Z"
+        },
+        {
+          "id": "v21-20261220144804182-370967-a2",
+          "action": "consult",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
+          "reason": "The first inspection found similar shading inside both circles but opposite shadow directions nearby (v21-20261220144804182-370967-a1). A fresh reading can check whether those cues stand out without being told what to look for.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:48:23.166Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Describe how each gray circle appears to sit relative to the surrounding surface. Identify each by position and point to the visible details that support your reading. If either circle’s depth is ambiguous, say so.",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The gray circles in both positions have gradations of shading, creating an illusion of depth against the surrounding surface. \n\n1. **Left Circle**: This circle appears to be concave, as if it’s a shallow indent or depression. The shading is darker at the bottom, with a lighter gradient toward the top, which typically indicates a concave shape when the light is perceived to be coming from above.\n\n2. **Right Circle**: This circle appears to be convex, like a dome or bump. The shading is lighter at the top and gets darker toward the bottom, suggesting that it’s raised relative to the surrounding surface since the light source is perceived as above the circle, highlighting the upper portion.\n\nThe golden pegs on the plates contribute to this perception by implying a light source from the top left, reinforcing the shading on both circles. These visual cues influence how each circle’s depth is interpreted relative to the surface.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCUxUTSisaof2ywIC4ey4EbxmBYm",
+              "prompt_tokens": 840,
+              "completion_tokens": 186,
+              "total_tokens": 1026
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:48:25.349Z"
+        },
+        {
+          "id": "v21-20261220144804182-370967-a3",
+          "action": "inspect",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
+          "reason": "The first inspection and the consultant both reported opposite depths but reversed which circle looked raised. They also disagreed about whether the pegs imply different lighting on the two sides (v21-20261220144804182-370967-a1, v21-20261220144804182-370967-a2). Tracing each shadow from its peg can check the disputed cue before interpreting the circles.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:48:31.890Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "For each gold peg, locate its base and trace any visible cast shadow from the base to its far end. Where is that end relative to the base in the image? If you cannot confidently connect a dark mark to the peg, say so. Do the two shadows support the same lighting direction or different ones? Then check whether the bright and dark portions inside each circle are consistent with a bump, a dent, or either under the lighting inferred for that side.",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "observed",
+            "text": "- **Left peg:** The base is where the gold cylinder meets the tray. From that contact point, the cast shadow runs almost straight down and fades out below the base. That points to light coming from the top of the image. The circle is bright at the top and dark at the bottom, consistent with a **bump** under that lighting.\n- **Right peg:** The base is again at the cylinder’s contact with the tray. The long dark strip emerges from behind the peg and runs almost straight up, with its far end above the base. The peg hides part of the shadow near the base, but the strip lines up with it. That points to light coming from the bottom of the image. The circle is still bright at the top and dark at the bottom, which is consistent with a **dent** under that lighting: the upper inner slope faces the light from below.\n\nThe shadows therefore indicate **opposite lighting directions**. The circles have nearly the same shading, but the peg shadows make that shading read as opposite shapes.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCV6FS55ZaQ9qL6EWt7prOL6AWFC",
+              "prompt_tokens": 3582,
+              "completion_tokens": 213,
+              "total_tokens": 3795
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:48:36.023Z"
+        },
+        {
+          "id": "v21-20261220144804182-370967-a4",
+          "action": "finish",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
+          "reason": "The inspections identified a plausible cue outside the rims, but the readings disagreed on which circle looked raised.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:48:42.526Z",
+          "request": {},
+          "result": {
+            "summary": "The peg shadows offer a plausible explanation for why the circles can look like a bump and a dent despite similar shading. Both inspections saw the circles as light at the top and dark at the bottom, but traced the left peg’s shadow downward and the right peg’s shadow upward. Under those opposite lighting directions, the same gradient is consistent with a bump on the left and a dent on the right (v21-20261220144804182-370967-a1, v21-20261220144804182-370967-a3). The consultant also described one bump and one dent, but assigned them to the opposite sides and reported a shared light direction (v21-20261220144804182-370967-a2).",
+            "limitations": "The circles were compared by eye, and no image variant removed or changed the shadows. The readings show that the shadows can support an opposite-depth interpretation, not that they caused it or reliably determine which circle looks raised.",
+            "next_question": "If only the peg shadows are swapped, do fresh model readings also swap which circle looks raised?"
+          },
+          "completed_at": "2026-12-20T14:48:42.526Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCUgDn9rEis5lrNXVojWLdTN0aYK",
+          "prompt_tokens": 16350,
+          "completion_tokens": 305,
+          "total_tokens": 16655
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCUudwsidqCG048ewqqHTc3ijr1R",
+          "prompt_tokens": 16873,
+          "completion_tokens": 176,
+          "total_tokens": 17049
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCV19ImhfqBXxKJ9qZndl2pTDMVe",
+          "prompt_tokens": 17359,
+          "completion_tokens": 271,
+          "total_tokens": 17630
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCVCduwJlgbHTDlHd6iePoYwaIiM",
+          "prompt_tokens": 17946,
+          "completion_tokens": 298,
+          "total_tokens": 18244
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The peg shadows offer a plausible explanation for why the circles can look like a bump and a dent despite similar shading. Both inspections saw the circles as light at the top and dark at the bottom, but traced the left peg’s shadow downward and the right peg’s shadow upward. Under those opposite lighting directions, the same gradient is consistent with a bump on the left and a dent on the right (v21-20261220144804182-370967-a1, v21-20261220144804182-370967-a3). The consultant also described one bump and one dent, but assigned them to the opposite sides and reported a shared light direction (v21-20261220144804182-370967-a2).",
+      "limitations": "The circles were compared by eye, and no image variant removed or changed the shadows. The readings show that the shadows can support an opposite-depth interpretation, not that they caused it or reliably determine which circle looks raised.",
+      "next_question": "If only the peg shadows are swapped, do fresh model readings also swap which circle looks raised?",
+      "completed_at": "2026-12-20T14:48:42.526Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144804182-370967",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:48:04.182Z",
-    "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
-    "actions": [
-      {
-        "id": "v21-20261220144804182-370967-a1",
-        "action": "inspect",
-        "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
-        "reason": "A dent and a bump can look different because of shading inside their rims. Checking the interiors separately from the surrounding marks will show whether this image actually isolates the intended cue.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:48:13.562Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Label the two circles by position. First compare only their interiors and rims: do their size, color, and shading look alike, or is there a visible difference that could suggest depth on its own? Then describe the marks just outside each rim. Does either circle appear raised or recessed, and what specific visible cue supports that reading? Flag anything too subtle to judge by eye.",
-          "asset_id": "perception-20261217220705761"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Left circle and right circle:** Looking only at the two central gray circles and their edges, they appear the same size and color, with the same smooth gradient from light gray at the top to dark gray at the bottom. Neither edge has an obvious bevel or shadow that distinguishes it from the other. Any slight differences are too subtle to judge by eye.\n\n**Just outside the circles:** Each has a small gold peg to its right. The left peg’s long shadow extends **downward**, suggesting light from above; the right peg’s long shadow extends **upward**, suggesting light from below.\n\nThat reversal makes the **left circle look raised** and the **right circle look recessed**. The bright top of the gradient reads as a lit upper surface on the left, but as a lit inner wall on the right. The depth impression comes from the nearby shadows, not from a clear difference between the circles themselves.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCUoMsgKL0r7DtmdjujT7awFaRef",
-            "prompt_tokens": 3565,
-            "completion_tokens": 186,
-            "total_tokens": 3751
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:48:17.916Z"
-      },
-      {
-        "id": "v21-20261220144804182-370967-a2",
-        "action": "consult",
-        "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
-        "reason": "The first inspection found similar shading inside both circles but opposite shadow directions nearby (v21-20261220144804182-370967-a1). A fresh reading can check whether those cues stand out without being told what to look for.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:48:23.166Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Describe how each gray circle appears to sit relative to the surrounding surface. Identify each by position and point to the visible details that support your reading. If either circle’s depth is ambiguous, say so.",
-          "asset_id": "perception-20261217220705761"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The gray circles in both positions have gradations of shading, creating an illusion of depth against the surrounding surface. \n\n1. **Left Circle**: This circle appears to be concave, as if it’s a shallow indent or depression. The shading is darker at the bottom, with a lighter gradient toward the top, which typically indicates a concave shape when the light is perceived to be coming from above.\n\n2. **Right Circle**: This circle appears to be convex, like a dome or bump. The shading is lighter at the top and gets darker toward the bottom, suggesting that it’s raised relative to the surrounding surface since the light source is perceived as above the circle, highlighting the upper portion.\n\nThe golden pegs on the plates contribute to this perception by implying a light source from the top left, reinforcing the shading on both circles. These visual cues influence how each circle’s depth is interpreted relative to the surface.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCUxUTSisaof2ywIC4ey4EbxmBYm",
-            "prompt_tokens": 840,
-            "completion_tokens": 186,
-            "total_tokens": 1026
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:48:25.349Z"
-      },
-      {
-        "id": "v21-20261220144804182-370967-a3",
-        "action": "inspect",
-        "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
-        "reason": "The first inspection and the consultant both reported opposite depths but reversed which circle looked raised. They also disagreed about whether the pegs imply different lighting on the two sides (v21-20261220144804182-370967-a1, v21-20261220144804182-370967-a2). Tracing each shadow from its peg can check the disputed cue before interpreting the circles.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:48:31.890Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "For each gold peg, locate its base and trace any visible cast shadow from the base to its far end. Where is that end relative to the base in the image? If you cannot confidently connect a dark mark to the peg, say so. Do the two shadows support the same lighting direction or different ones? Then check whether the bright and dark portions inside each circle are consistent with a bump, a dent, or either under the lighting inferred for that side.",
-          "asset_id": "perception-20261217220705761"
-        },
-        "result": {
-          "status": "observed",
-          "text": "- **Left peg:** The base is where the gold cylinder meets the tray. From that contact point, the cast shadow runs almost straight down and fades out below the base. That points to light coming from the top of the image. The circle is bright at the top and dark at the bottom, consistent with a **bump** under that lighting.\n- **Right peg:** The base is again at the cylinder’s contact with the tray. The long dark strip emerges from behind the peg and runs almost straight up, with its far end above the base. The peg hides part of the shadow near the base, but the strip lines up with it. That points to light coming from the bottom of the image. The circle is still bright at the top and dark at the bottom, which is consistent with a **dent** under that lighting: the upper inner slope faces the light from below.\n\nThe shadows therefore indicate **opposite lighting directions**. The circles have nearly the same shading, but the peg shadows make that shading read as opposite shapes.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCV6FS55ZaQ9qL6EWt7prOL6AWFC",
-            "prompt_tokens": 3582,
-            "completion_tokens": 213,
-            "total_tokens": 3795
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:48:36.023Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCUgDn9rEis5lrNXVojWLdTN0aYK",
-        "prompt_tokens": 16350,
-        "completion_tokens": 305,
-        "total_tokens": 16655
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCUudwsidqCG048ewqqHTc3ijr1R",
-        "prompt_tokens": 16873,
-        "completion_tokens": 176,
-        "total_tokens": 17049
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCV19ImhfqBXxKJ9qZndl2pTDMVe",
-        "prompt_tokens": 17359,
-        "completion_tokens": 271,
-        "total_tokens": 17630
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -5189,7 +5217,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:48:36.054Z",
+  "updated_at": "2026-12-20T14:48:42.587Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
