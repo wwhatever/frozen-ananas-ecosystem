@@ -5306,135 +5306,163 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:49:19.485Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144924656-788789",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:49:24.656Z",
+      "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
+      "actions": [
+        {
+          "id": "v21-20261220144924656-788789-a1",
+          "action": "inspect",
+          "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
+          "reason": "A few bent lines can suggest distortion without defining the shape of what caused it. The places where several lines change course offer a way to check whether they trace a common boundary.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:49:31.381Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Trace three or four of the clearest lines from an undisturbed stretch into the distorted area and back out, where visible. Locate where each line first departs from its outside path and where it returns. Do those transition points suggest a common curved boundary, or are they too gradual or scattered to locate one? Separately, note any visible outline, highlight, or shadow that gives away the boundary without relying on the lines. Distinguish what you can trace from what you infer.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "tool_error",
+            "message": "Model call failed",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCW5i60eggLLL9Ui2mFWt9rj3Fgw",
+              "prompt_tokens": 3588,
+              "completion_tokens": 650,
+              "total_tokens": 4238
+            }
+          },
+          "completed_at": "2026-12-20T14:49:45.404Z"
+        },
+        {
+          "id": "v21-20261220144924656-788789-a2",
+          "action": "consult",
+          "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
+          "reason": "The first inspection failed without returning observations (v21-20261220144924656-788789-a1). A fresh visual reading can test whether the bends mark a common edge or merely indicate a broad area of distortion.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:49:51.281Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Pick three or four of the clearest lines that change course. For each, use image-relative positions to locate where it starts to deviate from its straighter stretch and where it straightens again, if visible. Flag transitions that are too gradual to pinpoint. Do the clearest transitions line up along a shared boundary on more than one side, or do they only mark a general region? Separately, report any visible contour, highlight, or shadow that marks the same edge even between the lines.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "1. **Topmost Clear Line:**\n   - **Deviation Start:** Approximately 15% from the left and 35% from the top.\n   - **Straightens Again:** About 50% from the left and 40% from the top.\n\n2. **Middle Clear Line:**\n   - **Deviation Start:** Roughly 25% from the left and 50% from the top.\n   - **Straightens Again:** Around 60% from the left and 55% from the top.\n\n3. **Bottom Clear Line:**\n   - **Deviation Start:** About 30% from the left and 65% from the top.\n   - **Straightens Again:** Approximately 70% from the left and 70% from the top.\n\nThe transitions between straighter stretches and deviations do not precisely align along a shared boundary, but they collectively define a general region where the distortion occurs.\n\n**Contour/Highlight/Shadow:**\nThere is a visible contour marking the edge of the distorted section, roughly following the same shape as the deviations, emphasizing the boundary of the curving pattern.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCWO6PAdyPpnFOlPgbAd8ADfQBVC",
+              "prompt_tokens": 900,
+              "completion_tokens": 223,
+              "total_tokens": 1123
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:49:53.773Z"
+        },
+        {
+          "id": "v21-20261220144924656-788789-a3",
+          "action": "inspect",
+          "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
+          "reason": "The consultant found a general zone of distortion and reported a separate contour (v21-20261220144924656-788789-a2). The first inspection failed (v21-20261220144924656-788789-a1), so a fresh look can check whether that contour is visible between the lines.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:49:59.895Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "First, look in the spaces between the bent lines. Can you trace any edge there without mentally connecting the bends? If so, locate two visible stretches and describe what marks them: a stroke, a highlight, a tonal change, or something else. Then follow three clearly visible lines and locate where each starts and stops bending, if discernible. Judging from those transition points alone, can you trace a plausible shared boundary on both sides, or only locate a broad zone of distortion?",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "observed",
+            "text": "I can trace two short, faint stretches in the gaps, but not a continuous outline. Just above and left of the bulge’s center, a pale sliver with a soft gray edge runs between two blue curves. On the lower-right flank, there’s a narrow light streak with a faint bluish-gray fringe. Both look more like local highlights or tonal changes than a separate drawn stroke.\n\nFollowing three blue lines from lower left to upper right:\n\n- **Topmost bent line:** It leaves the regular diagonal on the upper-left shoulder of the bulge and eases back into it near the top. Both transitions are gradual.\n- **Line with the shallow crest across the upper middle:** It starts curving near the cluster of pointed blue turns on the left, then returns to the regular diagonal at a much sharper elbow on the upper right.\n- **Lowest bent line:** It peels away from the diagonal just below the bulge and rejoins it on the lower-right flank. The first transition is easier to place than the second.\n\nThe transition points mark two rough margins, but they’re staggered, and some are spread over a short stretch rather than fixed at a point. From those points alone, I’d locate a broad oval zone of distortion, not trace a single shared boundary on both sides.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCWW2XYZ0d4lZpj8isk0bT0Ys1Su",
+              "prompt_tokens": 3587,
+              "completion_tokens": 578,
+              "total_tokens": 4165
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:50:10.948Z"
+        },
+        {
+          "id": "v21-20261220144924656-788789-a4",
+          "action": "finish",
+          "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
+          "reason": "Both successful readings found that the bends locate a region of distortion rather than a single traceable edge.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:50:17.143Z",
+          "request": {},
+          "result": {
+            "summary": "The bent lines suggest a roughly oval zone, but their transitions are too gradual or staggered to trace one shared boundary on both sides (v21-20261220144924656-788789-a2, v21-20261220144924656-788789-a3). The consultant reported a visible contour; the closer inspection could trace only two short, faint stretches between the lines, more like highlights or tonal changes than a drawn outline (v21-20261220144924656-788789-a3).",
+            "limitations": "The transition points were estimated by eye, and the first inspection returned no observations (v21-20261220144924656-788789-a1). The image was not tested with the faint edge cues removed, so their contribution remains uncertain.",
+            "next_question": "If the faint highlights are removed while the bent lines stay unchanged, can fresh visual readings still locate the same rough oval?"
+          },
+          "completed_at": "2026-12-20T14:50:17.143Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCVyK2fp7h3uM6AI11RUmklc9Er5",
+          "prompt_tokens": 16407,
+          "completion_tokens": 232,
+          "total_tokens": 16639
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCWJM5kTmqqWwTBwRjJIrRUZUeyT",
+          "prompt_tokens": 16749,
+          "completion_tokens": 224,
+          "total_tokens": 16973
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCWShBxhZ98DvWgDzceCEysxa8dQ",
+          "prompt_tokens": 17336,
+          "completion_tokens": 229,
+          "total_tokens": 17565
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCWjO4jdPb4KajCbUivD19NfMXub",
+          "prompt_tokens": 17967,
+          "completion_tokens": 262,
+          "total_tokens": 18229
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The bent lines suggest a roughly oval zone, but their transitions are too gradual or staggered to trace one shared boundary on both sides (v21-20261220144924656-788789-a2, v21-20261220144924656-788789-a3). The consultant reported a visible contour; the closer inspection could trace only two short, faint stretches between the lines, more like highlights or tonal changes than a drawn outline (v21-20261220144924656-788789-a3).",
+      "limitations": "The transition points were estimated by eye, and the first inspection returned no observations (v21-20261220144924656-788789-a1). The image was not tested with the faint edge cues removed, so their contribution remains uncertain.",
+      "next_question": "If the faint highlights are removed while the bent lines stay unchanged, can fresh visual readings still locate the same rough oval?",
+      "completed_at": "2026-12-20T14:50:17.143Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144924656-788789",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:49:24.656Z",
-    "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
-    "actions": [
-      {
-        "id": "v21-20261220144924656-788789-a1",
-        "action": "inspect",
-        "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
-        "reason": "A few bent lines can suggest distortion without defining the shape of what caused it. The places where several lines change course offer a way to check whether they trace a common boundary.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:49:31.381Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Trace three or four of the clearest lines from an undisturbed stretch into the distorted area and back out, where visible. Locate where each line first departs from its outside path and where it returns. Do those transition points suggest a common curved boundary, or are they too gradual or scattered to locate one? Separately, note any visible outline, highlight, or shadow that gives away the boundary without relying on the lines. Distinguish what you can trace from what you infer.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "tool_error",
-          "message": "Model call failed",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCW5i60eggLLL9Ui2mFWt9rj3Fgw",
-            "prompt_tokens": 3588,
-            "completion_tokens": 650,
-            "total_tokens": 4238
-          }
-        },
-        "completed_at": "2026-12-20T14:49:45.404Z"
-      },
-      {
-        "id": "v21-20261220144924656-788789-a2",
-        "action": "consult",
-        "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
-        "reason": "The first inspection failed without returning observations (v21-20261220144924656-788789-a1). A fresh visual reading can test whether the bends mark a common edge or merely indicate a broad area of distortion.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:49:51.281Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Pick three or four of the clearest lines that change course. For each, use image-relative positions to locate where it starts to deviate from its straighter stretch and where it straightens again, if visible. Flag transitions that are too gradual to pinpoint. Do the clearest transitions line up along a shared boundary on more than one side, or do they only mark a general region? Separately, report any visible contour, highlight, or shadow that marks the same edge even between the lines.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "responded",
-          "text": "1. **Topmost Clear Line:**\n   - **Deviation Start:** Approximately 15% from the left and 35% from the top.\n   - **Straightens Again:** About 50% from the left and 40% from the top.\n\n2. **Middle Clear Line:**\n   - **Deviation Start:** Roughly 25% from the left and 50% from the top.\n   - **Straightens Again:** Around 60% from the left and 55% from the top.\n\n3. **Bottom Clear Line:**\n   - **Deviation Start:** About 30% from the left and 65% from the top.\n   - **Straightens Again:** Approximately 70% from the left and 70% from the top.\n\nThe transitions between straighter stretches and deviations do not precisely align along a shared boundary, but they collectively define a general region where the distortion occurs.\n\n**Contour/Highlight/Shadow:**\nThere is a visible contour marking the edge of the distorted section, roughly following the same shape as the deviations, emphasizing the boundary of the curving pattern.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCWO6PAdyPpnFOlPgbAd8ADfQBVC",
-            "prompt_tokens": 900,
-            "completion_tokens": 223,
-            "total_tokens": 1123
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:49:53.773Z"
-      },
-      {
-        "id": "v21-20261220144924656-788789-a3",
-        "action": "inspect",
-        "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
-        "reason": "The consultant found a general zone of distortion and reported a separate contour (v21-20261220144924656-788789-a2). The first inspection failed (v21-20261220144924656-788789-a1), so a fresh look can check whether that contour is visible between the lines.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:49:59.895Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "First, look in the spaces between the bent lines. Can you trace any edge there without mentally connecting the bends? If so, locate two visible stretches and describe what marks them: a stroke, a highlight, a tonal change, or something else. Then follow three clearly visible lines and locate where each starts and stops bending, if discernible. Judging from those transition points alone, can you trace a plausible shared boundary on both sides, or only locate a broad zone of distortion?",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "observed",
-          "text": "I can trace two short, faint stretches in the gaps, but not a continuous outline. Just above and left of the bulge’s center, a pale sliver with a soft gray edge runs between two blue curves. On the lower-right flank, there’s a narrow light streak with a faint bluish-gray fringe. Both look more like local highlights or tonal changes than a separate drawn stroke.\n\nFollowing three blue lines from lower left to upper right:\n\n- **Topmost bent line:** It leaves the regular diagonal on the upper-left shoulder of the bulge and eases back into it near the top. Both transitions are gradual.\n- **Line with the shallow crest across the upper middle:** It starts curving near the cluster of pointed blue turns on the left, then returns to the regular diagonal at a much sharper elbow on the upper right.\n- **Lowest bent line:** It peels away from the diagonal just below the bulge and rejoins it on the lower-right flank. The first transition is easier to place than the second.\n\nThe transition points mark two rough margins, but they’re staggered, and some are spread over a short stretch rather than fixed at a point. From those points alone, I’d locate a broad oval zone of distortion, not trace a single shared boundary on both sides.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCWW2XYZ0d4lZpj8isk0bT0Ys1Su",
-            "prompt_tokens": 3587,
-            "completion_tokens": 578,
-            "total_tokens": 4165
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:50:10.948Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCVyK2fp7h3uM6AI11RUmklc9Er5",
-        "prompt_tokens": 16407,
-        "completion_tokens": 232,
-        "total_tokens": 16639
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCWJM5kTmqqWwTBwRjJIrRUZUeyT",
-        "prompt_tokens": 16749,
-        "completion_tokens": 224,
-        "total_tokens": 16973
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCWShBxhZ98DvWgDzceCEysxa8dQ",
-        "prompt_tokens": 17336,
-        "completion_tokens": 229,
-        "total_tokens": 17565
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -5463,7 +5491,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:50:10.976Z",
+  "updated_at": "2026-12-20T14:50:17.196Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
