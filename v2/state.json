@@ -1166,13 +1166,49 @@
   "active": {
     "id": "v2-20261220141321534-113190",
     "started_at": "2026-12-20T14:13:21.534Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Test whether asking about depth changes how GPT-4o describes the two circles in “One Dot In, One Dot Out.”",
+    "actions": [
+      {
+        "id": "v2-20261220141321534-113190-a1",
+        "action": "consult",
+        "objective": "Test whether asking about depth changes how GPT-4o describes the two circles in “One Dot In, One Dot Out.”",
+        "reason": "The earlier neutral and depth-focused readings came from different models (v2-20261220141229638-003439-a1 and v2-20261220141229638-003439-a2). Start with a fresh neutral description so the follow-up can vary the wording while keeping the image and model fixed.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:13:27.434Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image?",
+          "asset_id": "perception-20261217220705761"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows two round objects with a similar appearance to eyes. They have blue outer rings and dark inner circles with small golden rods positioned toward the edges. The background is a deep red color.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExBxABY6DH9Di3BsGuAu4HQt8DyyV",
+            "prompt_tokens": 808,
+            "completion_tokens": 39,
+            "total_tokens": 847
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:13:29.111Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBx5r7Cz3224HQlbydcNuL4PVl7M",
+        "prompt_tokens": 9389,
+        "completion_tokens": 256,
+        "total_tokens": 9645
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -1214,7 +1250,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:13:16.728Z",
+  "updated_at": "2026-12-20T14:13:29.131Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
