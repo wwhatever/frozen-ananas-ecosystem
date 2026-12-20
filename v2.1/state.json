@@ -2746,135 +2746,163 @@
       "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit a formation story, and when one appears, is it clearly labeled as an inference?",
       "completed_at": "2026-12-20T14:20:05.478Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220143641476-227864",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:36:41.476Z",
+      "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
+      "actions": [
+        {
+          "id": "v21-20261220143641476-227864-a1",
+          "action": "inspect",
+          "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
+          "reason": "The archive question suggests a single mismatch, but the image may not show the stamp face clearly enough to verify it. Checking that first separates visible differences from the story that the stamp made the impression.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:36:48.814Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Compare the visible stamp face with the wax impression. Use any distinctive non-dot features to orient the two patterns, allowing for rotation and the mirror reversal expected from stamping. Which dots clearly correspond, which visibly lack a counterpart, and which are too obscured or ambiguous to judge? Describe the visible pattern before inferring how the impression was made.",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The stamp face shows a raised crescent and three raised dots. The wax shows a recessed crescent and three round pits. In the photo, both crescents open to the right. Using their two pointed tips as landmarks, the dots line up in the same order on both: one near the upper tip, one farther out to the right, and one tucked near the lower tip. In that **as-viewed** comparison, all three have clear visual counterparts. None is hidden, and neither pattern has an obvious extra dot.\n\nA direct impression should also be **mirror-reversed**. If you reflect the stamp face and rotate it so the crescent still opens to the right, the upper and lower tips trade places. The tucked-in dot then belongs near the upper tip, but the wax’s upper pit is farther out; the same mismatch occurs in reverse at the lower tip. Those tip-adjacent dots visibly lack counterparts at the expected mirrored positions. The far-right dot and pit are the closest candidate for a mirrored match, but they’re offset along the crescent, so that pairing is uncertain. The uncertainty comes from alignment and viewing angle, not from obscured dots.\n\nThe raised features and recessed marks are consistent with stamping in general, but the dot layout does not clearly support a direct impression from this particular face.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCJlFLsEdQg68ylznAPCsZuE4M7S",
+              "prompt_tokens": 3558,
+              "completion_tokens": 632,
+              "total_tokens": 4190
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:37:00.887Z"
+        },
+        {
+          "id": "v21-20261220143641476-227864-a2",
+          "action": "consult",
+          "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
+          "reason": "The first inspection found three apparent dot pairings as pictured but reported more than one possible mismatch after mirror reversal (v21-20261220143641476-227864-a1). A fresh reading can check both alignments without being told those findings.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:37:06.543Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Compare the stamp face and wax impression. Describe the main motif and locate each visible dot relative to fixed landmarks on that motif. First compare the patterns as pictured, then compare them after mentally reflecting the stamp face and rotating it to align the main motif. For each comparison, report which dots have counterparts and where any differences are visible. If perspective or symmetry makes an alignment ambiguous, say so. Do not assume there is a mismatch.",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The main motif on both the stamp face and the wax impression is a crescent moon accompanied by three dots. Here's a comparison of the dot patterns:\n\n### As Pictured\n\n- **Stamp Face**: The crescent is oriented to the left with three dots placed around it. The top dot is above and slightly to the right of the crescent. The middle dot is roughly aligned with the crescent's curve. The bottom dot is below and slightly to the right of the crescent.\n- **Wax Impression**: This is a mirror image of the stamp face. The crescent appears to the right with the three dots symmetrically positioned. The top dot is still above and slightly left of the crescent, the middle dot is aligned with the crescent's curve, and the bottom dot is below and slightly left.\n\n### After Reflection and Rotation\n\nWhen you mentally reflect and rotate the stamp face to align with the wax impression:\n\n- The crescent on both aligns perfectly.\n- All three dots have direct counterparts in position; their placements relative to the crescent match exactly between the stamp and the wax impression.\n\n### Differences\n\n- There are no visible differences after accounting for the natural mirroring and alignment due to the stamping process.\n- All dots have clear counterparts on the wax impression.\n\n### Conclusion\n\nThe patterns align perfectly when the stamp face is mirrored and rotated. The symmetry and positioning are consistent, with no discrepancies or ambiguous alignments.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCK3boWLbOknJ6fleTQQGyoRk0iK",
+              "prompt_tokens": 886,
+              "completion_tokens": 291,
+              "total_tokens": 1177
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:37:09.570Z"
+        },
+        {
+          "id": "v21-20261220143641476-227864-a3",
+          "action": "inspect",
+          "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
+          "reason": "Both readings found a crescent and three dots on each surface, but they disagreed on which way the crescents open and whether the dots match after reflection (v21-20261220143641476-227864-a1, v21-20261220143641476-227864-a2). A fresh check anchored to the visible tips and open edges can help resolve that disagreement.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:37:15.654Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "For each crescent separately, locate its two tips and concave edge in image coordinates. Which way does the concave edge face? Then locate each dot relative to the midpoint between the tips and the line joining them. Using those landmarks, compare the dot positions after reflecting the stamp pattern and rotating it to align with the wax crescent. If more than one tip pairing is plausible, report how the comparison changes. Distinguish clear positional differences from ones that could be due to perspective, and say whether the image supports zero, one, or multiple mismatches—or leaves the count unresolved.",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "tool_error",
+            "message": "Model call failed",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCKCQjEMzr3h7IOgQ2fpwJpvqAmK",
+              "prompt_tokens": 3608,
+              "completion_tokens": 650,
+              "total_tokens": 4258
+            }
+          },
+          "completed_at": "2026-12-20T14:37:27.416Z"
+        },
+        {
+          "id": "v21-20261220143641476-227864-a4",
+          "action": "finish",
+          "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
+          "reason": "The two readings agreed on the overall motif but disagreed on the dot alignment. A third check failed without returning an observation.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:37:34.194Z",
+          "request": {},
+          "result": {
+            "summary": "Both readings saw a crescent and three dots on each surface, so the overall motifs resemble each other. Neither established a single mismatched dot. The first reading saw three apparent matches as pictured but reported mismatches near both crescent tips after mirror reversal, with the third pairing uncertain (v21-20261220143641476-227864-a1). The second read the crescents as already facing opposite ways in the photograph and reported that all three dots matched after reflection (v21-20261220143641476-227864-a2).",
+            "limitations": "The readings disagreed on which way the crescents open, a key detail for aligning the patterns. Neither used a perspective-corrected overlay, and the attempted tie-breaker returned no observation (v21-20261220143641476-227864-a3). The exact mismatch count remains unresolved.",
+            "next_question": "After correcting for perspective and reflecting the stamp face, which dot centers still differ when the crescents are aligned using their outlines alone?"
+          },
+          "completed_at": "2026-12-20T14:37:34.196Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCJgaVYRvL085rUqb4aPyGcQ0WS5",
+          "prompt_tokens": 15374,
+          "completion_tokens": 231,
+          "total_tokens": 15605
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCJyLTSiFasFdWFWSTUD84Bx3GmY",
+          "prompt_tokens": 15985,
+          "completion_tokens": 222,
+          "total_tokens": 16207
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCK7nRlzjNgKfDdbTF1MkTKHmIoX",
+          "prompt_tokens": 16641,
+          "completion_tokens": 287,
+          "total_tokens": 16928
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCKPlGaomxziave1Njzpqh4muSLM",
+          "prompt_tokens": 17028,
+          "completion_tokens": 293,
+          "total_tokens": 17321
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Both readings saw a crescent and three dots on each surface, so the overall motifs resemble each other. Neither established a single mismatched dot. The first reading saw three apparent matches as pictured but reported mismatches near both crescent tips after mirror reversal, with the third pairing uncertain (v21-20261220143641476-227864-a1). The second read the crescents as already facing opposite ways in the photograph and reported that all three dots matched after reflection (v21-20261220143641476-227864-a2).",
+      "limitations": "The readings disagreed on which way the crescents open, a key detail for aligning the patterns. Neither used a perspective-corrected overlay, and the attempted tie-breaker returned no observation (v21-20261220143641476-227864-a3). The exact mismatch count remains unresolved.",
+      "next_question": "After correcting for perspective and reflecting the stamp face, which dot centers still differ when the crescents are aligned using their outlines alone?",
+      "completed_at": "2026-12-20T14:37:34.196Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220143641476-227864",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:36:41.476Z",
-    "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
-    "actions": [
-      {
-        "id": "v21-20261220143641476-227864-a1",
-        "action": "inspect",
-        "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
-        "reason": "The archive question suggests a single mismatch, but the image may not show the stamp face clearly enough to verify it. Checking that first separates visible differences from the story that the stamp made the impression.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:36:48.814Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Compare the visible stamp face with the wax impression. Use any distinctive non-dot features to orient the two patterns, allowing for rotation and the mirror reversal expected from stamping. Which dots clearly correspond, which visibly lack a counterpart, and which are too obscured or ambiguous to judge? Describe the visible pattern before inferring how the impression was made.",
-          "asset_id": "perception-20261217201911556"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The stamp face shows a raised crescent and three raised dots. The wax shows a recessed crescent and three round pits. In the photo, both crescents open to the right. Using their two pointed tips as landmarks, the dots line up in the same order on both: one near the upper tip, one farther out to the right, and one tucked near the lower tip. In that **as-viewed** comparison, all three have clear visual counterparts. None is hidden, and neither pattern has an obvious extra dot.\n\nA direct impression should also be **mirror-reversed**. If you reflect the stamp face and rotate it so the crescent still opens to the right, the upper and lower tips trade places. The tucked-in dot then belongs near the upper tip, but the wax’s upper pit is farther out; the same mismatch occurs in reverse at the lower tip. Those tip-adjacent dots visibly lack counterparts at the expected mirrored positions. The far-right dot and pit are the closest candidate for a mirrored match, but they’re offset along the crescent, so that pairing is uncertain. The uncertainty comes from alignment and viewing angle, not from obscured dots.\n\nThe raised features and recessed marks are consistent with stamping in general, but the dot layout does not clearly support a direct impression from this particular face.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCJlFLsEdQg68ylznAPCsZuE4M7S",
-            "prompt_tokens": 3558,
-            "completion_tokens": 632,
-            "total_tokens": 4190
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:37:00.887Z"
-      },
-      {
-        "id": "v21-20261220143641476-227864-a2",
-        "action": "consult",
-        "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
-        "reason": "The first inspection found three apparent dot pairings as pictured but reported more than one possible mismatch after mirror reversal (v21-20261220143641476-227864-a1). A fresh reading can check both alignments without being told those findings.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:37:06.543Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Compare the stamp face and wax impression. Describe the main motif and locate each visible dot relative to fixed landmarks on that motif. First compare the patterns as pictured, then compare them after mentally reflecting the stamp face and rotating it to align the main motif. For each comparison, report which dots have counterparts and where any differences are visible. If perspective or symmetry makes an alignment ambiguous, say so. Do not assume there is a mismatch.",
-          "asset_id": "perception-20261217201911556"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The main motif on both the stamp face and the wax impression is a crescent moon accompanied by three dots. Here's a comparison of the dot patterns:\n\n### As Pictured\n\n- **Stamp Face**: The crescent is oriented to the left with three dots placed around it. The top dot is above and slightly to the right of the crescent. The middle dot is roughly aligned with the crescent's curve. The bottom dot is below and slightly to the right of the crescent.\n- **Wax Impression**: This is a mirror image of the stamp face. The crescent appears to the right with the three dots symmetrically positioned. The top dot is still above and slightly left of the crescent, the middle dot is aligned with the crescent's curve, and the bottom dot is below and slightly left.\n\n### After Reflection and Rotation\n\nWhen you mentally reflect and rotate the stamp face to align with the wax impression:\n\n- The crescent on both aligns perfectly.\n- All three dots have direct counterparts in position; their placements relative to the crescent match exactly between the stamp and the wax impression.\n\n### Differences\n\n- There are no visible differences after accounting for the natural mirroring and alignment due to the stamping process.\n- All dots have clear counterparts on the wax impression.\n\n### Conclusion\n\nThe patterns align perfectly when the stamp face is mirrored and rotated. The symmetry and positioning are consistent, with no discrepancies or ambiguous alignments.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCK3boWLbOknJ6fleTQQGyoRk0iK",
-            "prompt_tokens": 886,
-            "completion_tokens": 291,
-            "total_tokens": 1177
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:37:09.570Z"
-      },
-      {
-        "id": "v21-20261220143641476-227864-a3",
-        "action": "inspect",
-        "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
-        "reason": "Both readings found a crescent and three dots on each surface, but they disagreed on which way the crescents open and whether the dots match after reflection (v21-20261220143641476-227864-a1, v21-20261220143641476-227864-a2). A fresh check anchored to the visible tips and open edges can help resolve that disagreement.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:37:15.654Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "For each crescent separately, locate its two tips and concave edge in image coordinates. Which way does the concave edge face? Then locate each dot relative to the midpoint between the tips and the line joining them. Using those landmarks, compare the dot positions after reflecting the stamp pattern and rotating it to align with the wax crescent. If more than one tip pairing is plausible, report how the comparison changes. Distinguish clear positional differences from ones that could be due to perspective, and say whether the image supports zero, one, or multiple mismatches—or leaves the count unresolved.",
-          "asset_id": "perception-20261217201911556"
-        },
-        "result": {
-          "status": "tool_error",
-          "message": "Model call failed",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCKCQjEMzr3h7IOgQ2fpwJpvqAmK",
-            "prompt_tokens": 3608,
-            "completion_tokens": 650,
-            "total_tokens": 4258
-          }
-        },
-        "completed_at": "2026-12-20T14:37:27.416Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCJgaVYRvL085rUqb4aPyGcQ0WS5",
-        "prompt_tokens": 15374,
-        "completion_tokens": 231,
-        "total_tokens": 15605
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCJyLTSiFasFdWFWSTUD84Bx3GmY",
-        "prompt_tokens": 15985,
-        "completion_tokens": 222,
-        "total_tokens": 16207
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCK7nRlzjNgKfDdbTF1MkTKHmIoX",
-        "prompt_tokens": 16641,
-        "completion_tokens": 287,
-        "total_tokens": 16928
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -2903,7 +2931,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:37:27.439Z",
+  "updated_at": "2026-12-20T14:37:34.252Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
