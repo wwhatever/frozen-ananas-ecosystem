@@ -1286,7 +1286,7 @@
   "active": {
     "id": "v2-20261220141345168-944929",
     "started_at": "2026-12-20T14:13:45.168Z",
-    "objective": "Verify that the newly generated clay-piece image has a clearly open gap before using it in a fresh description test.",
+    "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
     "actions": [
       {
         "id": "v2-20261220141345168-944929-a1",
@@ -1364,6 +1364,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:14:29.157Z"
+      },
+      {
+        "id": "v2-20261220141345168-944929-a4",
+        "action": "consult",
+        "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
+        "reason": "The inspection found uninterrupted peach background through both ends of the gap (v2-20261220141345168-944929-a3). A neutral question lets the consultant describe the space without being told to look for it.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:14:33.229Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image?",
+          "asset_id": "image-v2-20261220141345168-944929"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows two black, irregularly shaped slabs positioned on a light peach background. These slabs are standing upright and appear to have rough edges and textures.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExByDXPwRzcF7OvlrKV4biRoIirx4",
+            "prompt_tokens": 808,
+            "completion_tokens": 31,
+            "total_tokens": 839
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:14:34.676Z"
       }
     ],
     "decision_calls": [
@@ -1387,6 +1414,13 @@
         "prompt_tokens": 10481,
         "completion_tokens": 203,
         "total_tokens": 10684
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExByAQLdumqqFB4GKJs868uOhrBEH",
+        "prompt_tokens": 10906,
+        "completion_tokens": 137,
+        "total_tokens": 11043
       }
     ],
     "assets": [
@@ -1400,8 +1434,8 @@
       }
     ],
     "resources": {
-      "decisions": 3,
-      "consults": 2,
+      "decisions": 4,
+      "consults": 3,
       "searches": 0,
       "images": 1
     },
@@ -1443,7 +1477,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:14:29.175Z",
+  "updated_at": "2026-12-20T14:14:34.691Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
