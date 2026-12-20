@@ -4882,13 +4882,49 @@
     "id": "v21-20261220144710547-321610",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:47:10.547Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
+    "actions": [
+      {
+        "id": "v21-20261220144710547-321610-a1",
+        "action": "inspect",
+        "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
+        "reason": "The archive question proposes a single mismatch. Comparing the pattern landmarks first can help distinguish an unmatched dot from a difference in orientation or a broader misfit.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:47:17.507Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Describe the visible pattern on the stamp face and the pattern in the wax separately. Use distinctive marks and their neighbors to find the best alignment, allowing for rotation and mirror reversal. Once aligned, which dots have clear counterparts, which appear unmatched or displaced, and which are too faint or obscured to judge? Does the visible evidence support exactly one mismatch, a broader mismatch, or no reliable comparison?",
+          "asset_id": "perception-20261217201911556"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Stamp face:** A raised crescent opens to the right. Three raised dots form a loose triangle: one beside the upper tip, one farther right around mid-height, and one back toward the lower tip.\n\n**Wax:** A recessed crescent also opens to the right as pictured. Three clear round pits follow the same pattern: one near the upper tip, one farthest right, and one near the lower tip.\n\n**Best alignment:** Lining up the crescent tips and checking the order of the neighboring dots gives the best fit with a small rotation and no mirror reversal. The far-right and lower dots have clear counterparts. The upper dot also has a recognizable counterpart, but the wax pit sits noticeably closer to the upper crescent tip than the raised dot does. No dot is clearly extra, missing, or too faint or obscured to judge.\n\nThe photo supports **one apparent positional mismatch**, not a broader mismatch. The viewing angles differ, though, so it doesn’t establish that exactly one dot is physically misplaced.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCTu4cVyV4K6K4B8EFu0RWd2WSyV",
+            "prompt_tokens": 3569,
+            "completion_tokens": 568,
+            "total_tokens": 4137
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:47:28.218Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCTpoeKxTNCvuiXH6yhnqGzGPyb9",
+        "prompt_tokens": 16269,
+        "completion_tokens": 211,
+        "total_tokens": 16480
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -4930,7 +4966,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:47:04.524Z",
+  "updated_at": "2026-12-20T14:47:28.246Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
