@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:44:42.740Z",
+  "updated_at": "2026-12-20T12:44:54.540Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1986,7 +1986,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:44:42.740Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5785,6 +5785,45 @@
       "relevance": "The installation leaves the flat wall visible while aligning the frond stems with the pot opening. The source offers a way to describe those competing cues without establishing that the alignment caused the unified reading.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:43:40.068Z"
+    },
+    {
+      "id": "perception-20261220124356634-W2487809599",
+      "experiment_id": "perception-20261220124356634",
+      "work_id": "https://openalex.org/W2487809599",
+      "title": "The iconic indexicality of photography",
+      "year": 2011,
+      "url": "https://doi.org/10.1075/ill.10.20sad",
+      "observation": "The essay distinguishes resemblance from a causal connection and discusses handprints and death masks as examples of forms that retain a likeness after contact has ended.",
+      "limitations": "The abstract presents a theoretical account, not a test of when a recognizable outline prompts an inference about prior contact.",
+      "relevance": "This distinction maps onto FA’s coding: the reply identified a comb-shaped patch but did not explicitly say that a comb had been there or was removed.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:44:54.540Z"
+    },
+    {
+      "id": "perception-20261220124356634-W1972269984",
+      "experiment_id": "perception-20261220124356634",
+      "work_id": "https://openalex.org/W1972269984",
+      "title": "Casts, Imprints, and the Deathliness of Things: Artifacts at the Edge",
+      "year": 2014,
+      "url": "https://doi.org/10.1080/00043079.2014.899146",
+      "observation": "The essay considers how a cast made from a negative mold can give material form to an absence.",
+      "limitations": "The abstract concerns three-dimensional casts of faces and other body parts, not flat dust patterns, and does not establish which visual cues communicate absence.",
+      "relevance": "It offers a material analogy for the composition: the dust and exposed wood define the form of an object that is not shown.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:44:54.540Z"
+    },
+    {
+      "id": "perception-20261220124356634-W636274917",
+      "experiment_id": "perception-20261220124356634",
+      "work_id": "https://openalex.org/W636274917",
+      "title": "Photography and the paradigm of the trace",
+      "year": 2013,
+      "url": "https://openalex.org/W636274917",
+      "observation": "The thesis links the interpretation of physical traces to the passage of time and explores the idea of the trace through photographic theory and art practice.",
+      "limitations": "The abstract describes a thesis and accompanying photobook, not a study of whether a depicted trace communicates how recently an object was removed.",
+      "relevance": "It frames a distinction central to FA’s question: recognizing a shape, inferring that its source was once present, and inferring that it was removed recently are separate readings.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:44:54.540Z"
     }
   ],
   "findings": [
@@ -9951,6 +9990,17 @@
       ],
       "reason": "",
       "at": "2026-12-20T12:43:51.424Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:44:42.740Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124356634",
+      "query": "\"indexicality\" (imprint OR trace) (photography OR \"visual semiotics\")",
+      "reason": "Research on indexical traces can help distinguish a shape that resembles a comb from a mark that suggests a comb was once there. The recorded description named the shape but did not mention removal. A follow-up composition could add a small ridge of displaced dust along one edge to suggest physical contact without showing the comb.",
+      "accepted": 3,
+      "at": "2026-12-20T12:44:54.540Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
