@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "phase_id": "fa-phase-2",
+  "protocol_version": "2.1-procedure-memory",
+  "baseline_checkpoint": {
+    "source_sha": "5914875f992215045bd41085d4b063b7b668b1cd",
+    "evaluation_sha": "0b0abe175fd3596fa835efc107e56bebc67a7bea",
+    "key": "checkpoint-20",
+    "count": 20
+  },
+  "checkpoints": []
+}
