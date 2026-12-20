@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:42:13.172Z",
+  "updated_at": "2026-12-20T12:42:24.868Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1950,7 +1950,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:42:13.172Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5710,6 +5710,19 @@
       "relevance": "It gives a reason to keep motion words out of the viewing prompt when the aim is to see whether turning is mentioned without a verbal cue.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-18T21:23:00.495Z"
+    },
+    {
+      "id": "perception-20261220124127341-W4391026955",
+      "experiment_id": "perception-20261220124127341",
+      "work_id": "https://openalex.org/W4391026955",
+      "title": "Object geometry serves humans’ intuitive physics of stability",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41598-024-51677-5",
+      "observation": "In tasks that explicitly asked which way a tilted object would fall, object geometry—particularly the geometric centroid—helped account for judgments of falling direction.",
+      "limitations": "The study examined prompted judgments about tilted objects, not whether an open-ended description of a still life would spontaneously anticipate motion. It did not test a bead at a lip or a receiving dish.",
+      "relevance": "The finding makes geometry a useful lens for reading At the Lip: the slope and bead’s contact with the lip can suggest a direction, while the dish marks a possible destination. The recorded reply described the slope and the bowl below without saying the bead was about to move.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:42:24.868Z"
     }
   ],
   "findings": [
@@ -9792,6 +9805,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-18T21:23:13.590Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:42:13.172Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124127341",
+      "query": "(\"perceived stability\" OR \"intuitive physics\") (\"static scenes\" OR \"static images\") (gravity OR support OR falling)",
+      "reason": "Research on how viewers judge stability in still scenes can inform a new composition: vary how far the bead projects past the lip while keeping its contact with the brass visible and the dish fixed below. The description noted the slope and the bowl but did not say the bead was about to fall.",
+      "accepted": 1,
+      "at": "2026-12-20T12:42:24.868Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
