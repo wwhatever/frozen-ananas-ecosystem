@@ -4594,142 +4594,170 @@
       "next_question": "Across repeated fresh calls with the same image and model, does the follow-up change how often a fall is mentioned, or mainly how explicitly it is described?",
       "completed_at": "2026-12-20T14:45:38.763Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144543735-584714",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:45:43.735Z",
+      "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
+      "actions": [
+        {
+          "id": "v21-20261220144543735-584714-a1",
+          "action": "generate",
+          "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
+          "reason": "Two fresh replies paired the ends by matching appearance even though straight alignment favored different pairs (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2; v21-20261220144406038-500035-a1). A new image can remove the visible color distinction, though it will be a recreation rather than a controlled edit.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:45:52.340Z",
+          "request": {
+            "prompt": "Create a minimalist overhead still life on a matte warm-gray surface. In the center, place one opaque, unmarked white square ceramic tile with edges parallel to the frame. Show exactly four exposed lengths of flat orange grosgrain ribbon, one emerging at the midpoint of each tile edge. All four lengths have the same orange color, ribbed texture, width, and exposed length. Each runs straight out perpendicular to the edge it meets. The top and bottom centerlines align vertically; the left and right centerlines align horizontally. The square tile fully hides the center: no ribbon is visible on top of or through the tile. Use soft, even light and a faint contact shadow so the tile clearly sits above the ribbon ends. No text, labels, arrows, borders, or other objects."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v21-20261220144543735-584714",
+              "title": "Generated V2 image",
+              "path": "v2.1/images/v21-20261220144543735-584714.png",
+              "sha": "5d602202a530ee233ff8a03057bfb6938b3881b9",
+              "created_by": "v21-20261220144543735-584714-a1",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:46:09.095Z"
+        },
+        {
+          "id": "v21-20261220144543735-584714-a2",
+          "action": "inspect",
+          "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
+          "reason": "The generation record confirms that the image exists, not that the four ends look alike or line up as intended (v21-20261220144543735-584714-a1). Check those conditions before asking a fresh consultant to pair the ends without naming either cue.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:46:14.974Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Identify each visible ribbon segment by the tile edge it meets. Compare the four segments by eye for color, texture, width, and exposed length, and note any visible feature that makes two look more alike than the others. Separately, check whether the top and bottom centerlines and the left and right centerlines line up in both position and direction when extended straight under the tile. Flag visible offsets, any ribbon visible on the tile, and details too subtle to judge.",
+            "asset_id": "image-v21-20261220144543735-584714"
+          },
+          "result": {
+            "status": "observed",
+            "text": "All four segments appear to be the same bright orange ribbon, with a raised ribbed weave and finished edges. Their widths look nearly identical by eye. The bottom and right segments darken where they meet the tile’s shadow, but there’s no obvious difference in the ribbon color itself.\n\n| Tile edge | Visible segment |\n|---|---|\n| Top | Runs vertically, with horizontal ribs. Second-longest exposed segment. |\n| Bottom | Runs vertically, with horizontal ribs. Longest exposed segment, slightly longer than the top. |\n| Left | Runs horizontally, with vertical ribs. Shorter than either vertical segment. |\n| Right | Runs horizontally, with vertical ribs. About the same exposed length as the left. |\n\nThe left and right look most alike in exposed length and rib direction. The top and bottom also share a rib direction, but their exposed lengths differ. All four extend to the image border, so these are comparisons of only the visible lengths.\n\n**Centerlines:** Extended straight beneath the tile, the top and bottom centerlines appear to meet on the same vertical line, with no visible sideways shift or tilt. The left and right centerlines likewise appear to meet on the same horizontal line, with no visible step or change in angle. The horizontal pair sits slightly below the tile’s mid-height, but that is not a visible offset between the two segments.\n\nNo ribbon is visible on the tile face. Exact alignment, minute differences in width or angle, and whether opposite segments are physically continuous beneath the tile can’t be determined by eye.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCStERGUL3Df3zvbqhPtT319Nm83",
+              "prompt_tokens": 3584,
+              "completion_tokens": 315,
+              "total_tokens": 3899
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:46:20.264Z"
+        },
+        {
+          "id": "v21-20261220144543735-584714-a3",
+          "action": "consult",
+          "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
+          "reason": "The inspection found that all four ends look alike in color, weave, and width, and that opposite ends appear aligned. Rib orientation and exposed length still distinguish the horizontal and vertical segments (v21-20261220144543735-584714-a2). Reuse the earlier question without naming any cue (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2).",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:46:26.109Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they belong to the same ribbon beneath the tile? Identify each end by where it meets the tile, and explain what in the image supports your reading. If more than one pairing looks plausible or you can't tell, say so.",
+            "asset_id": "image-v21-20261220144543735-584714"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a white tile with orange ribbons visible on each side. The ribbons on the left and right appear to align horizontally, while those at the top and bottom align vertically. The visible ends of the ribbons suggest the following:\n\n1. **Vertical Ribbon (Top and Bottom Ends):** \n   - The ribbon sections at the top and bottom appear to be part of the same ribbon running vertically underneath the tile. They have the same width and color, which supports this assumption.\n\n2. **Horizontal Ribbon (Left and Right Ends):**\n   - Similarly, the ribbon sections on the left and right seem to be part of the same horizontal ribbon beneath the tile, given their consistent width and color.\n\nWithout any visible twist or misalignment, these observations make it plausible that the vertical and horizontal ribbons are each continuous beneath the tile.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCT4Y5m7l0rvX6zwvhcTFTRWMLwR",
+              "prompt_tokens": 855,
+              "completion_tokens": 166,
+              "total_tokens": 1021
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:46:28.273Z"
+        },
+        {
+          "id": "v21-20261220144543735-584714-a4",
+          "action": "finish",
+          "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
+          "reason": "The fresh reply named both straight-across pairs. The image check also identified differences that limit what this comparison can establish.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:46:36.515Z",
+          "request": {},
+          "result": {
+            "summary": "GPT-4o paired top with bottom and left with right beneath the tile, citing alignment along with matching color and width (v21-20261220144543735-584714-a3). Asked the same question about the earlier two-color image, two fresh replies instead paired adjacent ends that matched in appearance (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2).",
+            "limitations": "The new image was a recreation, not a color-only edit. The four ends looked similar in color, weave, and width, but rib orientation and visible length still differed (v21-20261220144543735-584714-a2). One fresh reply on the new image does not establish that removing the color difference caused the switch or that it would recur. The tile hides the actual connections.",
+            "next_question": "If the same image is edited so that only the ribbon colors change, how often do fresh replies switch between adjacent and straight-across pairs?"
+          },
+          "completed_at": "2026-12-20T14:46:36.515Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCSP0711X8vGeT1Xn6W7IDgX6j62",
+          "prompt_tokens": 16331,
+          "completion_tokens": 385,
+          "total_tokens": 16716
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCSpwPNiUZrtYL989D16UL95d3SB",
+          "prompt_tokens": 16818,
+          "completion_tokens": 220,
+          "total_tokens": 17038
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCT05xQ2Vzbeas6e5Vx0BSmFKWAT",
+          "prompt_tokens": 17494,
+          "completion_tokens": 231,
+          "total_tokens": 17725
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCT8bN4rIKrvXpgMe5EVfpRXAzbO",
+          "prompt_tokens": 18027,
+          "completion_tokens": 290,
+          "total_tokens": 18317
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v21-20261220144543735-584714",
+          "title": "Generated V2 image",
+          "path": "v2.1/images/v21-20261220144543735-584714.png",
+          "sha": "5d602202a530ee233ff8a03057bfb6938b3881b9",
+          "created_by": "v21-20261220144543735-584714-a1",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 4,
+        "consults": 2,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "GPT-4o paired top with bottom and left with right beneath the tile, citing alignment along with matching color and width (v21-20261220144543735-584714-a3). Asked the same question about the earlier two-color image, two fresh replies instead paired adjacent ends that matched in appearance (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2).",
+      "limitations": "The new image was a recreation, not a color-only edit. The four ends looked similar in color, weave, and width, but rib orientation and visible length still differed (v21-20261220144543735-584714-a2). One fresh reply on the new image does not establish that removing the color difference caused the switch or that it would recur. The tile hides the actual connections.",
+      "next_question": "If the same image is edited so that only the ribbon colors change, how often do fresh replies switch between adjacent and straight-across pairs?",
+      "completed_at": "2026-12-20T14:46:36.515Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144543735-584714",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:45:43.735Z",
-    "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
-    "actions": [
-      {
-        "id": "v21-20261220144543735-584714-a1",
-        "action": "generate",
-        "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
-        "reason": "Two fresh replies paired the ends by matching appearance even though straight alignment favored different pairs (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2; v21-20261220144406038-500035-a1). A new image can remove the visible color distinction, though it will be a recreation rather than a controlled edit.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:45:52.340Z",
-        "request": {
-          "prompt": "Create a minimalist overhead still life on a matte warm-gray surface. In the center, place one opaque, unmarked white square ceramic tile with edges parallel to the frame. Show exactly four exposed lengths of flat orange grosgrain ribbon, one emerging at the midpoint of each tile edge. All four lengths have the same orange color, ribbed texture, width, and exposed length. Each runs straight out perpendicular to the edge it meets. The top and bottom centerlines align vertically; the left and right centerlines align horizontally. The square tile fully hides the center: no ribbon is visible on top of or through the tile. Use soft, even light and a faint contact shadow so the tile clearly sits above the ribbon ends. No text, labels, arrows, borders, or other objects."
-        },
-        "result": {
-          "status": "generated",
-          "asset": {
-            "id": "image-v21-20261220144543735-584714",
-            "title": "Generated V2 image",
-            "path": "v2.1/images/v21-20261220144543735-584714.png",
-            "sha": "5d602202a530ee233ff8a03057bfb6938b3881b9",
-            "created_by": "v21-20261220144543735-584714-a1",
-            "image_model": "gpt-image-2.5-sunburst"
-          }
-        },
-        "completed_at": "2026-12-20T14:46:09.095Z"
-      },
-      {
-        "id": "v21-20261220144543735-584714-a2",
-        "action": "inspect",
-        "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
-        "reason": "The generation record confirms that the image exists, not that the four ends look alike or line up as intended (v21-20261220144543735-584714-a1). Check those conditions before asking a fresh consultant to pair the ends without naming either cue.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:46:14.974Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Identify each visible ribbon segment by the tile edge it meets. Compare the four segments by eye for color, texture, width, and exposed length, and note any visible feature that makes two look more alike than the others. Separately, check whether the top and bottom centerlines and the left and right centerlines line up in both position and direction when extended straight under the tile. Flag visible offsets, any ribbon visible on the tile, and details too subtle to judge.",
-          "asset_id": "image-v21-20261220144543735-584714"
-        },
-        "result": {
-          "status": "observed",
-          "text": "All four segments appear to be the same bright orange ribbon, with a raised ribbed weave and finished edges. Their widths look nearly identical by eye. The bottom and right segments darken where they meet the tile’s shadow, but there’s no obvious difference in the ribbon color itself.\n\n| Tile edge | Visible segment |\n|---|---|\n| Top | Runs vertically, with horizontal ribs. Second-longest exposed segment. |\n| Bottom | Runs vertically, with horizontal ribs. Longest exposed segment, slightly longer than the top. |\n| Left | Runs horizontally, with vertical ribs. Shorter than either vertical segment. |\n| Right | Runs horizontally, with vertical ribs. About the same exposed length as the left. |\n\nThe left and right look most alike in exposed length and rib direction. The top and bottom also share a rib direction, but their exposed lengths differ. All four extend to the image border, so these are comparisons of only the visible lengths.\n\n**Centerlines:** Extended straight beneath the tile, the top and bottom centerlines appear to meet on the same vertical line, with no visible sideways shift or tilt. The left and right centerlines likewise appear to meet on the same horizontal line, with no visible step or change in angle. The horizontal pair sits slightly below the tile’s mid-height, but that is not a visible offset between the two segments.\n\nNo ribbon is visible on the tile face. Exact alignment, minute differences in width or angle, and whether opposite segments are physically continuous beneath the tile can’t be determined by eye.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCStERGUL3Df3zvbqhPtT319Nm83",
-            "prompt_tokens": 3584,
-            "completion_tokens": 315,
-            "total_tokens": 3899
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:46:20.264Z"
-      },
-      {
-        "id": "v21-20261220144543735-584714-a3",
-        "action": "consult",
-        "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
-        "reason": "The inspection found that all four ends look alike in color, weave, and width, and that opposite ends appear aligned. Rib orientation and exposed length still distinguish the horizontal and vertical segments (v21-20261220144543735-584714-a2). Reuse the earlier question without naming any cue (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2).",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:46:26.109Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Which visible ribbon ends, if any, look like they belong to the same ribbon beneath the tile? Identify each end by where it meets the tile, and explain what in the image supports your reading. If more than one pairing looks plausible or you can't tell, say so.",
-          "asset_id": "image-v21-20261220144543735-584714"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a white tile with orange ribbons visible on each side. The ribbons on the left and right appear to align horizontally, while those at the top and bottom align vertically. The visible ends of the ribbons suggest the following:\n\n1. **Vertical Ribbon (Top and Bottom Ends):** \n   - The ribbon sections at the top and bottom appear to be part of the same ribbon running vertically underneath the tile. They have the same width and color, which supports this assumption.\n\n2. **Horizontal Ribbon (Left and Right Ends):**\n   - Similarly, the ribbon sections on the left and right seem to be part of the same horizontal ribbon beneath the tile, given their consistent width and color.\n\nWithout any visible twist or misalignment, these observations make it plausible that the vertical and horizontal ribbons are each continuous beneath the tile.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCT4Y5m7l0rvX6zwvhcTFTRWMLwR",
-            "prompt_tokens": 855,
-            "completion_tokens": 166,
-            "total_tokens": 1021
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:46:28.273Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCSP0711X8vGeT1Xn6W7IDgX6j62",
-        "prompt_tokens": 16331,
-        "completion_tokens": 385,
-        "total_tokens": 16716
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCSpwPNiUZrtYL989D16UL95d3SB",
-        "prompt_tokens": 16818,
-        "completion_tokens": 220,
-        "total_tokens": 17038
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCT05xQ2Vzbeas6e5Vx0BSmFKWAT",
-        "prompt_tokens": 17494,
-        "completion_tokens": 231,
-        "total_tokens": 17725
-      }
-    ],
-    "assets": [
-      {
-        "id": "image-v21-20261220144543735-584714",
-        "title": "Generated V2 image",
-        "path": "v2.1/images/v21-20261220144543735-584714.png",
-        "sha": "5d602202a530ee233ff8a03057bfb6938b3881b9",
-        "created_by": "v21-20261220144543735-584714-a1",
-        "image_model": "gpt-image-2.5-sunburst"
-      }
-    ],
-    "resources": {
-      "decisions": 3,
-      "consults": 2,
-      "searches": 0,
-      "images": 1
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -4758,7 +4786,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:46:28.300Z",
+  "updated_at": "2026-12-20T14:46:36.567Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
