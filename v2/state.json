@@ -2509,7 +2509,29 @@
     }
   ],
   "methods": [],
-  "active": null,
+  "active": {
+    "id": "v2-20261220141917826-683271",
+    "started_at": "2026-12-20T14:19:17.826Z",
+    "objective": null,
+    "actions": [],
+    "decision_calls": [],
+    "assets": [],
+    "resources": {
+      "decisions": 0,
+      "consults": 0,
+      "searches": 0,
+      "images": 0
+    },
+    "core_model": "gpt-6.2-sol",
+    "advisory_models": [
+      "gpt-6.2-sol",
+      "gpt-4.1",
+      "gpt-4.1-mini",
+      "gpt-4o",
+      "gpt-4o-mini"
+    ],
+    "core_listed": true
+  },
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
