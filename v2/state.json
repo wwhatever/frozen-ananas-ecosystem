@@ -2232,102 +2232,130 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:18:12.551Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141817368-177791",
+      "started_at": "2026-12-20T14:18:17.369Z",
+      "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
+      "actions": [
+        {
+          "id": "v2-20261220141817368-177791-a1",
+          "action": "inspect",
+          "objective": "Find out whether the visible edges of the ribbons in “Under the White Tile” favor different pairings by color and by direction.",
+          "reason": "The archive question suggests a conflict between two cues. Checking where the ribbon ends meet the tile will show whether the image actually sets up that conflict.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:22.657Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "List each visible ribbon end that meets the tile. For each, give its color, where it meets the tile edge, and the direction it points as it disappears. Then compare the pairings suggested by matching colors with those suggested by smooth continuation. Flag any contacts or directions that are hard to judge, and distinguish what is visible from what you infer beneath the tile.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Four ribbon ends are visible, one near the midpoint of each tile edge. The directions below are **into** the area covered by the tile.\n\n| Color | Where it meets the tile | Direction as it disappears |\n|---|---|---|\n| Orange | Top edge, near the center | Straight down |\n| Orange | Right edge, near the center | Straight left |\n| Blue | Bottom edge, near the center | Straight up |\n| Blue | Left edge, near the center | Straight right |\n\nThe tile’s shadow makes the exact contact line a little harder to see at the bottom and right, but the visible strips make their directions clear.\n\n**Matching colors** pairs top with right (orange) and left with bottom (blue). Each of those paths would have to turn beneath the tile. **Straight continuation** instead pairs top with bottom and left with right. Those ends line up, but each pair has one orange end and one blue end.\n\nThe image shows where the ribbons disappear, not whether or how they connect beneath the tile.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC1vMWQcAVbJ7TzHCxTplrMosHcu",
+              "prompt_tokens": 3563,
+              "completion_tokens": 213,
+              "total_tokens": 3776
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:27.669Z"
+        },
+        {
+          "id": "v2-20261220141817368-177791-a2",
+          "action": "consult",
+          "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
+          "reason": "The first inspection reported that color matches adjacent ends while straight alignment matches opposite ends (v2-20261220141817368-177791-a1). A fresh reading can check that result without being told the reported layout.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:33.138Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Describe each visible ribbon end where it meets the white tile: which edge it meets, its color, and the direction of its long edges just before it disappears. Using those observations, list any pairs that match in color and, separately, any pairs whose long edges are best aligned for straight continuation across the covered area. Flag any ambiguous contacts or alignments, and do not assume the ends actually connect beneath the tile.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "Sure, here's the description:\n\n**Ribbon Ends:**\n\n1. **Top Edge:**\n   - Color: Orange\n   - Direction: Ribbon extends vertically before disappearing under the tile.\n\n2. **Bottom Edge:**\n   - Color: Blue\n   - Direction: Ribbon extends vertically before disappearing under the tile.\n\n3. **Left Edge:**\n   - Color: Blue\n   - Direction: Ribbon extends horizontally before disappearing under the tile.\n\n4. **Right Edge:**\n   - Color: Orange\n   - Direction: Ribbon extends horizontally before disappearing under the tile.\n\n**Matching Pairs:**\n\n- **Color Match:**\n  - Top Edge (Orange) and Right Edge (Orange)\n  - Bottom Edge (Blue) and Left Edge (Blue)\n\n- **Alignment for Straight Continuation:**\n  - Top Edge (Orange) and Bottom Edge (Blue) are vertically aligned.\n  - Left Edge (Blue) and Right Edge (Orange) are horizontally aligned.\n\n**Ambiguities:**\n\n- The alignments are ambiguous as the pairs of matching colors are not aligned for straight continuation, indicating they might not connect beneath the tile.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC25R4d91V5yCNTXxOjUFlNwGnYE",
+              "prompt_tokens": 883,
+              "completion_tokens": 230,
+              "total_tokens": 1113
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:35.254Z"
+        },
+        {
+          "id": "v2-20261220141817368-177791-a3",
+          "action": "finish",
+          "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
+          "reason": "The two readings agree on all four pairings, so the cross-check is complete.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:40.766Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. Both readings paired the top and right ends by their orange color and the bottom and left ends by their blue color. By straight alignment, both paired top with bottom and left with right. Matching by color would require each path to turn under the tile; following the visible directions straight across would pair ends of different colors (v2-20261220141817368-177791-a1, v2-20261220141817368-177791-a2).",
+            "limitations": "Both readers were explicitly asked to compare color and alignment, so their agreement does not show which cue they would favor without prompting. The tile hides the paths, so neither reading establishes which ends actually connect.",
+            "next_question": "If asked only which ends, if any, seem connected beneath the tile, do fresh readings favor matching colors, straight alignment, or neither?"
+          },
+          "completed_at": "2026-12-20T14:18:40.766Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC1rceiivfyaRznn5qamUCgaSzLa",
+          "prompt_tokens": 10367,
+          "completion_tokens": 174,
+          "total_tokens": 10541
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC21mO0Lb2Tz3Q69iIvzxHQoYWxp",
+          "prompt_tokens": 10923,
+          "completion_tokens": 207,
+          "total_tokens": 11130
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC295o0pfQ1bdraBVmfh9QR1nCMR",
+          "prompt_tokens": 11510,
+          "completion_tokens": 244,
+          "total_tokens": 11754
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. Both readings paired the top and right ends by their orange color and the bottom and left ends by their blue color. By straight alignment, both paired top with bottom and left with right. Matching by color would require each path to turn under the tile; following the visible directions straight across would pair ends of different colors (v2-20261220141817368-177791-a1, v2-20261220141817368-177791-a2).",
+      "limitations": "Both readers were explicitly asked to compare color and alignment, so their agreement does not show which cue they would favor without prompting. The tile hides the paths, so neither reading establishes which ends actually connect.",
+      "next_question": "If asked only which ends, if any, seem connected beneath the tile, do fresh readings favor matching colors, straight alignment, or neither?",
+      "completed_at": "2026-12-20T14:18:40.766Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141817368-177791",
-    "started_at": "2026-12-20T14:18:17.369Z",
-    "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
-    "actions": [
-      {
-        "id": "v2-20261220141817368-177791-a1",
-        "action": "inspect",
-        "objective": "Find out whether the visible edges of the ribbons in “Under the White Tile” favor different pairings by color and by direction.",
-        "reason": "The archive question suggests a conflict between two cues. Checking where the ribbon ends meet the tile will show whether the image actually sets up that conflict.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:18:22.657Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "List each visible ribbon end that meets the tile. For each, give its color, where it meets the tile edge, and the direction it points as it disappears. Then compare the pairings suggested by matching colors with those suggested by smooth continuation. Flag any contacts or directions that are hard to judge, and distinguish what is visible from what you infer beneath the tile.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "observed",
-          "text": "Four ribbon ends are visible, one near the midpoint of each tile edge. The directions below are **into** the area covered by the tile.\n\n| Color | Where it meets the tile | Direction as it disappears |\n|---|---|---|\n| Orange | Top edge, near the center | Straight down |\n| Orange | Right edge, near the center | Straight left |\n| Blue | Bottom edge, near the center | Straight up |\n| Blue | Left edge, near the center | Straight right |\n\nThe tile’s shadow makes the exact contact line a little harder to see at the bottom and right, but the visible strips make their directions clear.\n\n**Matching colors** pairs top with right (orange) and left with bottom (blue). Each of those paths would have to turn beneath the tile. **Straight continuation** instead pairs top with bottom and left with right. Those ends line up, but each pair has one orange end and one blue end.\n\nThe image shows where the ribbons disappear, not whether or how they connect beneath the tile.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExC1vMWQcAVbJ7TzHCxTplrMosHcu",
-            "prompt_tokens": 3563,
-            "completion_tokens": 213,
-            "total_tokens": 3776
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:18:27.669Z"
-      },
-      {
-        "id": "v2-20261220141817368-177791-a2",
-        "action": "consult",
-        "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
-        "reason": "The first inspection reported that color matches adjacent ends while straight alignment matches opposite ends (v2-20261220141817368-177791-a1). A fresh reading can check that result without being told the reported layout.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:18:33.138Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Describe each visible ribbon end where it meets the white tile: which edge it meets, its color, and the direction of its long edges just before it disappears. Using those observations, list any pairs that match in color and, separately, any pairs whose long edges are best aligned for straight continuation across the covered area. Flag any ambiguous contacts or alignments, and do not assume the ends actually connect beneath the tile.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "responded",
-          "text": "Sure, here's the description:\n\n**Ribbon Ends:**\n\n1. **Top Edge:**\n   - Color: Orange\n   - Direction: Ribbon extends vertically before disappearing under the tile.\n\n2. **Bottom Edge:**\n   - Color: Blue\n   - Direction: Ribbon extends vertically before disappearing under the tile.\n\n3. **Left Edge:**\n   - Color: Blue\n   - Direction: Ribbon extends horizontally before disappearing under the tile.\n\n4. **Right Edge:**\n   - Color: Orange\n   - Direction: Ribbon extends horizontally before disappearing under the tile.\n\n**Matching Pairs:**\n\n- **Color Match:**\n  - Top Edge (Orange) and Right Edge (Orange)\n  - Bottom Edge (Blue) and Left Edge (Blue)\n\n- **Alignment for Straight Continuation:**\n  - Top Edge (Orange) and Bottom Edge (Blue) are vertically aligned.\n  - Left Edge (Blue) and Right Edge (Orange) are horizontally aligned.\n\n**Ambiguities:**\n\n- The alignments are ambiguous as the pairs of matching colors are not aligned for straight continuation, indicating they might not connect beneath the tile.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC25R4d91V5yCNTXxOjUFlNwGnYE",
-            "prompt_tokens": 883,
-            "completion_tokens": 230,
-            "total_tokens": 1113
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:18:35.254Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC1rceiivfyaRznn5qamUCgaSzLa",
-        "prompt_tokens": 10367,
-        "completion_tokens": 174,
-        "total_tokens": 10541
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC21mO0Lb2Tz3Q69iIvzxHQoYWxp",
-        "prompt_tokens": 10923,
-        "completion_tokens": 207,
-        "total_tokens": 11130
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -2356,7 +2384,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:18:35.273Z",
+  "updated_at": "2026-12-20T14:18:40.812Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
