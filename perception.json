@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:47:32.434Z",
+  "updated_at": "2026-12-20T12:48:10.325Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -810,7 +810,7 @@
       "cycle": 6,
       "id": "perception-20261220124732434",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2856,6 +2856,25 @@
       "coding_plan": "First check that the finished image shows the green patch, that both bands line up across it, and that no raised edge makes the pieces look stacked. Show the independent AI only the image and the neutral question. Record separately whether the reply names the paper pieces, describes two crossing strips, or says one shows through the other. Crossing alone would not count as seeing through. One image and one reply cannot tell us which details shaped the answer, what the AI noticed but did not mention, or whether it would answer the same way again.",
       "image": "perception/perception-20261220124623276.png",
       "ai_response": "Two wide diagonal strips, one blue and one yellow, cross to form a large X. Their overlap is a green diamond, and the background is textured off-white.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124732434",
+      "created_at": "2026-12-20T12:48:10.325Z",
+      "title": "The Mirror’s Half",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can half a ring and its reflection look like one whole ring?",
+      "approach": "Stand a yellow ceramic arch on a dark mirror. View it almost straight on, so the reflection meets both tips and supplies the lower half. Keep one edge of the mirror in view.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Portrait-format studio still life. A single thick semicircular arch of butter-yellow glazed ceramic stands upright on a horizontal slab of smoked mirror glass, with both flat ends resting directly on the glass. The camera faces the arch squarely from just above mirror level. Its inverted reflection meets both yellow ends without a gap, making a near-circular loop around a dark open center. The reflected half is slightly dimmer but has a crisp outline. Soft side light reveals fine glaze crazing and one small fleck of exposed clay. Set the loop just left of center against a deep plum backdrop. Show the polished front-right corner of the mirror catching a thin lavender highlight, well away from the loop. Leave generous space around the form. No other objects, captions, lettering, or logos.",
+      "motivation": "In A Ring with Half Its Dots Missing, the AI described one ring while distinguishing painted dots from holes. I want to see whether a reflection can supply a whole missing half while still looking like a reflection. This is a new composition, not a controlled test.",
+      "hypothesis": "The reply may describe a single ring and name the reflection as its lower half.",
+      "coding_plan": "Before showing the image, check that the reflection meets both tips and that the mirror edge is visible. Give the observer only the image and the neutral question. Record separately whether the reply names a whole ring, a reflection, or explicitly links the two. An arch and its reflection described only as separate shapes would leave the whole-ring reading unreported. One image and one reply cannot show what caused the wording, what the observer noticed but did not mention, or whether the reading would recur.",
+      "image": "perception/perception-20261220124732434.png",
+      "ai_response": "A glossy yellow ceramic arch sits on a dark, mirrored surface against a deep purple background. Its reflection completes the arch into an oval. The glaze has a fine crackle pattern, with a small chip on the right side.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
