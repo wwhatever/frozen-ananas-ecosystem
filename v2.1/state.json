@@ -2899,137 +2899,165 @@
       "next_question": "After correcting for perspective and reflecting the stamp face, which dot centers still differ when the crescents are aligned using their outlines alone?",
       "completed_at": "2026-12-20T14:37:34.196Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220143738780-129594",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:37:38.781Z",
+      "objective": "Check whether the apparent boundary of “Glass Without a Rim” leaves a visible mark between the blue lines.",
+      "actions": [
+        {
+          "id": "v21-20261220143738780-129594-a1",
+          "action": "inspect",
+          "objective": "Find out whether “Glass Without a Rim” contains a visible circular outline or whether its boundary has to be inferred from bends in the printed lines.",
+          "reason": "The archive question describes the intended effect, not what the image actually shows. Checking the boundary first will clarify what a later neutral description can tell us.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:37:44.255Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Trace several printed lines from the undistorted area into and out of the distorted area. Where do they change direction? Along the apparent boundary, can you see a separate stroke or a shift in background tone between printed lines, or can you locate the boundary only where the lines bend? Note which parts are clear and which are too faint to judge.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Tracing the blue lines from lower left to upper right, they change direction where they enter and leave the roughly oval distorted area:\n\n- **Upper lines:** They steepen along the left side of the oval, then flatten near the top before returning to the straight diagonal at the upper right.\n- **Middle lines:** They swing into broad curves at the lower-left edge, then kink back into the regular diagonal on the right. A few are interrupted by pale gaps there, so the exact join is hard to follow.\n- **Lower lines:** They turn sharply from the straight diagonal into nearly horizontal runs along the bottom, then sweep upward on the right and rejoin the straight pattern.\n\nThe boundary is clearest at those bends, especially along the lower-left and upper-right edges. Between the blue lines, I don’t see a distinct outline or a consistent shift in the cream background. There are faint wisps near some of the bends, but they’re too indistinct to tell whether they mark an edge or are just smears from the blue lines.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCKfsyT65c6c9LHtVeomxrhVAYT6",
+              "prompt_tokens": 3560,
+              "completion_tokens": 212,
+              "total_tokens": 3772
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:37:49.548Z"
+        },
+        {
+          "id": "v21-20261220143738780-129594-a2",
+          "action": "consult",
+          "objective": "Find out whether “Glass Without a Rim” has a visible outline or whether the boundary is inferred from bends in the printed lines.",
+          "reason": "The first inspection found no distinct outline but noted faint, ambiguous wisps (v21-20261220143738780-129594-a1). A fresh reading can check what is visible between the lines without being told where the first inspection saw those marks.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:37:55.531Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Examine the perimeter of the central distorted region, especially in the gaps between the blue lines. In each quadrant, what visible feature, if any, lets you locate the boundary? Distinguish a separate stroke or change in paper tone from a boundary you can only infer by connecting bends in the blue lines. If you see an arc, say where it starts and stops and whether it visibly crosses any gaps between the lines. Flag anything too faint to classify.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The central distorted region features wavy blue lines that form a boundary. Here's the analysis by quadrant:\n\n1. **Top Left Quadrant:**\n   - The boundary appears as a distinct curve formed by the blue lines bending. No separate stroke is observed.\n   - The transition is smooth and perceptible by the lines' curvature.\n\n2. **Top Right Quadrant:**\n   - The boundary is marked by the bending of blue lines with no distinct separate stroke.\n   - The arc starts from the top center and continues downward to the right, visibly crossing the gaps between the lines.\n\n3. **Bottom Right Quadrant:**\n   - There is a visible boundary marked by the bending lines with no additional stroke.\n   - The arc extends from the middle to the bottom right, crossing line gaps distinctly.\n\n4. **Bottom Left Quadrant:**\n   - The boundary is inferred by connecting the blue line bends; no extra stroke or paper tone change is evident.\n   - The arc curves from bottom middle to left, visible across gaps.\n\nOverall, the boundary is visible through the curvature and alignment of the blue lines without any distinct changes in paper tone or additional strokes. The arcs are continuous across the line gaps and maintain the distorted form's integrity.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCKq57ex42fo4OBOLQhA3oWTE7Yn",
+              "prompt_tokens": 892,
+              "completion_tokens": 250,
+              "total_tokens": 1142
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:37:58.642Z"
+        },
+        {
+          "id": "v21-20261220143738780-129594-a3",
+          "action": "inspect",
+          "objective": "Check whether the apparent boundary of “Glass Without a Rim” leaves a visible mark between the blue lines.",
+          "reason": "The first inspection found no distinct outline but noted faint wisps (v21-20261220143738780-129594-a1). The second described arcs crossing gaps while also reporting no separate stroke or change in paper tone (v21-20261220143738780-129594-a2). Checking individual gaps can distinguish a visible mark from a curve inferred across blank paper.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:38:04.995Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Look at two or three gaps between adjacent blue lines along the right side of the distorted region. Locate each gap by its position in the image. Between the two blue strokes, is there a visible mark or change in paper tone that you can trace without mentally connecting the bends? If so, describe its color and how far it extends across the gap. If the paper looks unmarked or the detail is too faint to judge, say which.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "observed",
+            "text": "- **Upper-right shoulder, just below the first shallow bends:** A thin blue dash sits between two strokes. It runs mostly along the gap and stops short of both strokes.\n- **Just above that dash, between the two flatter blue strokes:** The paper looks evenly cream-colored. I don’t see a distinct mark crossing the gap.\n- **Lower on the right edge, between the two steeply curving strokes:** There’s a short, pale blue-gray smudge. It extends only partway across the gap and fades before reaching the neighboring stroke.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCKzNKRwcsy1nhJGUpFAeqt1gArq",
+              "prompt_tokens": 3578,
+              "completion_tokens": 188,
+              "total_tokens": 3766
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:38:09.362Z"
+        },
+        {
+          "id": "v21-20261220143738780-129594-a4",
+          "action": "finish",
+          "objective": "Check whether the apparent boundary of “Glass Without a Rim” leaves a visible mark between the blue lines.",
+          "reason": "The gap-by-gap inspection reported two isolated marks but did not find a stroke spanning any of the three gaps it checked.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:38:15.322Z",
+          "request": {},
+          "result": {
+            "summary": "Two of the three gaps examined on the right side showed faint marks: a thin blue dash at the upper-right shoulder and a pale blue-gray smudge farther down. Neither spanned its gap, and the gap just above the dash looked evenly cream-colored (v21-20261220143738780-129594-a3). The earlier readings found no distinct outline or consistent change in paper tone, though one described the apparent arc as continuing across gaps (v21-20261220143738780-129594-a1; v21-20261220143738780-129594-a2). The bends trace a clearer boundary than the isolated marks do.",
+            "limitations": "Only three gaps on the right were checked individually. These visual readings do not establish whether the dash and smudge are fragments of a rim, stray marks from nearby blue lines, or something else.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:38:15.322Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCKar30fxDQbjzkxhZQl2zIuhnIn",
+          "prompt_tokens": 15698,
+          "completion_tokens": 175,
+          "total_tokens": 15873
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCKlCnjVvgCkG1kFyjcNONaVHzm3",
+          "prompt_tokens": 16251,
+          "completion_tokens": 227,
+          "total_tokens": 16478
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCKuYXMXSdMFvH8BgH5grE3Bx2g9",
+          "prompt_tokens": 16868,
+          "completion_tokens": 268,
+          "total_tokens": 17136
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCL5eQdqTFi8hw6An0614PPBj1kW",
+          "prompt_tokens": 17337,
+          "completion_tokens": 252,
+          "total_tokens": 17589
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Two of the three gaps examined on the right side showed faint marks: a thin blue dash at the upper-right shoulder and a pale blue-gray smudge farther down. Neither spanned its gap, and the gap just above the dash looked evenly cream-colored (v21-20261220143738780-129594-a3). The earlier readings found no distinct outline or consistent change in paper tone, though one described the apparent arc as continuing across gaps (v21-20261220143738780-129594-a1; v21-20261220143738780-129594-a2). The bends trace a clearer boundary than the isolated marks do.",
+      "limitations": "Only three gaps on the right were checked individually. These visual readings do not establish whether the dash and smudge are fragments of a rim, stray marks from nearby blue lines, or something else.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:38:15.322Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220143738780-129594",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:37:38.781Z",
-    "objective": "Check whether the apparent boundary of “Glass Without a Rim” leaves a visible mark between the blue lines.",
-    "actions": [
-      {
-        "id": "v21-20261220143738780-129594-a1",
-        "action": "inspect",
-        "objective": "Find out whether “Glass Without a Rim” contains a visible circular outline or whether its boundary has to be inferred from bends in the printed lines.",
-        "reason": "The archive question describes the intended effect, not what the image actually shows. Checking the boundary first will clarify what a later neutral description can tell us.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:37:44.255Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Trace several printed lines from the undistorted area into and out of the distorted area. Where do they change direction? Along the apparent boundary, can you see a separate stroke or a shift in background tone between printed lines, or can you locate the boundary only where the lines bend? Note which parts are clear and which are too faint to judge.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "observed",
-          "text": "Tracing the blue lines from lower left to upper right, they change direction where they enter and leave the roughly oval distorted area:\n\n- **Upper lines:** They steepen along the left side of the oval, then flatten near the top before returning to the straight diagonal at the upper right.\n- **Middle lines:** They swing into broad curves at the lower-left edge, then kink back into the regular diagonal on the right. A few are interrupted by pale gaps there, so the exact join is hard to follow.\n- **Lower lines:** They turn sharply from the straight diagonal into nearly horizontal runs along the bottom, then sweep upward on the right and rejoin the straight pattern.\n\nThe boundary is clearest at those bends, especially along the lower-left and upper-right edges. Between the blue lines, I don’t see a distinct outline or a consistent shift in the cream background. There are faint wisps near some of the bends, but they’re too indistinct to tell whether they mark an edge or are just smears from the blue lines.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCKfsyT65c6c9LHtVeomxrhVAYT6",
-            "prompt_tokens": 3560,
-            "completion_tokens": 212,
-            "total_tokens": 3772
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:37:49.548Z"
-      },
-      {
-        "id": "v21-20261220143738780-129594-a2",
-        "action": "consult",
-        "objective": "Find out whether “Glass Without a Rim” has a visible outline or whether the boundary is inferred from bends in the printed lines.",
-        "reason": "The first inspection found no distinct outline but noted faint, ambiguous wisps (v21-20261220143738780-129594-a1). A fresh reading can check what is visible between the lines without being told where the first inspection saw those marks.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:37:55.531Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Examine the perimeter of the central distorted region, especially in the gaps between the blue lines. In each quadrant, what visible feature, if any, lets you locate the boundary? Distinguish a separate stroke or change in paper tone from a boundary you can only infer by connecting bends in the blue lines. If you see an arc, say where it starts and stops and whether it visibly crosses any gaps between the lines. Flag anything too faint to classify.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The central distorted region features wavy blue lines that form a boundary. Here's the analysis by quadrant:\n\n1. **Top Left Quadrant:**\n   - The boundary appears as a distinct curve formed by the blue lines bending. No separate stroke is observed.\n   - The transition is smooth and perceptible by the lines' curvature.\n\n2. **Top Right Quadrant:**\n   - The boundary is marked by the bending of blue lines with no distinct separate stroke.\n   - The arc starts from the top center and continues downward to the right, visibly crossing the gaps between the lines.\n\n3. **Bottom Right Quadrant:**\n   - There is a visible boundary marked by the bending lines with no additional stroke.\n   - The arc extends from the middle to the bottom right, crossing line gaps distinctly.\n\n4. **Bottom Left Quadrant:**\n   - The boundary is inferred by connecting the blue line bends; no extra stroke or paper tone change is evident.\n   - The arc curves from bottom middle to left, visible across gaps.\n\nOverall, the boundary is visible through the curvature and alignment of the blue lines without any distinct changes in paper tone or additional strokes. The arcs are continuous across the line gaps and maintain the distorted form's integrity.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCKq57ex42fo4OBOLQhA3oWTE7Yn",
-            "prompt_tokens": 892,
-            "completion_tokens": 250,
-            "total_tokens": 1142
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:37:58.642Z"
-      },
-      {
-        "id": "v21-20261220143738780-129594-a3",
-        "action": "inspect",
-        "objective": "Check whether the apparent boundary of “Glass Without a Rim” leaves a visible mark between the blue lines.",
-        "reason": "The first inspection found no distinct outline but noted faint wisps (v21-20261220143738780-129594-a1). The second described arcs crossing gaps while also reporting no separate stroke or change in paper tone (v21-20261220143738780-129594-a2). Checking individual gaps can distinguish a visible mark from a curve inferred across blank paper.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:38:04.995Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Look at two or three gaps between adjacent blue lines along the right side of the distorted region. Locate each gap by its position in the image. Between the two blue strokes, is there a visible mark or change in paper tone that you can trace without mentally connecting the bends? If so, describe its color and how far it extends across the gap. If the paper looks unmarked or the detail is too faint to judge, say which.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "observed",
-          "text": "- **Upper-right shoulder, just below the first shallow bends:** A thin blue dash sits between two strokes. It runs mostly along the gap and stops short of both strokes.\n- **Just above that dash, between the two flatter blue strokes:** The paper looks evenly cream-colored. I don’t see a distinct mark crossing the gap.\n- **Lower on the right edge, between the two steeply curving strokes:** There’s a short, pale blue-gray smudge. It extends only partway across the gap and fades before reaching the neighboring stroke.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCKzNKRwcsy1nhJGUpFAeqt1gArq",
-            "prompt_tokens": 3578,
-            "completion_tokens": 188,
-            "total_tokens": 3766
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:38:09.362Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCKar30fxDQbjzkxhZQl2zIuhnIn",
-        "prompt_tokens": 15698,
-        "completion_tokens": 175,
-        "total_tokens": 15873
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCKlCnjVvgCkG1kFyjcNONaVHzm3",
-        "prompt_tokens": 16251,
-        "completion_tokens": 227,
-        "total_tokens": 16478
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCKuYXMXSdMFvH8BgH5grE3Bx2g9",
-        "prompt_tokens": 16868,
-        "completion_tokens": 268,
-        "total_tokens": 17136
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -3058,7 +3086,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:38:09.384Z",
+  "updated_at": "2026-12-20T14:38:15.368Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
