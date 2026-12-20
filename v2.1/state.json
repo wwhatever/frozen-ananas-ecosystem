@@ -4761,13 +4761,49 @@
     "id": "v21-20261220144642339-655208",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:46:42.339Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Check whether asking how a dust pattern formed changes a model’s description from a comb-shaped patch to a tentative account of a comb having been there.",
+    "actions": [
+      {
+        "id": "v21-20261220144642339-655208-a1",
+        "action": "consult",
+        "objective": "Check whether asking how a dust pattern formed changes a model’s description from a comb-shaped patch to a tentative account of a comb having been there.",
+        "reason": "The archived reply named the comb shape without saying a comb had been removed (discoveries-2026-12-20T12:44:57.745Z). A fresh reply to the same question gives this comparison a baseline.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:46:49.822Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image?",
+          "asset_id": "perception-20261220124356634"
+        },
+        "result": {
+          "status": "responded",
+          "text": "This image shows a dusty wooden surface with the outline of a comb. The comb shape is created by the absence of dust in that area, suggesting it was recently removed from the surface. The contrast between the dust and the clean area creates a clear silhouette of the comb.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExCTSeGbNBkApdadVMyqwb8uKuzAD",
+            "prompt_tokens": 808,
+            "completion_tokens": 54,
+            "total_tokens": 862
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:46:51.803Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCTMZXWeAoxnTTynPCNktArKEf9c",
+        "prompt_tokens": 16380,
+        "completion_tokens": 233,
+        "total_tokens": 16613
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -4809,7 +4845,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:46:36.567Z",
+  "updated_at": "2026-12-20T14:46:51.828Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
