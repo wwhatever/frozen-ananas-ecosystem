@@ -1074,6 +1074,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:13:04.339Z"
+      },
+      {
+        "id": "v2-20261220141256741-215380-a2",
+        "action": "consult",
+        "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+        "reason": "The first material-focused reply explicitly said no particular material was suggested and described the image as a digital graphic (v2-20261220141256741-215380-a1). Repeating the exact prompt in a fresh call checks whether that response recurs before comparing it with the two earlier neutral replies.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:13:09.020Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image? Does any part of the image suggest a particular material? If so, what visible detail suggests it? If not, say so.",
+          "asset_id": "perception-20261218090359471"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image features a series of diagonal blue lines on a light background, creating a pattern that is disrupted by a wavy distortion in the center. This distortion gives a three-dimensional appearance to that part of the image, somewhat resembling a ripple or a wave effect. \n\nThe overall pattern does not specifically suggest a particular material, as it appears more like a digital or abstract design rather than something depicting a physical material with texture. The lines and the optical illusion effect suggest a graphic or artistic style rather than an indication of a specific substance.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExBwrZz0QcTWoQJLorTkhGhT30lgD",
+            "prompt_tokens": 834,
+            "completion_tokens": 106,
+            "total_tokens": 940
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:13:10.790Z"
       }
     ],
     "decision_calls": [
@@ -1083,12 +1110,19 @@
         "prompt_tokens": 9118,
         "completion_tokens": 231,
         "total_tokens": 9349
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBwoJsinVV41aH8rlKArNeQQN1lr",
+        "prompt_tokens": 9501,
+        "completion_tokens": 177,
+        "total_tokens": 9678
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 1,
-      "consults": 1,
+      "decisions": 2,
+      "consults": 2,
       "searches": 0,
       "images": 0
     },
@@ -1130,7 +1164,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:13:04.354Z",
+  "updated_at": "2026-12-20T14:13:10.805Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
