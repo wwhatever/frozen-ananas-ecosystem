@@ -2506,102 +2506,130 @@
       "next_question": "With more fresh replies to the same question, does the straight-across preference persist when replies that misstate the visible colors are counted separately?",
       "completed_at": "2026-12-20T14:19:13.830Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141917826-683271",
+      "started_at": "2026-12-20T14:19:17.826Z",
+      "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+      "actions": [
+        {
+          "id": "v2-20261220141917826-683271-a1",
+          "action": "inspect",
+          "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+          "reason": "An earlier neutral description mentioned a bend at the junction, but the record did not separately check the geometry. The bend and the rod’s straightness are distinct claims.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:25.439Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Trace the rod and the dark mark that appears to be its shadow separately. Does either visibly change direction? Locate any change relative to the wall–floor junction using nearby landmarks. If the shadow or junction is too diffuse to locate the turn confidently, say so. Describe the visible geometry before proposing a cause.",
+            "asset_id": "perception-20261218211815196"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Rod:** It slopes down to the right from the left suspension cord to the right one, with no visible bend.\n\n**Dark mark:** It starts below and slightly left of the rod’s left tip, then runs steeply down and slightly right along the wall. It turns at the wall–floor seam, about a quarter of the image width from the left edge, and continues at a shallower angle down and right across the floor. The edges are soft, but the turn is clear enough to place at the seam.\n\nThat change in direction is consistent with a straight rod casting a shadow across two different surfaces.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC2wSNV5cJC9WKLyJUX946XP7yDg",
+              "prompt_tokens": 3551,
+              "completion_tokens": 126,
+              "total_tokens": 3677
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:28.876Z"
+        },
+        {
+          "id": "v2-20261220141917826-683271-a2",
+          "action": "consult",
+          "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+          "reason": "The first inspection reported a straight-looking rod and placed the shadow’s turn at the seam (v2-20261220141917826-683271-a1). A second reading can check both observations without being told where to expect a turn.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:33.844Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Describe the visible path of the suspended rod and, separately, the dark mark that appears to be its shadow. For each, say whether its direction stays constant. If you see a change, locate it using nearby image features and say how precisely you can place it.",
+            "asset_id": "perception-20261218211815196"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The suspended rod runs diagonally from the upper right to the lower left, maintaining a consistent direction along its entire visible length. There are no detectable changes in its path.\n\nThe shadow of the rod projects onto the floor and wall, appearing as a dark mark. It angles downward to the left and sharply changes direction at the corner where the wall and floor meet. The shadow on the wall is vertical, while the shadow on the floor continues in a similar diagonal line as the rod. The shift in direction occurs precisely at the intersection of the wall and floor.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC34PfzTlVjtIqRQ4FGz3K3FXMsn",
+              "prompt_tokens": 853,
+              "completion_tokens": 111,
+              "total_tokens": 964
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:35.972Z"
+        },
+        {
+          "id": "v2-20261220141917826-683271-a3",
+          "action": "finish",
+          "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+          "reason": "Two fresh readings agree on both features, despite differing on the direction of the rod and shadow segments.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:41.002Z",
+          "request": {},
+          "result": {
+            "summary": "Yes, by visual inspection. Both readings reported that the suspended rod appears straight and that its apparent shadow changes direction where the wall meets the floor (v2-20261220141917826-683271-a1, v2-20261220141917826-683271-a2). The consultant located the turn at the junction without being told where to look.",
+            "limitations": "The readings were qualitative and disagreed on the slopes of the rod and shadow segments. They support an apparent turn at the junction, but do not establish exact alignment or verify the lighting geometry.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:19:41.002Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2pNyi2BGyv8CTAt3I8XQzbG8TS",
+          "prompt_tokens": 10355,
+          "completion_tokens": 272,
+          "total_tokens": 10627
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC30htJ5z2jZTadyIatoTRN0CXov",
+          "prompt_tokens": 10808,
+          "completion_tokens": 206,
+          "total_tokens": 11014
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC386vsWBd0X2l7QXdAAHOkWC0eL",
+          "prompt_tokens": 11230,
+          "completion_tokens": 193,
+          "total_tokens": 11423
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes, by visual inspection. Both readings reported that the suspended rod appears straight and that its apparent shadow changes direction where the wall meets the floor (v2-20261220141917826-683271-a1, v2-20261220141917826-683271-a2). The consultant located the turn at the junction without being told where to look.",
+      "limitations": "The readings were qualitative and disagreed on the slopes of the rod and shadow segments. They support an apparent turn at the junction, but do not establish exact alignment or verify the lighting geometry.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:19:41.002Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141917826-683271",
-    "started_at": "2026-12-20T14:19:17.826Z",
-    "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
-    "actions": [
-      {
-        "id": "v2-20261220141917826-683271-a1",
-        "action": "inspect",
-        "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
-        "reason": "An earlier neutral description mentioned a bend at the junction, but the record did not separately check the geometry. The bend and the rod’s straightness are distinct claims.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:19:25.439Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Trace the rod and the dark mark that appears to be its shadow separately. Does either visibly change direction? Locate any change relative to the wall–floor junction using nearby landmarks. If the shadow or junction is too diffuse to locate the turn confidently, say so. Describe the visible geometry before proposing a cause.",
-          "asset_id": "perception-20261218211815196"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Rod:** It slopes down to the right from the left suspension cord to the right one, with no visible bend.\n\n**Dark mark:** It starts below and slightly left of the rod’s left tip, then runs steeply down and slightly right along the wall. It turns at the wall–floor seam, about a quarter of the image width from the left edge, and continues at a shallower angle down and right across the floor. The edges are soft, but the turn is clear enough to place at the seam.\n\nThat change in direction is consistent with a straight rod casting a shadow across two different surfaces.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExC2wSNV5cJC9WKLyJUX946XP7yDg",
-            "prompt_tokens": 3551,
-            "completion_tokens": 126,
-            "total_tokens": 3677
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:19:28.876Z"
-      },
-      {
-        "id": "v2-20261220141917826-683271-a2",
-        "action": "consult",
-        "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
-        "reason": "The first inspection reported a straight-looking rod and placed the shadow’s turn at the seam (v2-20261220141917826-683271-a1). A second reading can check both observations without being told where to expect a turn.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:19:33.844Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Describe the visible path of the suspended rod and, separately, the dark mark that appears to be its shadow. For each, say whether its direction stays constant. If you see a change, locate it using nearby image features and say how precisely you can place it.",
-          "asset_id": "perception-20261218211815196"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The suspended rod runs diagonally from the upper right to the lower left, maintaining a consistent direction along its entire visible length. There are no detectable changes in its path.\n\nThe shadow of the rod projects onto the floor and wall, appearing as a dark mark. It angles downward to the left and sharply changes direction at the corner where the wall and floor meet. The shadow on the wall is vertical, while the shadow on the floor continues in a similar diagonal line as the rod. The shift in direction occurs precisely at the intersection of the wall and floor.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC34PfzTlVjtIqRQ4FGz3K3FXMsn",
-            "prompt_tokens": 853,
-            "completion_tokens": 111,
-            "total_tokens": 964
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:19:35.972Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC2pNyi2BGyv8CTAt3I8XQzbG8TS",
-        "prompt_tokens": 10355,
-        "completion_tokens": 272,
-        "total_tokens": 10627
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC30htJ5z2jZTadyIatoTRN0CXov",
-        "prompt_tokens": 10808,
-        "completion_tokens": 206,
-        "total_tokens": 11014
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -2630,7 +2658,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:19:35.995Z",
+  "updated_at": "2026-12-20T14:19:41.042Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
