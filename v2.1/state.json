@@ -5037,13 +5037,49 @@
     "id": "v21-20261220144804182-370967",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:48:04.182Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
+    "actions": [
+      {
+        "id": "v21-20261220144804182-370967-a1",
+        "action": "inspect",
+        "objective": "Find out whether the two circles in “One Dot In, One Dot Out” suggest opposite depths through cues outside their rims.",
+        "reason": "A dent and a bump can look different because of shading inside their rims. Checking the interiors separately from the surrounding marks will show whether this image actually isolates the intended cue.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:48:13.562Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Label the two circles by position. First compare only their interiors and rims: do their size, color, and shading look alike, or is there a visible difference that could suggest depth on its own? Then describe the marks just outside each rim. Does either circle appear raised or recessed, and what specific visible cue supports that reading? Flag anything too subtle to judge by eye.",
+          "asset_id": "perception-20261217220705761"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Left circle and right circle:** Looking only at the two central gray circles and their edges, they appear the same size and color, with the same smooth gradient from light gray at the top to dark gray at the bottom. Neither edge has an obvious bevel or shadow that distinguishes it from the other. Any slight differences are too subtle to judge by eye.\n\n**Just outside the circles:** Each has a small gold peg to its right. The left peg’s long shadow extends **downward**, suggesting light from above; the right peg’s long shadow extends **upward**, suggesting light from below.\n\nThat reversal makes the **left circle look raised** and the **right circle look recessed**. The bright top of the gradient reads as a lit upper surface on the left, but as a lit inner wall on the right. The depth impression comes from the nearby shadows, not from a clear difference between the circles themselves.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCUoMsgKL0r7DtmdjujT7awFaRef",
+            "prompt_tokens": 3565,
+            "completion_tokens": 186,
+            "total_tokens": 3751
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:48:17.916Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCUgDn9rEis5lrNXVojWLdTN0aYK",
+        "prompt_tokens": 16350,
+        "completion_tokens": 305,
+        "total_tokens": 16655
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -5085,7 +5121,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:47:58.953Z",
+  "updated_at": "2026-12-20T14:48:17.946Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
