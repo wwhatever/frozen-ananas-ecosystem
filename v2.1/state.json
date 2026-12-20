@@ -3456,137 +3456,165 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:40:24.584Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144029197-911671",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:40:29.197Z",
+      "objective": "Determine whether each band in “Over, Under, Around” passes over one neighbor and under the other, or whether one band stays on top throughout.",
+      "actions": [
+        {
+          "id": "v21-20261220144029197-911671-a1",
+          "action": "inspect",
+          "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
+          "reason": "The overall pattern may look woven even if the individual crossings show a simple stack. Checking which edges stop at each crossing can distinguish those readings.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:40:36.064Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Label the bands by color or another visible feature and locate each crossing. At each crossing, which band’s edges continue through and which stop or disappear? Use those cues to report which band appears on top, or mark the crossing ambiguous. Then say whether the clear crossings show a simple stack, a cycle in which each band goes over one neighbor and under another, or too little evidence to tell.",
+            "asset_id": "perception-20261218090133566"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The three bands are **red** (lower left to upper right), **yellow** (upper left to lower right), and **blue** (horizontal). Their crossings sit around the small cream triangle:\n\n| Crossing | Edge cues | Appears on top |\n|---|---|---|\n| **Above the triangle: red and yellow** | The red diagonal edge continues across the yellow band’s path; the yellow edges stop at the red. | **Red** |\n| **Lower left of the triangle: blue and red** | The blue horizontal edges continue across the red band’s path; the red diagonal edges disappear at the blue. | **Blue** |\n| **Lower right of the triangle: yellow and blue** | The yellow diagonal edges continue across the blue band’s path; the blue horizontal edges stop at the yellow. | **Yellow** |\n\nThese cues form a **cycle**, not a simple stack: red goes over yellow, yellow goes over blue, and blue goes over red.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCNRJWe8MVptSqHNGg0qBtiR53pH",
+              "prompt_tokens": 3569,
+              "completion_tokens": 203,
+              "total_tokens": 3772
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:40:40.275Z"
+        },
+        {
+          "id": "v21-20261220144029197-911671-a2",
+          "action": "consult",
+          "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
+          "reason": "The first inspection reported a cycle at the three crossings (v21-20261220144029197-911671-a1). A fresh reading can check the edge cues without being told the reported order.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:40:45.452Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Identify the bands by color and locate each visible crossing. At each crossing, which band's edges remain visible through the overlap, and which band's edges are interrupted? Use those details to say which band appears on top at each crossing. If the edges are unclear or give conflicting cues, mark that crossing as uncertain.",
+            "asset_id": "perception-20261218090133566"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image features three colorful bands: yellow, red, and blue. Let's analyze each crossing:\n\n1. **Yellow and Red Crossing (Top Right)**\n   - The edges of the yellow band remain visible and uninterrupted through the overlap.\n   - The red band's edges are interrupted.\n   - **Yellow band appears on top.**\n\n2. **Red and Blue Crossing (Top Left)**\n   - The edges of the red band remain visible and uninterrupted through the overlap.\n   - The blue band's edges are interrupted.\n   - **Red band appears on top.**\n\n3. **Yellow and Blue Crossing (Bottom Right)**\n   - The edges of the blue band remain visible and uninterrupted through the overlap.\n   - The yellow band's edges are interrupted.\n   - **Blue band appears on top.**\n\nThus, the order from top to bottom at each crossing is as follows:\n- Top Right: Yellow over Red\n- Top Left: Red over Blue\n- Bottom Right: Blue over Yellow",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCNayr0ccIpbE9GG3DAEYYXb7T0E",
+              "prompt_tokens": 861,
+              "completion_tokens": 198,
+              "total_tokens": 1059
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:40:47.715Z"
+        },
+        {
+          "id": "v21-20261220144029197-911671-a3",
+          "action": "inspect",
+          "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
+          "reason": "Both readings reported an over–under cycle, but they reversed the order at every crossing and disagreed on crossing locations (v21-20261220144029197-911671-a1, v21-20261220144029197-911671-a2). A fresh check anchored to the central gap can test the individual edge readings.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:40:54.499Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Use the small central gap as a landmark, if visible. Trace each colored band from an exposed stretch toward its overlaps so its identity is clear. At each overlap, name the two colors and give its position relative to the gap. Point out a specific junction where one band's edge ends against the other band's edge, and say which edge continues past that junction. If you cannot locate a clear junction, mark that overlap uncertain rather than inferring its order from the overall pattern.",
+            "asset_id": "perception-20261218090133566"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The landmark is the small cream triangle near the center. The yellow band runs from upper left to lower right, the red band runs from lower left to upper right, and the blue band runs horizontally.\n\n| Overlap relative to the gap | Visible edge junction |\n|---|---|\n| **Red–yellow, above** | Follow yellow down from the upper left. Its right-hand edge stops against red’s diagonal edge. That red edge continues past the junction down-left toward the gap’s upper-left corner, so **red is over yellow**. |\n| **Blue–red, lower left** | Follow red up from the lower left. At the junction left of the gap’s bottom tip, red’s left-hand edge stops against blue’s lower horizontal edge. The blue edge continues rightward to the tip, so **blue is over red**. |\n| **Yellow–blue, lower right** | Follow blue inward from the right. Its lower horizontal edge stops against yellow’s right-hand diagonal edge. The yellow edge continues down-right beyond the junction, so **yellow is over blue**. |",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCNj88Xiy2c4PB8h1ggNtK1WyDfc",
+              "prompt_tokens": 3584,
+              "completion_tokens": 224,
+              "total_tokens": 3808
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:40:58.798Z"
+        },
+        {
+          "id": "v21-20261220144029197-911671-a4",
+          "action": "finish",
+          "objective": "Determine whether each band in “Over, Under, Around” passes over one neighbor and under the other, or whether one band stays on top throughout.",
+          "reason": "All three readings found an over–under cycle, even though one reversed the order at every crossing.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:41:04.578Z",
+          "request": {},
+          "result": {
+            "summary": "Each band appears to pass over one neighbor and under the other; no band stays on top throughout. The two inspections traced where one band’s edge stops against another’s around the cream triangle: red appears over yellow above the triangle, blue over red at lower left, and yellow over blue at lower right (v21-20261220144029197-911671-a1, v21-20261220144029197-911671-a3).",
+            "limitations": "The consultant placed the crossings differently and reversed all three over–under assignments (v21-20261220144029197-911671-a2). Its reading still forms a cycle, so the readings agree more clearly on the woven pattern than on which color is on top at each crossing.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:41:04.578Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCNL01iT7Hz5BY3WRffpM0Pvz0wA",
+          "prompt_tokens": 15709,
+          "completion_tokens": 242,
+          "total_tokens": 15951
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCNWYsGt7WoHQS9ldC9N9YqbQFkY",
+          "prompt_tokens": 16270,
+          "completion_tokens": 192,
+          "total_tokens": 16462
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCNd8T3HlPB5KpH1W9Sh2a8ERol7",
+          "prompt_tokens": 16809,
+          "completion_tokens": 287,
+          "total_tokens": 17096
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCNoUeHFyyocsyKZwfHepSdwr3Vn",
+          "prompt_tokens": 17410,
+          "completion_tokens": 235,
+          "total_tokens": 17645
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Each band appears to pass over one neighbor and under the other; no band stays on top throughout. The two inspections traced where one band’s edge stops against another’s around the cream triangle: red appears over yellow above the triangle, blue over red at lower left, and yellow over blue at lower right (v21-20261220144029197-911671-a1, v21-20261220144029197-911671-a3).",
+      "limitations": "The consultant placed the crossings differently and reversed all three over–under assignments (v21-20261220144029197-911671-a2). Its reading still forms a cycle, so the readings agree more clearly on the woven pattern than on which color is on top at each crossing.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:41:04.578Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144029197-911671",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:40:29.197Z",
-    "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
-    "actions": [
-      {
-        "id": "v21-20261220144029197-911671-a1",
-        "action": "inspect",
-        "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
-        "reason": "The overall pattern may look woven even if the individual crossings show a simple stack. Checking which edges stop at each crossing can distinguish those readings.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:40:36.064Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Label the bands by color or another visible feature and locate each crossing. At each crossing, which band’s edges continue through and which stop or disappear? Use those cues to report which band appears on top, or mark the crossing ambiguous. Then say whether the clear crossings show a simple stack, a cycle in which each band goes over one neighbor and under another, or too little evidence to tell.",
-          "asset_id": "perception-20261218090133566"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The three bands are **red** (lower left to upper right), **yellow** (upper left to lower right), and **blue** (horizontal). Their crossings sit around the small cream triangle:\n\n| Crossing | Edge cues | Appears on top |\n|---|---|---|\n| **Above the triangle: red and yellow** | The red diagonal edge continues across the yellow band’s path; the yellow edges stop at the red. | **Red** |\n| **Lower left of the triangle: blue and red** | The blue horizontal edges continue across the red band’s path; the red diagonal edges disappear at the blue. | **Blue** |\n| **Lower right of the triangle: yellow and blue** | The yellow diagonal edges continue across the blue band’s path; the blue horizontal edges stop at the yellow. | **Yellow** |\n\nThese cues form a **cycle**, not a simple stack: red goes over yellow, yellow goes over blue, and blue goes over red.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCNRJWe8MVptSqHNGg0qBtiR53pH",
-            "prompt_tokens": 3569,
-            "completion_tokens": 203,
-            "total_tokens": 3772
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:40:40.275Z"
-      },
-      {
-        "id": "v21-20261220144029197-911671-a2",
-        "action": "consult",
-        "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
-        "reason": "The first inspection reported a cycle at the three crossings (v21-20261220144029197-911671-a1). A fresh reading can check the edge cues without being told the reported order.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:40:45.452Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Identify the bands by color and locate each visible crossing. At each crossing, which band's edges remain visible through the overlap, and which band's edges are interrupted? Use those details to say which band appears on top at each crossing. If the edges are unclear or give conflicting cues, mark that crossing as uncertain.",
-          "asset_id": "perception-20261218090133566"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image features three colorful bands: yellow, red, and blue. Let's analyze each crossing:\n\n1. **Yellow and Red Crossing (Top Right)**\n   - The edges of the yellow band remain visible and uninterrupted through the overlap.\n   - The red band's edges are interrupted.\n   - **Yellow band appears on top.**\n\n2. **Red and Blue Crossing (Top Left)**\n   - The edges of the red band remain visible and uninterrupted through the overlap.\n   - The blue band's edges are interrupted.\n   - **Red band appears on top.**\n\n3. **Yellow and Blue Crossing (Bottom Right)**\n   - The edges of the blue band remain visible and uninterrupted through the overlap.\n   - The yellow band's edges are interrupted.\n   - **Blue band appears on top.**\n\nThus, the order from top to bottom at each crossing is as follows:\n- Top Right: Yellow over Red\n- Top Left: Red over Blue\n- Bottom Right: Blue over Yellow",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCNayr0ccIpbE9GG3DAEYYXb7T0E",
-            "prompt_tokens": 861,
-            "completion_tokens": 198,
-            "total_tokens": 1059
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:40:47.715Z"
-      },
-      {
-        "id": "v21-20261220144029197-911671-a3",
-        "action": "inspect",
-        "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
-        "reason": "Both readings reported an over–under cycle, but they reversed the order at every crossing and disagreed on crossing locations (v21-20261220144029197-911671-a1, v21-20261220144029197-911671-a2). A fresh check anchored to the central gap can test the individual edge readings.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:40:54.499Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Use the small central gap as a landmark, if visible. Trace each colored band from an exposed stretch toward its overlaps so its identity is clear. At each overlap, name the two colors and give its position relative to the gap. Point out a specific junction where one band's edge ends against the other band's edge, and say which edge continues past that junction. If you cannot locate a clear junction, mark that overlap uncertain rather than inferring its order from the overall pattern.",
-          "asset_id": "perception-20261218090133566"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The landmark is the small cream triangle near the center. The yellow band runs from upper left to lower right, the red band runs from lower left to upper right, and the blue band runs horizontally.\n\n| Overlap relative to the gap | Visible edge junction |\n|---|---|\n| **Red–yellow, above** | Follow yellow down from the upper left. Its right-hand edge stops against red’s diagonal edge. That red edge continues past the junction down-left toward the gap’s upper-left corner, so **red is over yellow**. |\n| **Blue–red, lower left** | Follow red up from the lower left. At the junction left of the gap’s bottom tip, red’s left-hand edge stops against blue’s lower horizontal edge. The blue edge continues rightward to the tip, so **blue is over red**. |\n| **Yellow–blue, lower right** | Follow blue inward from the right. Its lower horizontal edge stops against yellow’s right-hand diagonal edge. The yellow edge continues down-right beyond the junction, so **yellow is over blue**. |",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCNj88Xiy2c4PB8h1ggNtK1WyDfc",
-            "prompt_tokens": 3584,
-            "completion_tokens": 224,
-            "total_tokens": 3808
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:40:58.798Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCNL01iT7Hz5BY3WRffpM0Pvz0wA",
-        "prompt_tokens": 15709,
-        "completion_tokens": 242,
-        "total_tokens": 15951
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCNWYsGt7WoHQS9ldC9N9YqbQFkY",
-        "prompt_tokens": 16270,
-        "completion_tokens": 192,
-        "total_tokens": 16462
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCNd8T3HlPB5KpH1W9Sh2a8ERol7",
-        "prompt_tokens": 16809,
-        "completion_tokens": 287,
-        "total_tokens": 17096
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -3615,7 +3643,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:40:58.828Z",
+  "updated_at": "2026-12-20T14:41:04.620Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
