@@ -27,27 +27,34 @@
   },
   "investigations": [],
   "methods": [],
-  "active": {
-    "id": "v2-20261220135156853-513422",
-    "started_at": "2026-12-20T13:51:56.853Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
-    "assets": [],
-    "resources": {
-      "decisions": 0,
-      "consults": 0,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  }
+  "active": null,
+  "archived_attempts": [
+    {
+      "id": "v2-20261220135156853-513422",
+      "started_at": "2026-12-20T13:51:56.853Z",
+      "objective": null,
+      "actions": [],
+      "decision_calls": [],
+      "assets": [],
+      "resources": {
+        "decisions": 0,
+        "consults": 0,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "status": "abandoned",
+      "archived_at": "2026-12-20T13:59:25.601Z",
+      "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
+    }
+  ],
+  "updated_at": "2026-12-20T13:59:25.602Z"
 }
