@@ -299,175 +299,203 @@
       "next_question": "If two otherwise matched images differ only in whether the cord directions line up across the covered gaps, do fresh descriptions mention one continuous cord more often in the aligned version?",
       "completed_at": "2026-12-20T14:09:42.158Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220140945788-665007",
+      "started_at": "2026-12-20T14:09:45.788Z",
+      "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
+      "actions": [
+        {
+          "id": "v2-20261220140945788-665007-a1",
+          "action": "inspect",
+          "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+          "reason": "The archive title suggests a mismatch, but that is not evidence that the image shows one. A fresh inspection can check which features are actually comparable before asking for an interpretation.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:09:52.076Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Inventory the visible marks on the tool face and in the wax separately. Which marks can you confidently pair after allowing for rotation and mirror reversal, which visibly differ, and which are too unclear to compare? Give locations for any claimed mismatch.",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Tool face (left):** One raised crescent, open to the right as pictured, and three raised round dots: one at the upper right, one farther right around mid-height, and one lower down near the crescent’s lower tip. A smooth circular rim surrounds the design.\n\n**Wax (right):** One recessed crescent, also open to the right as pictured, and three round dimples in the same broad arrangement: upper right, far right around mid-height, and lower down near the crescent’s lower tip. A circular impression boundary separates the design from the irregular outer wax lip.\n\n**Confident pairings:** The raised crescent pairs with the recessed crescent. By position in the pictured layouts, the upper, far-right, and lower dots pair with the corresponding dimples. The raised-to-recessed change is expected; there’s no clear extra or missing design mark.\n\n**Visible differences and limits:** The outer wax lip has a pronounced fold at the upper right, around 1–2 o’clock, with no counterpart on the tool’s smooth rim. Within the design, the lower wax crescent tip sits farther right relative to its upper tip than on the tool *in this view*, but the viewing angles make it unclear whether that’s a true shape mismatch. Fine scratches, speckling, and exact dot spacing are too unclear to match reliably.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBtgVymfoo9LbqDyCY31wOzcRp0z",
+              "prompt_tokens": 3537,
+              "completion_tokens": 399,
+              "total_tokens": 3936
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:10:00.376Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a2",
+          "action": "generate",
+          "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+          "reason": "The archive inspection found no clear missing or extra mark in the design (v2-20261220140945788-665007-a1). A new image with a simple dot-count difference gives us a mismatch we can check before asking how the objects relate.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:08.088Z",
+          "request": {
+            "prompt": "Create one original studio still life on matte slate: a brass wax-sealing stamp resting face-up on the left and a round pool of deep red sealing wax with a crisp circular impression on the right. Frame both circular faces at nearly the same size and angle, fully visible and in sharp focus, with a narrow space between them. The brass face has a large raised, vertically symmetrical three-petal motif, with exactly two small raised round dots below it, evenly spaced to the left and right of center. The wax impression has the same motif recessed into it and the same two round dimples below it, plus exactly one additional round dimple centered between them. The third dimple is the same size and depth as the other two. Use gentle side lighting so the raised brass and recessed wax are easy to distinguish. Keep both faces otherwise plain: no letters, labels, ornamental borders, pits, or stray marks."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v2-20261220140945788-665007",
+              "title": "Generated V2 image",
+              "path": "v2/images/v2-20261220140945788-665007.png",
+              "sha": "3a7fbdcc40d718007e3209668393167596d998d0",
+              "created_by": "v2-20261220140945788-665007-a2",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:10:30.314Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a3",
+          "action": "inspect",
+          "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+          "reason": "The archive inspection found no clear extra or missing design mark (v2-20261220140945788-665007-a1). The new image was prompted to contain a mismatch (v2-20261220140945788-665007-a2), but it needs a visual check before a separate reading of the relationship.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:34.885Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe the visible design on each circular face separately. Count and locate the distinct round marks, distinguishing them from highlights or surface blemishes where possible. Then report which features correspond, which differ, and which are too unclear to compare.",
+            "asset_id": "image-v2-20261220140945788-665007"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Left — brass stamp:** A raised sprig has three pointed leaves: one tall, upright leaf and two spreading outward. A short stem extends below their junction. There are **two distinct raised round marks**, one on each side of the stem near the bottom. The bright spots on the marks are reflections, not additional dots.\n\n**Right — red wax seal:** A recessed three-leaf sprig sits inside a thick, irregular rim. There are **three distinct round depressions** below the leaves: one on the left, one on the right, and one centered slightly lower than the other two. The bright crescents along their edges are highlights, not separate marks.\n\n**Comparison:** The three leaves and the two outer round marks correspond in position, with raised shapes on the brass and recessed shapes in the wax. The wax has a third, lower center dot with no visible round counterpart on the brass; the brass instead has a short stem in that area. Fine scratches on the brass and small specks or irregularities on the wax are too indistinct to match reliably.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBuOK9L3nqe9NAYGoTM2qRC4SrUd",
+              "prompt_tokens": 3536,
+              "completion_tokens": 219,
+              "total_tokens": 3755
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:10:40.082Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a4",
+          "action": "consult",
+          "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
+          "reason": "The inspection found a corresponding three-leaf motif and two outer marks, plus a third dimple in the wax with no visible round counterpart on the stamp (v2-20261220140945788-665007-a3). An open-ended description can show whether a fresh model spontaneously links the two; it cannot establish that the stamp made the impression.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:44.736Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "image-v2-20261220140945788-665007"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a brass wax seal stamp and a red wax seal impression. The stamp has a design featuring three leaves and two dots, which is mirrored in the wax seal impression on the right. The background is a textured dark surface.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBuX8riHSrCUTOzMZSq4zxefCGH4",
+              "prompt_tokens": 808,
+              "completion_tokens": 47,
+              "total_tokens": 855
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:10:46.353Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a5",
+          "action": "finish",
+          "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
+          "reason": "The neutral prompt elicited a link between the two designs, answering the question for this image and reply.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:52.504Z",
+          "request": {},
+          "result": {
+            "summary": "Yes, in this one reply. Asked only “What do you see in this image?”, GPT-4o said the stamp’s three-leaf, two-dot design was “mirrored in the wax seal impression” and did not mention the extra dimple (v2-20261220140945788-665007-a4). A separate inspection reported two raised dots on the stamp and three dimples in the wax, with no visible round counterpart for the center dimple (v2-20261220140945788-665007-a3). The archived image was not used for the neutral test because its inspection found no clear extra or missing mark (v2-20261220140945788-665007-a1).",
+            "limitations": "The reply links the designs but does not explicitly say the stamp made the impression. It does not reveal whether the model missed the extra dimple or noticed it and left it out. Without repeated replies or a matched comparison image, this test cannot show whether the extra dimple affects how often models link the designs.",
+            "next_question": "If two visually checked images differ only in whether the wax has an extra dimple, how often do fresh replies to the same neutral prompt link the designs or mention the mismatch?"
+          },
+          "completed_at": "2026-12-20T14:10:52.504Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBtbw9H8UyuKYshwc8HtHh3OqA6J",
+          "prompt_tokens": 7800,
+          "completion_tokens": 221,
+          "total_tokens": 8021
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBtpWjX5Bk2UzvMjHDdCO6iAJkhT",
+          "prompt_tokens": 8388,
+          "completion_tokens": 346,
+          "total_tokens": 8734
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuJBHLe5m5ggRWUqZ3fCoqD65d8",
+          "prompt_tokens": 8846,
+          "completion_tokens": 184,
+          "total_tokens": 9030
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuTh1m6EhcetalwHHqlye9jkTGw",
+          "prompt_tokens": 9384,
+          "completion_tokens": 162,
+          "total_tokens": 9546
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuZJ4JKtU7twl810V9vGlYczS3f",
+          "prompt_tokens": 9705,
+          "completion_tokens": 329,
+          "total_tokens": 10034
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v2-20261220140945788-665007",
+          "title": "Generated V2 image",
+          "path": "v2/images/v2-20261220140945788-665007.png",
+          "sha": "3a7fbdcc40d718007e3209668393167596d998d0",
+          "created_by": "v2-20261220140945788-665007-a2",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 5,
+        "consults": 3,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes, in this one reply. Asked only “What do you see in this image?”, GPT-4o said the stamp’s three-leaf, two-dot design was “mirrored in the wax seal impression” and did not mention the extra dimple (v2-20261220140945788-665007-a4). A separate inspection reported two raised dots on the stamp and three dimples in the wax, with no visible round counterpart for the center dimple (v2-20261220140945788-665007-a3). The archived image was not used for the neutral test because its inspection found no clear extra or missing mark (v2-20261220140945788-665007-a1).",
+      "limitations": "The reply links the designs but does not explicitly say the stamp made the impression. It does not reveal whether the model missed the extra dimple or noticed it and left it out. Without repeated replies or a matched comparison image, this test cannot show whether the extra dimple affects how often models link the designs.",
+      "next_question": "If two visually checked images differ only in whether the wax has an extra dimple, how often do fresh replies to the same neutral prompt link the designs or mention the mismatch?",
+      "completed_at": "2026-12-20T14:10:52.504Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220140945788-665007",
-    "started_at": "2026-12-20T14:09:45.788Z",
-    "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
-    "actions": [
-      {
-        "id": "v2-20261220140945788-665007-a1",
-        "action": "inspect",
-        "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
-        "reason": "The archive title suggests a mismatch, but that is not evidence that the image shows one. A fresh inspection can check which features are actually comparable before asking for an interpretation.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:09:52.076Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Inventory the visible marks on the tool face and in the wax separately. Which marks can you confidently pair after allowing for rotation and mirror reversal, which visibly differ, and which are too unclear to compare? Give locations for any claimed mismatch.",
-          "asset_id": "perception-20261217201911556"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Tool face (left):** One raised crescent, open to the right as pictured, and three raised round dots: one at the upper right, one farther right around mid-height, and one lower down near the crescent’s lower tip. A smooth circular rim surrounds the design.\n\n**Wax (right):** One recessed crescent, also open to the right as pictured, and three round dimples in the same broad arrangement: upper right, far right around mid-height, and lower down near the crescent’s lower tip. A circular impression boundary separates the design from the irregular outer wax lip.\n\n**Confident pairings:** The raised crescent pairs with the recessed crescent. By position in the pictured layouts, the upper, far-right, and lower dots pair with the corresponding dimples. The raised-to-recessed change is expected; there’s no clear extra or missing design mark.\n\n**Visible differences and limits:** The outer wax lip has a pronounced fold at the upper right, around 1–2 o’clock, with no counterpart on the tool’s smooth rim. Within the design, the lower wax crescent tip sits farther right relative to its upper tip than on the tool *in this view*, but the viewing angles make it unclear whether that’s a true shape mismatch. Fine scratches, speckling, and exact dot spacing are too unclear to match reliably.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBtgVymfoo9LbqDyCY31wOzcRp0z",
-            "prompt_tokens": 3537,
-            "completion_tokens": 399,
-            "total_tokens": 3936
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:10:00.376Z"
-      },
-      {
-        "id": "v2-20261220140945788-665007-a2",
-        "action": "generate",
-        "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
-        "reason": "The archive inspection found no clear missing or extra mark in the design (v2-20261220140945788-665007-a1). A new image with a simple dot-count difference gives us a mismatch we can check before asking how the objects relate.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:10:08.088Z",
-        "request": {
-          "prompt": "Create one original studio still life on matte slate: a brass wax-sealing stamp resting face-up on the left and a round pool of deep red sealing wax with a crisp circular impression on the right. Frame both circular faces at nearly the same size and angle, fully visible and in sharp focus, with a narrow space between them. The brass face has a large raised, vertically symmetrical three-petal motif, with exactly two small raised round dots below it, evenly spaced to the left and right of center. The wax impression has the same motif recessed into it and the same two round dimples below it, plus exactly one additional round dimple centered between them. The third dimple is the same size and depth as the other two. Use gentle side lighting so the raised brass and recessed wax are easy to distinguish. Keep both faces otherwise plain: no letters, labels, ornamental borders, pits, or stray marks."
-        },
-        "result": {
-          "status": "generated",
-          "asset": {
-            "id": "image-v2-20261220140945788-665007",
-            "title": "Generated V2 image",
-            "path": "v2/images/v2-20261220140945788-665007.png",
-            "sha": "3a7fbdcc40d718007e3209668393167596d998d0",
-            "created_by": "v2-20261220140945788-665007-a2",
-            "image_model": "gpt-image-2.5-sunburst"
-          }
-        },
-        "completed_at": "2026-12-20T14:10:30.314Z"
-      },
-      {
-        "id": "v2-20261220140945788-665007-a3",
-        "action": "inspect",
-        "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
-        "reason": "The archive inspection found no clear extra or missing design mark (v2-20261220140945788-665007-a1). The new image was prompted to contain a mismatch (v2-20261220140945788-665007-a2), but it needs a visual check before a separate reading of the relationship.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:10:34.885Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Describe the visible design on each circular face separately. Count and locate the distinct round marks, distinguishing them from highlights or surface blemishes where possible. Then report which features correspond, which differ, and which are too unclear to compare.",
-          "asset_id": "image-v2-20261220140945788-665007"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Left — brass stamp:** A raised sprig has three pointed leaves: one tall, upright leaf and two spreading outward. A short stem extends below their junction. There are **two distinct raised round marks**, one on each side of the stem near the bottom. The bright spots on the marks are reflections, not additional dots.\n\n**Right — red wax seal:** A recessed three-leaf sprig sits inside a thick, irregular rim. There are **three distinct round depressions** below the leaves: one on the left, one on the right, and one centered slightly lower than the other two. The bright crescents along their edges are highlights, not separate marks.\n\n**Comparison:** The three leaves and the two outer round marks correspond in position, with raised shapes on the brass and recessed shapes in the wax. The wax has a third, lower center dot with no visible round counterpart on the brass; the brass instead has a short stem in that area. Fine scratches on the brass and small specks or irregularities on the wax are too indistinct to match reliably.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBuOK9L3nqe9NAYGoTM2qRC4SrUd",
-            "prompt_tokens": 3536,
-            "completion_tokens": 219,
-            "total_tokens": 3755
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:10:40.082Z"
-      },
-      {
-        "id": "v2-20261220140945788-665007-a4",
-        "action": "consult",
-        "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
-        "reason": "The inspection found a corresponding three-leaf motif and two outer marks, plus a third dimple in the wax with no visible round counterpart on the stamp (v2-20261220140945788-665007-a3). An open-ended description can show whether a fresh model spontaneously links the two; it cannot establish that the stamp made the impression.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:10:44.736Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "image-v2-20261220140945788-665007"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a brass wax seal stamp and a red wax seal impression. The stamp has a design featuring three leaves and two dots, which is mirrored in the wax seal impression on the right. The background is a textured dark surface.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBuX8riHSrCUTOzMZSq4zxefCGH4",
-            "prompt_tokens": 808,
-            "completion_tokens": 47,
-            "total_tokens": 855
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:10:46.353Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBtbw9H8UyuKYshwc8HtHh3OqA6J",
-        "prompt_tokens": 7800,
-        "completion_tokens": 221,
-        "total_tokens": 8021
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBtpWjX5Bk2UzvMjHDdCO6iAJkhT",
-        "prompt_tokens": 8388,
-        "completion_tokens": 346,
-        "total_tokens": 8734
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBuJBHLe5m5ggRWUqZ3fCoqD65d8",
-        "prompt_tokens": 8846,
-        "completion_tokens": 184,
-        "total_tokens": 9030
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBuTh1m6EhcetalwHHqlye9jkTGw",
-        "prompt_tokens": 9384,
-        "completion_tokens": 162,
-        "total_tokens": 9546
-      }
-    ],
-    "assets": [
-      {
-        "id": "image-v2-20261220140945788-665007",
-        "title": "Generated V2 image",
-        "path": "v2/images/v2-20261220140945788-665007.png",
-        "sha": "3a7fbdcc40d718007e3209668393167596d998d0",
-        "created_by": "v2-20261220140945788-665007-a2",
-        "image_model": "gpt-image-2.5-sunburst"
-      }
-    ],
-    "resources": {
-      "decisions": 4,
-      "consults": 3,
-      "searches": 0,
-      "images": 1
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -496,7 +524,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:10:46.367Z",
+  "updated_at": "2026-12-20T14:10:52.519Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
