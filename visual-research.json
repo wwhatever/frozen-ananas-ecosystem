@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:49:21.489Z",
+  "updated_at": "2026-12-20T12:49:29.520Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2059,7 +2059,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:49:21.489Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6001,6 +6001,19 @@
       "relevance": "The finding cautions against attributing the whole-loop reading to symmetry alone: the composition also aligns the outlines at both tips and keeps the mirror edge visible.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:48:23.627Z"
+    },
+    {
+      "id": "perception-20261220124839782-W1995251126",
+      "experiment_id": "perception-20261220124839782",
+      "work_id": "https://openalex.org/W1995251126",
+      "title": "One \"shape\" fits all: The orientation bandwidth of contour integration",
+      "year": 2014,
+      "url": "https://doi.org/10.1167/14.13.17",
+      "observation": "Across three psychophysical experiments on how fragmented elements form a coherent contour, a two-stage model fit the results when its first stage responded to a fairly broad range of element orientations.",
+      "limitations": "The abstract concerns contour integration, not checkerboard grouping across a material transition. It does not address whether fringe reads as unraveling.",
+      "relevance": "The study offers a design analogy for the aligned square edges: they give the eye a line to follow across the ceramic-to-wool transition even as the surface texture changes.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:49:29.520Z"
     }
   ],
   "findings": [
@@ -10323,6 +10336,17 @@
       ],
       "reason": "",
       "at": "2026-12-20T12:48:34.644Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:49:21.489Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124839782",
+      "query": "\"texture segmentation\" (\"pattern continuity\" OR \"phase alignment\") (\"material perception\" OR \"perceptual grouping\")",
+      "reason": "The description follows one checkerboard from tile into wool and calls the loose strands fringe, without explicitly describing unraveling. Research on texture segmentation could inspire a follow-up that shifts the woven rows by half a square while keeping the materials and fringe unchanged, isolating the role of pattern alignment in making the two surfaces look like one piece.",
+      "accepted": 1,
+      "at": "2026-12-20T12:49:29.520Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
