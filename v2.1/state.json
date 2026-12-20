@@ -4601,15 +4601,56 @@
     "id": "v21-20261220144543735-584714",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:45:43.735Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
-    "assets": [],
+    "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
+    "actions": [
+      {
+        "id": "v21-20261220144543735-584714-a1",
+        "action": "generate",
+        "objective": "Test whether a fresh model reply pairs ribbon ends straight across an occluder when all four ends look alike.",
+        "reason": "Two fresh replies paired the ends by matching appearance even though straight alignment favored different pairs (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2; v21-20261220144406038-500035-a1). A new image can remove the visible color distinction, though it will be a recreation rather than a controlled edit.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:45:52.340Z",
+        "request": {
+          "prompt": "Create a minimalist overhead still life on a matte warm-gray surface. In the center, place one opaque, unmarked white square ceramic tile with edges parallel to the frame. Show exactly four exposed lengths of flat orange grosgrain ribbon, one emerging at the midpoint of each tile edge. All four lengths have the same orange color, ribbed texture, width, and exposed length. Each runs straight out perpendicular to the edge it meets. The top and bottom centerlines align vertically; the left and right centerlines align horizontally. The square tile fully hides the center: no ribbon is visible on top of or through the tile. Use soft, even light and a faint contact shadow so the tile clearly sits above the ribbon ends. No text, labels, arrows, borders, or other objects."
+        },
+        "result": {
+          "status": "generated",
+          "asset": {
+            "id": "image-v21-20261220144543735-584714",
+            "title": "Generated V2 image",
+            "path": "v2.1/images/v21-20261220144543735-584714.png",
+            "sha": "5d602202a530ee233ff8a03057bfb6938b3881b9",
+            "created_by": "v21-20261220144543735-584714-a1",
+            "image_model": "gpt-image-2.5-sunburst"
+          }
+        },
+        "completed_at": "2026-12-20T14:46:09.095Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCSP0711X8vGeT1Xn6W7IDgX6j62",
+        "prompt_tokens": 16331,
+        "completion_tokens": 385,
+        "total_tokens": 16716
+      }
+    ],
+    "assets": [
+      {
+        "id": "image-v21-20261220144543735-584714",
+        "title": "Generated V2 image",
+        "path": "v2.1/images/v21-20261220144543735-584714.png",
+        "sha": "5d602202a530ee233ff8a03057bfb6938b3881b9",
+        "created_by": "v21-20261220144543735-584714-a1",
+        "image_model": "gpt-image-2.5-sunburst"
+      }
+    ],
     "resources": {
-      "decisions": 0,
+      "decisions": 1,
       "consults": 0,
       "searches": 0,
-      "images": 0
+      "images": 1
     },
     "core_model": "gpt-6.2-sol",
     "advisory_models": [
@@ -4649,7 +4690,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:45:38.831Z",
+  "updated_at": "2026-12-20T14:46:09.148Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
