@@ -1286,7 +1286,7 @@
   "active": {
     "id": "v2-20261220141345168-944929",
     "started_at": "2026-12-20T14:13:45.168Z",
-    "objective": "Find out whether a fresh description names a familiar shape in the space between two clay pieces even when that space is open to the background.",
+    "objective": "Create a clay-piece image with a clearly open gap for a fresh description test.",
     "actions": [
       {
         "id": "v2-20261220141345168-944929-a1",
@@ -1314,6 +1314,29 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:13:55.452Z"
+      },
+      {
+        "id": "v2-20261220141345168-944929-a2",
+        "action": "generate",
+        "objective": "Create a clay-piece image with a clearly open gap for a fresh description test.",
+        "reason": "The archived image check (v2-20261220141345168-944929-a1) found only a tiny, partly shadowed slit. A wider opening would make it easier to verify that the gap connects to the background before testing what a neutral description calls it.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:14:03.751Z",
+        "request": {
+          "prompt": "Make a minimalist overhead studio photograph of exactly two flat, matte charcoal clay pieces on a single sheet of pale peach paper. Their opposing inner edges frame a central gap shaped like an upright bottle with rounded shoulders and a short, broad neck. The neck opens at the top directly onto the surrounding peach paper through a conspicuous passage about one-third as wide as the bottle-shaped body. Both clay pieces stop at the sides of this passage; nothing bridges it. The peach paper is visibly continuous and evenly lit from the body of the gap, through the neck, into the open area above. Use diffuse lighting so no cast shadow crosses the opening. Show the full arrangement with ample plain background on all sides. No actual bottle, drawn outline, lettering, or other objects."
+        },
+        "result": {
+          "status": "generated",
+          "asset": {
+            "id": "image-v2-20261220141345168-944929",
+            "title": "Generated V2 image",
+            "path": "v2/images/v2-20261220141345168-944929.png",
+            "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
+            "created_by": "v2-20261220141345168-944929-a2",
+            "image_model": "gpt-image-2.5-sunburst"
+          }
+        },
+        "completed_at": "2026-12-20T14:14:21.054Z"
       }
     ],
     "decision_calls": [
@@ -1323,14 +1346,30 @@
         "prompt_tokens": 9615,
         "completion_tokens": 200,
         "total_tokens": 9815
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBxcIXjcqZFfNT46vRHThpbFqWVJ",
+        "prompt_tokens": 10069,
+        "completion_tokens": 365,
+        "total_tokens": 10434
       }
     ],
-    "assets": [],
+    "assets": [
+      {
+        "id": "image-v2-20261220141345168-944929",
+        "title": "Generated V2 image",
+        "path": "v2/images/v2-20261220141345168-944929.png",
+        "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
+        "created_by": "v2-20261220141345168-944929-a2",
+        "image_model": "gpt-image-2.5-sunburst"
+      }
+    ],
     "resources": {
-      "decisions": 1,
+      "decisions": 2,
       "consults": 1,
       "searches": 0,
-      "images": 0
+      "images": 1
     },
     "core_model": "gpt-6.2-sol",
     "advisory_models": [
@@ -1370,7 +1409,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:13:55.470Z",
+  "updated_at": "2026-12-20T14:14:21.084Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
