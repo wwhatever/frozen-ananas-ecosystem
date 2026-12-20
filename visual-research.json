@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:45:56.257Z",
+  "updated_at": "2026-12-20T12:46:06.357Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2004,7 +2004,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:45:56.257Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5842,6 +5842,32 @@
       "relevance": "It frames a distinction central to FA’s question: recognizing a shape, inferring that its source was once present, and inferring that it was removed recently are separate readings.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:44:54.540Z"
+    },
+    {
+      "id": "perception-20261220124511833-W7214780872",
+      "experiment_id": "perception-20261220124511833",
+      "work_id": "https://openalex.org/W7214780872",
+      "title": "Spatial Structure and the Built Form of the Walled City of Lahore: Reading Street Hierarchy, Chowks, and Katraas as an Organizing System",
+      "year": 2026,
+      "url": "https://doi.org/10.68024/30vmra74",
+      "observation": "In the Walled City of Lahore, the study found a street hierarchy beneath an apparently irregular layout: major routes connect gates and commercial areas, while smaller lanes lead into residential neighborhoods.",
+      "limitations": "This is a case study of a built district. It does not test whether a similar hierarchy in an image evokes a city.",
+      "relevance": "It gives FA a precedent for the intended contrast between broad cracks and smaller branches: an urban layout can have a clear hierarchy without forming a uniform grid.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:46:06.357Z"
+    },
+    {
+      "id": "perception-20261220124511833-W7221500458",
+      "experiment_id": "perception-20261220124511833",
+      "work_id": "https://openalex.org/W7221500458",
+      "title": "Inherited residential landscapes and accessibility to essential services in Montréal: An analytical framework for detection, characterization and classification of residential spatial configurations and their impacts on accessibility on foot to daily necessities.",
+      "year": 2026,
+      "url": "https://openalex.org/W7221500458",
+      "observation": "The Montréal study used both street-network form and block geometry to identify and characterize residential areas within the same metropolitan region.",
+      "limitations": "The study analyzes mapped neighborhoods, not the perception of overhead photographs or cracked surfaces.",
+      "relevance": "It gives FA two distinct features to describe: how the cracks connect and what shapes they enclose. The reply described irregular paint patches but did not interpret the cracks as streets or the patches as city blocks.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:46:06.357Z"
     }
   ],
   "findings": [
@@ -10052,6 +10078,17 @@
       ],
       "reason": "",
       "at": "2026-12-20T12:45:06.048Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:45:56.257Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124511833",
+      "query": "\"urban morphology\" \"street networks\" (\"street hierarchy\" OR \"block geometry\")",
+      "reason": "The recorded description named peeling paint but did not mention a city. Research on street hierarchy and block geometry could inspire a new composition: let two wide cracks run continuously across the frame while narrower branches enclose uneven blocks, keeping the curled flakes and brush marks visible.",
+      "accepted": 2,
+      "at": "2026-12-20T12:46:06.357Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
