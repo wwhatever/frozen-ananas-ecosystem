@@ -2626,102 +2626,130 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:19:41.002Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141945355-802611",
+      "started_at": "2026-12-20T14:19:45.355Z",
+      "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+      "actions": [
+        {
+          "id": "v2-20261220141945355-802611-a1",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+          "reason": "The archived reply named the comb shape but did not say how the patch formed (discoveries-2026-12-20T12:44:57.745Z). Start with a fresh neutral description before asking about formation, without suggesting that anything was removed.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:49.788Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a wooden surface with dust covering it, leaving a clear imprint of a comb where the dust is absent. The pattern suggests a comb was previously placed on the surface, preventing dust from settling in that area.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC3KeQ0slatH8tB1uTO9NasXACRB",
+              "prompt_tokens": 808,
+              "completion_tokens": 44,
+              "total_tokens": 852
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:51.590Z"
+        },
+        {
+          "id": "v2-20261220141945355-802611-a2",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+          "reason": "The fresh neutral reply already volunteered a possible cause (v2-20261220141945355-802611-a1). Keep the image and model fixed and ask whether the reply can explicitly separate visible features from inferred history without suggesting a cause.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:56.387Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? Then, separately, what can you infer, if anything, about how the visible pattern formed? Which details support that inference, and what is uncertain?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a wooden surface covered in a thin layer of dust or powder. In the middle, there is a clear outline of a comb, indicating that the object was once placed there, preventing the dust from settling in that area.\n\n**Inference and Details:**\n\n- **Pattern Formation**: The pattern likely formed because the comb was positioned on the wooden surface while the dust was settling. After some time, the comb was removed, leaving a clean outline surrounded by dust.\n\n- **Supporting Details**: The sharp edges of the outline suggest that the comb was removed recently, as the dust hasn't disturbed the edges much. The uniformity of the dust layer around the comb shape indicates gentle and even dust settling.\n\n- **Uncertainties**: It's unclear how long the comb stayed there or what caused the dust. It could be natural accumulation over time or an intentional process (e.g., for artistic purposes). The exact material of the dust is also uncertain without further context.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC3R9kSRzTJawz7bkJk03v5BrYWU",
+              "prompt_tokens": 838,
+              "completion_tokens": 195,
+              "total_tokens": 1033
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:58.788Z"
+        },
+        {
+          "id": "v2-20261220141945355-802611-a3",
+          "action": "finish",
+          "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+          "reason": "The two fresh replies show that a formation story can appear without prompting and that asking directly makes it more explicit without fully separating it from description.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:20:05.478Z",
+          "request": {},
+          "result": {
+            "summary": "In the fresh neutral reply, GPT-4o described a comb-shaped gap in the dust and volunteered that a comb might have blocked dust from settling there (v2-20261220141945355-802611-a1). Asked to separate observation from inference, it explicitly proposed that the comb was later removed, cited the sharp outline and even dust, and named some uncertainties. But it still treated the outline as evidence of prior placement in its opening description, so the separation was only partial (v2-20261220141945355-802611-a2). The earlier neutral reply described the shape without offering a formation story (discoveries-2026-12-20T12:44:57.745Z).",
+            "limitations": "These replies show what the model reported, not how the patch actually formed. A sharp outline does not establish recent removal. With one fresh reply per prompt, the difference in detail could reflect the wording or ordinary variation between calls.",
+            "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit a formation story, and when one appears, is it clearly labeled as an inference?"
+          },
+          "completed_at": "2026-12-20T14:20:05.478Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC3H8HU35oWgQlxpEdzF2LZHKNa0",
+          "prompt_tokens": 10249,
+          "completion_tokens": 143,
+          "total_tokens": 10392
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC3NiVdFb2FgjhoJym9MetRAVSKw",
+          "prompt_tokens": 10586,
+          "completion_tokens": 169,
+          "total_tokens": 10755
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC3Uv0Ikj9cXRYxQdaXPQgQeMdqe",
+          "prompt_tokens": 11086,
+          "completion_tokens": 339,
+          "total_tokens": 11425
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "In the fresh neutral reply, GPT-4o described a comb-shaped gap in the dust and volunteered that a comb might have blocked dust from settling there (v2-20261220141945355-802611-a1). Asked to separate observation from inference, it explicitly proposed that the comb was later removed, cited the sharp outline and even dust, and named some uncertainties. But it still treated the outline as evidence of prior placement in its opening description, so the separation was only partial (v2-20261220141945355-802611-a2). The earlier neutral reply described the shape without offering a formation story (discoveries-2026-12-20T12:44:57.745Z).",
+      "limitations": "These replies show what the model reported, not how the patch actually formed. A sharp outline does not establish recent removal. With one fresh reply per prompt, the difference in detail could reflect the wording or ordinary variation between calls.",
+      "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit a formation story, and when one appears, is it clearly labeled as an inference?",
+      "completed_at": "2026-12-20T14:20:05.478Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141945355-802611",
-    "started_at": "2026-12-20T14:19:45.355Z",
-    "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
-    "actions": [
-      {
-        "id": "v2-20261220141945355-802611-a1",
-        "action": "consult",
-        "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
-        "reason": "The archived reply named the comb shape but did not say how the patch formed (discoveries-2026-12-20T12:44:57.745Z). Start with a fresh neutral description before asking about formation, without suggesting that anything was removed.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:19:49.788Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261220124356634"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a wooden surface with dust covering it, leaving a clear imprint of a comb where the dust is absent. The pattern suggests a comb was previously placed on the surface, preventing dust from settling in that area.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC3KeQ0slatH8tB1uTO9NasXACRB",
-            "prompt_tokens": 808,
-            "completion_tokens": 44,
-            "total_tokens": 852
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:19:51.590Z"
-      },
-      {
-        "id": "v2-20261220141945355-802611-a2",
-        "action": "consult",
-        "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
-        "reason": "The fresh neutral reply already volunteered a possible cause (v2-20261220141945355-802611-a1). Keep the image and model fixed and ask whether the reply can explicitly separate visible features from inferred history without suggesting a cause.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:19:56.387Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image? Then, separately, what can you infer, if anything, about how the visible pattern formed? Which details support that inference, and what is uncertain?",
-          "asset_id": "perception-20261220124356634"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a wooden surface covered in a thin layer of dust or powder. In the middle, there is a clear outline of a comb, indicating that the object was once placed there, preventing the dust from settling in that area.\n\n**Inference and Details:**\n\n- **Pattern Formation**: The pattern likely formed because the comb was positioned on the wooden surface while the dust was settling. After some time, the comb was removed, leaving a clean outline surrounded by dust.\n\n- **Supporting Details**: The sharp edges of the outline suggest that the comb was removed recently, as the dust hasn't disturbed the edges much. The uniformity of the dust layer around the comb shape indicates gentle and even dust settling.\n\n- **Uncertainties**: It's unclear how long the comb stayed there or what caused the dust. It could be natural accumulation over time or an intentional process (e.g., for artistic purposes). The exact material of the dust is also uncertain without further context.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC3R9kSRzTJawz7bkJk03v5BrYWU",
-            "prompt_tokens": 838,
-            "completion_tokens": 195,
-            "total_tokens": 1033
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:19:58.788Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC3H8HU35oWgQlxpEdzF2LZHKNa0",
-        "prompt_tokens": 10249,
-        "completion_tokens": 143,
-        "total_tokens": 10392
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC3NiVdFb2FgjhoJym9MetRAVSKw",
-        "prompt_tokens": 10586,
-        "completion_tokens": 169,
-        "total_tokens": 10755
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -2750,7 +2778,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:19:58.810Z",
+  "updated_at": "2026-12-20T14:20:05.518Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
