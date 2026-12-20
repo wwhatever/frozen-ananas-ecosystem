@@ -1632,102 +1632,130 @@
       "next_question": "If both panels are made from the same base drawing and only one gets a faint rim, do fresh replies to the same neutral prompt name a transparent object more often in the version with the rim?",
       "completed_at": "2026-12-20T14:15:37.896Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141541915-133655",
+      "started_at": "2026-12-20T14:15:41.915Z",
+      "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+      "actions": [
+        {
+          "id": "v2-20261220141541915-133655-a1",
+          "action": "inspect",
+          "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+          "reason": "A mark crossing another is not enough to establish order. I’ll first check whether the image actually shows one mark interrupting the other.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:47.924Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe what is visible at each place where the groove meets the fern impression. Which edges or surface details continue through the crossing, which stop, and which are too unclear to judge? Keep visible details separate from any inference about how the marks were made.",
+            "asset_id": "perception-20261218071433093"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Visible at the crossing**\n- **Upper edge of the groove:** Several fern branches on the left, the diagonal main stem near the middle, and a row of leaflet impressions to its right meet the groove’s lip. The clearer outlines and veins stop at the lip; none can be traced onto the groove floor.\n- **Lower edge of the groove:** The main stem is visible again farther left, in line with its diagonal course above the groove. Branches and leaflets on both sides of it reach the lower lip and stop there. Where the lip is chipped or shadowed, it’s hard to tell exactly where individual fine veins end or which leaflet fragments line up across the gap.\n- **Through the crossing:** Both groove edges remain traceable past the fern contacts, though they’re locally ragged. Fine, nearly horizontal striations on the smoother groove floor run across the fern’s projected path. No stem edge, leaflet outline, or vein is clearly visible bridging the groove.\n\n**Inference:** The fern impression is visibly interrupted at the groove. The alignment of the stem segments suggests they belong to the same impression, but the photo alone does not establish how or in what order the marks were made.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBzRfAUCnFJBvmKa5J1IYdsyTt3S",
+              "prompt_tokens": 3540,
+              "completion_tokens": 245,
+              "total_tokens": 3785
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:15:54.556Z"
+        },
+        {
+          "id": "v2-20261220141541915-133655-a2",
+          "action": "consult",
+          "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+          "reason": "The inspection found that fern details stop at the groove while the groove continues through the crossing (v2-20261220141541915-133655-a1). A neutral prompt tests whether a fresh description mentions a sequence without being asked about one.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:59.029Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261218071433093"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows an impression of a fern leaf on a flat surface of reddish-brown clay. A section of the clay has been smoothed out in a straight line, revealing a different texture compared to the detailed pattern of the fern. The overall look is artistic, capturing the intricate design of the fern leaves pressed into the clay.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBzbrvrX3gNLsf6dKzS4ym7hjL7U",
+              "prompt_tokens": 808,
+              "completion_tokens": 66,
+              "total_tokens": 874
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:00.831Z"
+        },
+        {
+          "id": "v2-20261220141541915-133655-a3",
+          "action": "finish",
+          "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+          "reason": "The inspection identified a visible cue to order, and the neutral description showed whether one fresh reply stated that order unprompted.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:07.986Z",
+          "request": {},
+          "result": {
+            "summary": "The image gives a reason to read the fern impression as earlier than the groove, but it does not prove that sequence. The inspection found that the fern’s stem and leaflet details stop at the groove’s lips, while the groove edges and fine striations on its floor continue across the fern’s projected path (v2-20261220141541915-133655-a1). That pattern is consistent with a later groove erasing part of an earlier impression. Asked only “What do you see in this image?”, GPT-4o said a straight section of clay “has been smoothed out,” but did not explicitly say whether the smoothing came before or after the fern was pressed (v2-20261220141541915-133655-a2).",
+            "limitations": "The crossing shows which details are interrupted, not how the marks were actually made. One neutral reply cannot show how often fresh descriptions would name the order or whether the model inferred it without saying so.",
+            "next_question": "Across repeated fresh calls on the same image, how often does a neutral prompt elicit an explicit sequence compared with a prompt that asks how the marks might have formed without suggesting which came first?"
+          },
+          "completed_at": "2026-12-20T14:16:07.987Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzLZv6FRjOKJ37KhBAvWEl7PUQK",
+          "prompt_tokens": 10109,
+          "completion_tokens": 188,
+          "total_tokens": 10297
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzYJ6tv62FImms49E3JGdR9kfMI",
+          "prompt_tokens": 10668,
+          "completion_tokens": 141,
+          "total_tokens": 10809
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzeaouto9WvD3CAHiPqZiFvegIw",
+          "prompt_tokens": 11003,
+          "completion_tokens": 354,
+          "total_tokens": 11357
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The image gives a reason to read the fern impression as earlier than the groove, but it does not prove that sequence. The inspection found that the fern’s stem and leaflet details stop at the groove’s lips, while the groove edges and fine striations on its floor continue across the fern’s projected path (v2-20261220141541915-133655-a1). That pattern is consistent with a later groove erasing part of an earlier impression. Asked only “What do you see in this image?”, GPT-4o said a straight section of clay “has been smoothed out,” but did not explicitly say whether the smoothing came before or after the fern was pressed (v2-20261220141541915-133655-a2).",
+      "limitations": "The crossing shows which details are interrupted, not how the marks were actually made. One neutral reply cannot show how often fresh descriptions would name the order or whether the model inferred it without saying so.",
+      "next_question": "Across repeated fresh calls on the same image, how often does a neutral prompt elicit an explicit sequence compared with a prompt that asks how the marks might have formed without suggesting which came first?",
+      "completed_at": "2026-12-20T14:16:07.987Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141541915-133655",
-    "started_at": "2026-12-20T14:15:41.915Z",
-    "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
-    "actions": [
-      {
-        "id": "v2-20261220141541915-133655-a1",
-        "action": "inspect",
-        "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
-        "reason": "A mark crossing another is not enough to establish order. I’ll first check whether the image actually shows one mark interrupting the other.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:15:47.924Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Describe what is visible at each place where the groove meets the fern impression. Which edges or surface details continue through the crossing, which stop, and which are too unclear to judge? Keep visible details separate from any inference about how the marks were made.",
-          "asset_id": "perception-20261218071433093"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Visible at the crossing**\n- **Upper edge of the groove:** Several fern branches on the left, the diagonal main stem near the middle, and a row of leaflet impressions to its right meet the groove’s lip. The clearer outlines and veins stop at the lip; none can be traced onto the groove floor.\n- **Lower edge of the groove:** The main stem is visible again farther left, in line with its diagonal course above the groove. Branches and leaflets on both sides of it reach the lower lip and stop there. Where the lip is chipped or shadowed, it’s hard to tell exactly where individual fine veins end or which leaflet fragments line up across the gap.\n- **Through the crossing:** Both groove edges remain traceable past the fern contacts, though they’re locally ragged. Fine, nearly horizontal striations on the smoother groove floor run across the fern’s projected path. No stem edge, leaflet outline, or vein is clearly visible bridging the groove.\n\n**Inference:** The fern impression is visibly interrupted at the groove. The alignment of the stem segments suggests they belong to the same impression, but the photo alone does not establish how or in what order the marks were made.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBzRfAUCnFJBvmKa5J1IYdsyTt3S",
-            "prompt_tokens": 3540,
-            "completion_tokens": 245,
-            "total_tokens": 3785
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:15:54.556Z"
-      },
-      {
-        "id": "v2-20261220141541915-133655-a2",
-        "action": "consult",
-        "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
-        "reason": "The inspection found that fern details stop at the groove while the groove continues through the crossing (v2-20261220141541915-133655-a1). A neutral prompt tests whether a fresh description mentions a sequence without being asked about one.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:15:59.029Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261218071433093"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows an impression of a fern leaf on a flat surface of reddish-brown clay. A section of the clay has been smoothed out in a straight line, revealing a different texture compared to the detailed pattern of the fern. The overall look is artistic, capturing the intricate design of the fern leaves pressed into the clay.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBzbrvrX3gNLsf6dKzS4ym7hjL7U",
-            "prompt_tokens": 808,
-            "completion_tokens": 66,
-            "total_tokens": 874
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:16:00.831Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBzLZv6FRjOKJ37KhBAvWEl7PUQK",
-        "prompt_tokens": 10109,
-        "completion_tokens": 188,
-        "total_tokens": 10297
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBzYJ6tv62FImms49E3JGdR9kfMI",
-        "prompt_tokens": 10668,
-        "completion_tokens": 141,
-        "total_tokens": 10809
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -1756,7 +1784,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:16:00.851Z",
+  "updated_at": "2026-12-20T14:16:08.025Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
