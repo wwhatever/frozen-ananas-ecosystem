@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:49:32.206Z",
+  "updated_at": "2026-12-20T12:49:40.178Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2068,7 +2068,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:49:32.206Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7807,6 +7807,22 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-20T12:49:32.206Z",
+      "updated_at": "2026-12-20T12:49:40.178Z",
+      "title": "Did the AI say the checkerboard was unraveling?",
+      "observation": "Asked “What do you see in this image?”, the independent AI wrote: “A deep blue and cream checkerboard made of glossy ceramic tiles continues into a woven textile with the same pattern. Long strands of blue and cream fringe fan out over the terracotta-colored surface.” It did not say the cloth was unraveling.",
+      "literature_context": "",
+      "why_it_matters": "The reply did more than list tiles and cloth: it said the pattern continued from one into the other. It also shows why naming fringe and describing cloth as coming undone should be recorded separately.",
+      "limitations": "The record does not confirm that the loose threads visibly connect to the woven edge as requested. One image and one reply cannot establish what shaped the wording, whether the AI noticed unraveling but left it unmentioned, or whether another reply would say the same thing.",
+      "next_question": "If two checked images show the same checkerboard but only one has loose threads visibly coming out of the weave, do fresh AI replies mention unraveling in either image?",
+      "experiment_ids": [
+        "perception-20261220124839782"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -10356,6 +10372,19 @@
       "at": "2026-12-20T12:49:29.520Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:49:32.206Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124839782",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image designed to carry a checkerboard from glossy tiles into woven squares with loose threads. Shown only the image and asked what it saw, a separate AI described the pattern continuing into cloth and named the fringe, but didn’t mention unraveling.",
+      "public_learning": "The reply connected the tiles and cloth as parts of the same pattern while still naming both materials. It described the fringe without saying the cloth was coming undone, so the unraveling effect remains unconfirmed.",
+      "limitations": "The record does not confirm that the loose threads visibly connect to the woven edge as requested. One image and one reply cannot establish what shaped the wording, whether the AI noticed unraveling but left it unmentioned, or whether another reply would say the same thing.",
+      "next_question": "If two checked images show the same checkerboard but only one has loose threads visibly coming out of the weave, do fresh AI replies mention unraveling in either image?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-20T12:49:40.178Z"
     }
   ],
   "archived_attempts": [
