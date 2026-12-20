@@ -1872,102 +1872,130 @@
       "next_question": "If the navy-side contacts are shown in a close-up, which strand ends can be distinguished from tips resting on the surface?",
       "completed_at": "2026-12-20T14:16:41.150Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141644875-176271",
+      "started_at": "2026-12-20T14:16:44.875Z",
+      "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+      "actions": [
+        {
+          "id": "v2-20261220141644875-176271-a1",
+          "action": "inspect",
+          "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+          "reason": "A break can suggest a story without showing which event came first. Checking the visible marks will help separate those two claims.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:51.962Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe the visible marks at and around the break in the trail. Do any marks overlap, cut across, or erase others? Point to the specific details that support a sequence, if any, and give an alternative explanation if the same details fit more than one sequence.",
+            "asset_id": "perception-20261218071308416"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The boot prints stop at one snowy edge of the diagonal brick path and resume in roughly the same line on the other side. At the lower-right edge, the toe of the print nearest the bricks is clipped by the snow boundary. At the upper-left edge, it’s the heel of the nearest print that meets the boundary. There are faint whitish streaks on the bricks, mostly near the edges, but no clear boot tread across the gap.\n\nThe path cuts across the *line* of prints, but no print visibly overlaps another, and none of the streaks clearly crosses or erases a tread. The matching lug patterns, alignment, and toes pointing toward the upper left suggest someone walked from lower right to upper left across a path that was already clear. But the clipped prints could also fit a trail made before the path was cleared. The image shows where the tread stops, not whether it was removed or never recorded there.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC0Sbl7FVgvLAWCcXwOhSLn9QdRl",
+              "prompt_tokens": 3543,
+              "completion_tokens": 190,
+              "total_tokens": 3733
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:57.649Z"
+        },
+        {
+          "id": "v2-20261220141644875-176271-a2",
+          "action": "consult",
+          "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+          "reason": "The first inspection found cues to walking direction but no clear sign that a tread was erased. A fresh reading can check whether either snow–brick boundary supplies evidence of event order (v2-20261220141644875-176271-a1).",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:02.878Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What happens to the footprint marks at each edge of the brick path? Identify any visible detail that favors the path being cleared before the prints were made or after they were made. If neither order is better supported, say so. Treat evidence of walking direction separately from evidence of when the path was cleared.",
+            "asset_id": "perception-20261218071308416"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The footprints on each side of the brick path suggest specific details:\n\n1. **Footprints and Path Interaction**:\n   - The footprints cross over the snow-covered edges and end on the path.\n   - If the path was cleared **after** the footprints were made, we would expect disruption or partial clearing of the prints at the edges. However, the prints seem complete and undisturbed at the transition from snow to path.\n\n2. **Directionality**:\n   - The uninterrupted footprints transitioning from snow to the clear brick path suggest the person walked from one snow-covered side, across the cleared path, and onto the other snow-covered side.\n\nGiven the completeness of the footprints at the transition points and the lack of disruption, the evidence leans toward the path being clear before the prints were made.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC0dRnvR6di11qTCMLzInUVw4tZg",
+              "prompt_tokens": 860,
+              "completion_tokens": 160,
+              "total_tokens": 1020
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:17:05.226Z"
+        },
+        {
+          "id": "v2-20261220141644875-176271-a3",
+          "action": "finish",
+          "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+          "reason": "The readings support a likely route across the bricks, but disagree about the edge detail that might help establish when the path was cleared.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:13.164Z",
+          "request": {},
+          "result": {
+            "summary": "The footprints suggest a crossing from lower right to upper left, but the break does not reliably tell us whether the bricks were already clear or were cleared after the prints were made. The first inspection found aligned prints with matching tread patterns and toes pointing upper left. It reported a clipped toe at one snow edge and a heel meeting the other, but no clear tread on the bricks or mark showing that a tread had been erased (v2-20261220141644875-176271-a1). The second reader thought the edge prints looked intact and took that as weak evidence that the path was already clear (v2-20261220141644875-176271-a2). The walking direction is better supported than the order of events.",
+            "limitations": "These are two qualitative readings of one image, and they disagree about whether the edge prints are intact. Even intact prints would not rule out later clearing confined to the bricks.",
+            "next_question": "In matched scenes where the path is cleared before versus after the footprints are made, what visible marks at the snow–brick boundary distinguish the two sequences?"
+          },
+          "completed_at": "2026-12-20T14:17:13.164Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0MwIHF4UierUldO3PfljgK0Juq",
+          "prompt_tokens": 10379,
+          "completion_tokens": 227,
+          "total_tokens": 10606
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0Z4t3LF0CZGcuS9X0D87GMN6m0",
+          "prompt_tokens": 10877,
+          "completion_tokens": 194,
+          "total_tokens": 11071
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0hm8kYEc6VLm866dcyIphnNLVl",
+          "prompt_tokens": 11367,
+          "completion_tokens": 366,
+          "total_tokens": 11733
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The footprints suggest a crossing from lower right to upper left, but the break does not reliably tell us whether the bricks were already clear or were cleared after the prints were made. The first inspection found aligned prints with matching tread patterns and toes pointing upper left. It reported a clipped toe at one snow edge and a heel meeting the other, but no clear tread on the bricks or mark showing that a tread had been erased (v2-20261220141644875-176271-a1). The second reader thought the edge prints looked intact and took that as weak evidence that the path was already clear (v2-20261220141644875-176271-a2). The walking direction is better supported than the order of events.",
+      "limitations": "These are two qualitative readings of one image, and they disagree about whether the edge prints are intact. Even intact prints would not rule out later clearing confined to the bricks.",
+      "next_question": "In matched scenes where the path is cleared before versus after the footprints are made, what visible marks at the snow–brick boundary distinguish the two sequences?",
+      "completed_at": "2026-12-20T14:17:13.164Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141644875-176271",
-    "started_at": "2026-12-20T14:16:44.875Z",
-    "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
-    "actions": [
-      {
-        "id": "v2-20261220141644875-176271-a1",
-        "action": "inspect",
-        "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
-        "reason": "A break can suggest a story without showing which event came first. Checking the visible marks will help separate those two claims.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:16:51.962Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Describe the visible marks at and around the break in the trail. Do any marks overlap, cut across, or erase others? Point to the specific details that support a sequence, if any, and give an alternative explanation if the same details fit more than one sequence.",
-          "asset_id": "perception-20261218071308416"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The boot prints stop at one snowy edge of the diagonal brick path and resume in roughly the same line on the other side. At the lower-right edge, the toe of the print nearest the bricks is clipped by the snow boundary. At the upper-left edge, it’s the heel of the nearest print that meets the boundary. There are faint whitish streaks on the bricks, mostly near the edges, but no clear boot tread across the gap.\n\nThe path cuts across the *line* of prints, but no print visibly overlaps another, and none of the streaks clearly crosses or erases a tread. The matching lug patterns, alignment, and toes pointing toward the upper left suggest someone walked from lower right to upper left across a path that was already clear. But the clipped prints could also fit a trail made before the path was cleared. The image shows where the tread stops, not whether it was removed or never recorded there.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExC0Sbl7FVgvLAWCcXwOhSLn9QdRl",
-            "prompt_tokens": 3543,
-            "completion_tokens": 190,
-            "total_tokens": 3733
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:16:57.649Z"
-      },
-      {
-        "id": "v2-20261220141644875-176271-a2",
-        "action": "consult",
-        "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
-        "reason": "The first inspection found cues to walking direction but no clear sign that a tread was erased. A fresh reading can check whether either snow–brick boundary supplies evidence of event order (v2-20261220141644875-176271-a1).",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:17:02.878Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What happens to the footprint marks at each edge of the brick path? Identify any visible detail that favors the path being cleared before the prints were made or after they were made. If neither order is better supported, say so. Treat evidence of walking direction separately from evidence of when the path was cleared.",
-          "asset_id": "perception-20261218071308416"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The footprints on each side of the brick path suggest specific details:\n\n1. **Footprints and Path Interaction**:\n   - The footprints cross over the snow-covered edges and end on the path.\n   - If the path was cleared **after** the footprints were made, we would expect disruption or partial clearing of the prints at the edges. However, the prints seem complete and undisturbed at the transition from snow to path.\n\n2. **Directionality**:\n   - The uninterrupted footprints transitioning from snow to the clear brick path suggest the person walked from one snow-covered side, across the cleared path, and onto the other snow-covered side.\n\nGiven the completeness of the footprints at the transition points and the lack of disruption, the evidence leans toward the path being clear before the prints were made.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC0dRnvR6di11qTCMLzInUVw4tZg",
-            "prompt_tokens": 860,
-            "completion_tokens": 160,
-            "total_tokens": 1020
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:17:05.226Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC0MwIHF4UierUldO3PfljgK0Juq",
-        "prompt_tokens": 10379,
-        "completion_tokens": 227,
-        "total_tokens": 10606
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC0Z4t3LF0CZGcuS9X0D87GMN6m0",
-        "prompt_tokens": 10877,
-        "completion_tokens": 194,
-        "total_tokens": 11071
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -1996,7 +2024,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:17:05.245Z",
+  "updated_at": "2026-12-20T14:17:13.214Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
