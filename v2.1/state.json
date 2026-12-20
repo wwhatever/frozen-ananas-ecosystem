@@ -3928,13 +3928,49 @@
     "id": "v21-20261220144245038-613373",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:42:45.038Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
+    "actions": [
+      {
+        "id": "v21-20261220144245038-613373-a1",
+        "action": "inspect",
+        "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
+        "reason": "A lighter mark can suggest a copy, but a fold transfer also predicts where distinctive features should land on the opposite side of the crease.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:42:54.012Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Locate the visible crease and the two blue marks. For each mark, identify two or three distinctive landmarks you can see clearly, such as a hooked tip, notch, or isolated fleck. Using the crease as the reference, would those landmarks meet their counterparts if the sheet were folded, or do the marks look more like copies with the same orientation? Note any shifts or landmarks with no clear counterpart. If perspective, paper curvature, or faint ink makes the comparison uncertain, say so. Separate the visible correspondence from any inference about how the marks were made.",
+          "asset_id": "perception-20261218071650476"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The crease runs nearly vertically down the center of the sheet, between the dark blue mark on the left and the much paler, speckled blue mark on the right.\n\n| Landmark | Left mark | Right mark |\n|---|---|---|\n| Tall upper stroke | Sweeps up and left to a ragged tip with a small raised nub. | Sweeps up and right to a similarly ragged tip with a nub. |\n| Base nearest the crease | The strokes converge at a sharp point that hooks slightly downward. | The strokes converge at about the same height, but the downward point is faint and broken. |\n| Detached dot | A solid, roughly round dot sits below the short lower stroke. | A speckled dot sits at nearly the same height and distance from the crease. |\n\n**Visible correspondence:** The landmarks look mirrored, not like copies facing the same way. The main tips and dots appear close to where they would meet if the sheet were folded along the crease. There’s no obvious overall shift, but some fine edge teeth and brush streaks on the dark mark have no clear counterpart on the pale one. The faint ink and slight paper curvature make exact alignment hard to judge from the photo.\n\n**How they were made:** The mirrored shapes and lighter right-hand mark are consistent with ink transfer during folding, but the image alone doesn’t establish that.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCPeR02AaOQ61p13r3FrCCSV3n8L",
+            "prompt_tokens": 3601,
+            "completion_tokens": 281,
+            "total_tokens": 3882
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:42:59.764Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCPX1UziVIgufwm2hYVAyYApNA1T",
+        "prompt_tokens": 16328,
+        "completion_tokens": 321,
+        "total_tokens": 16649
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -3976,7 +4012,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:42:39.792Z",
+  "updated_at": "2026-12-20T14:42:59.801Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
