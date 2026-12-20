@@ -5313,13 +5313,47 @@
     "id": "v21-20261220144924656-788789",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:49:24.656Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
+    "actions": [
+      {
+        "id": "v21-20261220144924656-788789-a1",
+        "action": "inspect",
+        "objective": "Find out whether the bent lines in “Glass Without a Rim” locate a shared boundary without a drawn outline.",
+        "reason": "A few bent lines can suggest distortion without defining the shape of what caused it. The places where several lines change course offer a way to check whether they trace a common boundary.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:49:31.381Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Trace three or four of the clearest lines from an undisturbed stretch into the distorted area and back out, where visible. Locate where each line first departs from its outside path and where it returns. Do those transition points suggest a common curved boundary, or are they too gradual or scattered to locate one? Separately, note any visible outline, highlight, or shadow that gives away the boundary without relying on the lines. Distinguish what you can trace from what you infer.",
+          "asset_id": "perception-20261218090359471"
+        },
+        "result": {
+          "status": "tool_error",
+          "message": "Model call failed",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCW5i60eggLLL9Ui2mFWt9rj3Fgw",
+            "prompt_tokens": 3588,
+            "completion_tokens": 650,
+            "total_tokens": 4238
+          }
+        },
+        "completed_at": "2026-12-20T14:49:45.404Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCVyK2fp7h3uM6AI11RUmklc9Er5",
+        "prompt_tokens": 16407,
+        "completion_tokens": 232,
+        "total_tokens": 16639
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -5361,7 +5395,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:49:19.546Z",
+  "updated_at": "2026-12-20T14:49:45.430Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
