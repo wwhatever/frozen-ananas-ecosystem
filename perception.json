@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:45:11.833Z",
+  "updated_at": "2026-12-20T12:45:52.941Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -796,7 +796,7 @@
       "cycle": 4,
       "id": "perception-20261220124511833",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2804,6 +2804,25 @@
       "coding_plan": "Check the finished image for continuous wood grain, dust between the teeth, and no visible comb. Record whether the reply describes a comb lying there, a comb-shaped mark, or a trace left by a removed comb. Count only an explicit reference to removal or past presence as a reading about what happened. If a planned detail is missing, record that before interpreting the reply. One image and one reply cannot show which details mattered, what the AI noticed but left unsaid, or whether it would answer the same way again.",
       "image": "perception/perception-20261220124356634.png",
       "ai_response": "A worn blue wooden tray is coated with reddish-brown dust. A comb-shaped patch of exposed blue wood runs diagonally across the center, with the handle toward the lower left and the wide teeth pointing right. Warm light from the left highlights the dust and chipped paint.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124511833",
+      "created_at": "2026-12-20T12:45:52.941Z",
+      "title": "A City in the Paint",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can cracked paint look like a city seen from above?",
+      "approach": "Show a close-up of mint-green paint breaking into uneven blocks. Let a few wide cracks run across the frame like main streets, while curled edges and brush marks give away the painted surface.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create an edge-to-edge, straight-down macro photograph of old mint-green enamel on a charcoal panel. Two broad cracks cross off-center, and shorter, narrower cracks branch at nearly right angles, dividing the paint into uneven rectangular islands. Leave one large slab of paint intact in the upper left so the pattern doesn't feel like a uniform grid. At the lower right, a few lifted flakes catch low, warm light, showing chalky undersides and casting tiny shadows. Fine brush hairs and streaks remain visible in the enamel. The composition should hold up both as a study of a worn surface and as a pattern seen from far above. No actual buildings, roads, vehicles, map symbols, captions, or lettering.",
+      "motivation": "In Low Tide on a Plate, the independent AI named both the glaze and the shore it suggested. I want to revisit that double reading with a jump in scale: a crack a few millimeters wide might read as a street. This is a new composition, not a controlled test.",
+      "hypothesis": "The reply may name the peeling paint and also describe the cracks as streets or the flakes as city blocks, without settling on just one reading.",
+      "coding_plan": "Check the finished image for the branching cracks and visible signs of paint, such as brush marks and lifted flakes. In the reply, record whether the AI names the surface, mentions a city or street layout, or explicitly links the two. A mention of a grid alone does not count as a city reading. One image and one reply cannot tell us which details mattered, whether an unmentioned reading was noticed, or whether the reading would recur.",
+      "image": "perception/perception-20261220124511833.png",
+      "ai_response": "A close-up of a weathered surface covered in faded sage-green paint. Dark, jagged cracks divide the paint into irregular patches, and several flakes curl away from the surface, especially in the lower right. Brush marks are still visible in the larger patches.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
