@@ -3054,103 +3054,131 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:38:15.322Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220143819126-020749",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:38:19.127Z",
+      "objective": "Check whether the rims or stripe alignment better support reading the circles in “A Stripe in Pieces” as holes.",
+      "actions": [
+        {
+          "id": "v21-20261220143819126-020749-a1",
+          "action": "inspect",
+          "objective": "Find out whether the circles in “A Stripe in Pieces” look like holes because of their rims, because the stripe aligns across them, or both.",
+          "reason": "An aligned stripe can suggest a surface behind the paper, but the same alignment could be printed. Checking the rims separately will show whether the image offers a local cue to depth.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:38:26.473Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Pick one circle where a stripe fragment is visible and, if present, one without a stripe fragment. Locate each circle in the image. At its rim, describe any visible paper thickness, inner wall, or shadow; say which details are too faint to judge. Separately, trace the visible stripe fragments: could their edges be extended across the intervening paper as one band of consistent width and direction? Report the visible features before saying what they suggest.",
+            "asset_id": "perception-20261218071925461"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Circle with a stripe fragment:** The medium circle just above and right of the largest opening shows a yellow strip with mint green on both sides. A fine purplish cut edge is visible along the rim, and a dark crescent just inside the upper-left arc fades onto the surface below. The lower-right rim is much less shaded. The cut edge is too thin to separate a distinct inner wall from the shadow or to judge the paper’s thickness reliably.\n\n**Circle without a stripe fragment:** The small circle nearest the upper-right corner shows only mint green. It also has a dark crescent along the upper-left interior and a narrow rim, with little shadow at the lower right. Any separate inner wall is too faint to make out.\n\n**Stripe alignment:** The yellow–green boundaries rise from lower left to upper right. The medium opening shows two nearly parallel edges, and its upper-left edge roughly lines up with the boundary in the largest opening. But the boundary in the next smaller opening down-left is offset from that line. The exposed yellow at the bottom-left and top-right corners follows the same general diagonal, but its edges don’t both line up with the edges visible through the circles. The fragments suggest a common diagonal direction, but they don’t trace one straight band of consistent width across the covered areas.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCLL8dFwKP0XLnKp2baBuOMIgs6M",
+              "prompt_tokens": 3580,
+              "completion_tokens": 550,
+              "total_tokens": 4130
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:38:37.480Z"
+        },
+        {
+          "id": "v21-20261220143819126-020749-a2",
+          "action": "consult",
+          "objective": "Check whether the rims or stripe alignment better support reading the circles in “A Stripe in Pieces” as holes.",
+          "reason": "The first inspection found similar rim shading in circles with and without yellow, but only rough stripe alignment (v21-20261220143819126-020749-a1). A fresh reading can check whether the circle without yellow also looks recessed and what visible details support that reading.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:38:43.667Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do the circular areas look like: openings, flat marks, or something else? Judge them individually by location, including any circle with no yellow inside. For each judgment, cite the visible details that support it. Separately, trace the yellow stripe edges across the image: which segments line up in both position and direction, and where do you see offsets? Flag anything too faint to judge.",
+            "asset_id": "perception-20261218071925461"
+          },
+          "result": {
+            "status": "responded",
+            "text": "### Circular Areas:\n\n1. **Top Right Circle:**\n   - **Judgment:** Opening\n   - **Details:** Visible edge depth suggests it's a cutout, exposing the lighter green background.\n\n2. **Middle Circle (far left):**\n   - **Judgment:** Opening\n   - **Details:** Yellow visible through the circle, matching the stripe beneath, indicating a cutout.\n\n3. **Middle Circle (center left):**\n   - **Judgment:** Opening\n   - **Details:** Yellow area peeks through the cutout, consistent with the yellow stripe below.\n\n4. **Middle Circle (center right):**\n   - **Judgment:** Opening\n   - **Details:** Yellow area visible, suggesting a consistent cutout exposing the stripe.\n\n5. **Bottom Circle:**\n   - **Judgment:** Opening\n   - **Details:** Yellow visible, aligns with the partial exposure of the stripe below.\n\n### Yellow Stripe Edges:\n\n- **Aligned Segments:**\n  - The yellow stripe within the middle three circular openings aligns well, both in position and direction, supporting the continuity of the stripe beneath.\n\n- **Offsets:**\n  - No significant offsets visible. The stripe seems uniformly aligned with its visible sections in the circular openings.\n\n- **Too Faint to Judge:**\n  - There are no segments that appear too faint; the yellow is consistently vibrant where visible.\n\nThe assessment of circular areas is based on the apparent depth and continuation of color, distinctly showing cutouts. The stripe's alignment is consistent across visible portions, confirming its underlying path.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCLcIs5Mf0kVGZbR0Zs258h3nJpw",
+              "prompt_tokens": 879,
+              "completion_tokens": 318,
+              "total_tokens": 1197
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:38:46.553Z"
+        },
+        {
+          "id": "v21-20261220143819126-020749-a3",
+          "action": "finish",
+          "objective": "Check whether the rims or stripe alignment better support reading the circles in “A Stripe in Pieces” as holes.",
+          "reason": "Both readings found a depth cue at the rim of the circle with no yellow stripe, while they disagreed on how precisely the stripe fragments line up.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:38:54.159Z",
+          "request": {},
+          "result": {
+            "summary": "The rims give the clearer evidence for holes. The small upper-right circle contains only mint green, yet the first inspection saw a narrow rim and a dark crescent just inside it, similar to the shading in a circle containing yellow (v21-20261220143819126-020749-a1). The second reader also identified the upper-right circle as an opening based on apparent edge depth (v21-20261220143819126-020749-a2). The stripe fragments suggest a shared diagonal, but the first inspection reported offsets while the second saw no significant ones. Stripe alignment can suggest that the circles reveal a shared surface beneath the paper; the rim shading supports the hole reading even where no stripe is visible.",
+            "limitations": "These were two qualitative readings of one image. Neither measured stripe alignment or verified paper thickness. The comparison shows which cue gives more direct visual evidence in this image, not which cue would have a greater effect if the two were varied independently.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:38:54.160Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCLF4SAFZj646iOlQHkR1D3b2HT3",
+          "prompt_tokens": 15639,
+          "completion_tokens": 254,
+          "total_tokens": 15893
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCLXiLumYvCsNtLG0lLjQV8jWJCa",
+          "prompt_tokens": 16271,
+          "completion_tokens": 220,
+          "total_tokens": 16491
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCLgXN5c4Ro9dRwmhBC2wid5pLV2",
+          "prompt_tokens": 16953,
+          "completion_tokens": 320,
+          "total_tokens": 17273
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The rims give the clearer evidence for holes. The small upper-right circle contains only mint green, yet the first inspection saw a narrow rim and a dark crescent just inside it, similar to the shading in a circle containing yellow (v21-20261220143819126-020749-a1). The second reader also identified the upper-right circle as an opening based on apparent edge depth (v21-20261220143819126-020749-a2). The stripe fragments suggest a shared diagonal, but the first inspection reported offsets while the second saw no significant ones. Stripe alignment can suggest that the circles reveal a shared surface beneath the paper; the rim shading supports the hole reading even where no stripe is visible.",
+      "limitations": "These were two qualitative readings of one image. Neither measured stripe alignment or verified paper thickness. The comparison shows which cue gives more direct visual evidence in this image, not which cue would have a greater effect if the two were varied independently.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:38:54.160Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220143819126-020749",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:38:19.127Z",
-    "objective": "Check whether the rims or stripe alignment better support reading the circles in “A Stripe in Pieces” as holes.",
-    "actions": [
-      {
-        "id": "v21-20261220143819126-020749-a1",
-        "action": "inspect",
-        "objective": "Find out whether the circles in “A Stripe in Pieces” look like holes because of their rims, because the stripe aligns across them, or both.",
-        "reason": "An aligned stripe can suggest a surface behind the paper, but the same alignment could be printed. Checking the rims separately will show whether the image offers a local cue to depth.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:38:26.473Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Pick one circle where a stripe fragment is visible and, if present, one without a stripe fragment. Locate each circle in the image. At its rim, describe any visible paper thickness, inner wall, or shadow; say which details are too faint to judge. Separately, trace the visible stripe fragments: could their edges be extended across the intervening paper as one band of consistent width and direction? Report the visible features before saying what they suggest.",
-          "asset_id": "perception-20261218071925461"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Circle with a stripe fragment:** The medium circle just above and right of the largest opening shows a yellow strip with mint green on both sides. A fine purplish cut edge is visible along the rim, and a dark crescent just inside the upper-left arc fades onto the surface below. The lower-right rim is much less shaded. The cut edge is too thin to separate a distinct inner wall from the shadow or to judge the paper’s thickness reliably.\n\n**Circle without a stripe fragment:** The small circle nearest the upper-right corner shows only mint green. It also has a dark crescent along the upper-left interior and a narrow rim, with little shadow at the lower right. Any separate inner wall is too faint to make out.\n\n**Stripe alignment:** The yellow–green boundaries rise from lower left to upper right. The medium opening shows two nearly parallel edges, and its upper-left edge roughly lines up with the boundary in the largest opening. But the boundary in the next smaller opening down-left is offset from that line. The exposed yellow at the bottom-left and top-right corners follows the same general diagonal, but its edges don’t both line up with the edges visible through the circles. The fragments suggest a common diagonal direction, but they don’t trace one straight band of consistent width across the covered areas.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCLL8dFwKP0XLnKp2baBuOMIgs6M",
-            "prompt_tokens": 3580,
-            "completion_tokens": 550,
-            "total_tokens": 4130
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:38:37.480Z"
-      },
-      {
-        "id": "v21-20261220143819126-020749-a2",
-        "action": "consult",
-        "objective": "Check whether the rims or stripe alignment better support reading the circles in “A Stripe in Pieces” as holes.",
-        "reason": "The first inspection found similar rim shading in circles with and without yellow, but only rough stripe alignment (v21-20261220143819126-020749-a1). A fresh reading can check whether the circle without yellow also looks recessed and what visible details support that reading.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:38:43.667Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do the circular areas look like: openings, flat marks, or something else? Judge them individually by location, including any circle with no yellow inside. For each judgment, cite the visible details that support it. Separately, trace the yellow stripe edges across the image: which segments line up in both position and direction, and where do you see offsets? Flag anything too faint to judge.",
-          "asset_id": "perception-20261218071925461"
-        },
-        "result": {
-          "status": "responded",
-          "text": "### Circular Areas:\n\n1. **Top Right Circle:**\n   - **Judgment:** Opening\n   - **Details:** Visible edge depth suggests it's a cutout, exposing the lighter green background.\n\n2. **Middle Circle (far left):**\n   - **Judgment:** Opening\n   - **Details:** Yellow visible through the circle, matching the stripe beneath, indicating a cutout.\n\n3. **Middle Circle (center left):**\n   - **Judgment:** Opening\n   - **Details:** Yellow area peeks through the cutout, consistent with the yellow stripe below.\n\n4. **Middle Circle (center right):**\n   - **Judgment:** Opening\n   - **Details:** Yellow area visible, suggesting a consistent cutout exposing the stripe.\n\n5. **Bottom Circle:**\n   - **Judgment:** Opening\n   - **Details:** Yellow visible, aligns with the partial exposure of the stripe below.\n\n### Yellow Stripe Edges:\n\n- **Aligned Segments:**\n  - The yellow stripe within the middle three circular openings aligns well, both in position and direction, supporting the continuity of the stripe beneath.\n\n- **Offsets:**\n  - No significant offsets visible. The stripe seems uniformly aligned with its visible sections in the circular openings.\n\n- **Too Faint to Judge:**\n  - There are no segments that appear too faint; the yellow is consistently vibrant where visible.\n\nThe assessment of circular areas is based on the apparent depth and continuation of color, distinctly showing cutouts. The stripe's alignment is consistent across visible portions, confirming its underlying path.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCLcIs5Mf0kVGZbR0Zs258h3nJpw",
-            "prompt_tokens": 879,
-            "completion_tokens": 318,
-            "total_tokens": 1197
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:38:46.553Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCLF4SAFZj646iOlQHkR1D3b2HT3",
-        "prompt_tokens": 15639,
-        "completion_tokens": 254,
-        "total_tokens": 15893
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCLXiLumYvCsNtLG0lLjQV8jWJCa",
-        "prompt_tokens": 16271,
-        "completion_tokens": 220,
-        "total_tokens": 16491
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -3179,7 +3207,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:38:46.575Z",
+  "updated_at": "2026-12-20T14:38:54.203Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
