@@ -3773,7 +3773,7 @@
     "id": "v21-20261220144155732-346980",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:41:55.732Z",
-    "objective": "Determine whether the drifts in “Snow Tails” point consistently to the same side of their stones, rather than merely sharing an axis.",
+    "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
     "actions": [
       {
         "id": "v21-20261220144155732-346980-a1",
@@ -3801,6 +3801,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:42:09.124Z"
+      },
+      {
+        "id": "v21-20261220144155732-346980-a2",
+        "action": "consult",
+        "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
+        "reason": "The first inspection found five clear drifts extending toward the lower right and no clear reversal (v21-20261220144155732-346980-a1). A fresh reading can check for exceptions without being told that result.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:42:15.138Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "Identify each visible stone by its position in the frame. For each, describe where any associated snow deposit meets the stone and which way its main body extends from that contact, if discernible. Note whether it tapers, extends comparably on both sides, or is too diffuse to assign a direction. Do the clearly assignable deposits point the same way in the image, or do some point in opposite directions along a similar axis? Describe the visible pattern without inferring wind direction.",
+          "asset_id": "perception-20261218135612014"
+        },
+        "result": {
+          "status": "responded",
+          "text": "1. **Top-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n2. **Middle-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n3. **Bottom-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n4. **Bottom-Left Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n**Pattern:**\nAll clearly assignable snow deposits extend from left to right, tapering as they extend. There are no opposing directions along the same axis; all deposits point in the same direction.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExCP2SE0Xznzl5ZgTvpH7OY4vmc12",
+            "prompt_tokens": 896,
+            "completion_tokens": 188,
+            "total_tokens": 1084
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:42:17.749Z"
       }
     ],
     "decision_calls": [
@@ -3810,12 +3837,19 @@
         "prompt_tokens": 16117,
         "completion_tokens": 218,
         "total_tokens": 16335
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCOxEqtr9DVz9iirb14l5MkbUwqH",
+        "prompt_tokens": 16784,
+        "completion_tokens": 227,
+        "total_tokens": 17011
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 1,
-      "consults": 1,
+      "decisions": 2,
+      "consults": 2,
       "searches": 0,
       "images": 0
     },
@@ -3857,7 +3891,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:42:09.149Z",
+  "updated_at": "2026-12-20T14:42:17.772Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
