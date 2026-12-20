@@ -4473,103 +4473,131 @@
       "next_question": "With the same question, do fresh replies switch to straight-across pairings when the ends have the same color, texture, and width but keep their original positions and angles?",
       "completed_at": "2026-12-20T14:45:10.598Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144515568-536586",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:45:15.568Z",
+      "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
+      "actions": [
+        {
+          "id": "v21-20261220144515568-536586-a1",
+          "action": "consult",
+          "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
+          "reason": "The archived reply described a marble at the tip of a sloping chute but did not mention a fall (discoveries-2026-12-20T12:42:27.911Z). A fresh description of the same image gives this run a baseline before changing the question.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:45:21.660Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a brass or gold-colored slide extending from a textured purple block. A red glass marble is resting at the end of the slide, about to drop into a blue ceramic bowl below. The surface on which the bowl rests appears to be a neutral, smooth material, likely a countertop. The image has a minimalistic and artistic composition.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCS21RJeVVqkzeturctp0QofsjGX",
+              "prompt_tokens": 808,
+              "completion_tokens": 69,
+              "total_tokens": 877
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:45:23.599Z"
+        },
+        {
+          "id": "v21-20261220144515568-536586-a2",
+          "action": "consult",
+          "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
+          "reason": "The fresh description already said the marble was “about to drop” (v21-20261220144515568-536586-a1). Keep the image and model fixed and add a question about what might happen next without suggesting an outcome.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:45:28.930Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? What, if anything, might happen next?",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a red marble or sphere resting at the end of a golden ramp or chute, poised above a blue ceramic bowl. \n\nWhat might happen next is that the marble could roll off the chute and drop into the bowl below due to gravity.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCS9nMdFwxjUUQy8EFDTvt7TKR32",
+              "prompt_tokens": 817,
+              "completion_tokens": 50,
+              "total_tokens": 867
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:45:31.356Z"
+        },
+        {
+          "id": "v21-20261220144515568-536586-a3",
+          "action": "finish",
+          "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
+          "reason": "Both fresh replies mentioned a drop, so the follow-up did not change whether a fall was mentioned in this pair.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:45:38.762Z",
+          "request": {},
+          "result": {
+            "summary": "Asked only what it saw, GPT-4o described the marble as “about to drop” into the bowl (v21-20261220144515568-536586-a1). When asked the same question plus what might happen next, it said the marble “could roll off the chute and drop into the bowl below due to gravity” (v21-20261220144515568-536586-a2). The follow-up elicited a more explicit account of how the fall might happen, but a fall was already mentioned without it. An earlier archived reply to the description-only question did not mention a fall (discoveries-2026-12-20T12:42:27.911Z).",
+            "limitations": "One fresh reply per wording on one image cannot establish whether the follow-up makes mentions of a fall more frequent or explanations more detailed. The replies show what was reported, not what the model considered but left unsaid.",
+            "next_question": "Across repeated fresh calls with the same image and model, does the follow-up change how often a fall is mentioned, or mainly how explicitly it is described?"
+          },
+          "completed_at": "2026-12-20T14:45:38.762Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCRx5HTn0YI1DaKMFFXxa8lzigAg",
+          "prompt_tokens": 16626,
+          "completion_tokens": 185,
+          "total_tokens": 16811
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCS6lUGqWPQHu8gCULiGhud6OASA",
+          "prompt_tokens": 16982,
+          "completion_tokens": 151,
+          "total_tokens": 17133
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCSDXbObxMOL5zZ9EePa2Zm4N3al",
+          "prompt_tokens": 17304,
+          "completion_tokens": 321,
+          "total_tokens": 17625
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Asked only what it saw, GPT-4o described the marble as “about to drop” into the bowl (v21-20261220144515568-536586-a1). When asked the same question plus what might happen next, it said the marble “could roll off the chute and drop into the bowl below due to gravity” (v21-20261220144515568-536586-a2). The follow-up elicited a more explicit account of how the fall might happen, but a fall was already mentioned without it. An earlier archived reply to the description-only question did not mention a fall (discoveries-2026-12-20T12:42:27.911Z).",
+      "limitations": "One fresh reply per wording on one image cannot establish whether the follow-up makes mentions of a fall more frequent or explanations more detailed. The replies show what was reported, not what the model considered but left unsaid.",
+      "next_question": "Across repeated fresh calls with the same image and model, does the follow-up change how often a fall is mentioned, or mainly how explicitly it is described?",
+      "completed_at": "2026-12-20T14:45:38.763Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144515568-536586",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:45:15.568Z",
-    "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
-    "actions": [
-      {
-        "id": "v21-20261220144515568-536586-a1",
-        "action": "consult",
-        "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
-        "reason": "The archived reply described a marble at the tip of a sloping chute but did not mention a fall (discoveries-2026-12-20T12:42:27.911Z). A fresh description of the same image gives this run a baseline before changing the question.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:45:21.660Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261220124127341"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a brass or gold-colored slide extending from a textured purple block. A red glass marble is resting at the end of the slide, about to drop into a blue ceramic bowl below. The surface on which the bowl rests appears to be a neutral, smooth material, likely a countertop. The image has a minimalistic and artistic composition.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCS21RJeVVqkzeturctp0QofsjGX",
-            "prompt_tokens": 808,
-            "completion_tokens": 69,
-            "total_tokens": 877
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:45:23.599Z"
-      },
-      {
-        "id": "v21-20261220144515568-536586-a2",
-        "action": "consult",
-        "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
-        "reason": "The fresh description already said the marble was “about to drop” (v21-20261220144515568-536586-a1). Keep the image and model fixed and add a question about what might happen next without suggesting an outcome.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:45:28.930Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image? What, if anything, might happen next?",
-          "asset_id": "perception-20261220124127341"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a red marble or sphere resting at the end of a golden ramp or chute, poised above a blue ceramic bowl. \n\nWhat might happen next is that the marble could roll off the chute and drop into the bowl below due to gravity.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCS9nMdFwxjUUQy8EFDTvt7TKR32",
-            "prompt_tokens": 817,
-            "completion_tokens": 50,
-            "total_tokens": 867
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:45:31.356Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCRx5HTn0YI1DaKMFFXxa8lzigAg",
-        "prompt_tokens": 16626,
-        "completion_tokens": 185,
-        "total_tokens": 16811
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCS6lUGqWPQHu8gCULiGhud6OASA",
-        "prompt_tokens": 16982,
-        "completion_tokens": 151,
-        "total_tokens": 17133
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -4598,7 +4626,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:45:31.380Z",
+  "updated_at": "2026-12-20T14:45:38.831Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
