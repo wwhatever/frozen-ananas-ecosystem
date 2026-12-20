@@ -766,136 +766,164 @@
       "next_question": "Across repeated independent calls with the same image and model, does the formation question increase how often replies explicitly mention removal, or mainly how much detail they give about it?",
       "completed_at": "2026-12-20T14:11:53.310Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141157798-580032",
+      "started_at": "2026-12-20T14:11:57.798Z",
+      "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+      "actions": [
+        {
+          "id": "v2-20261220141157798-580032-a1",
+          "action": "inspect",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "Checking the line geometry first gives me a way to compare later descriptions with what is visibly drawn, without treating the intended glass disk as a fact.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:04.105Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Where do the lines change direction or spacing? Describe the shape of the affected region, and note whether its boundary is drawn as a separate contour or can only be traced from changes in the lines. Flag any parts you cannot tell apart.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The lines change in a roughly oval patch above and to the right of center. Outside it, the blue lines are straight and evenly spaced; inside, they bow into curves, spreading farther apart through the middle and bunching together near parts of the rim.\n\nThere’s no separate outline. The oval is implied by where the lines bend, crowd together, or fade. In a few places along the rim, the thin blue strokes blur or overlap, so it’s hard to tell which segments belong to the same line or exactly where the patch ends.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBvojQduAxE5LXUgG1dE9R4gzOnl",
+              "prompt_tokens": 3537,
+              "completion_tokens": 112,
+              "total_tokens": 3649
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:07.518Z"
+        },
+        {
+          "id": "v2-20261220141157798-580032-a2",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "The inspection reported an oval distortion with no separate outline (v2-20261220141157798-580032-a1). A neutral prompt tests whether a fresh description volunteers a transparent object without being told what to look for.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:11.665Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "This image is an optical illusion. It consists of a series of parallel diagonal lines with a pattern that creates the illusion of a distorted sphere or oval shape in the center. This effect is achieved by altering the spacing or curvature of the lines within that area, giving the impression of a three-dimensional object emerging from the flat surface.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBvwuP894NwE17StA4U3ru6EXWv9",
+              "prompt_tokens": 808,
+              "completion_tokens": 65,
+              "total_tokens": 873
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:13.467Z"
+        },
+        {
+          "id": "v2-20261220141157798-580032-a3",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "The first neutral reply described a three-dimensional shape but did not name a transparent object (v2-20261220141157798-580032-a2). Repeating the same question with the same model checks whether that distinction recurs without changing the prompt.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:18.053Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image depicts a pattern of diagonal blue lines on a light background. In the center, there's a distortion in the lines, forming a circular shape that resembles a ripple or wave effect. This optical illusion creates the impression of a three-dimensional sphere amid the linear pattern.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBw2TnQmUuFTaSCaXqGNh4gkQwOn",
+              "prompt_tokens": 808,
+              "completion_tokens": 53,
+              "total_tokens": 861
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:19.782Z"
+        },
+        {
+          "id": "v2-20261220141157798-580032-a4",
+          "action": "finish",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "The two neutral replies agree on the key distinction: both describe apparent depth, but neither names a transparent object.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:25.643Z",
+          "request": {},
+          "result": {
+            "summary": "Neither of the two fresh GPT-4o replies to “What do you see in this image?” named glass or another transparent object. But they did more than describe bent lines: one described a distorted sphere or oval emerging from the surface (v2-20261220141157798-580032-a2), and the other described a ripple-like distortion that gave the impression of a sphere (v2-20261220141157798-580032-a3). A separate inspection reported a roughly oval patch where the lines curved and changed spacing, with no separately drawn outline (v2-20261220141157798-580032-a1).",
+            "limitations": "Two replies from one model on one image show what was mentioned, not whether transparency was considered but left unstated. Without a comparison image, the test cannot tell whether the lack of a drawn rim mattered.",
+            "next_question": "If the same line pattern is shown with and without a faint rim, do fresh replies to the same neutral prompt name a transparent object more often when the rim is present?"
+          },
+          "completed_at": "2026-12-20T14:12:25.643Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvjo1zt2rDcPOpzJ63wxTnuYHdR",
+          "prompt_tokens": 8596,
+          "completion_tokens": 233,
+          "total_tokens": 8829
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvtDbmDFGWLECrvNoRXkbAnFEDI",
+          "prompt_tokens": 9003,
+          "completion_tokens": 131,
+          "total_tokens": 9134
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvzgrlEdsvHjFDXX73BEsCzdY5y",
+          "prompt_tokens": 9326,
+          "completion_tokens": 188,
+          "total_tokens": 9514
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBw5tSsWCdtvWFOXTthgGOYatDO9",
+          "prompt_tokens": 9641,
+          "completion_tokens": 290,
+          "total_tokens": 9931
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Neither of the two fresh GPT-4o replies to “What do you see in this image?” named glass or another transparent object. But they did more than describe bent lines: one described a distorted sphere or oval emerging from the surface (v2-20261220141157798-580032-a2), and the other described a ripple-like distortion that gave the impression of a sphere (v2-20261220141157798-580032-a3). A separate inspection reported a roughly oval patch where the lines curved and changed spacing, with no separately drawn outline (v2-20261220141157798-580032-a1).",
+      "limitations": "Two replies from one model on one image show what was mentioned, not whether transparency was considered but left unstated. Without a comparison image, the test cannot tell whether the lack of a drawn rim mattered.",
+      "next_question": "If the same line pattern is shown with and without a faint rim, do fresh replies to the same neutral prompt name a transparent object more often when the rim is present?",
+      "completed_at": "2026-12-20T14:12:25.643Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141157798-580032",
-    "started_at": "2026-12-20T14:11:57.798Z",
-    "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
-    "actions": [
-      {
-        "id": "v2-20261220141157798-580032-a1",
-        "action": "inspect",
-        "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
-        "reason": "Checking the line geometry first gives me a way to compare later descriptions with what is visibly drawn, without treating the intended glass disk as a fact.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:12:04.105Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Where do the lines change direction or spacing? Describe the shape of the affected region, and note whether its boundary is drawn as a separate contour or can only be traced from changes in the lines. Flag any parts you cannot tell apart.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The lines change in a roughly oval patch above and to the right of center. Outside it, the blue lines are straight and evenly spaced; inside, they bow into curves, spreading farther apart through the middle and bunching together near parts of the rim.\n\nThere’s no separate outline. The oval is implied by where the lines bend, crowd together, or fade. In a few places along the rim, the thin blue strokes blur or overlap, so it’s hard to tell which segments belong to the same line or exactly where the patch ends.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBvojQduAxE5LXUgG1dE9R4gzOnl",
-            "prompt_tokens": 3537,
-            "completion_tokens": 112,
-            "total_tokens": 3649
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:12:07.518Z"
-      },
-      {
-        "id": "v2-20261220141157798-580032-a2",
-        "action": "consult",
-        "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
-        "reason": "The inspection reported an oval distortion with no separate outline (v2-20261220141157798-580032-a1). A neutral prompt tests whether a fresh description volunteers a transparent object without being told what to look for.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:12:11.665Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "responded",
-          "text": "This image is an optical illusion. It consists of a series of parallel diagonal lines with a pattern that creates the illusion of a distorted sphere or oval shape in the center. This effect is achieved by altering the spacing or curvature of the lines within that area, giving the impression of a three-dimensional object emerging from the flat surface.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBvwuP894NwE17StA4U3ru6EXWv9",
-            "prompt_tokens": 808,
-            "completion_tokens": 65,
-            "total_tokens": 873
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:12:13.467Z"
-      },
-      {
-        "id": "v2-20261220141157798-580032-a3",
-        "action": "consult",
-        "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
-        "reason": "The first neutral reply described a three-dimensional shape but did not name a transparent object (v2-20261220141157798-580032-a2). Repeating the same question with the same model checks whether that distinction recurs without changing the prompt.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:12:18.053Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image depicts a pattern of diagonal blue lines on a light background. In the center, there's a distortion in the lines, forming a circular shape that resembles a ripple or wave effect. This optical illusion creates the impression of a three-dimensional sphere amid the linear pattern.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBw2TnQmUuFTaSCaXqGNh4gkQwOn",
-            "prompt_tokens": 808,
-            "completion_tokens": 53,
-            "total_tokens": 861
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:12:19.782Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBvjo1zt2rDcPOpzJ63wxTnuYHdR",
-        "prompt_tokens": 8596,
-        "completion_tokens": 233,
-        "total_tokens": 8829
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBvtDbmDFGWLECrvNoRXkbAnFEDI",
-        "prompt_tokens": 9003,
-        "completion_tokens": 131,
-        "total_tokens": 9134
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBvzgrlEdsvHjFDXX73BEsCzdY5y",
-        "prompt_tokens": 9326,
-        "completion_tokens": 188,
-        "total_tokens": 9514
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -924,7 +952,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:12:19.797Z",
+  "updated_at": "2026-12-20T14:12:25.679Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
