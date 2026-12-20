@@ -673,6 +673,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:11:40.360Z"
+      },
+      {
+        "id": "v2-20261220141122050-493722-a3",
+        "action": "consult",
+        "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+        "reason": "The fresh baseline already inferred removal (v2-20261220141122050-493722-a2). Keep the model and image fixed and append a formation question without naming a comb or suggesting removal. A removal inference in the follow-up would be a repeat, not a shift from shape naming.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:11:44.814Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image? How might the dust pattern have formed?",
+          "asset_id": "perception-20261220124356634"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows a dusty surface with the clear outline of a comb where no dust has settled, creating a silhouette. This pattern likely formed by placing a comb on the surface and allowing dust to accumulate around it. Over time, the uncovered area, where the comb was laid, remained free of dust, creating this distinct shape when the comb was removed.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExBvVngjLFJmAtk1wa9IM4L449zWg",
+            "prompt_tokens": 816,
+            "completion_tokens": 70,
+            "total_tokens": 886
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:11:46.867Z"
       }
     ],
     "decision_calls": [
@@ -689,12 +716,19 @@
         "prompt_tokens": 8791,
         "completion_tokens": 167,
         "total_tokens": 8958
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBvSP4yV1RRNFuQIHAPCJICwDExw",
+        "prompt_tokens": 9123,
+        "completion_tokens": 160,
+        "total_tokens": 9283
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 2,
-      "consults": 2,
+      "decisions": 3,
+      "consults": 3,
       "searches": 0,
       "images": 0
     },
@@ -736,7 +770,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:11:40.375Z",
+  "updated_at": "2026-12-20T14:11:46.885Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
