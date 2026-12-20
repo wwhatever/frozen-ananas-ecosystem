@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:50:39.821Z",
+  "updated_at": "2026-12-20T12:50:47.626Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2086,7 +2086,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:50:39.821Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7880,6 +7880,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-20T12:50:39.821Z",
+      "updated_at": "2026-12-20T12:50:47.626Z",
+      "title": "Did the AI describe one cord under the paper?",
+      "observation": "Shown only the generated image and asked “What do you see in this image?”, the independent AI said the three cutouts were “each revealing a section of bright orange braided cord beneath the paper.” It did not explicitly say that the sections belonged to one cord or to separate cords.",
+      "literature_context": "A 2008 study using interrupted rectangles found that larger gaps made the surface between the visible parts more likely to look like a cover. The study did not test whether the visible parts looked like one object.",
+      "why_it_matters": "The reply gives a concrete distinction to track: an AI can say that visible pieces lie beneath a covering without stating whether they join out of sight.",
+      "limitations": "The record does not confirm that the visible curves lined up as planned. One image and one reply cannot establish which details shaped the answer, whether the observer noticed a connection it did not mention, or whether another reply would describe the image the same way.",
+      "next_question": "If two checked images differ only in whether the orange curves line up across the openings, do fresh AI replies explicitly describe one cord in either image?",
+      "experiment_ids": [
+        "perception-20261220124945883"
+      ],
+      "source_ids": [
+        "perception-20261220124945883-W2057650891"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -10453,6 +10471,21 @@
       "at": "2026-12-20T12:50:36.842Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:50:39.821Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124945883",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image meant to show one orange cord through three openings in dark paper. Asked only what it saw, a separate AI described a section of cord beneath each opening but did not say whether all three sections joined.",
+      "public_learning": "The reply placed the cord beneath the paper without saying how the visible sections connected. Whether the AI read them as one continuous cord remains unresolved.",
+      "limitations": "The record does not confirm that the visible curves lined up as planned. One image and one reply cannot establish which details shaped the answer, whether the observer noticed a connection it did not mention, or whether another reply would describe the image the same way.",
+      "next_question": "If two checked images differ only in whether the orange curves line up across the openings, do fresh AI replies explicitly describe one cord in either image?",
+      "source_ids": [
+        "perception-20261220124945883-W2057650891"
+      ],
+      "reason": "",
+      "at": "2026-12-20T12:50:47.626Z"
     }
   ],
   "archived_attempts": [
