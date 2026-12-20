@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:47:18.504Z",
+  "updated_at": "2026-12-20T12:47:26.573Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2032,7 +2032,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:47:18.504Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7683,6 +7683,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-20T12:47:18.504Z",
+      "updated_at": "2026-12-20T12:47:26.573Z",
+      "title": "Did the AI say one strip showed through the other?",
+      "observation": "Asked only “What do you see in this image?”, the independent AI wrote: “Two wide diagonal strips, one blue and one yellow, cross to form a large X. Their overlap is a green diamond, and the background is textured off-white.”",
+      "literature_context": "The 2011 article “The Art of Transparency” documents how artworks suggest see-through layers using crossing edges and differences in brightness. It did not test this image or the AI’s response.",
+      "why_it_matters": "The AI volunteered how the colored areas fit together. Its reply gives a concrete reason to track two descriptions separately: strips crossing and one strip showing through the other.",
+      "limitations": "No recorded image check confirms that the pieces appeared to lie in a single flat layer. One image and one reply cannot show what prompted the word “overlap,” whether the AI noticed a see-through effect without mentioning it, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in the color of the center patch, do fresh AI replies describe crossing strips in both but say one shows through the other in only one?",
+      "experiment_ids": [
+        "perception-20261220124623276"
+      ],
+      "source_ids": [
+        "perception-20261220124623276-W1976985148"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -10180,6 +10198,21 @@
       "at": "2026-12-20T12:47:14.786Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:47:18.504Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124623276",
+      "status": "completed",
+      "public_approach": "Frozen Ananas asked for an image of flat paper pieces arranged to suggest two crossing strips, with a green patch in the middle. Shown only the image, a separate AI described a blue strip and a yellow strip overlapping but did not say either was see-through.",
+      "public_learning": "The reply did more than list the colors: it described the green patch as where the strips crossed. Whether the image also gave the impression that one strip showed through the other remains unresolved.",
+      "limitations": "No recorded image check confirms that the pieces appeared to lie in a single flat layer. One image and one reply cannot show what prompted the word “overlap,” whether the AI noticed a see-through effect without mentioning it, or whether it would answer the same way again.",
+      "next_question": "If two checked images differ only in the color of the center patch, do fresh AI replies describe crossing strips in both but say one shows through the other in only one?",
+      "source_ids": [
+        "perception-20261220124623276-W1976985148"
+      ],
+      "reason": "",
+      "at": "2026-12-20T12:47:26.573Z"
     }
   ],
   "archived_attempts": [
