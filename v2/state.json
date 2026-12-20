@@ -30,7 +30,7 @@
   "active": {
     "id": "v2-20261220135941979-547613",
     "started_at": "2026-12-20T13:59:41.979Z",
-    "objective": "Test whether asking about what might happen next changes how the same model describes an archived bead scene.",
+    "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
     "actions": [
       {
         "id": "v2-20261220135941979-547613-a1",
@@ -58,6 +58,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T13:59:50.642Z"
+      },
+      {
+        "id": "v2-20261220135941979-547613-a2",
+        "action": "consult",
+        "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+        "reason": "Inspection v2-20261220135941979-547613-a1 found no clear overhang from this angle. This neutral call establishes whether the model mentions a possible fall unprompted before a second call adds only a question about what might happen next.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T13:59:54.762Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "What do you see in this image?",
+          "asset_id": "perception-20261220124127341"
+        },
+        "result": {
+          "status": "responded",
+          "text": "A translucent red glass marble rests at the curved tip of a brass-colored chute, directly above a shallow, deep-blue ceramic bowl. The chute slopes down from a slot in a rough lavender block, against a plain gray-beige background.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBk3cV6Al0xdYVobjZ8Y0sFkRIE3",
+            "prompt_tokens": 3498,
+            "completion_tokens": 50,
+            "total_tokens": 3548
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T13:59:57.044Z"
       }
     ],
     "decision_calls": [
@@ -67,12 +94,19 @@
         "prompt_tokens": 7320,
         "completion_tokens": 183,
         "total_tokens": 7503
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBk0maNvqehwPpHOLml4C58d6Bry",
+        "prompt_tokens": 7749,
+        "completion_tokens": 137,
+        "total_tokens": 7886
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 1,
-      "consults": 1,
+      "decisions": 2,
+      "consults": 2,
       "searches": 0,
       "images": 0
     },
@@ -114,5 +148,5 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T13:59:50.690Z"
+  "updated_at": "2026-12-20T13:59:57.093Z"
 }
