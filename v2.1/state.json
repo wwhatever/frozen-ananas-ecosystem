@@ -4480,13 +4480,49 @@
     "id": "v21-20261220144515568-536586",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:45:15.568Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
+    "actions": [
+      {
+        "id": "v21-20261220144515568-536586-a1",
+        "action": "consult",
+        "objective": "Check whether asking what might happen next elicits a possible fall in model descriptions of “At the Lip.”",
+        "reason": "The archived reply described a marble at the tip of a sloping chute but did not mention a fall (discoveries-2026-12-20T12:42:27.911Z). A fresh description of the same image gives this run a baseline before changing the question.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:45:21.660Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image?",
+          "asset_id": "perception-20261220124127341"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows a brass or gold-colored slide extending from a textured purple block. A red glass marble is resting at the end of the slide, about to drop into a blue ceramic bowl below. The surface on which the bowl rests appears to be a neutral, smooth material, likely a countertop. The image has a minimalistic and artistic composition.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExCS21RJeVVqkzeturctp0QofsjGX",
+            "prompt_tokens": 808,
+            "completion_tokens": 69,
+            "total_tokens": 877
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:45:23.599Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCRx5HTn0YI1DaKMFFXxa8lzigAg",
+        "prompt_tokens": 16626,
+        "completion_tokens": 185,
+        "total_tokens": 16811
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -4528,7 +4564,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:45:10.656Z",
+  "updated_at": "2026-12-20T14:45:23.637Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
