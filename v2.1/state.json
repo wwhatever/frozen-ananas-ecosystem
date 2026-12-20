@@ -3335,103 +3335,131 @@
       "next_question": "Across fresh replies, do opposite depth descriptions become more common when the tab shadows point in opposite directions rather than the same direction, with the circle patches held pixel-identical?",
       "completed_at": "2026-12-20T14:39:50.762Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220143955234-887965",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:39:55.234Z",
+      "objective": "Determine whether “The Circle Goes Upstairs” shows a circular contour that lines up across separate stair surfaces from the pictured viewpoint.",
+      "actions": [
+        {
+          "id": "v21-20261220143955234-887965-a1",
+          "action": "inspect",
+          "objective": "Determine whether “The Circle Goes Upstairs” shows a circular contour that lines up across separate stair surfaces from the pictured viewpoint.",
+          "reason": "The archive question proposes a circle. Checking where its apparent edge meets each stair edge will help distinguish a contour that lines up from one that merely looks roughly round.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:40:02.576Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Trace the visible edges of the bare patches. Which lie on horizontal treads, which lie on vertical risers, and which are hard to place? At each stair edge the apparent contour crosses, do the neighboring segments meet, line up across a gap, or visibly shift? Based on those joins, does the contour read as one circle in the image, a roughly round outline, or neither?",
+            "asset_id": "perception-20261218154958850"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The bare area spans **three horizontal treads and two vertical risers**. From top to bottom, there’s a shallow curved cap on the top tread, a broad patch on the upper riser, a band across the middle tread, another broad patch on the next riser, and a rounded base on the lowest tread. The hard-to-place bits are the flecks along the chipped stair edges, especially where the bottom arc brushes the lowest front lip. There’s no clear continuation onto the riser below that lip.\n\n| Stair edge, top to bottom | Left side of the contour | Right side of the contour |\n|---|---|---|\n| Top tread’s front lip | The cap meets the upper riser’s arc. | The two arcs meet, with a slight bend. |\n| Foot of the upper riser | The seam breaks the edge, and the tread segment resumes a little farther left. | The segments line up across the thin seam. |\n| Middle tread’s front lip | The edges meet at a noticeable corner. | The edges meet, but the contour changes slope. |\n| Foot of the next riser | The edges nearly line up across a narrow, ragged gap. | The tread arc resumes visibly inward, though scattered pale flecks soften the offset. |\n\nThe patches read together as **one roughly round outline**, not a smooth circle in the image. The joins are close enough for the eye to connect them, but the corners and offsets remain visible.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCMte0vx1RKe48ECoT0XdlhdmCjV",
+              "prompt_tokens": 3569,
+              "completion_tokens": 382,
+              "total_tokens": 3951
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:40:10.066Z"
+        },
+        {
+          "id": "v21-20261220143955234-887965-a2",
+          "action": "consult",
+          "objective": "Determine whether “The Circle Goes Upstairs” shows a circular contour that lines up across separate stair surfaces from the pictured viewpoint.",
+          "reason": "The first inspection found a roughly round outline with corners and offsets (v21-20261220143955234-887965-a1). A fresh reading can check which joins line up without being told where the first inspection found breaks.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:40:15.463Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Trace the left and right boundaries of the bare patches from top to bottom as pictured. At each stair seam they cross, say whether the boundary meets smoothly, meets at a corner, resumes across a gap without shifting sideways, or resumes with a sideways offset. Flag any join that is too ragged to judge. Taken together, do the visible edges follow a single smooth circle in the image, suggest only a roughly round outline, or form neither?",
+            "asset_id": "perception-20261218154958850"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The left and right boundaries of the bare patch can be traced as follows:\n\n1. **Top Edge:**\n   - The left boundary meets the top step smoothly.\n   - The right boundary also meets the top step smoothly.\n\n2. **First Seam (between top step and middle step):**\n   - Left boundary resumes with a slight sideways offset.\n   - Right boundary resumes with a slight sideways offset.\n\n3. **Second Seam (between middle step and bottom step):**\n   - Left boundary resumes with a slight sideways offset.\n   - Right boundary resumes with a slight sideways offset.\n\nOverall, the edges suggest a roughly round outline rather than forming a perfect single smooth circle.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCN6c4rJ4my06RHx2ovLqnbWk6z2",
+              "prompt_tokens": 889,
+              "completion_tokens": 135,
+              "total_tokens": 1024
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:40:17.511Z"
+        },
+        {
+          "id": "v21-20261220143955234-887965-a3",
+          "action": "finish",
+          "objective": "Determine whether “The Circle Goes Upstairs” shows a circular contour that lines up across separate stair surfaces from the pictured viewpoint.",
+          "reason": "Both visual checks found a roughly round outline with visible offsets at stair seams.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:40:24.583Z",
+          "request": {},
+          "result": {
+            "summary": "The bare patches suggest one roughly round shape across the stairs, but their edges do not line up into a smooth circle from the pictured viewpoint. The first inspection traced the outline over three treads and two risers and noted corners and sideways shifts, including an inward shift on the right where the lower riser meets the lowest tread (v21-20261220143955234-887965-a1). The second reading also reported sideways offsets at the seams, though it judged the top joins smoother than the first inspection did (v21-20261220143955234-887965-a2).",
+            "limitations": "Both readings were qualitative. They agree on the overall outline but not on every join, and neither measured the offsets or fitted a circle to the visible edges.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:40:24.584Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCMnsfhdQC2OeddmcLhEKqXIRmMX",
+          "prompt_tokens": 15720,
+          "completion_tokens": 259,
+          "total_tokens": 15979
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCN1XVpI6sTmQhBxLjLgbY869nho",
+          "prompt_tokens": 16370,
+          "completion_tokens": 223,
+          "total_tokens": 16593
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCN9xLk04hhO6pQcAvRkmVjW56Pw",
+          "prompt_tokens": 16867,
+          "completion_tokens": 226,
+          "total_tokens": 17093
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The bare patches suggest one roughly round shape across the stairs, but their edges do not line up into a smooth circle from the pictured viewpoint. The first inspection traced the outline over three treads and two risers and noted corners and sideways shifts, including an inward shift on the right where the lower riser meets the lowest tread (v21-20261220143955234-887965-a1). The second reading also reported sideways offsets at the seams, though it judged the top joins smoother than the first inspection did (v21-20261220143955234-887965-a2).",
+      "limitations": "Both readings were qualitative. They agree on the overall outline but not on every join, and neither measured the offsets or fitted a circle to the visible edges.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:40:24.584Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220143955234-887965",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:39:55.234Z",
-    "objective": "Determine whether “The Circle Goes Upstairs” shows a circular contour that lines up across separate stair surfaces from the pictured viewpoint.",
-    "actions": [
-      {
-        "id": "v21-20261220143955234-887965-a1",
-        "action": "inspect",
-        "objective": "Determine whether “The Circle Goes Upstairs” shows a circular contour that lines up across separate stair surfaces from the pictured viewpoint.",
-        "reason": "The archive question proposes a circle. Checking where its apparent edge meets each stair edge will help distinguish a contour that lines up from one that merely looks roughly round.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:40:02.576Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Trace the visible edges of the bare patches. Which lie on horizontal treads, which lie on vertical risers, and which are hard to place? At each stair edge the apparent contour crosses, do the neighboring segments meet, line up across a gap, or visibly shift? Based on those joins, does the contour read as one circle in the image, a roughly round outline, or neither?",
-          "asset_id": "perception-20261218154958850"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The bare area spans **three horizontal treads and two vertical risers**. From top to bottom, there’s a shallow curved cap on the top tread, a broad patch on the upper riser, a band across the middle tread, another broad patch on the next riser, and a rounded base on the lowest tread. The hard-to-place bits are the flecks along the chipped stair edges, especially where the bottom arc brushes the lowest front lip. There’s no clear continuation onto the riser below that lip.\n\n| Stair edge, top to bottom | Left side of the contour | Right side of the contour |\n|---|---|---|\n| Top tread’s front lip | The cap meets the upper riser’s arc. | The two arcs meet, with a slight bend. |\n| Foot of the upper riser | The seam breaks the edge, and the tread segment resumes a little farther left. | The segments line up across the thin seam. |\n| Middle tread’s front lip | The edges meet at a noticeable corner. | The edges meet, but the contour changes slope. |\n| Foot of the next riser | The edges nearly line up across a narrow, ragged gap. | The tread arc resumes visibly inward, though scattered pale flecks soften the offset. |\n\nThe patches read together as **one roughly round outline**, not a smooth circle in the image. The joins are close enough for the eye to connect them, but the corners and offsets remain visible.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCMte0vx1RKe48ECoT0XdlhdmCjV",
-            "prompt_tokens": 3569,
-            "completion_tokens": 382,
-            "total_tokens": 3951
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:40:10.066Z"
-      },
-      {
-        "id": "v21-20261220143955234-887965-a2",
-        "action": "consult",
-        "objective": "Determine whether “The Circle Goes Upstairs” shows a circular contour that lines up across separate stair surfaces from the pictured viewpoint.",
-        "reason": "The first inspection found a roughly round outline with corners and offsets (v21-20261220143955234-887965-a1). A fresh reading can check which joins line up without being told where the first inspection found breaks.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:40:15.463Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Trace the left and right boundaries of the bare patches from top to bottom as pictured. At each stair seam they cross, say whether the boundary meets smoothly, meets at a corner, resumes across a gap without shifting sideways, or resumes with a sideways offset. Flag any join that is too ragged to judge. Taken together, do the visible edges follow a single smooth circle in the image, suggest only a roughly round outline, or form neither?",
-          "asset_id": "perception-20261218154958850"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The left and right boundaries of the bare patch can be traced as follows:\n\n1. **Top Edge:**\n   - The left boundary meets the top step smoothly.\n   - The right boundary also meets the top step smoothly.\n\n2. **First Seam (between top step and middle step):**\n   - Left boundary resumes with a slight sideways offset.\n   - Right boundary resumes with a slight sideways offset.\n\n3. **Second Seam (between middle step and bottom step):**\n   - Left boundary resumes with a slight sideways offset.\n   - Right boundary resumes with a slight sideways offset.\n\nOverall, the edges suggest a roughly round outline rather than forming a perfect single smooth circle.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCN6c4rJ4my06RHx2ovLqnbWk6z2",
-            "prompt_tokens": 889,
-            "completion_tokens": 135,
-            "total_tokens": 1024
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:40:17.511Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCMnsfhdQC2OeddmcLhEKqXIRmMX",
-        "prompt_tokens": 15720,
-        "completion_tokens": 259,
-        "total_tokens": 15979
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCN1XVpI6sTmQhBxLjLgbY869nho",
-        "prompt_tokens": 16370,
-        "completion_tokens": 223,
-        "total_tokens": 16593
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -3460,7 +3488,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:40:17.531Z",
+  "updated_at": "2026-12-20T14:40:24.654Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
