@@ -2906,13 +2906,49 @@
     "id": "v21-20261220143738780-129594",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:37:38.781Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether “Glass Without a Rim” contains a visible circular outline or whether its boundary has to be inferred from bends in the printed lines.",
+    "actions": [
+      {
+        "id": "v21-20261220143738780-129594-a1",
+        "action": "inspect",
+        "objective": "Find out whether “Glass Without a Rim” contains a visible circular outline or whether its boundary has to be inferred from bends in the printed lines.",
+        "reason": "The archive question describes the intended effect, not what the image actually shows. Checking the boundary first will clarify what a later neutral description can tell us.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:37:44.255Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Trace several printed lines from the undistorted area into and out of the distorted area. Where do they change direction? Along the apparent boundary, can you see a separate stroke or a shift in background tone between printed lines, or can you locate the boundary only where the lines bend? Note which parts are clear and which are too faint to judge.",
+          "asset_id": "perception-20261218090359471"
+        },
+        "result": {
+          "status": "observed",
+          "text": "Tracing the blue lines from lower left to upper right, they change direction where they enter and leave the roughly oval distorted area:\n\n- **Upper lines:** They steepen along the left side of the oval, then flatten near the top before returning to the straight diagonal at the upper right.\n- **Middle lines:** They swing into broad curves at the lower-left edge, then kink back into the regular diagonal on the right. A few are interrupted by pale gaps there, so the exact join is hard to follow.\n- **Lower lines:** They turn sharply from the straight diagonal into nearly horizontal runs along the bottom, then sweep upward on the right and rejoin the straight pattern.\n\nThe boundary is clearest at those bends, especially along the lower-left and upper-right edges. Between the blue lines, I don’t see a distinct outline or a consistent shift in the cream background. There are faint wisps near some of the bends, but they’re too indistinct to tell whether they mark an edge or are just smears from the blue lines.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCKfsyT65c6c9LHtVeomxrhVAYT6",
+            "prompt_tokens": 3560,
+            "completion_tokens": 212,
+            "total_tokens": 3772
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:37:49.548Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCKar30fxDQbjzkxhZQl2zIuhnIn",
+        "prompt_tokens": 15698,
+        "completion_tokens": 175,
+        "total_tokens": 15873
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -2954,7 +2990,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:37:34.252Z",
+  "updated_at": "2026-12-20T14:37:49.595Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
