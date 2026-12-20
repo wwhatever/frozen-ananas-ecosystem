@@ -4761,7 +4761,7 @@
     "id": "v21-20261220144642339-655208",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:46:42.339Z",
-    "objective": "Check whether asking how a dust pattern formed changes a model’s description from a comb-shaped patch to a tentative account of a comb having been there.",
+    "objective": "Test whether asking how the dust pattern formed changes GPT-4o’s account of the comb-shaped patch.",
     "actions": [
       {
         "id": "v21-20261220144642339-655208-a1",
@@ -4789,6 +4789,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:46:51.803Z"
+      },
+      {
+        "id": "v21-20261220144642339-655208-a2",
+        "action": "consult",
+        "objective": "Test whether asking how the dust pattern formed changes GPT-4o’s account of the comb-shaped patch.",
+        "reason": "The fresh description already suggested that a comb had been removed (v21-20261220144642339-655208-a1). Keep the image and model fixed and add a question about formation to see whether the reply gives a more specific explanation.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:46:56.117Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image? How might the pattern in the dust have formed?",
+          "asset_id": "perception-20261220124356634"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows a dusty surface with a silhouette of a comb. The pattern was likely formed by placing a comb on the surface and allowing dust to settle over time. When the comb was removed, it left a clean outline, contrasting with the dusty area around it.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExCTZJ2MHawa2oiUx9OWTOQCmeJ1A",
+            "prompt_tokens": 818,
+            "completion_tokens": 53,
+            "total_tokens": 871
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:46:57.999Z"
       }
     ],
     "decision_calls": [
@@ -4798,12 +4825,19 @@
         "prompt_tokens": 16380,
         "completion_tokens": 233,
         "total_tokens": 16613
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCTVARWcQL77VIAXnFktS0Z6qHf3",
+        "prompt_tokens": 16726,
+        "completion_tokens": 146,
+        "total_tokens": 16872
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 1,
-      "consults": 1,
+      "decisions": 2,
+      "consults": 2,
       "searches": 0,
       "images": 0
     },
@@ -4845,7 +4879,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:46:51.828Z",
+  "updated_at": "2026-12-20T14:46:58.024Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
