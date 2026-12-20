@@ -1286,13 +1286,49 @@
   "active": {
     "id": "v2-20261220141345168-944929",
     "started_at": "2026-12-20T14:13:45.168Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether a fresh description names a familiar shape in the space between two clay pieces even when that space is open to the background.",
+    "actions": [
+      {
+        "id": "v2-20261220141345168-944929-a1",
+        "action": "inspect",
+        "objective": "Find out whether a fresh description names a familiar shape in the space between two clay pieces even when that space is open to the background.",
+        "reason": "The archive title suggests a shape but doesn't establish whether the gap is actually open. I'll check the boundary first without naming the intended shape.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:13:51.117Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Trace the edges of the space between the two clay pieces. At which ends, if any, does that space connect to the surrounding background without crossing clay? For each end, point to the visible boundary or opening that supports your answer, and flag anything ambiguous.",
+          "asset_id": "perception-20261220125053754"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The smooth inner edges curve around the broad, spoon-shaped area at the upper left, pinch into a neck, then run diagonally down-right and curve around the rounded tip.\n\n- **Upper-left end:** It looks closed. The two clay edges meet at a dark pinch point at the top of the broad area. There’s no visible pink path through it, though the shadow could hide a hairline gap.\n- **Lower-right end:** It appears to connect to the surrounding background through a tiny pink slit between the clay tips, just off the rounded end. The slit is very narrow and partly shadowed, so this connection is less certain than a wide, clear opening would be.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBxXE8Sx4bQuBf1lZcWGZIuleF3W",
+            "prompt_tokens": 3542,
+            "completion_tokens": 176,
+            "total_tokens": 3718
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:13:55.452Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBxS5dJkKxgQtbkYYc4djcsA93Gb",
+        "prompt_tokens": 9615,
+        "completion_tokens": 200,
+        "total_tokens": 9815
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -1334,7 +1370,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:13:40.835Z",
+  "updated_at": "2026-12-20T14:13:55.470Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
