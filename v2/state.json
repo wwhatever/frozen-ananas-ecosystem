@@ -1998,13 +1998,49 @@
   "active": {
     "id": "v2-20261220141717884-668992",
     "started_at": "2026-12-20T14:17:17.884Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether the two ink marks in “The Fainter Half” show evidence of fold transfer beyond one mark being lighter.",
+    "actions": [
+      {
+        "id": "v2-20261220141717884-668992-a1",
+        "action": "inspect",
+        "objective": "Find out whether the two ink marks in “The Fainter Half” show evidence of fold transfer beyond one mark being lighter.",
+        "reason": "Matching small irregularities across the fold would give a more specific basis for a transfer interpretation than a difference in darkness alone.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:17:23.319Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Locate the crease, if visible. If you mentally reflect one ink mark across it, which edges, notches, or gaps in the ink line up, and which visibly do not? Describe any differences in density or texture separately. If the crease or fine details are too unclear for the comparison, say so.",
+          "asset_id": "perception-20261218135339792"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The crease is visible as a faint vertical line down the center of the sheet, in the blank strip between the two ink marks.\n\n**Alignment:** Mentally reflecting the left mark across the crease, the broad blot, its low tip near the fold, and the thin tail that curves upward and outward line up closely. The two round drops above each tail also land in nearly the same places. The deep notch between the two upper lobes and the break near the tail tip have visible counterparts. The finer edges don’t match as cleanly: several sharp, paper-white cutouts along the lower edge of the left blot look like diffuse, broken patches on the right, where individual tiny notches are hard to verify.\n\n**Density and texture:** The left mark is darker and more continuous, with a saturated red center and crisper edges. The right is paler, grainier, and more mottled, with more of the paper showing through.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExC0ySyJqC531ABGuxc1mMcZL7Hcw",
+            "prompt_tokens": 3552,
+            "completion_tokens": 192,
+            "total_tokens": 3744
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:17:28.604Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExC0t1t5TtOLMyWaJ0LCO5Djgdj5r",
+        "prompt_tokens": 10402,
+        "completion_tokens": 157,
+        "total_tokens": 10559
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -2046,7 +2082,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:17:13.214Z",
+  "updated_at": "2026-12-20T14:17:28.623Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
