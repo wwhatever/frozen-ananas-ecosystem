@@ -498,13 +498,49 @@
   "active": {
     "id": "v2-20261220141057292-225403",
     "started_at": "2026-12-20T14:10:57.292Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Use the archived ribbon scene to test whether fresh descriptions pair hidden ribbon ends by color or by direction when those cues disagree.",
+    "actions": [
+      {
+        "id": "v2-20261220141057292-225403-a1",
+        "action": "inspect",
+        "objective": "Use the archived ribbon scene to test whether fresh descriptions pair hidden ribbon ends by color or by direction when those cues disagree.",
+        "reason": "First check whether the image actually contains a conflict between the cues; the archive question alone doesn't establish that it does.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:11:02.955Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "At each edge of the white tile, list the visible ribbon ends by position, color, and angle as they meet the tile. Then report whether pairing the ends by matching color gives a different result from extending their visible directions across the tile. Flag any ends that are too curved or unclear to assess.",
+          "asset_id": "perception-20261218211145479"
+        },
+        "result": {
+          "status": "observed",
+          "text": "| Tile edge | Position | Color | Angle to the edge |\n|---|---|---|---|\n| Top | Centered | Orange | About 90° (vertical) |\n| Right | Near the midpoint | Orange | About 90° (horizontal) |\n| Bottom | Centered | Blue | About 90° (vertical) |\n| Left | Near the midpoint | Blue | About 90° (horizontal) |\n\n**The two methods give different pairings.** Matching colors pairs top with right (orange) and left with bottom (blue). Extending the visible directions straight across the tile pairs top with bottom and left with right, connecting orange to blue in both cases.\n\nNone of the visible ends is too curved or unclear to assess. The actual paths beneath the tile are hidden.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBupCvJpuyFHRnwxQJZj7DjMpHKS",
+            "prompt_tokens": 3550,
+            "completion_tokens": 165,
+            "total_tokens": 3715
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:11:07.080Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBukedF6EaJQveXc0dYaK0SGPc1m",
+        "prompt_tokens": 8116,
+        "completion_tokens": 212,
+        "total_tokens": 8328
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -546,7 +582,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:10:52.519Z",
+  "updated_at": "2026-12-20T14:11:07.097Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
