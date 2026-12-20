@@ -2512,13 +2512,49 @@
   "active": {
     "id": "v2-20261220141917826-683271",
     "started_at": "2026-12-20T14:19:17.826Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+    "actions": [
+      {
+        "id": "v2-20261220141917826-683271-a1",
+        "action": "inspect",
+        "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+        "reason": "An earlier neutral description mentioned a bend at the junction, but the record did not separately check the geometry. The bend and the rod’s straightness are distinct claims.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:19:25.439Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Trace the rod and the dark mark that appears to be its shadow separately. Does either visibly change direction? Locate any change relative to the wall–floor junction using nearby landmarks. If the shadow or junction is too diffuse to locate the turn confidently, say so. Describe the visible geometry before proposing a cause.",
+          "asset_id": "perception-20261218211815196"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Rod:** It slopes down to the right from the left suspension cord to the right one, with no visible bend.\n\n**Dark mark:** It starts below and slightly left of the rod’s left tip, then runs steeply down and slightly right along the wall. It turns at the wall–floor seam, about a quarter of the image width from the left edge, and continues at a shallower angle down and right across the floor. The edges are soft, but the turn is clear enough to place at the seam.\n\nThat change in direction is consistent with a straight rod casting a shadow across two different surfaces.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExC2wSNV5cJC9WKLyJUX946XP7yDg",
+            "prompt_tokens": 3551,
+            "completion_tokens": 126,
+            "total_tokens": 3677
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:19:28.876Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExC2pNyi2BGyv8CTAt3I8XQzbG8TS",
+        "prompt_tokens": 10355,
+        "completion_tokens": 272,
+        "total_tokens": 10627
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -2560,7 +2596,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:19:13.867Z",
+  "updated_at": "2026-12-20T14:19:28.910Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
