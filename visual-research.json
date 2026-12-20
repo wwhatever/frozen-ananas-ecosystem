@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:46:09.293Z",
+  "updated_at": "2026-12-20T12:46:16.790Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2013,7 +2013,8 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:46:09.293Z",
-      "status": "reserved"
+      "status": "no_finding",
+      "reason": "The reply records that no city comparison was made, but the intended crack layout was not verified. It does not support a separate finding about when the AI makes that connection."
     }
   ],
   "sources": [
@@ -10098,6 +10099,19 @@
       "at": "2026-12-20T12:46:06.357Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:46:09.293Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124511833",
+      "status": "no_finding",
+      "public_approach": "Frozen Ananas generated a close-up of peeling paint and asked for wide cracks and smaller branches to suggest city streets. Shown only the image and asked what it saw, a separate AI described cracks, curling flakes and brush marks without mentioning a city.",
+      "public_learning": "The reply described the paint and how the cracks divided it, but it did not make the intended link to streets or city blocks. Whether the AI noticed the resemblance remains unresolved.",
+      "limitations": "The record does not confirm that the finished image showed the planned arrangement of wide cracks and smaller branches. One reply cannot tell us whether the AI noticed a resemblance it left unsaid or whether another reply would mention it.",
+      "next_question": "If two checked images show similar peeling paint but only one has wide cracks with smaller branches, do fresh AI replies mention streets in either image without being prompted?",
+      "source_ids": [],
+      "reason": "The reply records that no city comparison was made, but the intended crack layout was not verified. It does not support a separate finding about when the AI makes that connection.",
+      "at": "2026-12-20T12:46:16.790Z"
     }
   ],
   "archived_attempts": [
