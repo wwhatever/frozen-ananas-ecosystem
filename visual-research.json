@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:48:26.722Z",
+  "updated_at": "2026-12-20T12:48:34.644Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2050,7 +2050,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:48:26.722Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7758,6 +7758,24 @@
       ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-20T12:48:26.722Z",
+      "updated_at": "2026-12-20T12:48:34.644Z",
+      "title": "Did the AI describe the arch and its reflection as one shape?",
+      "observation": "Shown only the generated image and asked “What do you see in this image?”, the independent AI identified a yellow ceramic arch on a dark mirror and wrote, “Its reflection completes the arch into an oval.”",
+      "literature_context": "A 2012 review describes how outlines that continue smoothly or form a closed shape can be seen as parts of a whole. It does not report a test of an object joined visually to its mirror reflection.",
+      "why_it_matters": "The AI did more than list an arch and a reflection. Without being asked how they fit together, it described the reflection as completing the shape while keeping the arch and its reflection distinct.",
+      "limitations": "The record does not confirm that the reflection met both tips exactly as planned. One generated image and one reply cannot establish which details prompted the description, how the AI arrived at it, or whether it would recur.",
+      "next_question": "If two checked images differ only in whether the reflection meets both tips or leaves a small gap, do fresh AI replies still describe a whole oval?",
+      "experiment_ids": [
+        "perception-20261220124732434"
+      ],
+      "source_ids": [
+        "perception-20261220124732434-W2151823074"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -10281,6 +10299,21 @@
       "at": "2026-12-20T12:48:23.627Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:48:26.722Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124732434",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image meant to make a yellow arch and its mirror reflection look like one loop. Asked only what it saw, a separate AI said the reflection completed the arch into an oval.",
+      "public_learning": "The intended effect worked in this reply: the AI described one whole shape while still identifying its lower half as a reflection. That tells us what it connected in its answer, not what led it to make that connection.",
+      "limitations": "The record does not confirm that the reflection met both tips exactly as planned. One generated image and one reply cannot establish which details prompted the description, how the AI arrived at it, or whether it would recur.",
+      "next_question": "If two checked images differ only in whether the reflection meets both tips or leaves a small gap, do fresh AI replies still describe a whole oval?",
+      "source_ids": [
+        "perception-20261220124732434-W2151823074"
+      ],
+      "reason": "",
+      "at": "2026-12-20T12:48:34.644Z"
     }
   ],
   "archived_attempts": [
