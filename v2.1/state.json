@@ -2753,13 +2753,49 @@
     "id": "v21-20261220143641476-227864",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:36:41.476Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
+    "actions": [
+      {
+        "id": "v21-20261220143641476-227864-a1",
+        "action": "inspect",
+        "objective": "Determine whether the stamp and wax impression in “The Dot That Won’t Fit” match in their overall pattern but differ at one identifiable dot.",
+        "reason": "The archive question suggests a single mismatch, but the image may not show the stamp face clearly enough to verify it. Checking that first separates visible differences from the story that the stamp made the impression.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:36:48.814Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Compare the visible stamp face with the wax impression. Use any distinctive non-dot features to orient the two patterns, allowing for rotation and the mirror reversal expected from stamping. Which dots clearly correspond, which visibly lack a counterpart, and which are too obscured or ambiguous to judge? Describe the visible pattern before inferring how the impression was made.",
+          "asset_id": "perception-20261217201911556"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The stamp face shows a raised crescent and three raised dots. The wax shows a recessed crescent and three round pits. In the photo, both crescents open to the right. Using their two pointed tips as landmarks, the dots line up in the same order on both: one near the upper tip, one farther out to the right, and one tucked near the lower tip. In that **as-viewed** comparison, all three have clear visual counterparts. None is hidden, and neither pattern has an obvious extra dot.\n\nA direct impression should also be **mirror-reversed**. If you reflect the stamp face and rotate it so the crescent still opens to the right, the upper and lower tips trade places. The tucked-in dot then belongs near the upper tip, but the wax’s upper pit is farther out; the same mismatch occurs in reverse at the lower tip. Those tip-adjacent dots visibly lack counterparts at the expected mirrored positions. The far-right dot and pit are the closest candidate for a mirrored match, but they’re offset along the crescent, so that pairing is uncertain. The uncertainty comes from alignment and viewing angle, not from obscured dots.\n\nThe raised features and recessed marks are consistent with stamping in general, but the dot layout does not clearly support a direct impression from this particular face.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCJlFLsEdQg68ylznAPCsZuE4M7S",
+            "prompt_tokens": 3558,
+            "completion_tokens": 632,
+            "total_tokens": 4190
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:37:00.887Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCJgaVYRvL085rUqb4aPyGcQ0WS5",
+        "prompt_tokens": 15374,
+        "completion_tokens": 231,
+        "total_tokens": 15605
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -2801,7 +2837,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:29:52.136Z",
+  "updated_at": "2026-12-20T14:37:00.914Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
