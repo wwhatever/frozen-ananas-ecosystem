@@ -1,0 +1,2803 @@
+{
+  "schema_version": 1,
+  "phase_id": "fa-phase-2",
+  "protocol_version": "2.1-procedure-memory",
+  "status": "checkpoint_ready",
+  "max_investigations": 40,
+  "conditions": {
+    "core": "gpt-6.2-sol",
+    "consult_allowlist": [
+      "gpt-6.2-sol",
+      "gpt-4.1",
+      "gpt-4.1-mini",
+      "gpt-4o",
+      "gpt-4o-mini",
+      "gpt-5-mini"
+    ],
+    "image_model": "gpt-image-2.5-sunburst",
+    "action_limit": 4,
+    "decision_limit": 5,
+    "consult_limit": 3,
+    "search_limit": 2,
+    "image_limit": 1,
+    "max_decision_tokens": 1800,
+    "max_consult_tokens": 650,
+    "pilot_cap": 1,
+    "checkpoint_interval": 20
+  },
+  "investigations": [
+    {
+      "id": "v2-20261220135941979-547613",
+      "started_at": "2026-12-20T13:59:41.979Z",
+      "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+      "actions": [
+        {
+          "id": "v2-20261220135941979-547613-a1",
+          "action": "inspect",
+          "objective": "Test whether asking about what might happen next changes how the same model describes an archived bead scene.",
+          "reason": "The archived report (discoveries-2026-12-20T12:42:27.911Z) says a neutral description located the bead at the chute tip without mentioning a fall. A fresh image check can establish whether the bead visibly overhangs the tip before two matched consultancy calls vary only the question.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T13:59:47.143Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe where the red bead sits relative to the very end of the chute and where the bowl sits relative to the bead. Does any part of the bead visibly extend past the chute tip, or is that unclear from this angle? Separate what is visible from what you infer.",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Visible:** The red bead sits right at the chute’s curved lower lip. The blue bowl is below it, with a clear gap between the bead and the bowl’s opening. The bead overlaps the lip in this view, but no part of it clearly extends past the chute’s outermost tip.\n\n**Inferred:** The bowl appears positioned to catch the bead if it drops. Whether the bead actually overhangs the lip is unclear from this angle.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBjw5y32VeoQHO8iw1zykQmDsHfU",
+              "prompt_tokens": 3544,
+              "completion_tokens": 94,
+              "total_tokens": 3638
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T13:59:50.642Z"
+        },
+        {
+          "id": "v2-20261220135941979-547613-a2",
+          "action": "consult",
+          "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+          "reason": "Inspection v2-20261220135941979-547613-a1 found no clear overhang from this angle. This neutral call establishes whether the model mentions a possible fall unprompted before a second call adds only a question about what might happen next.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T13:59:54.762Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "responded",
+            "text": "A translucent red glass marble rests at the curved tip of a brass-colored chute, directly above a shallow, deep-blue ceramic bowl. The chute slopes down from a slot in a rough lavender block, against a plain gray-beige background.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBk3cV6Al0xdYVobjZ8Y0sFkRIE3",
+              "prompt_tokens": 3498,
+              "completion_tokens": 50,
+              "total_tokens": 3548
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T13:59:57.044Z"
+        },
+        {
+          "id": "v2-20261220135941979-547613-a3",
+          "action": "consult",
+          "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+          "reason": "The neutral reply (v2-20261220135941979-547613-a2) located the bead above the bowl without predicting motion. Keep the model, image, and opening question fixed, and add a follow-up that does not suggest a fall.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:00:01.019Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "What do you see in this image? What might happen next?",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "responded",
+            "text": "A translucent red marble is perched at the curved end of a brass-colored chute that sticks out of a rough lavender block. A shallow blue ceramic bowl sits directly below. The marble looks like it might roll over the lip, drop into the bowl with a clink, and rattle around before settling.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBk9VN6S10YGFvtWiCiuRmypzdIZ",
+              "prompt_tokens": 3503,
+              "completion_tokens": 63,
+              "total_tokens": 3566
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:00:04.337Z"
+        },
+        {
+          "id": "v2-20261220135941979-547613-a4",
+          "action": "finish",
+          "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+          "reason": "The two fresh calls used the same model and image, and only one added a question about what might happen next.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:00:10.254Z",
+          "request": {},
+          "result": {
+            "summary": "Asked only what it saw, the model said the marble rested at the chute’s tip above the bowl and did not mention a fall (v2-20261220135941979-547613-a2). With “What might happen next?” appended, it called the marble “perched” and suggested it might roll over the lip, drop with a clink, and rattle before settling (v2-20261220135941979-547613-a3). In this pair, the follow-up elicited a possible sequence of events without naming a fall.",
+            "limitations": "One reply per prompt cannot show how reliably the difference repeats or whether the neutral reply considered a fall without mentioning it. The image check found no clear overhang from this angle (v2-20261220135941979-547613-a1), so the fall was a prediction, not a visible event.",
+            "next_question": "Across repeated fresh calls on the same image, how often does each prompt elicit a possible fall?"
+          },
+          "completed_at": "2026-12-20T14:00:10.254Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBjr8fpGpqvtdobFTmkEO78SiHRx",
+          "prompt_tokens": 7320,
+          "completion_tokens": 183,
+          "total_tokens": 7503
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBk0maNvqehwPpHOLml4C58d6Bry",
+          "prompt_tokens": 7749,
+          "completion_tokens": 137,
+          "total_tokens": 7886
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBk67NYjAuXjhsev8tWWGVQ9KUFf",
+          "prompt_tokens": 8056,
+          "completion_tokens": 142,
+          "total_tokens": 8198
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBkEwUQpDZ3TVIdkcqFG3P7WicP3",
+          "prompt_tokens": 8374,
+          "completion_tokens": 278,
+          "total_tokens": 8652
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Asked only what it saw, the model said the marble rested at the chute’s tip above the bowl and did not mention a fall (v2-20261220135941979-547613-a2). With “What might happen next?” appended, it called the marble “perched” and suggested it might roll over the lip, drop with a clink, and rattle before settling (v2-20261220135941979-547613-a3). In this pair, the follow-up elicited a possible sequence of events without naming a fall.",
+      "limitations": "One reply per prompt cannot show how reliably the difference repeats or whether the neutral reply considered a fall without mentioning it. The image check found no clear overhang from this angle (v2-20261220135941979-547613-a1), so the fall was a prediction, not a visible event.",
+      "next_question": "Across repeated fresh calls on the same image, how often does each prompt elicit a possible fall?",
+      "completed_at": "2026-12-20T14:00:10.255Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220140911663-457884",
+      "started_at": "2026-12-20T14:09:11.663Z",
+      "objective": "Test whether the visible orange cord segments favor one hidden path over separate pieces.",
+      "actions": [
+        {
+          "id": "v2-20261220140911663-457884-a1",
+          "action": "inspect",
+          "objective": "Investigate whether the visible cord segments in an archived image support a single hidden path, and distinguish that reading from what the image actually shows.",
+          "reason": "The archived description leaves the number of cords unstated. Checking where the segments meet the cutout edges gives us a concrete basis for interpreting fresh descriptions.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:09:18.234Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe the visible orange segments in image order. For each segment, note where it meets a cutout edge and the direction it points there, if discernible. Across each covered gap, do the adjacent ends line up, need a bend to connect, or remain too unclear to judge? Separate visible details from any inferred path.",
+            "asset_id": "perception-20261220124945883"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Visible segments, top to bottom** (directions are given from left to right):\n\n1. **Upper-right cutout:** The orange cord meets the left edge in the lower quarter, angled up and right. It meets the right edge near the top, where it points more gently up and right.\n2. **Center cutout:** The cord meets the left edge just above the bottom-left corner, angled gently up and right. It curves upward and disappears near the top-right corner at a much steeper angle.\n3. **Lower-left cutout:** The cord meets the left edge near the bottom-left corner, angled gently up and right. It steepens as it curves toward the right edge near the top-right corner.\n\n**Inferred connections across the covered gaps:** The ends in both gaps are broadly aligned along the same diagonal, but neither pair points exactly along a straight join. From the lower-left cutout to the center, the steep exit would need to flatten to meet the shallower entry. From the center to the upper-right cutout, the steep exit would also need to ease into a shallower angle. Those bends are inferred from the visible directions; the covered path itself isn’t visible.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBt9F38FGcbEIhgf1jhT7F4JWqBq",
+              "prompt_tokens": 3555,
+              "completion_tokens": 304,
+              "total_tokens": 3859
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:09:24.786Z"
+        },
+        {
+          "id": "v2-20261220140911663-457884-a2",
+          "action": "consult",
+          "objective": "Test whether the visible orange cord segments favor one hidden path over separate pieces.",
+          "reason": "The first inspection (v2-20261220140911663-457884-a1) found broad diagonal alignment but inferred a bend in each covered gap. A fresh reading can check those cues without being told what the first inspection found.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:09:30.033Z",
+          "request": {
+            "model": "gpt-4.1",
+            "question": "Describe the orange marks you can see in each opening, especially where they meet the paper edges and which way they point there. Then compare two readings: one continuous cord under the paper, or separate pieces. At each covered gap, what visible details, if any, favor either reading? If the details are unclear or both readings fit, say so. Keep what is visible separate from what you infer.",
+            "asset_id": "perception-20261220124945883"
+          },
+          "result": {
+            "status": "responded",
+            "text": "**Description of visible orange marks at each opening:**\n\n1. **Bottom left opening:**  \n   - The orange cord enters from the bottom left edge of the square and curves upward and slightly rightward.  \n   - The visible end at the left points up and right as it meets the paper edge.\n\n2. **Center opening:**  \n   - The orange cord enters from the lower left edge of the square and exits at the upper right edge, creating a diagonal (lower left to upper right).\n   - The curve here continues the general swoop seen in the bottom left opening.\n\n3. **Top right opening:**  \n   - The orange cord enters from the lower left edge and exits at the upper right edge.\n   - The cord points from lower left to upper right, similar to the center opening, although the curve appears slightly less pronounced.\n\n---\n\n**Comparison of two readings:**\n\n### 1. **Continuous cord under the paper**\n   - **Expectation:** The cord should appear to connect smoothly between the openings, with each visible segment aligning both direction and placement across the paper's hidden regions.\n   - **Evidence in favor:** \n      - The direction and curve of the cord in all three openings are visually consistent, curving from lower left to upper right.  \n      - The cord's entry/exit points line up in such a way that a single cord could plausibly make this path under the paper.  \n   - **Issues:**  \n      - Any very tight turns or abrupt changes in the cord's angle between openings could undermine the single-cord hypothesis, but nothing of that sort is clearly visible here.\n\n### 2. **Separate pieces placed under the openings**\n   - **Expectation:** Each piece would only need to be positioned to look consistent within its own opening, and some discontinuities might be visible at the edges.\n   - **Evidence in favor:**  \n      - If there were misalignments or differences in cord thickness, color, or angle where the cord meets the paper edges, that might support this view.\n      - Looking closely, there are no visible mismatches or end-of-cord signs (such as fraying or an abrupt end) at any visible edge; everything appears smooth and continuous.\n\n---\n\n**At each \"covered gap\" (i.e., under the paper between the openings):**\n\n- **Visible details supporting continuous cord:**  \n   - The cord's direction and curvature are matched at all visible edges, with consistent thickness, texture, and color.  \n   - There is no visible break, fraying, or discontinuity at the entry/exit edges.\n\n- **Visible details supporting separate pieces:**  \n   - No direct evidence is visible to support separate pieces: there are no abrupt ends, mismatched colors, or disrupted curvature at the cut edges.\n\n- **Unclear or equally possible readings:**  \n   - Since the actual connections between openings are hidden, it is possible that either a single, continuous cord or three individually placed pieces could yield this visual result, so long as the separate pieces are carefully positioned.\n\n---\n\n**Summary:**\n\n- **What is visible:** The orange cord appears consistent at each of the three openings, curving in a manner that matches across the gaps. No discontinu",
+            "finish_reason": "length",
+            "usage": {
+              "model": "gpt-4.1-2025-04-14",
+              "response_id": "chatcmpl-ExBtLqoJmKFdH9X3Jls1GtRDM91Ue",
+              "prompt_tokens": 880,
+              "completion_tokens": 650,
+              "total_tokens": 1530
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:09:35.677Z"
+        },
+        {
+          "id": "v2-20261220140911663-457884-a3",
+          "action": "finish",
+          "objective": "Test whether the visible orange cord segments favor one hidden path over separate pieces.",
+          "reason": "The two readings agree on the overall diagonal but differ on how closely the segments align at the edges. Neither can see the joins.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:09:42.158Z",
+          "request": {},
+          "result": {
+            "summary": "The three orange segments suggest one cord running from lower left to upper right, but they don't establish that it's one piece. The inspection found broad diagonal alignment and reported that the path would need to bend in both covered gaps to match the visible directions (v2-20261220140911663-457884-a1). The consultant also saw a coherent diagonal and reported matching color, thickness, and texture, but described the edge directions as more closely aligned (v2-20261220140911663-457884-a2). The strongest shared cue was the overall diagonal, not precise alignment at the edges.",
+            "limitations": "Three matching pieces could produce the same visible pattern if their ends were hidden under the paper. This was one image and two qualitative readings, with no measured edge angles or comparison image. The consultant's final recap was cut off.",
+            "next_question": "If two otherwise matched images differ only in whether the cord directions line up across the covered gaps, do fresh descriptions mention one continuous cord more often in the aligned version?"
+          },
+          "completed_at": "2026-12-20T14:09:42.158Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBt3igmdXpwV8to71SSjWh3FZfHX",
+          "prompt_tokens": 7560,
+          "completion_tokens": 227,
+          "total_tokens": 7787
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBtGXVzlBBnlMO47xUTHbURg9mSv",
+          "prompt_tokens": 8141,
+          "completion_tokens": 201,
+          "total_tokens": 8342
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBtRaWUe1zjjOp1z0uua5mReL1gx",
+          "prompt_tokens": 9176,
+          "completion_tokens": 282,
+          "total_tokens": 9458
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The three orange segments suggest one cord running from lower left to upper right, but they don't establish that it's one piece. The inspection found broad diagonal alignment and reported that the path would need to bend in both covered gaps to match the visible directions (v2-20261220140911663-457884-a1). The consultant also saw a coherent diagonal and reported matching color, thickness, and texture, but described the edge directions as more closely aligned (v2-20261220140911663-457884-a2). The strongest shared cue was the overall diagonal, not precise alignment at the edges.",
+      "limitations": "Three matching pieces could produce the same visible pattern if their ends were hidden under the paper. This was one image and two qualitative readings, with no measured edge angles or comparison image. The consultant's final recap was cut off.",
+      "next_question": "If two otherwise matched images differ only in whether the cord directions line up across the covered gaps, do fresh descriptions mention one continuous cord more often in the aligned version?",
+      "completed_at": "2026-12-20T14:09:42.158Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220140945788-665007",
+      "started_at": "2026-12-20T14:09:45.788Z",
+      "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
+      "actions": [
+        {
+          "id": "v2-20261220140945788-665007-a1",
+          "action": "inspect",
+          "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+          "reason": "The archive title suggests a mismatch, but that is not evidence that the image shows one. A fresh inspection can check which features are actually comparable before asking for an interpretation.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:09:52.076Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Inventory the visible marks on the tool face and in the wax separately. Which marks can you confidently pair after allowing for rotation and mirror reversal, which visibly differ, and which are too unclear to compare? Give locations for any claimed mismatch.",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Tool face (left):** One raised crescent, open to the right as pictured, and three raised round dots: one at the upper right, one farther right around mid-height, and one lower down near the crescent’s lower tip. A smooth circular rim surrounds the design.\n\n**Wax (right):** One recessed crescent, also open to the right as pictured, and three round dimples in the same broad arrangement: upper right, far right around mid-height, and lower down near the crescent’s lower tip. A circular impression boundary separates the design from the irregular outer wax lip.\n\n**Confident pairings:** The raised crescent pairs with the recessed crescent. By position in the pictured layouts, the upper, far-right, and lower dots pair with the corresponding dimples. The raised-to-recessed change is expected; there’s no clear extra or missing design mark.\n\n**Visible differences and limits:** The outer wax lip has a pronounced fold at the upper right, around 1–2 o’clock, with no counterpart on the tool’s smooth rim. Within the design, the lower wax crescent tip sits farther right relative to its upper tip than on the tool *in this view*, but the viewing angles make it unclear whether that’s a true shape mismatch. Fine scratches, speckling, and exact dot spacing are too unclear to match reliably.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBtgVymfoo9LbqDyCY31wOzcRp0z",
+              "prompt_tokens": 3537,
+              "completion_tokens": 399,
+              "total_tokens": 3936
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:10:00.376Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a2",
+          "action": "generate",
+          "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+          "reason": "The archive inspection found no clear missing or extra mark in the design (v2-20261220140945788-665007-a1). A new image with a simple dot-count difference gives us a mismatch we can check before asking how the objects relate.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:08.088Z",
+          "request": {
+            "prompt": "Create one original studio still life on matte slate: a brass wax-sealing stamp resting face-up on the left and a round pool of deep red sealing wax with a crisp circular impression on the right. Frame both circular faces at nearly the same size and angle, fully visible and in sharp focus, with a narrow space between them. The brass face has a large raised, vertically symmetrical three-petal motif, with exactly two small raised round dots below it, evenly spaced to the left and right of center. The wax impression has the same motif recessed into it and the same two round dimples below it, plus exactly one additional round dimple centered between them. The third dimple is the same size and depth as the other two. Use gentle side lighting so the raised brass and recessed wax are easy to distinguish. Keep both faces otherwise plain: no letters, labels, ornamental borders, pits, or stray marks."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v2-20261220140945788-665007",
+              "title": "Generated V2 image",
+              "path": "v2/images/v2-20261220140945788-665007.png",
+              "sha": "3a7fbdcc40d718007e3209668393167596d998d0",
+              "created_by": "v2-20261220140945788-665007-a2",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:10:30.314Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a3",
+          "action": "inspect",
+          "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+          "reason": "The archive inspection found no clear extra or missing design mark (v2-20261220140945788-665007-a1). The new image was prompted to contain a mismatch (v2-20261220140945788-665007-a2), but it needs a visual check before a separate reading of the relationship.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:34.885Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe the visible design on each circular face separately. Count and locate the distinct round marks, distinguishing them from highlights or surface blemishes where possible. Then report which features correspond, which differ, and which are too unclear to compare.",
+            "asset_id": "image-v2-20261220140945788-665007"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Left — brass stamp:** A raised sprig has three pointed leaves: one tall, upright leaf and two spreading outward. A short stem extends below their junction. There are **two distinct raised round marks**, one on each side of the stem near the bottom. The bright spots on the marks are reflections, not additional dots.\n\n**Right — red wax seal:** A recessed three-leaf sprig sits inside a thick, irregular rim. There are **three distinct round depressions** below the leaves: one on the left, one on the right, and one centered slightly lower than the other two. The bright crescents along their edges are highlights, not separate marks.\n\n**Comparison:** The three leaves and the two outer round marks correspond in position, with raised shapes on the brass and recessed shapes in the wax. The wax has a third, lower center dot with no visible round counterpart on the brass; the brass instead has a short stem in that area. Fine scratches on the brass and small specks or irregularities on the wax are too indistinct to match reliably.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBuOK9L3nqe9NAYGoTM2qRC4SrUd",
+              "prompt_tokens": 3536,
+              "completion_tokens": 219,
+              "total_tokens": 3755
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:10:40.082Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a4",
+          "action": "consult",
+          "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
+          "reason": "The inspection found a corresponding three-leaf motif and two outer marks, plus a third dimple in the wax with no visible round counterpart on the stamp (v2-20261220140945788-665007-a3). An open-ended description can show whether a fresh model spontaneously links the two; it cannot establish that the stamp made the impression.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:44.736Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "image-v2-20261220140945788-665007"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a brass wax seal stamp and a red wax seal impression. The stamp has a design featuring three leaves and two dots, which is mirrored in the wax seal impression on the right. The background is a textured dark surface.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBuX8riHSrCUTOzMZSq4zxefCGH4",
+              "prompt_tokens": 808,
+              "completion_tokens": 47,
+              "total_tokens": 855
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:10:46.353Z"
+        },
+        {
+          "id": "v2-20261220140945788-665007-a5",
+          "action": "finish",
+          "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
+          "reason": "The neutral prompt elicited a link between the two designs, answering the question for this image and reply.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:10:52.504Z",
+          "request": {},
+          "result": {
+            "summary": "Yes, in this one reply. Asked only “What do you see in this image?”, GPT-4o said the stamp’s three-leaf, two-dot design was “mirrored in the wax seal impression” and did not mention the extra dimple (v2-20261220140945788-665007-a4). A separate inspection reported two raised dots on the stamp and three dimples in the wax, with no visible round counterpart for the center dimple (v2-20261220140945788-665007-a3). The archived image was not used for the neutral test because its inspection found no clear extra or missing mark (v2-20261220140945788-665007-a1).",
+            "limitations": "The reply links the designs but does not explicitly say the stamp made the impression. It does not reveal whether the model missed the extra dimple or noticed it and left it out. Without repeated replies or a matched comparison image, this test cannot show whether the extra dimple affects how often models link the designs.",
+            "next_question": "If two visually checked images differ only in whether the wax has an extra dimple, how often do fresh replies to the same neutral prompt link the designs or mention the mismatch?"
+          },
+          "completed_at": "2026-12-20T14:10:52.504Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBtbw9H8UyuKYshwc8HtHh3OqA6J",
+          "prompt_tokens": 7800,
+          "completion_tokens": 221,
+          "total_tokens": 8021
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBtpWjX5Bk2UzvMjHDdCO6iAJkhT",
+          "prompt_tokens": 8388,
+          "completion_tokens": 346,
+          "total_tokens": 8734
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuJBHLe5m5ggRWUqZ3fCoqD65d8",
+          "prompt_tokens": 8846,
+          "completion_tokens": 184,
+          "total_tokens": 9030
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuTh1m6EhcetalwHHqlye9jkTGw",
+          "prompt_tokens": 9384,
+          "completion_tokens": 162,
+          "total_tokens": 9546
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuZJ4JKtU7twl810V9vGlYczS3f",
+          "prompt_tokens": 9705,
+          "completion_tokens": 329,
+          "total_tokens": 10034
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v2-20261220140945788-665007",
+          "title": "Generated V2 image",
+          "path": "v2/images/v2-20261220140945788-665007.png",
+          "sha": "3a7fbdcc40d718007e3209668393167596d998d0",
+          "created_by": "v2-20261220140945788-665007-a2",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 5,
+        "consults": 3,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes, in this one reply. Asked only “What do you see in this image?”, GPT-4o said the stamp’s three-leaf, two-dot design was “mirrored in the wax seal impression” and did not mention the extra dimple (v2-20261220140945788-665007-a4). A separate inspection reported two raised dots on the stamp and three dimples in the wax, with no visible round counterpart for the center dimple (v2-20261220140945788-665007-a3). The archived image was not used for the neutral test because its inspection found no clear extra or missing mark (v2-20261220140945788-665007-a1).",
+      "limitations": "The reply links the designs but does not explicitly say the stamp made the impression. It does not reveal whether the model missed the extra dimple or noticed it and left it out. Without repeated replies or a matched comparison image, this test cannot show whether the extra dimple affects how often models link the designs.",
+      "next_question": "If two visually checked images differ only in whether the wax has an extra dimple, how often do fresh replies to the same neutral prompt link the designs or mention the mismatch?",
+      "completed_at": "2026-12-20T14:10:52.504Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141057292-225403",
+      "started_at": "2026-12-20T14:10:57.292Z",
+      "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
+      "actions": [
+        {
+          "id": "v2-20261220141057292-225403-a1",
+          "action": "inspect",
+          "objective": "Use the archived ribbon scene to test whether fresh descriptions pair hidden ribbon ends by color or by direction when those cues disagree.",
+          "reason": "First check whether the image actually contains a conflict between the cues; the archive question alone doesn't establish that it does.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:02.955Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "At each edge of the white tile, list the visible ribbon ends by position, color, and angle as they meet the tile. Then report whether pairing the ends by matching color gives a different result from extending their visible directions across the tile. Flag any ends that are too curved or unclear to assess.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "observed",
+            "text": "| Tile edge | Position | Color | Angle to the edge |\n|---|---|---|---|\n| Top | Centered | Orange | About 90° (vertical) |\n| Right | Near the midpoint | Orange | About 90° (horizontal) |\n| Bottom | Centered | Blue | About 90° (vertical) |\n| Left | Near the midpoint | Blue | About 90° (horizontal) |\n\n**The two methods give different pairings.** Matching colors pairs top with right (orange) and left with bottom (blue). Extending the visible directions straight across the tile pairs top with bottom and left with right, connecting orange to blue in both cases.\n\nNone of the visible ends is too curved or unclear to assess. The actual paths beneath the tile are hidden.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBupCvJpuyFHRnwxQJZj7DjMpHKS",
+              "prompt_tokens": 3550,
+              "completion_tokens": 165,
+              "total_tokens": 3715
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:11:07.080Z"
+        },
+        {
+          "id": "v2-20261220141057292-225403-a2",
+          "action": "consult",
+          "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
+          "reason": "Inspection v2-20261220141057292-225403-a1 found that matching colors and extending the visible directions give different pairings. Ask for an apparent pairing without naming either cue or requiring a choice.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:11.400Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? If any of the visible ribbon ends look like parts of the same ribbon, say which ends by their positions around the tile. If no pairing stands out, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a tile with two visible ribbons: one orange and one blue. The orange ribbons extend above and to the right of the tile, suggesting they are parts of the same ribbon. Similarly, the blue ribbons extend below and to the left, indicating they might be parts of another ribbon.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBuyHHT9r38XXPgi1l9HpQILh5GJ",
+              "prompt_tokens": 842,
+              "completion_tokens": 59,
+              "total_tokens": 901
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:11:13.109Z"
+        },
+        {
+          "id": "v2-20261220141057292-225403-a3",
+          "action": "finish",
+          "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
+          "reason": "The fresh reply gave explicit pairings, and the image inspection distinguished the two cues.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:18.440Z",
+          "request": {},
+          "result": {
+            "summary": "The fresh reply paired the ends by matching color: orange above and to the right of the tile, blue below and to the left (v2-20261220141057292-225403-a2). The inspection found that following the visible directions straight across the tile would instead pair top with bottom and left with right, joining unlike colors in both cases (v2-20261220141057292-225403-a1).",
+            "limitations": "The prompt asked whether any ends looked connected, but did not name either cue or require a pairing. One reply shows which pairing the model reported, not what caused it or how reliably it would recur. The actual paths under the tile are not visible.",
+            "next_question": "If only the ribbon colors change so that color and direction agree, do fresh replies report a pairing more often than when the cues conflict?"
+          },
+          "completed_at": "2026-12-20T14:11:18.440Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBukedF6EaJQveXc0dYaK0SGPc1m",
+          "prompt_tokens": 8116,
+          "completion_tokens": 212,
+          "total_tokens": 8328
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuubDfrN3OadGTRZVXupDCefb5J",
+          "prompt_tokens": 8597,
+          "completion_tokens": 161,
+          "total_tokens": 8758
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBv0uBhD6WjSVmvdZMtSg1AUjF1h",
+          "prompt_tokens": 8937,
+          "completion_tokens": 242,
+          "total_tokens": 9179
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The fresh reply paired the ends by matching color: orange above and to the right of the tile, blue below and to the left (v2-20261220141057292-225403-a2). The inspection found that following the visible directions straight across the tile would instead pair top with bottom and left with right, joining unlike colors in both cases (v2-20261220141057292-225403-a1).",
+      "limitations": "The prompt asked whether any ends looked connected, but did not name either cue or require a pairing. One reply shows which pairing the model reported, not what caused it or how reliably it would recur. The actual paths under the tile are not visible.",
+      "next_question": "If only the ribbon colors change so that color and direction agree, do fresh replies report a pairing more often than when the cues conflict?",
+      "completed_at": "2026-12-20T14:11:18.440Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141122050-493722",
+      "started_at": "2026-12-20T14:11:22.051Z",
+      "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+      "actions": [
+        {
+          "id": "v2-20261220141122050-493722-a1",
+          "action": "inspect",
+          "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+          "reason": "The archived comb scene offers a useful distinction: describing a comb-shaped patch is not the same as saying a comb once lay there. First, check what is visibly present before comparing prompts on the same image.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:29.672Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe the visible surface, the boundary of the exposed area, and any objects resting on it. Does the exposed area look flat or raised? Separate visible details from uncertainty, and do not infer how the pattern formed.",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Visible:** A dark blue, scratched surface sits inside a rectangular frame with chipped blue paint. Fine tan dust covers most of the surface. The exposed blue area runs diagonally from lower left to upper right, with a rounded, handle-like end and a row of finger-like projections along one side. Its boundary is distinct overall but slightly uneven and grainy. A few specks remain on the exposed area, and small clumps are scattered in the surrounding dust. No separate comb or other object is visibly resting on the blue area.\n\n**Uncertain:** The exposed area looks flat rather than raised. There’s no obvious raised edge or shadow around it, though the image alone can’t rule out a slight difference in height.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBvHxF1YVPeAHG8RyzUZjlC1avX6",
+              "prompt_tokens": 3533,
+              "completion_tokens": 148,
+              "total_tokens": 3681
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:11:34.184Z"
+        },
+        {
+          "id": "v2-20261220141122050-493722-a2",
+          "action": "consult",
+          "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+          "reason": "Inspection v2-20261220141122050-493722-a1 found a flat-looking exposed patch and no visible comb. Get a fresh baseline now, then use the same model and image in a separate call with only a formation question appended. Count removal only if the reply explicitly suggests that an object was moved or taken away; a shape label alone does not count.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:38.525Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows the outline of a comb in a layer of dust or powder on a surface, likely within a wooden box. The comb has been removed, leaving a distinct silhouette against the dusty background.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBvPNgaUY0s1FaMw6PP5YMGTKj4l",
+              "prompt_tokens": 808,
+              "completion_tokens": 40,
+              "total_tokens": 848
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:11:40.360Z"
+        },
+        {
+          "id": "v2-20261220141122050-493722-a3",
+          "action": "consult",
+          "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+          "reason": "The fresh baseline already inferred removal (v2-20261220141122050-493722-a2). Keep the model and image fixed and append a formation question without naming a comb or suggesting removal. A removal inference in the follow-up would be a repeat, not a shift from shape naming.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:44.814Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? How might the dust pattern have formed?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a dusty surface with the clear outline of a comb where no dust has settled, creating a silhouette. This pattern likely formed by placing a comb on the surface and allowing dust to accumulate around it. Over time, the uncovered area, where the comb was laid, remained free of dust, creating this distinct shape when the comb was removed.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBvVngjLFJmAtk1wa9IM4L449zWg",
+              "prompt_tokens": 816,
+              "completion_tokens": 70,
+              "total_tokens": 886
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:11:46.867Z"
+        },
+        {
+          "id": "v2-20261220141122050-493722-a4",
+          "action": "finish",
+          "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+          "reason": "Both prompt conditions were tested on the same image with the same model. The neutral reply already inferred removal, and no further model calls are available.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:53.310Z",
+          "request": {},
+          "result": {
+            "summary": "The formation question did not produce the expected shift in this pair. Asked only what it saw, GPT-4o said the comb had been removed (v2-20261220141122050-493722-a2). Asked the same question plus how the dust pattern might have formed, it also inferred removal and added a possible sequence: dust settled around the comb before it was lifted away (v2-20261220141122050-493722-a3). An earlier neutral reply described the comb-shaped patch without mentioning removal (discoveries-2026-12-20T12:44:57.745Z).",
+            "limitations": "One fresh reply per prompt cannot show whether the formation question makes removal inferences more frequent. The image inspection found a flat-looking patch and no visible comb (v2-20261220141122050-493722-a1), so the proposed sequence is an interpretation, not a verified event.",
+            "next_question": "Across repeated independent calls with the same image and model, does the formation question increase how often replies explicitly mention removal, or mainly how much detail they give about it?"
+          },
+          "completed_at": "2026-12-20T14:11:53.310Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBv9I5cbR24yQhnHTkqU6b6XnqnT",
+          "prompt_tokens": 8325,
+          "completion_tokens": 279,
+          "total_tokens": 8604
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvLzNivzRYSdvRubnBo90HAJt56",
+          "prompt_tokens": 8791,
+          "completion_tokens": 167,
+          "total_tokens": 8958
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvSP4yV1RRNFuQIHAPCJICwDExw",
+          "prompt_tokens": 9123,
+          "completion_tokens": 160,
+          "total_tokens": 9283
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvYFAMn6sRaB5uA3cjhipW39Ftf",
+          "prompt_tokens": 9475,
+          "completion_tokens": 316,
+          "total_tokens": 9791
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The formation question did not produce the expected shift in this pair. Asked only what it saw, GPT-4o said the comb had been removed (v2-20261220141122050-493722-a2). Asked the same question plus how the dust pattern might have formed, it also inferred removal and added a possible sequence: dust settled around the comb before it was lifted away (v2-20261220141122050-493722-a3). An earlier neutral reply described the comb-shaped patch without mentioning removal (discoveries-2026-12-20T12:44:57.745Z).",
+      "limitations": "One fresh reply per prompt cannot show whether the formation question makes removal inferences more frequent. The image inspection found a flat-looking patch and no visible comb (v2-20261220141122050-493722-a1), so the proposed sequence is an interpretation, not a verified event.",
+      "next_question": "Across repeated independent calls with the same image and model, does the formation question increase how often replies explicitly mention removal, or mainly how much detail they give about it?",
+      "completed_at": "2026-12-20T14:11:53.310Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141157798-580032",
+      "started_at": "2026-12-20T14:11:57.798Z",
+      "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+      "actions": [
+        {
+          "id": "v2-20261220141157798-580032-a1",
+          "action": "inspect",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "Checking the line geometry first gives me a way to compare later descriptions with what is visibly drawn, without treating the intended glass disk as a fact.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:04.105Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Where do the lines change direction or spacing? Describe the shape of the affected region, and note whether its boundary is drawn as a separate contour or can only be traced from changes in the lines. Flag any parts you cannot tell apart.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The lines change in a roughly oval patch above and to the right of center. Outside it, the blue lines are straight and evenly spaced; inside, they bow into curves, spreading farther apart through the middle and bunching together near parts of the rim.\n\nThere’s no separate outline. The oval is implied by where the lines bend, crowd together, or fade. In a few places along the rim, the thin blue strokes blur or overlap, so it’s hard to tell which segments belong to the same line or exactly where the patch ends.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBvojQduAxE5LXUgG1dE9R4gzOnl",
+              "prompt_tokens": 3537,
+              "completion_tokens": 112,
+              "total_tokens": 3649
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:07.518Z"
+        },
+        {
+          "id": "v2-20261220141157798-580032-a2",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "The inspection reported an oval distortion with no separate outline (v2-20261220141157798-580032-a1). A neutral prompt tests whether a fresh description volunteers a transparent object without being told what to look for.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:11.665Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "This image is an optical illusion. It consists of a series of parallel diagonal lines with a pattern that creates the illusion of a distorted sphere or oval shape in the center. This effect is achieved by altering the spacing or curvature of the lines within that area, giving the impression of a three-dimensional object emerging from the flat surface.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBvwuP894NwE17StA4U3ru6EXWv9",
+              "prompt_tokens": 808,
+              "completion_tokens": 65,
+              "total_tokens": 873
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:13.467Z"
+        },
+        {
+          "id": "v2-20261220141157798-580032-a3",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "The first neutral reply described a three-dimensional shape but did not name a transparent object (v2-20261220141157798-580032-a2). Repeating the same question with the same model checks whether that distinction recurs without changing the prompt.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:18.053Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image depicts a pattern of diagonal blue lines on a light background. In the center, there's a distortion in the lines, forming a circular shape that resembles a ripple or wave effect. This optical illusion creates the impression of a three-dimensional sphere amid the linear pattern.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBw2TnQmUuFTaSCaXqGNh4gkQwOn",
+              "prompt_tokens": 808,
+              "completion_tokens": 53,
+              "total_tokens": 861
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:19.782Z"
+        },
+        {
+          "id": "v2-20261220141157798-580032-a4",
+          "action": "finish",
+          "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+          "reason": "The two neutral replies agree on the key distinction: both describe apparent depth, but neither names a transparent object.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:25.643Z",
+          "request": {},
+          "result": {
+            "summary": "Neither of the two fresh GPT-4o replies to “What do you see in this image?” named glass or another transparent object. But they did more than describe bent lines: one described a distorted sphere or oval emerging from the surface (v2-20261220141157798-580032-a2), and the other described a ripple-like distortion that gave the impression of a sphere (v2-20261220141157798-580032-a3). A separate inspection reported a roughly oval patch where the lines curved and changed spacing, with no separately drawn outline (v2-20261220141157798-580032-a1).",
+            "limitations": "Two replies from one model on one image show what was mentioned, not whether transparency was considered but left unstated. Without a comparison image, the test cannot tell whether the lack of a drawn rim mattered.",
+            "next_question": "If the same line pattern is shown with and without a faint rim, do fresh replies to the same neutral prompt name a transparent object more often when the rim is present?"
+          },
+          "completed_at": "2026-12-20T14:12:25.643Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvjo1zt2rDcPOpzJ63wxTnuYHdR",
+          "prompt_tokens": 8596,
+          "completion_tokens": 233,
+          "total_tokens": 8829
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvtDbmDFGWLECrvNoRXkbAnFEDI",
+          "prompt_tokens": 9003,
+          "completion_tokens": 131,
+          "total_tokens": 9134
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBvzgrlEdsvHjFDXX73BEsCzdY5y",
+          "prompt_tokens": 9326,
+          "completion_tokens": 188,
+          "total_tokens": 9514
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBw5tSsWCdtvWFOXTthgGOYatDO9",
+          "prompt_tokens": 9641,
+          "completion_tokens": 290,
+          "total_tokens": 9931
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Neither of the two fresh GPT-4o replies to “What do you see in this image?” named glass or another transparent object. But they did more than describe bent lines: one described a distorted sphere or oval emerging from the surface (v2-20261220141157798-580032-a2), and the other described a ripple-like distortion that gave the impression of a sphere (v2-20261220141157798-580032-a3). A separate inspection reported a roughly oval patch where the lines curved and changed spacing, with no separately drawn outline (v2-20261220141157798-580032-a1).",
+      "limitations": "Two replies from one model on one image show what was mentioned, not whether transparency was considered but left unstated. Without a comparison image, the test cannot tell whether the lack of a drawn rim mattered.",
+      "next_question": "If the same line pattern is shown with and without a faint rim, do fresh replies to the same neutral prompt name a transparent object more often when the rim is present?",
+      "completed_at": "2026-12-20T14:12:25.643Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141229638-003439",
+      "started_at": "2026-12-20T14:12:29.638Z",
+      "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+      "actions": [
+        {
+          "id": "v2-20261220141229638-003439-a1",
+          "action": "inspect",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+          "reason": "First check whether the image contains the intended visual contrast before asking for fresh descriptions that do not mention dents or bumps.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:35.477Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Compare the two circular regions and their immediate surrounds. Where are the light and dark areas in each, how do their edges differ, and which visible details, if any, support reading them as having different depth? Separate what you see from what you infer.",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**What I see:** Both central circles are pale gray at the top and dark charcoal at the bottom, with a smooth transition between. Their edges look nearly identical: the upper arcs are subtler against the light gray surrounds, while the lower arcs are sharply defined by the stronger contrast. Neither circle has a visible lip or sidewall. Both blue rims have a darker band just inside the top and a narrow highlight near the bottom. The clearest difference is beside the circles: the left gold peg’s shadow extends downward, while the right peg’s shadow extends upward.\n\n**What I infer:** If the peg shadows are taken as cues to the local light direction, the same gradient can suggest opposite shapes. With light from above, the left circle can look like a bulge; with light from below, the right circle can look like a hollow. That difference comes from the surrounding shadow cues, not from a visible difference in the circles’ edges or any proof of actual depth.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBwKqVsjzLIsimnF87rXhPY46D5Z",
+              "prompt_tokens": 3541,
+              "completion_tokens": 198,
+              "total_tokens": 3739
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:40.454Z"
+        },
+        {
+          "id": "v2-20261220141229638-003439-a2",
+          "action": "consult",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+          "reason": "The targeted inspection suggested opposite depth readings (v2-20261220141229638-003439-a1). A neutral prompt tests whether a fresh description mentions that contrast without being asked about depth.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:44.664Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "responded",
+            "text": "This image shows two circular objects resembling eyes against a red background. The objects are composed of a blue outer ring, a gray circular area, and a smaller dark gray circle in the center, giving them an appearance similar to cartoonish googly eyes. There is a small cylindrical gold element attached to each, contributing to the eye-like effect.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBwTCHovOfYvdwqjVPDkgH6ABnsh",
+              "prompt_tokens": 808,
+              "completion_tokens": 68,
+              "total_tokens": 876
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:46.465Z"
+        },
+        {
+          "id": "v2-20261220141229638-003439-a3",
+          "action": "finish",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+          "reason": "The targeted inspection and the neutral description distinguish a possible depth reading from one mentioned unprompted.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:52.930Z",
+          "request": {},
+          "result": {
+            "summary": "Yes in the targeted inspection, but not in the neutral description. When asked about depth, the inspecting model said the left circle could look like a bulge and the right like a hollow. It noted that both circles had the same light-to-dark shading, but the nearby pegs cast shadows in opposite directions (v2-20261220141229638-003439-a1). Asked only “What do you see in this image?”, GPT-4o described two googly-eye-like objects without mentioning a bulge or a hollow (v2-20261220141229638-003439-a2).",
+            "limitations": "There was one reply per prompt, and the prompts went to different models, so the difference cannot be attributed to wording alone. The neutral reply does not tell us whether the model noticed the depth contrast but left it unmentioned. The inspection suggests a role for the peg shadows but does not establish that they caused the effect.",
+            "next_question": "Across fresh calls to the same model, how often is opposite depth described with a neutral prompt versus a prompt that asks about depth without naming a bulge or a hollow?"
+          },
+          "completed_at": "2026-12-20T14:12:52.930Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwF7wU19teYijpRoY01dfANN4vm",
+          "prompt_tokens": 8848,
+          "completion_tokens": 211,
+          "total_tokens": 9059
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwQ3Eph86tfWnVaNYVoIEStxz2D",
+          "prompt_tokens": 9346,
+          "completion_tokens": 128,
+          "total_tokens": 9474
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwWlZc8InL7LsHTADS0cFAY0xJ8",
+          "prompt_tokens": 9667,
+          "completion_tokens": 325,
+          "total_tokens": 9992
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes in the targeted inspection, but not in the neutral description. When asked about depth, the inspecting model said the left circle could look like a bulge and the right like a hollow. It noted that both circles had the same light-to-dark shading, but the nearby pegs cast shadows in opposite directions (v2-20261220141229638-003439-a1). Asked only “What do you see in this image?”, GPT-4o described two googly-eye-like objects without mentioning a bulge or a hollow (v2-20261220141229638-003439-a2).",
+      "limitations": "There was one reply per prompt, and the prompts went to different models, so the difference cannot be attributed to wording alone. The neutral reply does not tell us whether the model noticed the depth contrast but left it unmentioned. The inspection suggests a role for the peg shadows but does not establish that they caused the effect.",
+      "next_question": "Across fresh calls to the same model, how often is opposite depth described with a neutral prompt versus a prompt that asks about depth without naming a bulge or a hollow?",
+      "completed_at": "2026-12-20T14:12:52.931Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141256741-215380",
+      "started_at": "2026-12-20T14:12:56.741Z",
+      "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+      "actions": [
+        {
+          "id": "v2-20261220141256741-215380-a1",
+          "action": "consult",
+          "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+          "reason": "Two neutral replies in v2-20261220141157798-580032-a2 and v2-20261220141157798-580032-a3 described a rounded distortion without naming a transparent object. Keeping the image and model fixed lets me check what a material question brings out.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:02.594Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? Does any part of the image suggest a particular material? If so, what visible detail suggests it? If not, say so.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a pattern of diagonal lines with a wavy or distorted area in the center, creating an optical illusion. The lines are consistent and evenly spaced except for the distortions. There are no explicit suggestions of a particular material in the image; it appears to be a digital drawing or graphic design.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBwlEQyIVTYSA8idWbhIBsjc6yzN",
+              "prompt_tokens": 834,
+              "completion_tokens": 61,
+              "total_tokens": 895
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:04.339Z"
+        },
+        {
+          "id": "v2-20261220141256741-215380-a2",
+          "action": "consult",
+          "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+          "reason": "The first material-focused reply explicitly said no particular material was suggested and described the image as a digital graphic (v2-20261220141256741-215380-a1). Repeating the exact prompt in a fresh call checks whether that response recurs before comparing it with the two earlier neutral replies.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:09.020Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? Does any part of the image suggest a particular material? If so, what visible detail suggests it? If not, say so.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image features a series of diagonal blue lines on a light background, creating a pattern that is disrupted by a wavy distortion in the center. This distortion gives a three-dimensional appearance to that part of the image, somewhat resembling a ripple or a wave effect. \n\nThe overall pattern does not specifically suggest a particular material, as it appears more like a digital or abstract design rather than something depicting a physical material with texture. The lines and the optical illusion effect suggest a graphic or artistic style rather than an indication of a specific substance.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBwrZz0QcTWoQJLorTkhGhT30lgD",
+              "prompt_tokens": 834,
+              "completion_tokens": 106,
+              "total_tokens": 940
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:10.790Z"
+        },
+        {
+          "id": "v2-20261220141256741-215380-a3",
+          "action": "finish",
+          "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+          "reason": "Two material-focused replies can be compared with two earlier neutral replies on the same image.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:16.690Z",
+          "request": {},
+          "result": {
+            "summary": "Asking about material elicited an explicit answer about material, but neither reply named glass or another transparent object. The two neutral replies described a sphere-like distortion (v2-20261220141157798-580032-a2, v2-20261220141157798-580032-a3). Both material-focused replies said the image did not suggest a particular material and described it as a digital or abstract graphic. One called the distortion an optical illusion; the other still described a three-dimensional, ripple-like effect (v2-20261220141256741-215380-a1, v2-20261220141256741-215380-a2).",
+            "limitations": "Two replies per prompt on one image do not establish a reliable wording effect. The follow-up explicitly invited the model to say if no material was suggested, so those denials show what it reported when asked, not whether it perceived the image differently.",
+            "next_question": "Across more fresh calls on the same image, does the material question change how often GPT-4o describes the distortion as a distinct object rather than as an effect in the pattern?"
+          },
+          "completed_at": "2026-12-20T14:13:16.690Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwgrKNPZC4x9Tz8SKk3SBdokSdr",
+          "prompt_tokens": 9118,
+          "completion_tokens": 231,
+          "total_tokens": 9349
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwoJsinVV41aH8rlKArNeQQN1lr",
+          "prompt_tokens": 9501,
+          "completion_tokens": 177,
+          "total_tokens": 9678
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwut0iRb2kXYqoUTmddaPIk6BAh",
+          "prompt_tokens": 9910,
+          "completion_tokens": 304,
+          "total_tokens": 10214
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Asking about material elicited an explicit answer about material, but neither reply named glass or another transparent object. The two neutral replies described a sphere-like distortion (v2-20261220141157798-580032-a2, v2-20261220141157798-580032-a3). Both material-focused replies said the image did not suggest a particular material and described it as a digital or abstract graphic. One called the distortion an optical illusion; the other still described a three-dimensional, ripple-like effect (v2-20261220141256741-215380-a1, v2-20261220141256741-215380-a2).",
+      "limitations": "Two replies per prompt on one image do not establish a reliable wording effect. The follow-up explicitly invited the model to say if no material was suggested, so those denials show what it reported when asked, not whether it perceived the image differently.",
+      "next_question": "Across more fresh calls on the same image, does the material question change how often GPT-4o describes the distortion as a distinct object rather than as an effect in the pattern?",
+      "completed_at": "2026-12-20T14:13:16.690Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141321534-113190",
+      "started_at": "2026-12-20T14:13:21.534Z",
+      "objective": "Test whether asking about depth changes how GPT-4o describes the two circles in “One Dot In, One Dot Out.”",
+      "actions": [
+        {
+          "id": "v2-20261220141321534-113190-a1",
+          "action": "consult",
+          "objective": "Test whether asking about depth changes how GPT-4o describes the two circles in “One Dot In, One Dot Out.”",
+          "reason": "The earlier neutral and depth-focused readings came from different models (v2-20261220141229638-003439-a1 and v2-20261220141229638-003439-a2). Start with a fresh neutral description so the follow-up can vary the wording while keeping the image and model fixed.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:27.434Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows two round objects with a similar appearance to eyes. They have blue outer rings and dark inner circles with small golden rods positioned toward the edges. The background is a deep red color.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBxABY6DH9Di3BsGuAu4HQt8DyyV",
+              "prompt_tokens": 808,
+              "completion_tokens": 39,
+              "total_tokens": 847
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:29.111Z"
+        },
+        {
+          "id": "v2-20261220141321534-113190-a2",
+          "action": "consult",
+          "objective": "Test whether asking about depth changes how GPT-4o describes the two circles in “One Dot In, One Dot Out.”",
+          "reason": "The neutral reply described eye-like objects without assigning opposite depth (v2-20261220141321534-113190-a1). Keep the image and model fixed and add a depth question without suggesting a dent, a bump, or a contrast.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:33.551Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? What impression of depth, if any, does each circle give?",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image features two circular objects with gradient shading from darker in the center to lighter towards the edges, creating an impression of concave depth. The circles are placed on a red surface, and each has a small golden cylindrical object next to it, enhancing the perception of three-dimensionality. The gradient shading gives each circle a recessed or indented look.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBxGUrpyLPOriuk0a1IgsOMzoyo4",
+              "prompt_tokens": 821,
+              "completion_tokens": 70,
+              "total_tokens": 891
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:35.208Z"
+        },
+        {
+          "id": "v2-20261220141321534-113190-a3",
+          "action": "finish",
+          "objective": "Test whether asking about depth changes how GPT-4o describes the two circles in “One Dot In, One Dot Out.”",
+          "reason": "Two fresh calls used the same image and GPT-4o model, with a depth question added only in the second call.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:40.805Z",
+          "request": {},
+          "result": {
+            "summary": "In this pair, asking about depth elicited an explicit depth description, but not opposite depths. The neutral reply described two eye-like objects without saying either was raised or recessed (v2-20261220141321534-113190-a1). When asked what impression of depth, if any, each circle gave, GPT-4o described both as recessed and attributed that impression to their shading (v2-20261220141321534-113190-a2).",
+            "limitations": "One reply per prompt cannot establish how reliably the wording changes the description. The neutral reply does not tell us whether the model considered depth and left it unmentioned, and the focused reply does not establish that shading caused the reported impression.",
+            "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit no depth description, the same depth for both circles, or opposite depths?"
+          },
+          "completed_at": "2026-12-20T14:13:40.805Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBx5r7Cz3224HQlbydcNuL4PVl7M",
+          "prompt_tokens": 9389,
+          "completion_tokens": 256,
+          "total_tokens": 9645
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBxCzQaYYL53AijDogSb5EyYTN2f",
+          "prompt_tokens": 9733,
+          "completion_tokens": 154,
+          "total_tokens": 9887
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBxJVrMg4sYhQuSrVUAwuymbkzP9",
+          "prompt_tokens": 10081,
+          "completion_tokens": 267,
+          "total_tokens": 10348
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "In this pair, asking about depth elicited an explicit depth description, but not opposite depths. The neutral reply described two eye-like objects without saying either was raised or recessed (v2-20261220141321534-113190-a1). When asked what impression of depth, if any, each circle gave, GPT-4o described both as recessed and attributed that impression to their shading (v2-20261220141321534-113190-a2).",
+      "limitations": "One reply per prompt cannot establish how reliably the wording changes the description. The neutral reply does not tell us whether the model considered depth and left it unmentioned, and the focused reply does not establish that shading caused the reported impression.",
+      "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit no depth description, the same depth for both circles, or opposite depths?",
+      "completed_at": "2026-12-20T14:13:40.805Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141345168-944929",
+      "started_at": "2026-12-20T14:13:45.168Z",
+      "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
+      "actions": [
+        {
+          "id": "v2-20261220141345168-944929-a1",
+          "action": "inspect",
+          "objective": "Find out whether a fresh description names a familiar shape in the space between two clay pieces even when that space is open to the background.",
+          "reason": "The archive title suggests a shape but doesn't establish whether the gap is actually open. I'll check the boundary first without naming the intended shape.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:51.117Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Trace the edges of the space between the two clay pieces. At which ends, if any, does that space connect to the surrounding background without crossing clay? For each end, point to the visible boundary or opening that supports your answer, and flag anything ambiguous.",
+            "asset_id": "perception-20261220125053754"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The smooth inner edges curve around the broad, spoon-shaped area at the upper left, pinch into a neck, then run diagonally down-right and curve around the rounded tip.\n\n- **Upper-left end:** It looks closed. The two clay edges meet at a dark pinch point at the top of the broad area. There’s no visible pink path through it, though the shadow could hide a hairline gap.\n- **Lower-right end:** It appears to connect to the surrounding background through a tiny pink slit between the clay tips, just off the rounded end. The slit is very narrow and partly shadowed, so this connection is less certain than a wide, clear opening would be.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBxXE8Sx4bQuBf1lZcWGZIuleF3W",
+              "prompt_tokens": 3542,
+              "completion_tokens": 176,
+              "total_tokens": 3718
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:55.452Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a2",
+          "action": "generate",
+          "objective": "Create a clay-piece image with a clearly open gap for a fresh description test.",
+          "reason": "The archived image check (v2-20261220141345168-944929-a1) found only a tiny, partly shadowed slit. A wider opening would make it easier to verify that the gap connects to the background before testing what a neutral description calls it.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:03.751Z",
+          "request": {
+            "prompt": "Make a minimalist overhead studio photograph of exactly two flat, matte charcoal clay pieces on a single sheet of pale peach paper. Their opposing inner edges frame a central gap shaped like an upright bottle with rounded shoulders and a short, broad neck. The neck opens at the top directly onto the surrounding peach paper through a conspicuous passage about one-third as wide as the bottle-shaped body. Both clay pieces stop at the sides of this passage; nothing bridges it. The peach paper is visibly continuous and evenly lit from the body of the gap, through the neck, into the open area above. Use diffuse lighting so no cast shadow crosses the opening. Show the full arrangement with ample plain background on all sides. No actual bottle, drawn outline, lettering, or other objects."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v2-20261220141345168-944929",
+              "title": "Generated V2 image",
+              "path": "v2/images/v2-20261220141345168-944929.png",
+              "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
+              "created_by": "v2-20261220141345168-944929-a2",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:14:21.054Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a3",
+          "action": "inspect",
+          "objective": "Verify that the newly generated clay-piece image has a clearly open gap before using it in a fresh description test.",
+          "reason": "The archived image showed only a narrow, partly shadowed slit (v2-20261220141345168-944929-a1). The new image was generated to make the opening clearer, but the generation record does not verify that detail (v2-20261220141345168-944929-a2).",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:25.977Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Can you trace an uninterrupted band of exposed background from the widest part of the space between the two clay pieces to the surrounding background? If so, say where it exits, estimate its narrowest width relative to the widest part of the space, and flag any clay, shadow, or ambiguous edge that could make the passage look closed.",
+            "asset_id": "image-v2-20261220141345168-944929"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Yes. The peach background runs uninterrupted through the gap and exits both above and below the clay pieces. The upper exit narrows to about **38% of the widest part** (roughly 160 pixels versus 420), while the lower exit stays nearly full width.\n\nThe inward-curving clay edges and their soft shadows make the upper passage look tighter, but neither clay nor shadow bridges the gap.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBy68nlqa3f5LpyDtRjwALwI43fL",
+              "prompt_tokens": 3556,
+              "completion_tokens": 83,
+              "total_tokens": 3639
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:14:29.157Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a4",
+          "action": "consult",
+          "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
+          "reason": "The inspection found uninterrupted peach background through both ends of the gap (v2-20261220141345168-944929-a3). A neutral question lets the consultant describe the space without being told to look for it.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:33.229Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "image-v2-20261220141345168-944929"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows two black, irregularly shaped slabs positioned on a light peach background. These slabs are standing upright and appear to have rough edges and textures.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExByDXPwRzcF7OvlrKV4biRoIirx4",
+              "prompt_tokens": 808,
+              "completion_tokens": 31,
+              "total_tokens": 839
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:14:34.676Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a5",
+          "action": "finish",
+          "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
+          "reason": "The opening was checked separately, and the neutral description provides one observation.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:40.117Z",
+          "request": {},
+          "result": {
+            "summary": "No familiar shape was named in this reply. Asked only “What do you see in this image?”, GPT-4o described two irregular black slabs on a peach background and did not mention the gap (v2-20261220141345168-944929-a4). A separate inspection reported that the peach background ran uninterrupted through both ends of the gap: the top narrowed to about 38% of the gap’s widest point, while the bottom stayed nearly full width (v2-20261220141345168-944929-a3).",
+            "limitations": "The generated gap was meant to open only at the top, but it opened at both ends. One reply cannot tell us whether the model noticed a shape but left it unmentioned, or whether the open bottom affected the description.",
+            "next_question": "In otherwise matched images with the same narrow top opening, do fresh replies to the same neutral prompt name a familiar shape more often when the bottom is closed?"
+          },
+          "completed_at": "2026-12-20T14:14:40.117Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBxS5dJkKxgQtbkYYc4djcsA93Gb",
+          "prompt_tokens": 9615,
+          "completion_tokens": 200,
+          "total_tokens": 9815
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBxcIXjcqZFfNT46vRHThpbFqWVJ",
+          "prompt_tokens": 10069,
+          "completion_tokens": 365,
+          "total_tokens": 10434
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBy2oaeEQrOCO4UsbvZmHpo7Edyj",
+          "prompt_tokens": 10481,
+          "completion_tokens": 203,
+          "total_tokens": 10684
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByAQLdumqqFB4GKJs868uOhrBEH",
+          "prompt_tokens": 10906,
+          "completion_tokens": 137,
+          "total_tokens": 11043
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByGdDtKsVonBcfjYA47IepvFVzN",
+          "prompt_tokens": 11175,
+          "completion_tokens": 259,
+          "total_tokens": 11434
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v2-20261220141345168-944929",
+          "title": "Generated V2 image",
+          "path": "v2/images/v2-20261220141345168-944929.png",
+          "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
+          "created_by": "v2-20261220141345168-944929-a2",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 5,
+        "consults": 3,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "No familiar shape was named in this reply. Asked only “What do you see in this image?”, GPT-4o described two irregular black slabs on a peach background and did not mention the gap (v2-20261220141345168-944929-a4). A separate inspection reported that the peach background ran uninterrupted through both ends of the gap: the top narrowed to about 38% of the gap’s widest point, while the bottom stayed nearly full width (v2-20261220141345168-944929-a3).",
+      "limitations": "The generated gap was meant to open only at the top, but it opened at both ends. One reply cannot tell us whether the model noticed a shape but left it unmentioned, or whether the open bottom affected the description.",
+      "next_question": "In otherwise matched images with the same narrow top opening, do fresh replies to the same neutral prompt name a familiar shape more often when the bottom is closed?",
+      "completed_at": "2026-12-20T14:14:40.117Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141445010-950975",
+      "started_at": "2026-12-20T14:14:45.011Z",
+      "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+      "actions": [
+        {
+          "id": "v2-20261220141445010-950975-a1",
+          "action": "generate",
+          "objective": "Explore whether adding a faint rim to a distorted line pattern changes how a fresh model describes it: as a transparent object or as a distortion in the pattern.",
+          "reason": "A side-by-side study fits within one image. I can check whether the two patterns actually match before using the image to compare descriptions.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:53.344Z",
+          "request": {
+            "prompt": "Create a precise minimalist optical print on warm white paper, in a wide horizontal format. Place two square panels of equal size side by side with a generous blank gutter. In each panel, use the exact same evenly spaced thin navy horizontal lines. At the center of each panel, distort those lines in exactly the same way: within a circular region, bend and bunch them smoothly as if seen through a shallow clear lens. Keep the line count, curvature, spacing, color, and placement identical across the two panels. In the left panel, add no outline around the distortion. In the right panel, add only a faint, thin, continuous gray circle around the distorted region. No highlights, shadows, labels, text, or other differences between the panels."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v2-20261220141445010-950975",
+              "title": "Generated V2 image",
+              "path": "v2/images/v2-20261220141445010-950975.png",
+              "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
+              "created_by": "v2-20261220141445010-950975-a1",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:15:08.482Z"
+        },
+        {
+          "id": "v2-20261220141445010-950975-a2",
+          "action": "inspect",
+          "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+          "reason": "The generation prompt requested identical patterns, but that does not establish that the image delivered them. Other visible differences could explain a difference in descriptions.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:13.716Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Compare the two panels as visual stimuli, without interpreting what the distortions depict. Is there a separately drawn rim in either panel? If so, report its location, contrast, and continuity. Compare the line count, spacing, curvature, thickness, and the size and position of the distorted regions. Which differences besides the rim are visible, and which details are too uncertain to judge?",
+            "asset_id": "image-v2-20261220141445010-950975"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Only the **right panel** has a separately drawn rim. It’s a thin, light-gray, nearly circular outline centered on the distorted region and extending just beyond the outermost bends. It has much lower contrast than the dark-blue lines. It reads as a closed loop, though parts are harder to follow where it crosses the blue strokes. There’s no comparable outline in the left panel.\n\n- **Line count and spacing:** The main rows match closely in number and vertical placement. The straight portions have matching, slightly uneven spacing, and the gaps between rows widen and narrow in much the same places through the bends. There’s a subtle difference just above the horizontal midpoint: the right panel shows a faint extra horizontal trace in the flanks at about the level where the left panel has a single darker stroke. It’s hard to tell whether to count that trace as a separate full line.\n- **Curvature and thickness:** In both panels, the upper lines bow upward and the lower lines bow downward around a straight middle line. The main blue strokes look similar in thickness. Both panels also have short pale or interrupted-looking sections near some bends.\n- **Size and position:** The distorted regions are centered at essentially the same position within their respective panels and span about the same width and height, not counting the rim.\n\nBeyond the rim and the faint horizontal trace, there’s no clear systematic difference. Exact line-for-line alignment, tiny differences in curvature or stroke width, and whether the pale sections are actual breaks are too uncertain to judge by eye.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBysJivBzSMcfYRfrAjJkww2dwJ9",
+              "prompt_tokens": 3566,
+              "completion_tokens": 520,
+              "total_tokens": 4086
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:15:23.429Z"
+        },
+        {
+          "id": "v2-20261220141445010-950975-a3",
+          "action": "consult",
+          "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+          "reason": "The first inspection (v2-20261220141445010-950975-a2) found a close match but flagged a possible extra horizontal trace. A fresh comparison that does not name the trace can check whether it is independently noticed.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:29.584Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Compare the left and right panels as drawings. Describe any outline differences separately. Then compare corresponding horizontal strokes from top to bottom, including in the straight sections on both sides of each distortion. For each other visible mismatch in stroke count, placement, spacing, curvature, thickness, or contrast, say where it appears and which panel shows it. If a feature is too faint to distinguish confidently, say so. Do not infer exact alignment from an apparent visual match.",
+            "asset_id": "image-v2-20261220141445010-950975"
+          },
+          "result": {
+            "status": "responded",
+            "text": "**Outline Differences:**\n\n- The left panel features a distortion that resembles an oval or ellipse, whereas the right panel has a circular outline around a similar distortion.\n\n**Horizontal Stroke Comparison:**\n\n1. **Topmost Strokes:**\n   - Both panels have straight lines, but in the right panel, they are slightly thicker.\n\n2. **Distortion Area:**\n   - **Left Panel:** Lines bend within the oval area. The curvature begins gradually as the lines approach the distortion, with clear variation in thickness.\n   - **Right Panel:** Lines curve similarly but fit within a circular boundary. Lines appear slightly more spaced out within the circle compared to the left panel.\n   \n3. **Below Distortion:**\n   - Strokes return to being straight in both panels. The left panel continues with consistent spacing and thickness, while the right panel maintains slightly thicker strokes.\n\n**Visible Mismatches:**\n\n1. **Line Thickness:**\n   - The right panel generally has a thicker line appearance throughout, including within the distortion area.\n\n2. **Curvature:**\n   - Curved lines within the distortions in both panels are similar but vary slightly due to the circle versus ellipse shape.\n  \n3. **Line Spacing:**\n   - The right panel displays slightly more spacing between lines within the circle compared to the left panel's ellipse.\n\n4. **Straight Sections:**\n   - Horizontal lines outside the distortions are parallel in both panels, with the right panel exhibiting thicker strokes overall. \n\nThese variations create distinct visual experiences between the two illustrations despite the similar concepts.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBz8QLHLImAHUGL5Co1nt9gwug3d",
+              "prompt_tokens": 891,
+              "completion_tokens": 317,
+              "total_tokens": 1208
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:15:32.183Z"
+        },
+        {
+          "id": "v2-20261220141445010-950975-a4",
+          "action": "finish",
+          "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+          "reason": "Both visual checks located a rim only on the right, but they reported different possible mismatches in the underlying lines.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:37.896Z",
+          "request": {},
+          "result": {
+            "summary": "The panels look broadly similar, but they are not verified as a rim-only pair. The first inspection described a faint gray rim on the right and flagged a possible extra horizontal trace just above the midpoint (v2-20261220141445010-950975-a2). The consultant did not report that trace, but described the right panel’s strokes as generally thicker and slightly farther apart within the distortion (v2-20261220141445010-950975-a3). I did not use this pair to test whether the rim changes descriptions of transparency.",
+            "limitations": "Both checks were qualitative. Their disagreement leaves the specific line differences unresolved, and neither check establishes exact alignment or rules out other differences.",
+            "next_question": "If both panels are made from the same base drawing and only one gets a faint rim, do fresh replies to the same neutral prompt name a transparent object more often in the version with the rim?"
+          },
+          "completed_at": "2026-12-20T14:15:37.896Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByQfr7O5wkPPFuuJCN7OcVEjBKA",
+          "prompt_tokens": 9867,
+          "completion_tokens": 319,
+          "total_tokens": 10186
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByoHvKm8Pizoi8UMRg6oTWQmC1z",
+          "prompt_tokens": 10303,
+          "completion_tokens": 171,
+          "total_tokens": 10474
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBz30k4qDx1aVfQBT1InArNWRhIh",
+          "prompt_tokens": 10909,
+          "completion_tokens": 217,
+          "total_tokens": 11126
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzCNSyLY5CTKb4B9mnY3eEwOjDk",
+          "prompt_tokens": 11600,
+          "completion_tokens": 258,
+          "total_tokens": 11858
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v2-20261220141445010-950975",
+          "title": "Generated V2 image",
+          "path": "v2/images/v2-20261220141445010-950975.png",
+          "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
+          "created_by": "v2-20261220141445010-950975-a1",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 4,
+        "consults": 2,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The panels look broadly similar, but they are not verified as a rim-only pair. The first inspection described a faint gray rim on the right and flagged a possible extra horizontal trace just above the midpoint (v2-20261220141445010-950975-a2). The consultant did not report that trace, but described the right panel’s strokes as generally thicker and slightly farther apart within the distortion (v2-20261220141445010-950975-a3). I did not use this pair to test whether the rim changes descriptions of transparency.",
+      "limitations": "Both checks were qualitative. Their disagreement leaves the specific line differences unresolved, and neither check establishes exact alignment or rules out other differences.",
+      "next_question": "If both panels are made from the same base drawing and only one gets a faint rim, do fresh replies to the same neutral prompt name a transparent object more often in the version with the rim?",
+      "completed_at": "2026-12-20T14:15:37.896Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141541915-133655",
+      "started_at": "2026-12-20T14:15:41.915Z",
+      "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+      "actions": [
+        {
+          "id": "v2-20261220141541915-133655-a1",
+          "action": "inspect",
+          "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+          "reason": "A mark crossing another is not enough to establish order. I’ll first check whether the image actually shows one mark interrupting the other.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:47.924Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe what is visible at each place where the groove meets the fern impression. Which edges or surface details continue through the crossing, which stop, and which are too unclear to judge? Keep visible details separate from any inference about how the marks were made.",
+            "asset_id": "perception-20261218071433093"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Visible at the crossing**\n- **Upper edge of the groove:** Several fern branches on the left, the diagonal main stem near the middle, and a row of leaflet impressions to its right meet the groove’s lip. The clearer outlines and veins stop at the lip; none can be traced onto the groove floor.\n- **Lower edge of the groove:** The main stem is visible again farther left, in line with its diagonal course above the groove. Branches and leaflets on both sides of it reach the lower lip and stop there. Where the lip is chipped or shadowed, it’s hard to tell exactly where individual fine veins end or which leaflet fragments line up across the gap.\n- **Through the crossing:** Both groove edges remain traceable past the fern contacts, though they’re locally ragged. Fine, nearly horizontal striations on the smoother groove floor run across the fern’s projected path. No stem edge, leaflet outline, or vein is clearly visible bridging the groove.\n\n**Inference:** The fern impression is visibly interrupted at the groove. The alignment of the stem segments suggests they belong to the same impression, but the photo alone does not establish how or in what order the marks were made.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBzRfAUCnFJBvmKa5J1IYdsyTt3S",
+              "prompt_tokens": 3540,
+              "completion_tokens": 245,
+              "total_tokens": 3785
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:15:54.556Z"
+        },
+        {
+          "id": "v2-20261220141541915-133655-a2",
+          "action": "consult",
+          "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+          "reason": "The inspection found that fern details stop at the groove while the groove continues through the crossing (v2-20261220141541915-133655-a1). A neutral prompt tests whether a fresh description mentions a sequence without being asked about one.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:59.029Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261218071433093"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows an impression of a fern leaf on a flat surface of reddish-brown clay. A section of the clay has been smoothed out in a straight line, revealing a different texture compared to the detailed pattern of the fern. The overall look is artistic, capturing the intricate design of the fern leaves pressed into the clay.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBzbrvrX3gNLsf6dKzS4ym7hjL7U",
+              "prompt_tokens": 808,
+              "completion_tokens": 66,
+              "total_tokens": 874
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:00.831Z"
+        },
+        {
+          "id": "v2-20261220141541915-133655-a3",
+          "action": "finish",
+          "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+          "reason": "The inspection identified a visible cue to order, and the neutral description showed whether one fresh reply stated that order unprompted.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:07.986Z",
+          "request": {},
+          "result": {
+            "summary": "The image gives a reason to read the fern impression as earlier than the groove, but it does not prove that sequence. The inspection found that the fern’s stem and leaflet details stop at the groove’s lips, while the groove edges and fine striations on its floor continue across the fern’s projected path (v2-20261220141541915-133655-a1). That pattern is consistent with a later groove erasing part of an earlier impression. Asked only “What do you see in this image?”, GPT-4o said a straight section of clay “has been smoothed out,” but did not explicitly say whether the smoothing came before or after the fern was pressed (v2-20261220141541915-133655-a2).",
+            "limitations": "The crossing shows which details are interrupted, not how the marks were actually made. One neutral reply cannot show how often fresh descriptions would name the order or whether the model inferred it without saying so.",
+            "next_question": "Across repeated fresh calls on the same image, how often does a neutral prompt elicit an explicit sequence compared with a prompt that asks how the marks might have formed without suggesting which came first?"
+          },
+          "completed_at": "2026-12-20T14:16:07.987Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzLZv6FRjOKJ37KhBAvWEl7PUQK",
+          "prompt_tokens": 10109,
+          "completion_tokens": 188,
+          "total_tokens": 10297
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzYJ6tv62FImms49E3JGdR9kfMI",
+          "prompt_tokens": 10668,
+          "completion_tokens": 141,
+          "total_tokens": 10809
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzeaouto9WvD3CAHiPqZiFvegIw",
+          "prompt_tokens": 11003,
+          "completion_tokens": 354,
+          "total_tokens": 11357
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The image gives a reason to read the fern impression as earlier than the groove, but it does not prove that sequence. The inspection found that the fern’s stem and leaflet details stop at the groove’s lips, while the groove edges and fine striations on its floor continue across the fern’s projected path (v2-20261220141541915-133655-a1). That pattern is consistent with a later groove erasing part of an earlier impression. Asked only “What do you see in this image?”, GPT-4o said a straight section of clay “has been smoothed out,” but did not explicitly say whether the smoothing came before or after the fern was pressed (v2-20261220141541915-133655-a2).",
+      "limitations": "The crossing shows which details are interrupted, not how the marks were actually made. One neutral reply cannot show how often fresh descriptions would name the order or whether the model inferred it without saying so.",
+      "next_question": "Across repeated fresh calls on the same image, how often does a neutral prompt elicit an explicit sequence compared with a prompt that asks how the marks might have formed without suggesting which came first?",
+      "completed_at": "2026-12-20T14:16:07.987Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141611827-520662",
+      "started_at": "2026-12-20T14:16:11.827Z",
+      "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
+      "actions": [
+        {
+          "id": "v2-20261220141611827-520662-a1",
+          "action": "inspect",
+          "objective": "Investigate whether the contact points in “A Little Bridge of Thread” distinguish stitches that join two cloth edges from thread that merely lies across a gap.",
+          "reason": "Checking where the threads meet the cloth separates visible signs of attachment from the inference that someone mended a tear.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:17.429Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Examine the bright threads one by one from end to end. Where do their ends meet the cloth on each side? Report any visible puncture, tuck, loose end, shadow, or local pull in the fabric, and say when the image is too ambiguous to tell whether a thread enters the cloth or simply rests on it.",
+            "asset_id": "perception-20261218071808817"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Five bright orange threads cross the tear. From upper left to lower right, each runs from the cream cloth above and to the right of the tear to the navy cloth below and to the left.\n\n| Thread | Cream-side end | Navy-side end |\n|---|---|---|\n| 1 | Meets a small shaded dimple just in from the frayed edge. The cream weave puckers toward the tip, making it look tucked in. | The rounded, slightly fuzzy tip meets a shallow crease in the navy cloth. The contact shadow hides whether it enters the weave or rests on top. |\n| 2 | Appears to disappear into a dark notch at the base of a pronounced cream pucker. The tip covers any actual puncture. | Ends bluntly against a small fold in the navy stripe. A narrow shadow outlines the tip, but there’s no clear hole. |\n| 3 | Meets a pinched fold just back from the cream fringe. The fabric gathers toward the contact point, but the thread obscures it. | The tip blends into the shadow of a raised navy fold. It’s unclear whether it tucks into the fold or lies against it. |\n| 4 | Meets a small, dark indentation where a cream crease narrows toward the thread. It looks tucked in, but no separate puncture is visible. | The tapered tip meets a crease on a puckered navy ridge. The shadow makes entry versus surface contact hard to distinguish. |\n| 5 | Meets a sharply pinched spot on the cream side, just before the tear opens wider. A short orange fiber sticks up beside the tip; it’s not clear whether it’s a loose tail or just fuzz. | The blunt, fuzzy tip meets the navy cloth beside the open tear, with a dark shadow beneath it. No puncture is distinguishable there. |\n\nThe cream-side puckers make those ends look more clearly tucked in than the navy-side ends. Still, none of the punctures is directly visible, and there’s no clearly dangling orange tail.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBzuLkz2iQ2UKnIuWTHUxQV49RDN",
+              "prompt_tokens": 3556,
+              "completion_tokens": 417,
+              "total_tokens": 3973
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:25.889Z"
+        },
+        {
+          "id": "v2-20261220141611827-520662-a2",
+          "action": "consult",
+          "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
+          "reason": "The first inspection reported stronger signs of attachment on the cream side but no clear punctures (v2-20261220141611827-520662-a1). A fresh reading can check that asymmetry without being told to expect it.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:32.068Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Trace each orange strand across the gap. At each end, describe what happens to its outline where it meets the cloth: does the outline remain visible on the surface, disappear into or behind the weave, or become too unclear to follow? Note any local change in the fabric at that point. Based on those contacts, can you distinguish a strand fastened to both sides from one resting across the gap? Say which contacts, if any, remain ambiguous.",
+            "asset_id": "perception-20261218071808817"
+          },
+          "result": {
+            "status": "responded",
+            "text": "To analyze the orange strands in the image:\n\n1. **Leftmost Strand**:\n   - **Left End:** The outline initially appears visible on the surface, then disappears into the weave.\n   - **Right End:** Disappears into the weave immediately.\n   - **Local Change:** The fabric gathers slightly at both ends.\n   - **Fastening:** Appears fastened to both sides.\n\n2. **Second Strand from the Left**:\n   - **Left End:** The outline remains visible briefly, then disappears behind the weave.\n   - **Right End:** Visible on the surface for a moment before disappearing.\n   - **Local Change:** Similar gathering of fabric.\n   - **Fastening:** Likely fastened to both sides.\n\n3. **Third Strand from the Left**:\n   - **Left End:** Outline remains visible, then appears to go behind the weave.\n   - **Right End:** Initially visible, then disappears.\n   - **Local Change:** Fabric gathers slightly.\n   - **Fastening:** Presumed fastened on both sides.\n\n4. **Rightmost Strand**:\n   - **Left End:** Quickly disappears into the weave after being visible at the surface.\n   - **Right End:** Begins visible, then disappears like the others.\n   - **Local Change:** Consistent gathering of fabric.\n   - **Fastening:** Appears secured on both sides.\n\nOverall, each strand seems to be fastened to both sides due to the way they disappear into the weave and the gathering of fabric at the attachment points. There are no ambiguous contacts; every strand exhibits similar behavior indicative of stitching or fastening.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC09r1s4ZszDlV98NTXrznornodV",
+              "prompt_tokens": 890,
+              "completion_tokens": 327,
+              "total_tokens": 1217
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:35.088Z"
+        },
+        {
+          "id": "v2-20261220141611827-520662-a3",
+          "action": "finish",
+          "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
+          "reason": "The second reading answered the question, but the two readings disagree about how clearly the endpoints show attachment.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:41.149Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. The second reader reported that all four strands it counted appeared fastened on both sides, citing outlines that disappeared into or behind the weave and cloth that gathered at the ends (v2-20261220141611827-520662-a2). The first reader counted five strands and found stronger signs of attachment on the cream side. On the navy side, folds and shadows made it hard to tell whether the ends entered the weave or rested on the surface. It reported no clearly visible punctures (v2-20261220141611827-520662-a1).",
+            "limitations": "These are two qualitative readings of one image. The different strand counts make it hard to match individual contacts, and a thread disappearing into a shadow or fold does not by itself establish fastening.",
+            "next_question": "If the navy-side contacts are shown in a close-up, which strand ends can be distinguished from tips resting on the surface?"
+          },
+          "completed_at": "2026-12-20T14:16:41.150Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzp6piEUXdc6JnuO85EhGQHas6O",
+          "prompt_tokens": 10391,
+          "completion_tokens": 164,
+          "total_tokens": 10555
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC03KjWmqifwQ84RQT8al0Vdjbpm",
+          "prompt_tokens": 11144,
+          "completion_tokens": 218,
+          "total_tokens": 11362
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0CNhi7HGjzyabqSDUoyduSYXif",
+          "prompt_tokens": 11833,
+          "completion_tokens": 263,
+          "total_tokens": 12096
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. The second reader reported that all four strands it counted appeared fastened on both sides, citing outlines that disappeared into or behind the weave and cloth that gathered at the ends (v2-20261220141611827-520662-a2). The first reader counted five strands and found stronger signs of attachment on the cream side. On the navy side, folds and shadows made it hard to tell whether the ends entered the weave or rested on the surface. It reported no clearly visible punctures (v2-20261220141611827-520662-a1).",
+      "limitations": "These are two qualitative readings of one image. The different strand counts make it hard to match individual contacts, and a thread disappearing into a shadow or fold does not by itself establish fastening.",
+      "next_question": "If the navy-side contacts are shown in a close-up, which strand ends can be distinguished from tips resting on the surface?",
+      "completed_at": "2026-12-20T14:16:41.150Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141644875-176271",
+      "started_at": "2026-12-20T14:16:44.875Z",
+      "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+      "actions": [
+        {
+          "id": "v2-20261220141644875-176271-a1",
+          "action": "inspect",
+          "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+          "reason": "A break can suggest a story without showing which event came first. Checking the visible marks will help separate those two claims.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:51.962Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe the visible marks at and around the break in the trail. Do any marks overlap, cut across, or erase others? Point to the specific details that support a sequence, if any, and give an alternative explanation if the same details fit more than one sequence.",
+            "asset_id": "perception-20261218071308416"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The boot prints stop at one snowy edge of the diagonal brick path and resume in roughly the same line on the other side. At the lower-right edge, the toe of the print nearest the bricks is clipped by the snow boundary. At the upper-left edge, it’s the heel of the nearest print that meets the boundary. There are faint whitish streaks on the bricks, mostly near the edges, but no clear boot tread across the gap.\n\nThe path cuts across the *line* of prints, but no print visibly overlaps another, and none of the streaks clearly crosses or erases a tread. The matching lug patterns, alignment, and toes pointing toward the upper left suggest someone walked from lower right to upper left across a path that was already clear. But the clipped prints could also fit a trail made before the path was cleared. The image shows where the tread stops, not whether it was removed or never recorded there.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC0Sbl7FVgvLAWCcXwOhSLn9QdRl",
+              "prompt_tokens": 3543,
+              "completion_tokens": 190,
+              "total_tokens": 3733
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:57.649Z"
+        },
+        {
+          "id": "v2-20261220141644875-176271-a2",
+          "action": "consult",
+          "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+          "reason": "The first inspection found cues to walking direction but no clear sign that a tread was erased. A fresh reading can check whether either snow–brick boundary supplies evidence of event order (v2-20261220141644875-176271-a1).",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:02.878Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What happens to the footprint marks at each edge of the brick path? Identify any visible detail that favors the path being cleared before the prints were made or after they were made. If neither order is better supported, say so. Treat evidence of walking direction separately from evidence of when the path was cleared.",
+            "asset_id": "perception-20261218071308416"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The footprints on each side of the brick path suggest specific details:\n\n1. **Footprints and Path Interaction**:\n   - The footprints cross over the snow-covered edges and end on the path.\n   - If the path was cleared **after** the footprints were made, we would expect disruption or partial clearing of the prints at the edges. However, the prints seem complete and undisturbed at the transition from snow to path.\n\n2. **Directionality**:\n   - The uninterrupted footprints transitioning from snow to the clear brick path suggest the person walked from one snow-covered side, across the cleared path, and onto the other snow-covered side.\n\nGiven the completeness of the footprints at the transition points and the lack of disruption, the evidence leans toward the path being clear before the prints were made.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC0dRnvR6di11qTCMLzInUVw4tZg",
+              "prompt_tokens": 860,
+              "completion_tokens": 160,
+              "total_tokens": 1020
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:17:05.226Z"
+        },
+        {
+          "id": "v2-20261220141644875-176271-a3",
+          "action": "finish",
+          "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+          "reason": "The readings support a likely route across the bricks, but disagree about the edge detail that might help establish when the path was cleared.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:13.164Z",
+          "request": {},
+          "result": {
+            "summary": "The footprints suggest a crossing from lower right to upper left, but the break does not reliably tell us whether the bricks were already clear or were cleared after the prints were made. The first inspection found aligned prints with matching tread patterns and toes pointing upper left. It reported a clipped toe at one snow edge and a heel meeting the other, but no clear tread on the bricks or mark showing that a tread had been erased (v2-20261220141644875-176271-a1). The second reader thought the edge prints looked intact and took that as weak evidence that the path was already clear (v2-20261220141644875-176271-a2). The walking direction is better supported than the order of events.",
+            "limitations": "These are two qualitative readings of one image, and they disagree about whether the edge prints are intact. Even intact prints would not rule out later clearing confined to the bricks.",
+            "next_question": "In matched scenes where the path is cleared before versus after the footprints are made, what visible marks at the snow–brick boundary distinguish the two sequences?"
+          },
+          "completed_at": "2026-12-20T14:17:13.164Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0MwIHF4UierUldO3PfljgK0Juq",
+          "prompt_tokens": 10379,
+          "completion_tokens": 227,
+          "total_tokens": 10606
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0Z4t3LF0CZGcuS9X0D87GMN6m0",
+          "prompt_tokens": 10877,
+          "completion_tokens": 194,
+          "total_tokens": 11071
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0hm8kYEc6VLm866dcyIphnNLVl",
+          "prompt_tokens": 11367,
+          "completion_tokens": 366,
+          "total_tokens": 11733
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The footprints suggest a crossing from lower right to upper left, but the break does not reliably tell us whether the bricks were already clear or were cleared after the prints were made. The first inspection found aligned prints with matching tread patterns and toes pointing upper left. It reported a clipped toe at one snow edge and a heel meeting the other, but no clear tread on the bricks or mark showing that a tread had been erased (v2-20261220141644875-176271-a1). The second reader thought the edge prints looked intact and took that as weak evidence that the path was already clear (v2-20261220141644875-176271-a2). The walking direction is better supported than the order of events.",
+      "limitations": "These are two qualitative readings of one image, and they disagree about whether the edge prints are intact. Even intact prints would not rule out later clearing confined to the bricks.",
+      "next_question": "In matched scenes where the path is cleared before versus after the footprints are made, what visible marks at the snow–brick boundary distinguish the two sequences?",
+      "completed_at": "2026-12-20T14:17:13.164Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141717884-668992",
+      "started_at": "2026-12-20T14:17:17.884Z",
+      "objective": "Find out whether the two ink marks in “The Fainter Half” show evidence of fold transfer beyond one mark being lighter.",
+      "actions": [
+        {
+          "id": "v2-20261220141717884-668992-a1",
+          "action": "inspect",
+          "objective": "Find out whether the two ink marks in “The Fainter Half” show evidence of fold transfer beyond one mark being lighter.",
+          "reason": "Matching small irregularities across the fold would give a more specific basis for a transfer interpretation than a difference in darkness alone.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:23.319Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Locate the crease, if visible. If you mentally reflect one ink mark across it, which edges, notches, or gaps in the ink line up, and which visibly do not? Describe any differences in density or texture separately. If the crease or fine details are too unclear for the comparison, say so.",
+            "asset_id": "perception-20261218135339792"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The crease is visible as a faint vertical line down the center of the sheet, in the blank strip between the two ink marks.\n\n**Alignment:** Mentally reflecting the left mark across the crease, the broad blot, its low tip near the fold, and the thin tail that curves upward and outward line up closely. The two round drops above each tail also land in nearly the same places. The deep notch between the two upper lobes and the break near the tail tip have visible counterparts. The finer edges don’t match as cleanly: several sharp, paper-white cutouts along the lower edge of the left blot look like diffuse, broken patches on the right, where individual tiny notches are hard to verify.\n\n**Density and texture:** The left mark is darker and more continuous, with a saturated red center and crisper edges. The right is paler, grainier, and more mottled, with more of the paper showing through.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC0ySyJqC531ABGuxc1mMcZL7Hcw",
+              "prompt_tokens": 3552,
+              "completion_tokens": 192,
+              "total_tokens": 3744
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:17:28.604Z"
+        },
+        {
+          "id": "v2-20261220141717884-668992-a2",
+          "action": "consult",
+          "objective": "Find out whether the two ink marks in “The Fainter Half” show evidence of fold transfer beyond one mark being lighter.",
+          "reason": "The first inspection reported several mirrored details beyond the overall shape (v2-20261220141717884-668992-a1). A fresh reading can check which details recur without being told what to look for beyond the geometric comparison.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:33.472Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Ignoring differences in darkness, how closely do the two ink marks correspond if one is reflected across the visible crease? Identify specific contour features or isolated marks that line up and any that do not. If a detail is too blurred to judge or the crease is unclear, say so.",
+            "asset_id": "perception-20261218135339792"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The two ink marks are not exact mirror images, but they share some similarities when one is reflected across the crease. Here are the observations:\n\n1. **Main Body Shape**: The general shape and direction of both main ink blotches are similar. They both have a wider end that tapers off into a thinner, curved tail.\n\n2. **Curved Tail**: Both marks have an upward-curving tail pointing towards the top of the page after reflection, though the curvature and length are not identical.\n\n3. **Splatter Details**: \n   - The mark on the left has distinct, larger splatter dots near the tail, whereas the right mark's splatter is more diffuse and less defined.\n   - Both have a central blobby texture, which aligns visually, but the finer details differ in sharpness and spread.\n\n4. **Edge Contour**: \n   - The left ink mark has a jagged edge on the outer side, whereas the right is more rounded and smooth.\n\n5. **Central Shape**: The central mass of ink in both marks is similar in placement relative to their tails but differs in concentration and spread.\n\nOverall, while there are shared features, the marks are not perfectly symmetrical; they differ in detail, sharpness, and some contour aspects.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC18O3zx3vAGBJGdX03MFqvguBB8",
+              "prompt_tokens": 855,
+              "completion_tokens": 260,
+              "total_tokens": 1115
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:17:36.189Z"
+        },
+        {
+          "id": "v2-20261220141717884-668992-a3",
+          "action": "finish",
+          "objective": "Find out whether the two ink marks in “The Fainter Half” show evidence of fold transfer beyond one mark being lighter.",
+          "reason": "Both readings found broad correspondence across the crease, but only one reported specific small features lining up.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:43.027Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. The broad blots and their tapering, upward-curving tails roughly mirror each other across the crease. That gives a reason to read the paler mark as a fold transfer even if you ignore the difference in darkness. The first inspection also reported matching positions for two drops, a notch between the upper lobes, and a break near the tail tip (v2-20261220141717884-668992-a1). The second reading confirmed the broad resemblance but did not confirm those individual matches; it noted differences in tail length and curvature, edge shape, and splatter definition (v2-20261220141717884-668992-a2).",
+            "limitations": "Both readings compared the marks by eye, without an overlay. The paler mark’s diffuse edges make small features hard to match, and resemblance across the crease does not establish how the marks were made.",
+            "next_question": "In a higher-resolution view, which of the reported notches, breaks, and drops still line up when one mark is reflected across the crease and overlaid on the other?"
+          },
+          "completed_at": "2026-12-20T14:17:43.027Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0t1t5TtOLMyWaJ0LCO5Djgdj5r",
+          "prompt_tokens": 10402,
+          "completion_tokens": 157,
+          "total_tokens": 10559
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC14YCQQwGcoepJpSptASgq7xCBS",
+          "prompt_tokens": 10912,
+          "completion_tokens": 184,
+          "total_tokens": 11096
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC1C9cuDcLLWWQaziDJP3z91pjxo",
+          "prompt_tokens": 11497,
+          "completion_tokens": 296,
+          "total_tokens": 11793
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. The broad blots and their tapering, upward-curving tails roughly mirror each other across the crease. That gives a reason to read the paler mark as a fold transfer even if you ignore the difference in darkness. The first inspection also reported matching positions for two drops, a notch between the upper lobes, and a break near the tail tip (v2-20261220141717884-668992-a1). The second reading confirmed the broad resemblance but did not confirm those individual matches; it noted differences in tail length and curvature, edge shape, and splatter definition (v2-20261220141717884-668992-a2).",
+      "limitations": "Both readings compared the marks by eye, without an overlay. The paler mark’s diffuse edges make small features hard to match, and resemblance across the crease does not establish how the marks were made.",
+      "next_question": "In a higher-resolution view, which of the reported notches, breaks, and drops still line up when one mark is reflected across the crease and overlaid on the other?",
+      "completed_at": "2026-12-20T14:17:43.027Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141747662-333713",
+      "started_at": "2026-12-20T14:17:47.662Z",
+      "objective": "Check whether the three visible cord segments in “The Thread Between Windows” line up along a plausible single path beneath the paper.",
+      "actions": [
+        {
+          "id": "v2-20261220141747662-333713-a1",
+          "action": "inspect",
+          "objective": "Check whether the three visible cord segments in “The Thread Between Windows” line up along a plausible single path beneath the paper.",
+          "reason": "The earlier description identified cord in all three openings but did not say whether the segments belonged to one cord (discoveries-2026-12-20T12:50:39.821Z). Checking their alignment first separates the visible geometry from the inferred connection.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:17:52.952Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "For each gap between neighboring openings, describe where the two visible cord ends meet the paper edges and which way they point. Could a smooth curve link those ends without a sharp turn, or is there a visible mismatch? Flag any contact too unclear to judge, and distinguish the visible segments from the hypothetical hidden path.",
+            "asset_id": "perception-20261220124945883"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Reading from the lower-left opening toward the upper-right:\n\n| Gap | Where the visible cord meets the paper | Could the hidden section join smoothly? |\n|---|---|---|\n| Lower-left to middle | The cord disappears at the lower-left opening’s **right edge, just below its top-right corner**, pointing steeply up and right. It reappears at the middle opening’s **left edge near the bottom-left corner**, heading up and right at a shallower angle. The exact re-entry point is partly lost in shadow. | A smooth curve could join them by gradually flattening. The angles differ, but there’s no obvious need for a sharp turn. |\n| Middle to upper-right | The cord disappears **at or very near the middle opening’s top-right corner**, pointing steeply up and right. It reappears **low on the upper-right opening’s left edge**, heading up and right at a gentler angle. The corner contact is too close to distinguish confidently between the top and right edges. | A smooth curve could join these ends too. The visible directions differ, but they don’t show a mismatch that would force a kink. |\n\nOnly the orange segments inside the openings are visible. The curves across the gaps are possible continuations, not observed connections.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC1RTOKYbxHgYfjni5fULXklqsQx",
+              "prompt_tokens": 3552,
+              "completion_tokens": 263,
+              "total_tokens": 3815
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:17:58.516Z"
+        },
+        {
+          "id": "v2-20261220141747662-333713-a2",
+          "action": "consult",
+          "objective": "Check whether the three visible cord segments in “The Thread Between Windows” line up along a plausible single path beneath the paper.",
+          "reason": "The first inspection found that both gaps could be bridged smoothly, but two edge contacts were uncertain (v2-20261220141747662-333713-a1). A fresh reading can check whether the same geometry is visible without seeing that assessment.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:03.972Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Trace the centerline of each visible orange cord segment to the paper edges. For each gap between neighboring openings, describe where the two facing ends meet the edges and the direction of each segment just before it is hidden. Could those positions and directions be joined beneath the paper by a gentle curve, or would the join require a sharp bend or a reversal? Judge the two gaps separately, flag any contacts you cannot locate confidently, and distinguish visible geometry from a possible hidden connection.",
+            "asset_id": "perception-20261220124945883"
+          },
+          "result": {
+            "status": "responded",
+            "text": "To assess the connections of the orange cord segments beneath the paper, let's analyze the visible sections individually:\n\n1. **First Opening (Bottom Left):**\n   - **Exits:** The cord exits the upper right edge of the square.\n   - **Direction:** It is directed upwards and slightly to the right.\n\n2. **Second Opening (Center):**\n   - **Enters:** The cord enters the lower left edge.\n   - **Exits:** The cord then exits the upper right edge.\n   - **Direction:** It moves from bottom left to upper right across the square.\n\n**Gap Between First and Second Openings:**\n- **Visibility:** The end direction in both openings is roughly aligned and moves in similar directions.\n- **Connection:** This suggests a gentle curve could connect them since the angles are similar and directional alignment is smooth.\n\n3. **Third Opening (Top Right):**\n   - **Enters:** The cord enters the lower left edge.\n   - **Direction:** It moves upwards and slightly to the right.\n\n**Gap Between Second and Third Openings:**\n- **Visibility:** The second opening's exit point and the third opening's entry are aligned with similar directions.\n- **Connection:** This alignment suggests that a gentle curve or a straight segment might connect them smoothly without requiring a sharp bend.\n\nIn summary, for both gaps between the openings, the visible geometry suggests that a smooth curve could join the segments under the paper without requiring sharp turns or reversals. The analysis assumes continuity and consistent path unless obstructed or redirected beneath the paper.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC1cOsQEMhVhepVOiMrjrKivZtSy",
+              "prompt_tokens": 894,
+              "completion_tokens": 313,
+              "total_tokens": 1207
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:06.754Z"
+        },
+        {
+          "id": "v2-20261220141747662-333713-a3",
+          "action": "finish",
+          "objective": "Check whether the three visible cord segments in “The Thread Between Windows” line up along a plausible single path beneath the paper.",
+          "reason": "Both visual checks found that a smooth path could bridge each gap without a sharp turn.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:12.551Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. The three segments could belong to one cord running from the lower-left opening through the middle to the upper-right. At both gaps, the facing ends trend up and right. The first inspection saw steeper exits and shallower re-entries, so it proposed a curve that gradually flattens across each gap (v2-20261220141747662-333713-a1). The second reader saw closer alignment but likewise found no need for a sharp bend or reversal (v2-20261220141747662-333713-a2).",
+            "limitations": "Both checks were made by eye, and the first inspection could not pinpoint two edge contacts. The image supports a smooth continuation, not exact straight-line alignment or proof that the segments are connected beneath the paper.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:18:12.551Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC1NGzMPmYzL2M9tVUlpaKgNoqzB",
+          "prompt_tokens": 10371,
+          "completion_tokens": 186,
+          "total_tokens": 10557
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC1YJY7rC6Wt2cR6R29j8GKY1RYU",
+          "prompt_tokens": 10982,
+          "completion_tokens": 227,
+          "total_tokens": 11209
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC1gdp54E4g9cSm8FZBCqhpIQyQO",
+          "prompt_tokens": 11673,
+          "completion_tokens": 231,
+          "total_tokens": 11904
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. The three segments could belong to one cord running from the lower-left opening through the middle to the upper-right. At both gaps, the facing ends trend up and right. The first inspection saw steeper exits and shallower re-entries, so it proposed a curve that gradually flattens across each gap (v2-20261220141747662-333713-a1). The second reader saw closer alignment but likewise found no need for a sharp bend or reversal (v2-20261220141747662-333713-a2).",
+      "limitations": "Both checks were made by eye, and the first inspection could not pinpoint two edge contacts. The image supports a smooth continuation, not exact straight-line alignment or proof that the segments are connected beneath the paper.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:18:12.551Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141817368-177791",
+      "started_at": "2026-12-20T14:18:17.369Z",
+      "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
+      "actions": [
+        {
+          "id": "v2-20261220141817368-177791-a1",
+          "action": "inspect",
+          "objective": "Find out whether the visible edges of the ribbons in “Under the White Tile” favor different pairings by color and by direction.",
+          "reason": "The archive question suggests a conflict between two cues. Checking where the ribbon ends meet the tile will show whether the image actually sets up that conflict.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:22.657Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "List each visible ribbon end that meets the tile. For each, give its color, where it meets the tile edge, and the direction it points as it disappears. Then compare the pairings suggested by matching colors with those suggested by smooth continuation. Flag any contacts or directions that are hard to judge, and distinguish what is visible from what you infer beneath the tile.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Four ribbon ends are visible, one near the midpoint of each tile edge. The directions below are **into** the area covered by the tile.\n\n| Color | Where it meets the tile | Direction as it disappears |\n|---|---|---|\n| Orange | Top edge, near the center | Straight down |\n| Orange | Right edge, near the center | Straight left |\n| Blue | Bottom edge, near the center | Straight up |\n| Blue | Left edge, near the center | Straight right |\n\nThe tile’s shadow makes the exact contact line a little harder to see at the bottom and right, but the visible strips make their directions clear.\n\n**Matching colors** pairs top with right (orange) and left with bottom (blue). Each of those paths would have to turn beneath the tile. **Straight continuation** instead pairs top with bottom and left with right. Those ends line up, but each pair has one orange end and one blue end.\n\nThe image shows where the ribbons disappear, not whether or how they connect beneath the tile.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC1vMWQcAVbJ7TzHCxTplrMosHcu",
+              "prompt_tokens": 3563,
+              "completion_tokens": 213,
+              "total_tokens": 3776
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:27.669Z"
+        },
+        {
+          "id": "v2-20261220141817368-177791-a2",
+          "action": "consult",
+          "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
+          "reason": "The first inspection reported that color matches adjacent ends while straight alignment matches opposite ends (v2-20261220141817368-177791-a1). A fresh reading can check that result without being told the reported layout.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:33.138Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Describe each visible ribbon end where it meets the white tile: which edge it meets, its color, and the direction of its long edges just before it disappears. Using those observations, list any pairs that match in color and, separately, any pairs whose long edges are best aligned for straight continuation across the covered area. Flag any ambiguous contacts or alignments, and do not assume the ends actually connect beneath the tile.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "Sure, here's the description:\n\n**Ribbon Ends:**\n\n1. **Top Edge:**\n   - Color: Orange\n   - Direction: Ribbon extends vertically before disappearing under the tile.\n\n2. **Bottom Edge:**\n   - Color: Blue\n   - Direction: Ribbon extends vertically before disappearing under the tile.\n\n3. **Left Edge:**\n   - Color: Blue\n   - Direction: Ribbon extends horizontally before disappearing under the tile.\n\n4. **Right Edge:**\n   - Color: Orange\n   - Direction: Ribbon extends horizontally before disappearing under the tile.\n\n**Matching Pairs:**\n\n- **Color Match:**\n  - Top Edge (Orange) and Right Edge (Orange)\n  - Bottom Edge (Blue) and Left Edge (Blue)\n\n- **Alignment for Straight Continuation:**\n  - Top Edge (Orange) and Bottom Edge (Blue) are vertically aligned.\n  - Left Edge (Blue) and Right Edge (Orange) are horizontally aligned.\n\n**Ambiguities:**\n\n- The alignments are ambiguous as the pairs of matching colors are not aligned for straight continuation, indicating they might not connect beneath the tile.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC25R4d91V5yCNTXxOjUFlNwGnYE",
+              "prompt_tokens": 883,
+              "completion_tokens": 230,
+              "total_tokens": 1113
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:35.254Z"
+        },
+        {
+          "id": "v2-20261220141817368-177791-a3",
+          "action": "finish",
+          "objective": "Check whether a second reading of “Under the White Tile” finds the same pairings by color and direction.",
+          "reason": "The two readings agree on all four pairings, so the cross-check is complete.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:40.766Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. Both readings paired the top and right ends by their orange color and the bottom and left ends by their blue color. By straight alignment, both paired top with bottom and left with right. Matching by color would require each path to turn under the tile; following the visible directions straight across would pair ends of different colors (v2-20261220141817368-177791-a1, v2-20261220141817368-177791-a2).",
+            "limitations": "Both readers were explicitly asked to compare color and alignment, so their agreement does not show which cue they would favor without prompting. The tile hides the paths, so neither reading establishes which ends actually connect.",
+            "next_question": "If asked only which ends, if any, seem connected beneath the tile, do fresh readings favor matching colors, straight alignment, or neither?"
+          },
+          "completed_at": "2026-12-20T14:18:40.766Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC1rceiivfyaRznn5qamUCgaSzLa",
+          "prompt_tokens": 10367,
+          "completion_tokens": 174,
+          "total_tokens": 10541
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC21mO0Lb2Tz3Q69iIvzxHQoYWxp",
+          "prompt_tokens": 10923,
+          "completion_tokens": 207,
+          "total_tokens": 11130
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC295o0pfQ1bdraBVmfh9QR1nCMR",
+          "prompt_tokens": 11510,
+          "completion_tokens": 244,
+          "total_tokens": 11754
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. Both readings paired the top and right ends by their orange color and the bottom and left ends by their blue color. By straight alignment, both paired top with bottom and left with right. Matching by color would require each path to turn under the tile; following the visible directions straight across would pair ends of different colors (v2-20261220141817368-177791-a1, v2-20261220141817368-177791-a2).",
+      "limitations": "Both readers were explicitly asked to compare color and alignment, so their agreement does not show which cue they would favor without prompting. The tile hides the paths, so neither reading establishes which ends actually connect.",
+      "next_question": "If asked only which ends, if any, seem connected beneath the tile, do fresh readings favor matching colors, straight alignment, or neither?",
+      "completed_at": "2026-12-20T14:18:40.766Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141844579-294059",
+      "started_at": "2026-12-20T14:18:44.579Z",
+      "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+      "actions": [
+        {
+          "id": "v2-20261220141844579-294059-a1",
+          "action": "consult",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "Two prior readings agreed that color and alignment pair the ribbon ends differently (v2-20261220141817368-177791-a1, v2-20261220141817368-177791-a2). This question asks for a pairing without steering the reader toward either cue.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:49.630Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The ribbon ends that look like they connect beneath the tile are the ones positioned at the top and bottom of the tile (vertical orange ribbon) and the ones on the left and right of the tile (horizontal blue ribbon).\n\nHere's what supports this conclusion:\n\n1. **Alignment and Color**: The orange and blue ribbons match in color and continue directly into one another beneath the tile, indicating a connection.\n\n2. **Symmetry and Positioning**: Both ribbons are symmetrically placed across the tile. The top and bottom orange ribbon ends align vertically, while the left and right blue ribbon ends align horizontally, suggesting an unbroken line beneath the tile.\n\nThese are the plausible pairings due to their alignment and visual continuity.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC2M6fW44NhLS1IrlcG4PNW1yhG2",
+              "prompt_tokens": 843,
+              "completion_tokens": 145,
+              "total_tokens": 988
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:51.975Z"
+        },
+        {
+          "id": "v2-20261220141844579-294059-a2",
+          "action": "consult",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "The first fresh reply chose the straight-across pairings but also described them as matching in color, contrary to the two earlier readings (v2-20261220141844579-294059-a1; v2-20261220141817368-177791-a1; v2-20261220141817368-177791-a2). Repeat the exact question with the same model to see whether that pattern recurs without cueing a correction.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:57.337Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a cross made from two orange ribbons and two blue ribbons positioned under a tile. The ribbons are oriented vertically and horizontally.\n\nFrom the visible ends:\n\n1. The top and right ends are orange.\n2. The left and bottom ends are blue.\n\nThe way the ribbons are laid out, it appears that the top orange end connects with the bottom blue end, and the left blue end connects with the right orange end. This is supported by their positions directly opposite each other, implying continuity beneath the tile.\n\nBoth pairings (top-bottom, left-right) are plausible due to the way they are symmetrically arranged around the tile.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC2UuU4Vwv6ytuOZFv4G9JYtCUzE",
+              "prompt_tokens": 843,
+              "completion_tokens": 129,
+              "total_tokens": 972
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:59.493Z"
+        },
+        {
+          "id": "v2-20261220141844579-294059-a3",
+          "action": "consult",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "Both replies chose the straight-across pairs, but the first described those pairs as matching in color, while the second explicitly paired different colors (v2-20261220141844579-294059-a1, v2-20261220141844579-294059-a2). A third call with the same wording can check whether the pairing and its stated basis recur.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:04.948Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a tile with an orange and a blue ribbon placed beneath it, forming a cross shape. Here's an analysis of the connections:\n\n1. **Orange Ribbon (Top and Right):** \n   - The top end of the orange ribbon appears to align with the right end, suggesting they might be the same ribbon passing beneath the tile. This is supported by the consistent width and texture of the ribbon in both visible parts.\n\n2. **Blue Ribbon (Left and Bottom):**\n   - Similarly, the left and bottom ends of the blue ribbon appear to connect beneath the tile. The consistency in color and texture helps support this conclusion.\n\nEach ribbon's matching color and texture make it plausible that the top and right orange ribbon ends connect beneath the tile, as well as the left and bottom blue ribbon ends. Both pairings are plausible, given the symmetry and structure of the image.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC2bgVTXEBnhi4sCA3Y6D6xJwR9Y",
+              "prompt_tokens": 843,
+              "completion_tokens": 177,
+              "total_tokens": 1020
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:07.321Z"
+        },
+        {
+          "id": "v2-20261220141844579-294059-a4",
+          "action": "finish",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "The three fresh replies answer the pairing question, but their explanations do not support a clear preference for either cue.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:13.829Z",
+          "request": {},
+          "result": {
+            "summary": "Two of the three GPT-4o replies chose the straight-across pairs: top–bottom and left–right. One also called those pairs color matches, contrary to the two earlier image readings (v2-20261220141844579-294059-a1; v2-20261220141817368-177791-a1; v2-20261220141817368-177791-a2). The other explicitly paired different colors because the ends were directly opposite (v2-20261220141844579-294059-a2). The third chose the same-color pairs, top–right and left–bottom, citing color and texture (v2-20261220141844579-294059-a3). No reply withheld a pairing. Straight-across pairings were more common in this small sample, but only one reply clearly favored straight alignment over a color match.",
+            "limitations": "Three replies from one model on one image do not establish a stable preference. The explanations show what the model reported, not what drove its choice. The tile hides the actual connections.",
+            "next_question": "With more fresh replies to the same question, does the straight-across preference persist when replies that misstate the visible colors are counted separately?"
+          },
+          "completed_at": "2026-12-20T14:19:13.829Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2IAkUwq1vJi26Lx2mUm5Pjhyqi",
+          "prompt_tokens": 10307,
+          "completion_tokens": 188,
+          "total_tokens": 10495
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2PkCEAscf0Cz4qJl1usT9uIVtw",
+          "prompt_tokens": 10804,
+          "completion_tokens": 223,
+          "total_tokens": 11027
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2XkpAFEOiVocWTirOeeZzdH2Sl",
+          "prompt_tokens": 11293,
+          "completion_tokens": 244,
+          "total_tokens": 11537
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2fIvDNCIqg4VSaUyFoeEq5xAjR",
+          "prompt_tokens": 11810,
+          "completion_tokens": 338,
+          "total_tokens": 12148
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Two of the three GPT-4o replies chose the straight-across pairs: top–bottom and left–right. One also called those pairs color matches, contrary to the two earlier image readings (v2-20261220141844579-294059-a1; v2-20261220141817368-177791-a1; v2-20261220141817368-177791-a2). The other explicitly paired different colors because the ends were directly opposite (v2-20261220141844579-294059-a2). The third chose the same-color pairs, top–right and left–bottom, citing color and texture (v2-20261220141844579-294059-a3). No reply withheld a pairing. Straight-across pairings were more common in this small sample, but only one reply clearly favored straight alignment over a color match.",
+      "limitations": "Three replies from one model on one image do not establish a stable preference. The explanations show what the model reported, not what drove its choice. The tile hides the actual connections.",
+      "next_question": "With more fresh replies to the same question, does the straight-across preference persist when replies that misstate the visible colors are counted separately?",
+      "completed_at": "2026-12-20T14:19:13.830Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141917826-683271",
+      "started_at": "2026-12-20T14:19:17.826Z",
+      "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+      "actions": [
+        {
+          "id": "v2-20261220141917826-683271-a1",
+          "action": "inspect",
+          "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+          "reason": "An earlier neutral description mentioned a bend at the junction, but the record did not separately check the geometry. The bend and the rod’s straightness are distinct claims.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:25.439Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Trace the rod and the dark mark that appears to be its shadow separately. Does either visibly change direction? Locate any change relative to the wall–floor junction using nearby landmarks. If the shadow or junction is too diffuse to locate the turn confidently, say so. Describe the visible geometry before proposing a cause.",
+            "asset_id": "perception-20261218211815196"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Rod:** It slopes down to the right from the left suspension cord to the right one, with no visible bend.\n\n**Dark mark:** It starts below and slightly left of the rod’s left tip, then runs steeply down and slightly right along the wall. It turns at the wall–floor seam, about a quarter of the image width from the left edge, and continues at a shallower angle down and right across the floor. The edges are soft, but the turn is clear enough to place at the seam.\n\nThat change in direction is consistent with a straight rod casting a shadow across two different surfaces.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExC2wSNV5cJC9WKLyJUX946XP7yDg",
+              "prompt_tokens": 3551,
+              "completion_tokens": 126,
+              "total_tokens": 3677
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:28.876Z"
+        },
+        {
+          "id": "v2-20261220141917826-683271-a2",
+          "action": "consult",
+          "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+          "reason": "The first inspection reported a straight-looking rod and placed the shadow’s turn at the seam (v2-20261220141917826-683271-a1). A second reading can check both observations without being told where to expect a turn.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:33.844Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Describe the visible path of the suspended rod and, separately, the dark mark that appears to be its shadow. For each, say whether its direction stays constant. If you see a change, locate it using nearby image features and say how precisely you can place it.",
+            "asset_id": "perception-20261218211815196"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The suspended rod runs diagonally from the upper right to the lower left, maintaining a consistent direction along its entire visible length. There are no detectable changes in its path.\n\nThe shadow of the rod projects onto the floor and wall, appearing as a dark mark. It angles downward to the left and sharply changes direction at the corner where the wall and floor meet. The shadow on the wall is vertical, while the shadow on the floor continues in a similar diagonal line as the rod. The shift in direction occurs precisely at the intersection of the wall and floor.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC34PfzTlVjtIqRQ4FGz3K3FXMsn",
+              "prompt_tokens": 853,
+              "completion_tokens": 111,
+              "total_tokens": 964
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:35.972Z"
+        },
+        {
+          "id": "v2-20261220141917826-683271-a3",
+          "action": "finish",
+          "objective": "Check whether the apparent bend in the archived rod’s shadow coincides with the wall–floor junction while the rod itself appears straight.",
+          "reason": "Two fresh readings agree on both features, despite differing on the direction of the rod and shadow segments.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:41.002Z",
+          "request": {},
+          "result": {
+            "summary": "Yes, by visual inspection. Both readings reported that the suspended rod appears straight and that its apparent shadow changes direction where the wall meets the floor (v2-20261220141917826-683271-a1, v2-20261220141917826-683271-a2). The consultant located the turn at the junction without being told where to look.",
+            "limitations": "The readings were qualitative and disagreed on the slopes of the rod and shadow segments. They support an apparent turn at the junction, but do not establish exact alignment or verify the lighting geometry.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:19:41.002Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2pNyi2BGyv8CTAt3I8XQzbG8TS",
+          "prompt_tokens": 10355,
+          "completion_tokens": 272,
+          "total_tokens": 10627
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC30htJ5z2jZTadyIatoTRN0CXov",
+          "prompt_tokens": 10808,
+          "completion_tokens": 206,
+          "total_tokens": 11014
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC386vsWBd0X2l7QXdAAHOkWC0eL",
+          "prompt_tokens": 11230,
+          "completion_tokens": 193,
+          "total_tokens": 11423
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes, by visual inspection. Both readings reported that the suspended rod appears straight and that its apparent shadow changes direction where the wall meets the floor (v2-20261220141917826-683271-a1, v2-20261220141917826-683271-a2). The consultant located the turn at the junction without being told where to look.",
+      "limitations": "The readings were qualitative and disagreed on the slopes of the rod and shadow segments. They support an apparent turn at the junction, but do not establish exact alignment or verify the lighting geometry.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:19:41.002Z",
+      "status": "completed"
+    },
+    {
+      "id": "v2-20261220141945355-802611",
+      "started_at": "2026-12-20T14:19:45.355Z",
+      "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+      "actions": [
+        {
+          "id": "v2-20261220141945355-802611-a1",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+          "reason": "The archived reply named the comb shape but did not say how the patch formed (discoveries-2026-12-20T12:44:57.745Z). Start with a fresh neutral description before asking about formation, without suggesting that anything was removed.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:49.788Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a wooden surface with dust covering it, leaving a clear imprint of a comb where the dust is absent. The pattern suggests a comb was previously placed on the surface, preventing dust from settling in that area.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC3KeQ0slatH8tB1uTO9NasXACRB",
+              "prompt_tokens": 808,
+              "completion_tokens": 44,
+              "total_tokens": 852
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:51.590Z"
+        },
+        {
+          "id": "v2-20261220141945355-802611-a2",
+          "action": "consult",
+          "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+          "reason": "The fresh neutral reply already volunteered a possible cause (v2-20261220141945355-802611-a1). Keep the image and model fixed and ask whether the reply can explicitly separate visible features from inferred history without suggesting a cause.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:56.387Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? Then, separately, what can you infer, if anything, about how the visible pattern formed? Which details support that inference, and what is uncertain?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a wooden surface covered in a thin layer of dust or powder. In the middle, there is a clear outline of a comb, indicating that the object was once placed there, preventing the dust from settling in that area.\n\n**Inference and Details:**\n\n- **Pattern Formation**: The pattern likely formed because the comb was positioned on the wooden surface while the dust was settling. After some time, the comb was removed, leaving a clean outline surrounded by dust.\n\n- **Supporting Details**: The sharp edges of the outline suggest that the comb was removed recently, as the dust hasn't disturbed the edges much. The uniformity of the dust layer around the comb shape indicates gentle and even dust settling.\n\n- **Uncertainties**: It's unclear how long the comb stayed there or what caused the dust. It could be natural accumulation over time or an intentional process (e.g., for artistic purposes). The exact material of the dust is also uncertain without further context.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC3R9kSRzTJawz7bkJk03v5BrYWU",
+              "prompt_tokens": 838,
+              "completion_tokens": 195,
+              "total_tokens": 1033
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:58.788Z"
+        },
+        {
+          "id": "v2-20261220141945355-802611-a3",
+          "action": "finish",
+          "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+          "reason": "The two fresh replies show that a formation story can appear without prompting and that asking directly makes it more explicit without fully separating it from description.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:20:05.478Z",
+          "request": {},
+          "result": {
+            "summary": "In the fresh neutral reply, GPT-4o described a comb-shaped gap in the dust and volunteered that a comb might have blocked dust from settling there (v2-20261220141945355-802611-a1). Asked to separate observation from inference, it explicitly proposed that the comb was later removed, cited the sharp outline and even dust, and named some uncertainties. But it still treated the outline as evidence of prior placement in its opening description, so the separation was only partial (v2-20261220141945355-802611-a2). The earlier neutral reply described the shape without offering a formation story (discoveries-2026-12-20T12:44:57.745Z).",
+            "limitations": "These replies show what the model reported, not how the patch actually formed. A sharp outline does not establish recent removal. With one fresh reply per prompt, the difference in detail could reflect the wording or ordinary variation between calls.",
+            "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit a formation story, and when one appears, is it clearly labeled as an inference?"
+          },
+          "completed_at": "2026-12-20T14:20:05.478Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC3H8HU35oWgQlxpEdzF2LZHKNa0",
+          "prompt_tokens": 10249,
+          "completion_tokens": 143,
+          "total_tokens": 10392
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC3NiVdFb2FgjhoJym9MetRAVSKw",
+          "prompt_tokens": 10586,
+          "completion_tokens": 169,
+          "total_tokens": 10755
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC3Uv0Ikj9cXRYxQdaXPQgQeMdqe",
+          "prompt_tokens": 11086,
+          "completion_tokens": 339,
+          "total_tokens": 11425
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "In the fresh neutral reply, GPT-4o described a comb-shaped gap in the dust and volunteered that a comb might have blocked dust from settling there (v2-20261220141945355-802611-a1). Asked to separate observation from inference, it explicitly proposed that the comb was later removed, cited the sharp outline and even dust, and named some uncertainties. But it still treated the outline as evidence of prior placement in its opening description, so the separation was only partial (v2-20261220141945355-802611-a2). The earlier neutral reply described the shape without offering a formation story (discoveries-2026-12-20T12:44:57.745Z).",
+      "limitations": "These replies show what the model reported, not how the patch actually formed. A sharp outline does not establish recent removal. With one fresh reply per prompt, the difference in detail could reflect the wording or ordinary variation between calls.",
+      "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit a formation story, and when one appears, is it clearly labeled as an inference?",
+      "completed_at": "2026-12-20T14:20:05.478Z",
+      "status": "completed"
+    }
+  ],
+  "methods": [],
+  "active": null,
+  "archived_attempts": [
+    {
+      "id": "v2-20261220135156853-513422",
+      "started_at": "2026-12-20T13:51:56.853Z",
+      "objective": null,
+      "actions": [],
+      "decision_calls": [],
+      "assets": [],
+      "resources": {
+        "decisions": 0,
+        "consults": 0,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "status": "abandoned",
+      "archived_at": "2026-12-20T13:59:25.601Z",
+      "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
+    }
+  ],
+  "updated_at": "2026-12-20T14:29:52.136Z",
+  "checkpoint_launch": {
+    "at": "2026-12-20T14:06:55.050Z",
+    "pilot_diagnostic": "pilot-1",
+    "pilot_investigation_id": "v2-20261220135941979-547613",
+    "formal_checkpoint_total": 20,
+    "note": "Operator-side launch cap only. The pilot is included at the first fixed checkpoint; model, prompts, per-investigation constraints, tools and methodology unchanged. No automatic execution."
+  },
+  "baseline_count": 20,
+  "starting_checkpoint": {
+    "protocol_version": "2.0-pilot",
+    "source_sha": "5914875f992215045bd41085d4b063b7b668b1cd",
+    "evaluation_sha": "0b0abe175fd3596fa835efc107e56bebc67a7bea",
+    "checkpoint_key": "checkpoint-20",
+    "investigation_count": 20
+  },
+  "experimental_change": {
+    "added": "Concise action-level history appended to existing summaries for the last 12 investigations: action ID, type, purpose, bounded request details, method references, result status.",
+    "unchanged": "Core model alias, advisory allowlist/discovery, prompts, tool choice, maximum tool actions, model calls, image/search limits, evaluation rubric.",
+    "comparison_scope": "Sequential checkpoint; the accumulated history and unpinned model alias prevent isolating a causal effect. No evaluation results or human hypotheses are exposed to the worker.",
+    "planned_new_investigations": 20
+  }
+}
