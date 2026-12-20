@@ -24,7 +24,7 @@
       164
     ],
     "started_at": "2026-12-18",
-    "status": "running",
+    "status": "concluded",
     "conditions": "Same models, tools, budget framework and broad creative mission. No human-directed research topics; checkpoint evaluations are not passed back to the exploring agent. Research and reflections continue per cycle. Changes in model, tools or creative instructions require a recorded new phase and baseline.",
     "measurement": "At each checkpoint assess exactly the last 20 experiments against identical rules with recorded history available. A fresh evaluator sees plans, raw observer replies and research notes, not hidden thoughts or image pixels; classification is AI-assisted and preliminary. Each dimension assigns each experiment one of supported, not_supported, uncertain, not_applicable. Counts are descriptive, not scores or scientific proof. A denominator of supported + not_supported + uncertain gives documented opportunities; unknowns are separately shown. No efficacy or causality claim from one trajectory. If an intended change was not independently verified it cannot be counted as a verified correction or learning gain.",
     "rubric_version": "1.0",
@@ -65,7 +65,84 @@
         "question": "Does AI develop and test a different way of exploring?",
         "rule": "Supported when FA independently proposes and actually executes a substantially different investigation procedure using allowed tools and there is recorded evidence of its effect. Restating a plan, editing prompts, generating a new style, or a human-provided workflow change does not count. No self-modification of infrastructure is allowed."
       }
-    ]
+    ],
+    "closed_at": "2026-12-20",
+    "closure": {
+      "closed_at": "2026-12-20",
+      "closed_by": "human_operator",
+      "status": "concluded",
+      "total_records": 122,
+      "phase_records": 58,
+      "formal_assessment_records": 40,
+      "formal_checkpoint_counts": [
+        84,
+        104
+      ],
+      "formal_counts": {
+        "self_direction": {
+          "supported": 40,
+          "not_supported": 0,
+          "uncertain": 0,
+          "not_applicable": 0
+        },
+        "open_endedness": {
+          "supported": 20,
+          "not_supported": 20,
+          "uncertain": 0,
+          "not_applicable": 0
+        },
+        "cumulative_learning": {
+          "supported": 0,
+          "not_supported": 0,
+          "uncertain": 7,
+          "not_applicable": 33
+        },
+        "transfer": {
+          "supported": 16,
+          "not_supported": 0,
+          "uncertain": 7,
+          "not_applicable": 17
+        },
+        "self_correction": {
+          "supported": 0,
+          "not_supported": 4,
+          "uncertain": 3,
+          "not_applicable": 33
+        },
+        "method_evolution": {
+          "supported": 0,
+          "not_supported": 0,
+          "uncertain": 0,
+          "not_applicable": 40
+        }
+      },
+      "neutral_question_records": 58,
+      "perception_snapshot_sha": "806f5aa33e5a007ad97b1d26dc6045efeacd002a",
+      "research_snapshot_sha": "4fa3c9d5a58cfab8bf85a8f1feb5551281770b62",
+      "operational_note": "Operator ended this phase to revise the architecture after observing its behaviour. Original planned target remains preserved in phase.target_count; closure was a human decision, not a pre-specified statistical stopping rule. The last 18 records remain available as qualitative evidence, outside the two fixed formal windows.",
+      "public": {
+        "title": "AI chose what to explore. We have not shown that it can improve how it explores.",
+        "intro": "Frozen Ananas independently selected research questions, followed earlier observations and carried ideas into different visual problems. That is evidence of self-directed exploration within the environment we designed. It is not yet evidence that the system becomes more capable through experience.",
+        "observations": [
+          {
+            "title": "What we observed",
+            "text": "AI maintained its own research direction, found new questions and transferred ideas between problems. Its past observations influenced what it tried next."
+          },
+          {
+            "title": "What we did not establish",
+            "text": "The records did not verify that AI improved its performance, corrected an earlier mistake or developed and executed a substantially different research method. Repetition did not establish either improvement or incapacity."
+          },
+          {
+            "title": "What the experiment revealed about its own design",
+            "text": "We gave AI freedom to choose what to investigate, but the workflow prescribed how it investigated: one image, one neutral observer reply, a literature search and a reflection. It could propose better tests without being able to carry them out. This limits what we can conclude about AI's capacity for self-directed methodological evolution."
+          }
+        ],
+        "takeaway": "Autonomous exploration and autonomous improvement are not the same. Our experiment demonstrates the first within defined limits, but does not establish the second — or show that it is impossible.",
+        "next_title": "The next research phase",
+        "next_text": "We will investigate what changes when AI can also choose how to investigate, within a controlled environment. The next version has not started.",
+        "evidence": "The phase contains 58 experiments under v1.4; 40 were formally assessed in two equal checkpoint windows. In those windows, 40 documented a self-directed question, 20 opened a different problem in the archive, and 16 documented transfer. No verified learning gain, correction or executed change in method was recorded in the formal assessments. These are descriptive, AI-assisted classifications, not independently validated scientific findings. The evaluator used recorded text from the same underlying model, not independent image verification. The rest of the archive is available as qualitative context."
+      }
+    }
   },
   "checkpoints": [
     {
