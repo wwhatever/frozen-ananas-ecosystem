@@ -3463,13 +3463,49 @@
     "id": "v21-20261220144029197-911671",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:40:29.197Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
+    "actions": [
+      {
+        "id": "v21-20261220144029197-911671-a1",
+        "action": "inspect",
+        "objective": "Determine whether the crossings in “Over, Under, Around” show each band passing over one neighbor and under the other, or whether one band stays on top throughout.",
+        "reason": "The overall pattern may look woven even if the individual crossings show a simple stack. Checking which edges stop at each crossing can distinguish those readings.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:40:36.064Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Label the bands by color or another visible feature and locate each crossing. At each crossing, which band’s edges continue through and which stop or disappear? Use those cues to report which band appears on top, or mark the crossing ambiguous. Then say whether the clear crossings show a simple stack, a cycle in which each band goes over one neighbor and under another, or too little evidence to tell.",
+          "asset_id": "perception-20261218090133566"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The three bands are **red** (lower left to upper right), **yellow** (upper left to lower right), and **blue** (horizontal). Their crossings sit around the small cream triangle:\n\n| Crossing | Edge cues | Appears on top |\n|---|---|---|\n| **Above the triangle: red and yellow** | The red diagonal edge continues across the yellow band’s path; the yellow edges stop at the red. | **Red** |\n| **Lower left of the triangle: blue and red** | The blue horizontal edges continue across the red band’s path; the red diagonal edges disappear at the blue. | **Blue** |\n| **Lower right of the triangle: yellow and blue** | The yellow diagonal edges continue across the blue band’s path; the blue horizontal edges stop at the yellow. | **Yellow** |\n\nThese cues form a **cycle**, not a simple stack: red goes over yellow, yellow goes over blue, and blue goes over red.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCNRJWe8MVptSqHNGg0qBtiR53pH",
+            "prompt_tokens": 3569,
+            "completion_tokens": 203,
+            "total_tokens": 3772
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:40:40.275Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCNL01iT7Hz5BY3WRffpM0Pvz0wA",
+        "prompt_tokens": 15709,
+        "completion_tokens": 242,
+        "total_tokens": 15951
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -3511,7 +3547,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:40:24.654Z",
+  "updated_at": "2026-12-20T14:40:40.298Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
