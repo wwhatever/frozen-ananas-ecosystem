@@ -356,6 +356,33 @@
           }
         },
         "completed_at": "2026-12-20T14:10:30.314Z"
+      },
+      {
+        "id": "v2-20261220140945788-665007-a3",
+        "action": "inspect",
+        "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+        "reason": "The archive inspection found no clear extra or missing design mark (v2-20261220140945788-665007-a1). The new image was prompted to contain a mismatch (v2-20261220140945788-665007-a2), but it needs a visual check before a separate reading of the relationship.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:10:34.885Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Describe the visible design on each circular face separately. Count and locate the distinct round marks, distinguishing them from highlights or surface blemishes where possible. Then report which features correspond, which differ, and which are too unclear to compare.",
+          "asset_id": "image-v2-20261220140945788-665007"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Left — brass stamp:** A raised sprig has three pointed leaves: one tall, upright leaf and two spreading outward. A short stem extends below their junction. There are **two distinct raised round marks**, one on each side of the stem near the bottom. The bright spots on the marks are reflections, not additional dots.\n\n**Right — red wax seal:** A recessed three-leaf sprig sits inside a thick, irregular rim. There are **three distinct round depressions** below the leaves: one on the left, one on the right, and one centered slightly lower than the other two. The bright crescents along their edges are highlights, not separate marks.\n\n**Comparison:** The three leaves and the two outer round marks correspond in position, with raised shapes on the brass and recessed shapes in the wax. The wax has a third, lower center dot with no visible round counterpart on the brass; the brass instead has a short stem in that area. Fine scratches on the brass and small specks or irregularities on the wax are too indistinct to match reliably.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBuOK9L3nqe9NAYGoTM2qRC4SrUd",
+            "prompt_tokens": 3536,
+            "completion_tokens": 219,
+            "total_tokens": 3755
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:10:40.082Z"
       }
     ],
     "decision_calls": [
@@ -372,6 +399,13 @@
         "prompt_tokens": 8388,
         "completion_tokens": 346,
         "total_tokens": 8734
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBuJBHLe5m5ggRWUqZ3fCoqD65d8",
+        "prompt_tokens": 8846,
+        "completion_tokens": 184,
+        "total_tokens": 9030
       }
     ],
     "assets": [
@@ -385,8 +419,8 @@
       }
     ],
     "resources": {
-      "decisions": 2,
-      "consults": 1,
+      "decisions": 3,
+      "consults": 2,
       "searches": 0,
       "images": 1
     },
@@ -428,7 +462,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:10:30.334Z",
+  "updated_at": "2026-12-20T14:10:40.098Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
