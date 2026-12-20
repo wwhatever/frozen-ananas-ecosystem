@@ -2,8 +2,8 @@
   "schema_version": 1,
   "phase_id": "fa-phase-2",
   "protocol_version": "2.0-pilot",
-  "status": "pilot_ready",
-  "max_investigations": 1,
+  "status": "checkpoint_ready",
+  "max_investigations": 20,
   "conditions": {
     "core": "gpt-6.2-sol",
     "consult_allowlist": [
@@ -211,5 +211,12 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:00:10.364Z"
+  "updated_at": "2026-12-20T14:06:55.051Z",
+  "checkpoint_launch": {
+    "at": "2026-12-20T14:06:55.050Z",
+    "pilot_diagnostic": "pilot-1",
+    "pilot_investigation_id": "v2-20261220135941979-547613",
+    "formal_checkpoint_total": 20,
+    "note": "Operator-side launch cap only. The pilot is included at the first fixed checkpoint; model, prompts, per-investigation constraints, tools and methodology unchanged. No automatic execution."
+  }
 }
