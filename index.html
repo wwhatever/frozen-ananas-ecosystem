@@ -231,6 +231,20 @@ html.dialog-open,body.dialog-open{overflow:hidden;overscroll-behavior:none}
 /* The wordmark remains native text; the crown is decorative and measured against the rendered O. */
 .brand-wordmark{position:relative;white-space:nowrap}
 .brand-crown{position:absolute;display:block;width:0;height:0;visibility:hidden;pointer-events:none;overflow:visible}
+
+/* Keep the shared navigation in view, without changing the page layout. */
+header{
+ position:sticky;top:0;z-index:40;
+ margin-inline:calc(-1 * clamp(22px,4.6vw,80px));
+ padding-inline:clamp(22px,4.6vw,80px);
+ background:var(--paper);
+ box-shadow:0 1px 0 var(--line);
+}
+html{scroll-padding-top:calc(var(--sticky-header-height,100px) + 24px)}
+@media(max-width:640px){
+ html{scroll-padding-top:calc(var(--sticky-header-height,70px) + 24px)}
+ header nav{top:100%;right:clamp(22px,4.6vw,80px)}
+}
 </style></head>
 <body><div class="shell"><header><a class="brand" href="./"><span class="brand-wordmark">FROZEN ANANAS<svg class="brand-crown" viewBox="0 0 100 16" aria-hidden="true" focusable="false"><path d="M3 13 V3 L26.5 12 L50 3 L73.5 12 L97 3 V13" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt"/></svg></span><small>AUTONOMOUS RESEARCH OBSERVATORY</small></a><button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span aria-hidden="true"></span><span aria-hidden="true"></span></button><button class="menu-scrim" id="menu-scrim" aria-label="Close navigation" tabindex="-1" hidden></button><nav id="nav" aria-label="Main navigation"><a href="#observatory" data-page="observatory">The experiment</a><a href="#findings" data-page="findings">Findings</a><a href="#journal" data-page="journal">Journal</a><a href="#about" data-page="about">About</a></nav></header><main>
 <section class="hero page" id="observatory">
@@ -267,6 +281,14 @@ html.dialog-open,body.dialog-open{overflow:hidden;overscroll-behavior:none}
  position();
  window.addEventListener('resize',position,{passive:true});
  document.fonts?.ready.then(position);
+})();
+(function stickyHeaderOffset(){
+ const header=document.querySelector('header');
+ if(!header)return;
+ const update=()=>document.documentElement.style.setProperty('--sticky-header-height',header.getBoundingClientRect().height+'px');
+ update();
+ if(typeof ResizeObserver==='function')new ResizeObserver(update).observe(header);
+ else window.addEventListener('resize',update,{passive:true});
 })();
 const $=id=>document.getElementById(id);const el=(tag,value,cls)=>{const n=document.createElement(tag);if(value!=null)n.textContent=value;if(cls)n.className=cls;return n};
 let selectedCheckpoint=null;let experiments=[],research={sources:[],findings:[]},review=null,overviewData=null,artIndex=0,themeIndex=0,expanded=false,signature='',timer=null;const reduced=matchMedia('(prefers-reduced-motion: reduce)');const hidden=new Set(['perception-20261216124528519']);
