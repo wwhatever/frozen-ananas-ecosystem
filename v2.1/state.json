@@ -4875,137 +4875,165 @@
       "next_question": "Across repeated fresh calls on the same image, does the formation question increase mentions of comb removal, or mainly add detail about how the dust settled?",
       "completed_at": "2026-12-20T14:47:04.474Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144710547-321610",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:47:10.547Z",
+      "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
+      "actions": [
+        {
+          "id": "v21-20261220144710547-321610-a1",
+          "action": "inspect",
+          "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
+          "reason": "The archive question proposes a single mismatch. Comparing the pattern landmarks first can help distinguish an unmatched dot from a difference in orientation or a broader misfit.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:47:17.507Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe the visible pattern on the stamp face and the pattern in the wax separately. Use distinctive marks and their neighbors to find the best alignment, allowing for rotation and mirror reversal. Once aligned, which dots have clear counterparts, which appear unmatched or displaced, and which are too faint or obscured to judge? Does the visible evidence support exactly one mismatch, a broader mismatch, or no reliable comparison?",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Stamp face:** A raised crescent opens to the right. Three raised dots form a loose triangle: one beside the upper tip, one farther right around mid-height, and one back toward the lower tip.\n\n**Wax:** A recessed crescent also opens to the right as pictured. Three clear round pits follow the same pattern: one near the upper tip, one farthest right, and one near the lower tip.\n\n**Best alignment:** Lining up the crescent tips and checking the order of the neighboring dots gives the best fit with a small rotation and no mirror reversal. The far-right and lower dots have clear counterparts. The upper dot also has a recognizable counterpart, but the wax pit sits noticeably closer to the upper crescent tip than the raised dot does. No dot is clearly extra, missing, or too faint or obscured to judge.\n\nThe photo supports **one apparent positional mismatch**, not a broader mismatch. The viewing angles differ, though, so it doesn’t establish that exactly one dot is physically misplaced.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCTu4cVyV4K6K4B8EFu0RWd2WSyV",
+              "prompt_tokens": 3569,
+              "completion_tokens": 568,
+              "total_tokens": 4137
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:47:28.218Z"
+        },
+        {
+          "id": "v21-20261220144710547-321610-a2",
+          "action": "consult",
+          "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
+          "reason": "The first inspection reported one apparent shift but noted that the faces are seen from different angles (v21-20261220144710547-321610-a1). A fresh comparison can check whether the same discrepancy stands out without being told where to look.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:47:34.132Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Compare the design on the stamp face with the design in the wax. Use the crescent tips and curve as landmarks to match the round marks one by one, allowing for differences in orientation. For each mark, describe its position relative to the nearby crescent and say whether its counterpart looks aligned, shifted, missing, or unclear. Does the comparison show any differences that stand out beyond what the viewing angles could explain?",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "responded",
+            "text": "To analyze the comparison of the designs between the stamp and the wax:\n\n1. **Crescent Shape**: \n   - The crescent tips in both the stamp and the wax appear to be well-aligned. The curvature seems consistent, suggesting that the crescent has transferred accurately from the stamp to the wax.\n\n2. **Upper Round Mark**:\n   - **Position**: This mark is located closer to the top tip of the crescent.\n   - **Comparison**: It appears aligned in both the stamp and wax.\n\n3. **Middle Round Mark**:\n   - **Position**: This mark is situated near the middle of the crescent.\n   - **Comparison**: The position looks consistent between the stamp and the wax, indicating proper alignment.\n\n4. **Lower Round Mark**:\n   - **Position**: Positioned near the lower tip of the crescent.\n   - **Comparison**: It is similarly aligned in both the stamp and the wax.\n\nOverall, the marks appear correctly aligned with the crescent and are consistently positioned relative to each reference point. The transfer seems accurate and any differences are negligible or explainable by the viewing angles. No significant discrepancies stand out beyond what could be attributed to perspective differences.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCUBmIdzeBkocPYxnvk7rZSBzMoW",
+              "prompt_tokens": 883,
+              "completion_tokens": 249,
+              "total_tokens": 1132
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:47:36.575Z"
+        },
+        {
+          "id": "v21-20261220144710547-321610-a3",
+          "action": "inspect",
+          "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
+          "reason": "Both readings found counterparts for all three dots, but they disagreed on whether one was displaced (v21-20261220144710547-321610-a1, v21-20261220144710547-321610-a2). Comparing each dot against nearby landmarks can help distinguish a local shift from a change in viewing angle.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:47:43.075Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "On each surface, compare the gap from the center of each round mark to the nearest crescent tip or edge with the width of the crescent nearby, where both are clear. After accounting by eye for orientation and foreshortening, does any one mark still look closer to or farther from its landmark than its counterpart? Check whether nearby features show a similar change in spacing. Report the visible cues for each mark and say if the image is too oblique or unclear to distinguish a dot shift from perspective.",
+            "asset_id": "perception-20261217201911556"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The **upper mark** is the one that stands out: its center looks closer to the upper crescent tip on the red wax than on the ivory stamp, even after allowing by eye for the different angles.\n\n| Mark | Ivory stamp | Red wax impression |\n|---|---|---|\n| Upper | The center sits well to the right of the upper tip, with a gap wider than the crescent’s nearby upper shoulder. | The center sits more nearly below the upper tip, with a visibly shorter gap relative to the shoulder. The tip itself tapers to a point, so the shoulder is the better width reference. |\n| Middle/right | The center is several crescent widths from the broad inner edge. | The gap is likewise several crescent widths. There’s no obvious change comparable to the upper mark’s. |\n| Lower | The center is above the lower tip and close to the curving inner edge. The gap is on the order of the nearby crescent width. | The center is above and slightly left of the lower tip in the image. The tip gap looks a little shorter, but the gap to the adjacent inner curve looks similar relative to its width. |\n\nThe crescent’s tip-to-tip span and broad middle width look roughly comparable across the two surfaces, and the neighboring dot-to-dot gaps don’t show the same obvious shortening as the upper dot-to-tip gap. So the upper mark is the best candidate for a shift. The view is still too oblique to confirm one: the raised bumps and recessed pits have different highlights and shadows, and their apparent centers are not exact.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCUJTXFU39ssBEFAwrBAlhXxXmVI",
+              "prompt_tokens": 3592,
+              "completion_tokens": 477,
+              "total_tokens": 4069
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:47:52.696Z"
+        },
+        {
+          "id": "v21-20261220144710547-321610-a4",
+          "action": "finish",
+          "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
+          "reason": "All three readings found counterparts for the three dots, but they disagreed on whether the upper dot was displaced.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:47:58.868Z",
+          "request": {},
+          "result": {
+            "summary": "The crescent and all three dots have visible counterparts; no dot appears missing or extra. Two inspections found one apparent mismatch: the upper pit in the wax looks closer to the upper crescent tip than the corresponding raised dot on the stamp. Neither inspection found a comparable shift in the other two dots (v21-20261220144710547-321610-a1, v21-20261220144710547-321610-a3). GPT-4o judged all three dots aligned within what the viewing angles could explain (v21-20261220144710547-321610-a2).",
+            "limitations": "The comparisons were made by eye from different, oblique views. Foreshortening and the different highlights and shadows on raised dots and recessed pits make their centers hard to locate precisely. The upper dot is the best candidate for a mismatch, but the image does not confirm that it is physically displaced.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:47:58.868Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCTpoeKxTNCvuiXH6yhnqGzGPyb9",
+          "prompt_tokens": 16269,
+          "completion_tokens": 211,
+          "total_tokens": 16480
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCU62HVOLgY0EHRWI9vz0qIPQikY",
+          "prompt_tokens": 16817,
+          "completion_tokens": 213,
+          "total_tokens": 17030
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCUEzKCSkvB7MX7Vb1NpLzqBqBmi",
+          "prompt_tokens": 17422,
+          "completion_tokens": 238,
+          "total_tokens": 17660
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCUUHNjbO9RInutzubf2uDrl2p8q",
+          "prompt_tokens": 18120,
+          "completion_tokens": 262,
+          "total_tokens": 18382
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The crescent and all three dots have visible counterparts; no dot appears missing or extra. Two inspections found one apparent mismatch: the upper pit in the wax looks closer to the upper crescent tip than the corresponding raised dot on the stamp. Neither inspection found a comparable shift in the other two dots (v21-20261220144710547-321610-a1, v21-20261220144710547-321610-a3). GPT-4o judged all three dots aligned within what the viewing angles could explain (v21-20261220144710547-321610-a2).",
+      "limitations": "The comparisons were made by eye from different, oblique views. Foreshortening and the different highlights and shadows on raised dots and recessed pits make their centers hard to locate precisely. The upper dot is the best candidate for a mismatch, but the image does not confirm that it is physically displaced.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:47:58.868Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144710547-321610",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:47:10.547Z",
-    "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
-    "actions": [
-      {
-        "id": "v21-20261220144710547-321610-a1",
-        "action": "inspect",
-        "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
-        "reason": "The archive question proposes a single mismatch. Comparing the pattern landmarks first can help distinguish an unmatched dot from a difference in orientation or a broader misfit.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:47:17.507Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Describe the visible pattern on the stamp face and the pattern in the wax separately. Use distinctive marks and their neighbors to find the best alignment, allowing for rotation and mirror reversal. Once aligned, which dots have clear counterparts, which appear unmatched or displaced, and which are too faint or obscured to judge? Does the visible evidence support exactly one mismatch, a broader mismatch, or no reliable comparison?",
-          "asset_id": "perception-20261217201911556"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Stamp face:** A raised crescent opens to the right. Three raised dots form a loose triangle: one beside the upper tip, one farther right around mid-height, and one back toward the lower tip.\n\n**Wax:** A recessed crescent also opens to the right as pictured. Three clear round pits follow the same pattern: one near the upper tip, one farthest right, and one near the lower tip.\n\n**Best alignment:** Lining up the crescent tips and checking the order of the neighboring dots gives the best fit with a small rotation and no mirror reversal. The far-right and lower dots have clear counterparts. The upper dot also has a recognizable counterpart, but the wax pit sits noticeably closer to the upper crescent tip than the raised dot does. No dot is clearly extra, missing, or too faint or obscured to judge.\n\nThe photo supports **one apparent positional mismatch**, not a broader mismatch. The viewing angles differ, though, so it doesn’t establish that exactly one dot is physically misplaced.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCTu4cVyV4K6K4B8EFu0RWd2WSyV",
-            "prompt_tokens": 3569,
-            "completion_tokens": 568,
-            "total_tokens": 4137
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:47:28.218Z"
-      },
-      {
-        "id": "v21-20261220144710547-321610-a2",
-        "action": "consult",
-        "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
-        "reason": "The first inspection reported one apparent shift but noted that the faces are seen from different angles (v21-20261220144710547-321610-a1). A fresh comparison can check whether the same discrepancy stands out without being told where to look.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:47:34.132Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Compare the design on the stamp face with the design in the wax. Use the crescent tips and curve as landmarks to match the round marks one by one, allowing for differences in orientation. For each mark, describe its position relative to the nearby crescent and say whether its counterpart looks aligned, shifted, missing, or unclear. Does the comparison show any differences that stand out beyond what the viewing angles could explain?",
-          "asset_id": "perception-20261217201911556"
-        },
-        "result": {
-          "status": "responded",
-          "text": "To analyze the comparison of the designs between the stamp and the wax:\n\n1. **Crescent Shape**: \n   - The crescent tips in both the stamp and the wax appear to be well-aligned. The curvature seems consistent, suggesting that the crescent has transferred accurately from the stamp to the wax.\n\n2. **Upper Round Mark**:\n   - **Position**: This mark is located closer to the top tip of the crescent.\n   - **Comparison**: It appears aligned in both the stamp and wax.\n\n3. **Middle Round Mark**:\n   - **Position**: This mark is situated near the middle of the crescent.\n   - **Comparison**: The position looks consistent between the stamp and the wax, indicating proper alignment.\n\n4. **Lower Round Mark**:\n   - **Position**: Positioned near the lower tip of the crescent.\n   - **Comparison**: It is similarly aligned in both the stamp and the wax.\n\nOverall, the marks appear correctly aligned with the crescent and are consistently positioned relative to each reference point. The transfer seems accurate and any differences are negligible or explainable by the viewing angles. No significant discrepancies stand out beyond what could be attributed to perspective differences.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCUBmIdzeBkocPYxnvk7rZSBzMoW",
-            "prompt_tokens": 883,
-            "completion_tokens": 249,
-            "total_tokens": 1132
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:47:36.575Z"
-      },
-      {
-        "id": "v21-20261220144710547-321610-a3",
-        "action": "inspect",
-        "objective": "Check whether the wax impression in “The Dot That Won’t Fit” matches the stamp except for one dot.",
-        "reason": "Both readings found counterparts for all three dots, but they disagreed on whether one was displaced (v21-20261220144710547-321610-a1, v21-20261220144710547-321610-a2). Comparing each dot against nearby landmarks can help distinguish a local shift from a change in viewing angle.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:47:43.075Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "On each surface, compare the gap from the center of each round mark to the nearest crescent tip or edge with the width of the crescent nearby, where both are clear. After accounting by eye for orientation and foreshortening, does any one mark still look closer to or farther from its landmark than its counterpart? Check whether nearby features show a similar change in spacing. Report the visible cues for each mark and say if the image is too oblique or unclear to distinguish a dot shift from perspective.",
-          "asset_id": "perception-20261217201911556"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The **upper mark** is the one that stands out: its center looks closer to the upper crescent tip on the red wax than on the ivory stamp, even after allowing by eye for the different angles.\n\n| Mark | Ivory stamp | Red wax impression |\n|---|---|---|\n| Upper | The center sits well to the right of the upper tip, with a gap wider than the crescent’s nearby upper shoulder. | The center sits more nearly below the upper tip, with a visibly shorter gap relative to the shoulder. The tip itself tapers to a point, so the shoulder is the better width reference. |\n| Middle/right | The center is several crescent widths from the broad inner edge. | The gap is likewise several crescent widths. There’s no obvious change comparable to the upper mark’s. |\n| Lower | The center is above the lower tip and close to the curving inner edge. The gap is on the order of the nearby crescent width. | The center is above and slightly left of the lower tip in the image. The tip gap looks a little shorter, but the gap to the adjacent inner curve looks similar relative to its width. |\n\nThe crescent’s tip-to-tip span and broad middle width look roughly comparable across the two surfaces, and the neighboring dot-to-dot gaps don’t show the same obvious shortening as the upper dot-to-tip gap. So the upper mark is the best candidate for a shift. The view is still too oblique to confirm one: the raised bumps and recessed pits have different highlights and shadows, and their apparent centers are not exact.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCUJTXFU39ssBEFAwrBAlhXxXmVI",
-            "prompt_tokens": 3592,
-            "completion_tokens": 477,
-            "total_tokens": 4069
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:47:52.696Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCTpoeKxTNCvuiXH6yhnqGzGPyb9",
-        "prompt_tokens": 16269,
-        "completion_tokens": 211,
-        "total_tokens": 16480
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCU62HVOLgY0EHRWI9vz0qIPQikY",
-        "prompt_tokens": 16817,
-        "completion_tokens": 213,
-        "total_tokens": 17030
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCUEzKCSkvB7MX7Vb1NpLzqBqBmi",
-        "prompt_tokens": 17422,
-        "completion_tokens": 238,
-        "total_tokens": 17660
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -5034,7 +5062,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:47:52.722Z",
+  "updated_at": "2026-12-20T14:47:58.953Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
