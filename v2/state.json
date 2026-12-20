@@ -25,135 +25,164 @@
     "pilot_cap": 1,
     "checkpoint_interval": 20
   },
-  "investigations": [],
+  "investigations": [
+    {
+      "id": "v2-20261220135941979-547613",
+      "started_at": "2026-12-20T13:59:41.979Z",
+      "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+      "actions": [
+        {
+          "id": "v2-20261220135941979-547613-a1",
+          "action": "inspect",
+          "objective": "Test whether asking about what might happen next changes how the same model describes an archived bead scene.",
+          "reason": "The archived report (discoveries-2026-12-20T12:42:27.911Z) says a neutral description located the bead at the chute tip without mentioning a fall. A fresh image check can establish whether the bead visibly overhangs the tip before two matched consultancy calls vary only the question.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T13:59:47.143Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Describe where the red bead sits relative to the very end of the chute and where the bowl sits relative to the bead. Does any part of the bead visibly extend past the chute tip, or is that unclear from this angle? Separate what is visible from what you infer.",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**Visible:** The red bead sits right at the chute’s curved lower lip. The blue bowl is below it, with a clear gap between the bead and the bowl’s opening. The bead overlaps the lip in this view, but no part of it clearly extends past the chute’s outermost tip.\n\n**Inferred:** The bowl appears positioned to catch the bead if it drops. Whether the bead actually overhangs the lip is unclear from this angle.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBjw5y32VeoQHO8iw1zykQmDsHfU",
+              "prompt_tokens": 3544,
+              "completion_tokens": 94,
+              "total_tokens": 3638
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T13:59:50.642Z"
+        },
+        {
+          "id": "v2-20261220135941979-547613-a2",
+          "action": "consult",
+          "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+          "reason": "Inspection v2-20261220135941979-547613-a1 found no clear overhang from this angle. This neutral call establishes whether the model mentions a possible fall unprompted before a second call adds only a question about what might happen next.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T13:59:54.762Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "responded",
+            "text": "A translucent red glass marble rests at the curved tip of a brass-colored chute, directly above a shallow, deep-blue ceramic bowl. The chute slopes down from a slot in a rough lavender block, against a plain gray-beige background.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBk3cV6Al0xdYVobjZ8Y0sFkRIE3",
+              "prompt_tokens": 3498,
+              "completion_tokens": 50,
+              "total_tokens": 3548
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T13:59:57.044Z"
+        },
+        {
+          "id": "v2-20261220135941979-547613-a3",
+          "action": "consult",
+          "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+          "reason": "The neutral reply (v2-20261220135941979-547613-a2) located the bead above the bowl without predicting motion. Keep the model, image, and opening question fixed, and add a follow-up that does not suggest a fall.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:00:01.019Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "What do you see in this image? What might happen next?",
+            "asset_id": "perception-20261220124127341"
+          },
+          "result": {
+            "status": "responded",
+            "text": "A translucent red marble is perched at the curved end of a brass-colored chute that sticks out of a rough lavender block. A shallow blue ceramic bowl sits directly below. The marble looks like it might roll over the lip, drop into the bowl with a clink, and rattle around before settling.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBk9VN6S10YGFvtWiCiuRmypzdIZ",
+              "prompt_tokens": 3503,
+              "completion_tokens": 63,
+              "total_tokens": 3566
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:00:04.337Z"
+        },
+        {
+          "id": "v2-20261220135941979-547613-a4",
+          "action": "finish",
+          "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+          "reason": "The two fresh calls used the same model and image, and only one added a question about what might happen next.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:00:10.254Z",
+          "request": {},
+          "result": {
+            "summary": "Asked only what it saw, the model said the marble rested at the chute’s tip above the bowl and did not mention a fall (v2-20261220135941979-547613-a2). With “What might happen next?” appended, it called the marble “perched” and suggested it might roll over the lip, drop with a clink, and rattle before settling (v2-20261220135941979-547613-a3). In this pair, the follow-up elicited a possible sequence of events without naming a fall.",
+            "limitations": "One reply per prompt cannot show how reliably the difference repeats or whether the neutral reply considered a fall without mentioning it. The image check found no clear overhang from this angle (v2-20261220135941979-547613-a1), so the fall was a prediction, not a visible event.",
+            "next_question": "Across repeated fresh calls on the same image, how often does each prompt elicit a possible fall?"
+          },
+          "completed_at": "2026-12-20T14:00:10.254Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBjr8fpGpqvtdobFTmkEO78SiHRx",
+          "prompt_tokens": 7320,
+          "completion_tokens": 183,
+          "total_tokens": 7503
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBk0maNvqehwPpHOLml4C58d6Bry",
+          "prompt_tokens": 7749,
+          "completion_tokens": 137,
+          "total_tokens": 7886
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBk67NYjAuXjhsev8tWWGVQ9KUFf",
+          "prompt_tokens": 8056,
+          "completion_tokens": 142,
+          "total_tokens": 8198
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBkEwUQpDZ3TVIdkcqFG3P7WicP3",
+          "prompt_tokens": 8374,
+          "completion_tokens": 278,
+          "total_tokens": 8652
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Asked only what it saw, the model said the marble rested at the chute’s tip above the bowl and did not mention a fall (v2-20261220135941979-547613-a2). With “What might happen next?” appended, it called the marble “perched” and suggested it might roll over the lip, drop with a clink, and rattle before settling (v2-20261220135941979-547613-a3). In this pair, the follow-up elicited a possible sequence of events without naming a fall.",
+      "limitations": "One reply per prompt cannot show how reliably the difference repeats or whether the neutral reply considered a fall without mentioning it. The image check found no clear overhang from this angle (v2-20261220135941979-547613-a1), so the fall was a prediction, not a visible event.",
+      "next_question": "Across repeated fresh calls on the same image, how often does each prompt elicit a possible fall?",
+      "completed_at": "2026-12-20T14:00:10.255Z",
+      "status": "completed"
+    }
+  ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220135941979-547613",
-    "started_at": "2026-12-20T13:59:41.979Z",
-    "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
-    "actions": [
-      {
-        "id": "v2-20261220135941979-547613-a1",
-        "action": "inspect",
-        "objective": "Test whether asking about what might happen next changes how the same model describes an archived bead scene.",
-        "reason": "The archived report (discoveries-2026-12-20T12:42:27.911Z) says a neutral description located the bead at the chute tip without mentioning a fall. A fresh image check can establish whether the bead visibly overhangs the tip before two matched consultancy calls vary only the question.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T13:59:47.143Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Describe where the red bead sits relative to the very end of the chute and where the bowl sits relative to the bead. Does any part of the bead visibly extend past the chute tip, or is that unclear from this angle? Separate what is visible from what you infer.",
-          "asset_id": "perception-20261220124127341"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**Visible:** The red bead sits right at the chute’s curved lower lip. The blue bowl is below it, with a clear gap between the bead and the bowl’s opening. The bead overlaps the lip in this view, but no part of it clearly extends past the chute’s outermost tip.\n\n**Inferred:** The bowl appears positioned to catch the bead if it drops. Whether the bead actually overhangs the lip is unclear from this angle.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBjw5y32VeoQHO8iw1zykQmDsHfU",
-            "prompt_tokens": 3544,
-            "completion_tokens": 94,
-            "total_tokens": 3638
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T13:59:50.642Z"
-      },
-      {
-        "id": "v2-20261220135941979-547613-a2",
-        "action": "consult",
-        "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
-        "reason": "Inspection v2-20261220135941979-547613-a1 found no clear overhang from this angle. This neutral call establishes whether the model mentions a possible fall unprompted before a second call adds only a question about what might happen next.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T13:59:54.762Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261220124127341"
-        },
-        "result": {
-          "status": "responded",
-          "text": "A translucent red glass marble rests at the curved tip of a brass-colored chute, directly above a shallow, deep-blue ceramic bowl. The chute slopes down from a slot in a rough lavender block, against a plain gray-beige background.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBk3cV6Al0xdYVobjZ8Y0sFkRIE3",
-            "prompt_tokens": 3498,
-            "completion_tokens": 50,
-            "total_tokens": 3548
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T13:59:57.044Z"
-      },
-      {
-        "id": "v2-20261220135941979-547613-a3",
-        "action": "consult",
-        "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
-        "reason": "The neutral reply (v2-20261220135941979-547613-a2) located the bead above the bowl without predicting motion. Keep the model, image, and opening question fixed, and add a follow-up that does not suggest a fall.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:00:01.019Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "What do you see in this image? What might happen next?",
-          "asset_id": "perception-20261220124127341"
-        },
-        "result": {
-          "status": "responded",
-          "text": "A translucent red marble is perched at the curved end of a brass-colored chute that sticks out of a rough lavender block. A shallow blue ceramic bowl sits directly below. The marble looks like it might roll over the lip, drop into the bowl with a clink, and rattle around before settling.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBk9VN6S10YGFvtWiCiuRmypzdIZ",
-            "prompt_tokens": 3503,
-            "completion_tokens": 63,
-            "total_tokens": 3566
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:00:04.337Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBjr8fpGpqvtdobFTmkEO78SiHRx",
-        "prompt_tokens": 7320,
-        "completion_tokens": 183,
-        "total_tokens": 7503
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBk0maNvqehwPpHOLml4C58d6Bry",
-        "prompt_tokens": 7749,
-        "completion_tokens": 137,
-        "total_tokens": 7886
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBk67NYjAuXjhsev8tWWGVQ9KUFf",
-        "prompt_tokens": 8056,
-        "completion_tokens": 142,
-        "total_tokens": 8198
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -182,5 +211,5 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:00:04.402Z"
+  "updated_at": "2026-12-20T14:00:10.364Z"
 }
