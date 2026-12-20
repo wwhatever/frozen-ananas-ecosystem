@@ -3618,13 +3618,49 @@
     "id": "v21-20261220144109705-997142",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:41:09.705Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
+    "actions": [
+      {
+        "id": "v21-20261220144109705-997142-a1",
+        "action": "inspect",
+        "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
+        "reason": "The archive poses a question about sequence. The crossings offer a way to test that reading without taking the title as evidence.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:41:16.337Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Locate two or three places where the groove crosses a fern detail. At each crossing, trace the edges of both marks: which remain visible, which stop, and which are too faint to follow? Look for any crossing that gives the opposite result. Based on those details, does the image favor one order of making the marks, or is the order ambiguous? Separate what you can see from what you infer.",
+          "asset_id": "perception-20261218071433093"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**What I can see**\n\n- **Main stem, near the center.** The two sides of the diagonal stem impression are visible down to the groove’s upper lip. They pick up again at the lower lip, farther left, but neither side is traceable across the groove floor. Both groove lips remain visible through the crossing.\n- **Small leaflets just right of the stem at the upper lip.** Several leaflet outlines run into the lip and stop. The lip is a little ragged but stays traceable past them. Some of the finer veins are too faint near the lip to tell exactly where they end.\n- **Leaflet tips just right of the stem at the lower lip.** Several tips end against the groove’s edge. The lower lip is chipped in spots, but its line is still visible across the row; I can’t follow any leaflet outline or vein onto the smooth floor.\n\nI don’t see a clear reverse crossing—one where a fern edge continues into the groove and interrupts its lip. The faint details are inconclusive rather than evidence of a reversal.\n\n**What I infer:** The image favors the fern impression being made first and the groove second. The clearest clue is the main stem: both sides stop at the groove, while the groove edges carry on past it. That favors an order without proving it from the image alone.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCO5EiqHJ31XWfetrFnpvwreO0kG",
+            "prompt_tokens": 3571,
+            "completion_tokens": 276,
+            "total_tokens": 3847
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:41:23.249Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCNzTimdQ934bQyVy8eVDHizsAX2",
+        "prompt_tokens": 15871,
+        "completion_tokens": 207,
+        "total_tokens": 16078
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -3666,7 +3702,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:41:04.620Z",
+  "updated_at": "2026-12-20T14:41:23.276Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
