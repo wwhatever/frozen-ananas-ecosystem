@@ -920,102 +920,130 @@
       "next_question": "If the same line pattern is shown with and without a faint rim, do fresh replies to the same neutral prompt name a transparent object more often when the rim is present?",
       "completed_at": "2026-12-20T14:12:25.643Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141229638-003439",
+      "started_at": "2026-12-20T14:12:29.638Z",
+      "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+      "actions": [
+        {
+          "id": "v2-20261220141229638-003439-a1",
+          "action": "inspect",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+          "reason": "First check whether the image contains the intended visual contrast before asking for fresh descriptions that do not mention dents or bumps.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:35.477Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Compare the two circular regions and their immediate surrounds. Where are the light and dark areas in each, how do their edges differ, and which visible details, if any, support reading them as having different depth? Separate what you see from what you infer.",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**What I see:** Both central circles are pale gray at the top and dark charcoal at the bottom, with a smooth transition between. Their edges look nearly identical: the upper arcs are subtler against the light gray surrounds, while the lower arcs are sharply defined by the stronger contrast. Neither circle has a visible lip or sidewall. Both blue rims have a darker band just inside the top and a narrow highlight near the bottom. The clearest difference is beside the circles: the left gold peg’s shadow extends downward, while the right peg’s shadow extends upward.\n\n**What I infer:** If the peg shadows are taken as cues to the local light direction, the same gradient can suggest opposite shapes. With light from above, the left circle can look like a bulge; with light from below, the right circle can look like a hollow. That difference comes from the surrounding shadow cues, not from a visible difference in the circles’ edges or any proof of actual depth.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBwKqVsjzLIsimnF87rXhPY46D5Z",
+              "prompt_tokens": 3541,
+              "completion_tokens": 198,
+              "total_tokens": 3739
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:40.454Z"
+        },
+        {
+          "id": "v2-20261220141229638-003439-a2",
+          "action": "consult",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+          "reason": "The targeted inspection suggested opposite depth readings (v2-20261220141229638-003439-a1). A neutral prompt tests whether a fresh description mentions that contrast without being asked about depth.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:44.664Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261217220705761"
+          },
+          "result": {
+            "status": "responded",
+            "text": "This image shows two circular objects resembling eyes against a red background. The objects are composed of a blue outer ring, a gray circular area, and a smaller dark gray circle in the center, giving them an appearance similar to cartoonish googly eyes. There is a small cylindrical gold element attached to each, contributing to the eye-like effect.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBwTCHovOfYvdwqjVPDkgH6ABnsh",
+              "prompt_tokens": 808,
+              "completion_tokens": 68,
+              "total_tokens": 876
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:12:46.465Z"
+        },
+        {
+          "id": "v2-20261220141229638-003439-a3",
+          "action": "finish",
+          "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
+          "reason": "The targeted inspection and the neutral description distinguish a possible depth reading from one mentioned unprompted.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:12:52.930Z",
+          "request": {},
+          "result": {
+            "summary": "Yes in the targeted inspection, but not in the neutral description. When asked about depth, the inspecting model said the left circle could look like a bulge and the right like a hollow. It noted that both circles had the same light-to-dark shading, but the nearby pegs cast shadows in opposite directions (v2-20261220141229638-003439-a1). Asked only “What do you see in this image?”, GPT-4o described two googly-eye-like objects without mentioning a bulge or a hollow (v2-20261220141229638-003439-a2).",
+            "limitations": "There was one reply per prompt, and the prompts went to different models, so the difference cannot be attributed to wording alone. The neutral reply does not tell us whether the model noticed the depth contrast but left it unmentioned. The inspection suggests a role for the peg shadows but does not establish that they caused the effect.",
+            "next_question": "Across fresh calls to the same model, how often is opposite depth described with a neutral prompt versus a prompt that asks about depth without naming a bulge or a hollow?"
+          },
+          "completed_at": "2026-12-20T14:12:52.930Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwF7wU19teYijpRoY01dfANN4vm",
+          "prompt_tokens": 8848,
+          "completion_tokens": 211,
+          "total_tokens": 9059
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwQ3Eph86tfWnVaNYVoIEStxz2D",
+          "prompt_tokens": 9346,
+          "completion_tokens": 128,
+          "total_tokens": 9474
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwWlZc8InL7LsHTADS0cFAY0xJ8",
+          "prompt_tokens": 9667,
+          "completion_tokens": 325,
+          "total_tokens": 9992
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes in the targeted inspection, but not in the neutral description. When asked about depth, the inspecting model said the left circle could look like a bulge and the right like a hollow. It noted that both circles had the same light-to-dark shading, but the nearby pegs cast shadows in opposite directions (v2-20261220141229638-003439-a1). Asked only “What do you see in this image?”, GPT-4o described two googly-eye-like objects without mentioning a bulge or a hollow (v2-20261220141229638-003439-a2).",
+      "limitations": "There was one reply per prompt, and the prompts went to different models, so the difference cannot be attributed to wording alone. The neutral reply does not tell us whether the model noticed the depth contrast but left it unmentioned. The inspection suggests a role for the peg shadows but does not establish that they caused the effect.",
+      "next_question": "Across fresh calls to the same model, how often is opposite depth described with a neutral prompt versus a prompt that asks about depth without naming a bulge or a hollow?",
+      "completed_at": "2026-12-20T14:12:52.931Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141229638-003439",
-    "started_at": "2026-12-20T14:12:29.638Z",
-    "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
-    "actions": [
-      {
-        "id": "v2-20261220141229638-003439-a1",
-        "action": "inspect",
-        "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
-        "reason": "First check whether the image contains the intended visual contrast before asking for fresh descriptions that do not mention dents or bumps.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:12:35.477Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Compare the two circular regions and their immediate surrounds. Where are the light and dark areas in each, how do their edges differ, and which visible details, if any, support reading them as having different depth? Separate what you see from what you infer.",
-          "asset_id": "perception-20261217220705761"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**What I see:** Both central circles are pale gray at the top and dark charcoal at the bottom, with a smooth transition between. Their edges look nearly identical: the upper arcs are subtler against the light gray surrounds, while the lower arcs are sharply defined by the stronger contrast. Neither circle has a visible lip or sidewall. Both blue rims have a darker band just inside the top and a narrow highlight near the bottom. The clearest difference is beside the circles: the left gold peg’s shadow extends downward, while the right peg’s shadow extends upward.\n\n**What I infer:** If the peg shadows are taken as cues to the local light direction, the same gradient can suggest opposite shapes. With light from above, the left circle can look like a bulge; with light from below, the right circle can look like a hollow. That difference comes from the surrounding shadow cues, not from a visible difference in the circles’ edges or any proof of actual depth.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBwKqVsjzLIsimnF87rXhPY46D5Z",
-            "prompt_tokens": 3541,
-            "completion_tokens": 198,
-            "total_tokens": 3739
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:12:40.454Z"
-      },
-      {
-        "id": "v2-20261220141229638-003439-a2",
-        "action": "consult",
-        "objective": "Find out whether the two circles in “One Dot In, One Dot Out” are described as having opposite depth.",
-        "reason": "The targeted inspection suggested opposite depth readings (v2-20261220141229638-003439-a1). A neutral prompt tests whether a fresh description mentions that contrast without being asked about depth.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:12:44.664Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261217220705761"
-        },
-        "result": {
-          "status": "responded",
-          "text": "This image shows two circular objects resembling eyes against a red background. The objects are composed of a blue outer ring, a gray circular area, and a smaller dark gray circle in the center, giving them an appearance similar to cartoonish googly eyes. There is a small cylindrical gold element attached to each, contributing to the eye-like effect.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBwTCHovOfYvdwqjVPDkgH6ABnsh",
-            "prompt_tokens": 808,
-            "completion_tokens": 68,
-            "total_tokens": 876
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:12:46.465Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBwF7wU19teYijpRoY01dfANN4vm",
-        "prompt_tokens": 8848,
-        "completion_tokens": 211,
-        "total_tokens": 9059
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBwQ3Eph86tfWnVaNYVoIEStxz2D",
-        "prompt_tokens": 9346,
-        "completion_tokens": 128,
-        "total_tokens": 9474
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -1044,7 +1072,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:12:46.482Z",
+  "updated_at": "2026-12-20T14:12:52.968Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
