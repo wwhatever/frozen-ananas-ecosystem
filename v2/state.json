@@ -1638,13 +1638,49 @@
   "active": {
     "id": "v2-20261220141541915-133655",
     "started_at": "2026-12-20T14:15:41.915Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+    "actions": [
+      {
+        "id": "v2-20261220141541915-133655-a1",
+        "action": "inspect",
+        "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+        "reason": "A mark crossing another is not enough to establish order. I’ll first check whether the image actually shows one mark interrupting the other.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:15:47.924Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Describe what is visible at each place where the groove meets the fern impression. Which edges or surface details continue through the crossing, which stop, and which are too unclear to judge? Keep visible details separate from any inference about how the marks were made.",
+          "asset_id": "perception-20261218071433093"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Visible at the crossing**\n- **Upper edge of the groove:** Several fern branches on the left, the diagonal main stem near the middle, and a row of leaflet impressions to its right meet the groove’s lip. The clearer outlines and veins stop at the lip; none can be traced onto the groove floor.\n- **Lower edge of the groove:** The main stem is visible again farther left, in line with its diagonal course above the groove. Branches and leaflets on both sides of it reach the lower lip and stop there. Where the lip is chipped or shadowed, it’s hard to tell exactly where individual fine veins end or which leaflet fragments line up across the gap.\n- **Through the crossing:** Both groove edges remain traceable past the fern contacts, though they’re locally ragged. Fine, nearly horizontal striations on the smoother groove floor run across the fern’s projected path. No stem edge, leaflet outline, or vein is clearly visible bridging the groove.\n\n**Inference:** The fern impression is visibly interrupted at the groove. The alignment of the stem segments suggests they belong to the same impression, but the photo alone does not establish how or in what order the marks were made.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBzRfAUCnFJBvmKa5J1IYdsyTt3S",
+            "prompt_tokens": 3540,
+            "completion_tokens": 245,
+            "total_tokens": 3785
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:15:54.556Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBzLZv6FRjOKJ37KhBAvWEl7PUQK",
+        "prompt_tokens": 10109,
+        "completion_tokens": 188,
+        "total_tokens": 10297
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -1686,7 +1722,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:15:37.933Z",
+  "updated_at": "2026-12-20T14:15:54.577Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
