@@ -1479,15 +1479,56 @@
   "active": {
     "id": "v2-20261220141445010-950975",
     "started_at": "2026-12-20T14:14:45.011Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
-    "assets": [],
+    "objective": "Explore whether adding a faint rim to a distorted line pattern changes how a fresh model describes it: as a transparent object or as a distortion in the pattern.",
+    "actions": [
+      {
+        "id": "v2-20261220141445010-950975-a1",
+        "action": "generate",
+        "objective": "Explore whether adding a faint rim to a distorted line pattern changes how a fresh model describes it: as a transparent object or as a distortion in the pattern.",
+        "reason": "A side-by-side study fits within one image. I can check whether the two patterns actually match before using the image to compare descriptions.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:14:53.344Z",
+        "request": {
+          "prompt": "Create a precise minimalist optical print on warm white paper, in a wide horizontal format. Place two square panels of equal size side by side with a generous blank gutter. In each panel, use the exact same evenly spaced thin navy horizontal lines. At the center of each panel, distort those lines in exactly the same way: within a circular region, bend and bunch them smoothly as if seen through a shallow clear lens. Keep the line count, curvature, spacing, color, and placement identical across the two panels. In the left panel, add no outline around the distortion. In the right panel, add only a faint, thin, continuous gray circle around the distorted region. No highlights, shadows, labels, text, or other differences between the panels."
+        },
+        "result": {
+          "status": "generated",
+          "asset": {
+            "id": "image-v2-20261220141445010-950975",
+            "title": "Generated V2 image",
+            "path": "v2/images/v2-20261220141445010-950975.png",
+            "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
+            "created_by": "v2-20261220141445010-950975-a1",
+            "image_model": "gpt-image-2.5-sunburst"
+          }
+        },
+        "completed_at": "2026-12-20T14:15:08.482Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExByQfr7O5wkPPFuuJCN7OcVEjBKA",
+        "prompt_tokens": 9867,
+        "completion_tokens": 319,
+        "total_tokens": 10186
+      }
+    ],
+    "assets": [
+      {
+        "id": "image-v2-20261220141445010-950975",
+        "title": "Generated V2 image",
+        "path": "v2/images/v2-20261220141445010-950975.png",
+        "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
+        "created_by": "v2-20261220141445010-950975-a1",
+        "image_model": "gpt-image-2.5-sunburst"
+      }
+    ],
     "resources": {
-      "decisions": 0,
+      "decisions": 1,
       "consults": 0,
       "searches": 0,
-      "images": 0
+      "images": 1
     },
     "core_model": "gpt-6.2-sol",
     "advisory_models": [
@@ -1527,7 +1568,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:14:40.132Z",
+  "updated_at": "2026-12-20T14:15:08.509Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
