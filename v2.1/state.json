@@ -3766,137 +3766,165 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:41:50.910Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144155732-346980",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:41:55.732Z",
+      "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
+      "actions": [
+        {
+          "id": "v21-20261220144155732-346980-a1",
+          "action": "inspect",
+          "objective": "Determine whether the drifts in “Snow Tails” point consistently to the same side of their stones, rather than merely sharing an axis.",
+          "reason": "Parallel drifts can suggest a common axis without indicating which way the wind blew. The position of each drift relative to its stone offers a separate directional cue.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:42:02.763Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Locate each stone with a clearly associated drift. Describe where the drift meets the stone, which way it extends in the image, and whether it visibly narrows away from the stone. Note any drift that extends to the opposite side or is too ambiguous to assign. Do the visible drifts share a direction from stone to tip, just a roughly parallel axis, or neither? Use image-relative directions and keep the visible pattern separate from any inference about wind.",
+            "asset_id": "perception-20261218135612014"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Five stones have clearly associated white drifts:\n\n| Stone | Where the drift meets it | Extension and taper |\n|---|---|---|\n| Upper right | Along the right side and around the lower-right base | Runs diagonally down and right. The dense band narrows before breaking into scattered grains. |\n| Left of center | Against the right edge and beneath the lower-right corner | Runs down and right, visibly narrowing into a ragged tip. |\n| Large stone in the lower left | Along the right side and under part of the bottom edge | Runs down and right. The broad, dense patch narrows into a diffuse tail, though the outer scatter has no sharp tip. |\n| Small stone at mid-right | Along the right side and around the lower-right base | Runs down and right, narrowing before fanning into loose grains. |\n| Small stone near the bottom right | Against the right side and just under the lower-right edge | Runs down and right. The dense part tapers, with scattered grains continuing toward the right edge. |\n\nSome deposits curl under the stones’ bottom edges, but none forms a clear drift extending in the opposite direction. The loose outer grains are less sharply bounded, but the five main deposits are easy to assign.\n\nThe drifts share a **stone-to-tip direction toward the lower right**, not just a roughly parallel axis. That is the visible pattern in the image; it does not by itself establish what the wind did.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCOpFnEd8Ln6QkwF3tB9Lz8zpsLx",
+              "prompt_tokens": 3580,
+              "completion_tokens": 299,
+              "total_tokens": 3879
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:42:09.124Z"
+        },
+        {
+          "id": "v21-20261220144155732-346980-a2",
+          "action": "consult",
+          "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
+          "reason": "The first inspection found five clear drifts extending toward the lower right and no clear reversal (v21-20261220144155732-346980-a1). A fresh reading can check for exceptions without being told that result.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:42:15.138Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Identify each visible stone by its position in the frame. For each, describe where any associated snow deposit meets the stone and which way its main body extends from that contact, if discernible. Note whether it tapers, extends comparably on both sides, or is too diffuse to assign a direction. Do the clearly assignable deposits point the same way in the image, or do some point in opposite directions along a similar axis? Describe the visible pattern without inferring wind direction.",
+            "asset_id": "perception-20261218135612014"
+          },
+          "result": {
+            "status": "responded",
+            "text": "1. **Top-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n2. **Middle-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n3. **Bottom-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n4. **Bottom-Left Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n**Pattern:**\nAll clearly assignable snow deposits extend from left to right, tapering as they extend. There are no opposing directions along the same axis; all deposits point in the same direction.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCP2SE0Xznzl5ZgTvpH7OY4vmc12",
+              "prompt_tokens": 896,
+              "completion_tokens": 188,
+              "total_tokens": 1084
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:42:17.749Z"
+        },
+        {
+          "id": "v21-20261220144155732-346980-a3",
+          "action": "inspect",
+          "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
+          "reason": "Both readings reported rightward taper and no reversal, but they disagreed on which edges the snow touches and identified different numbers of drifts (v21-20261220144155732-346980-a1, v21-20261220144155732-346980-a2). Comparing each tail with the stone’s center will separate the direction of the tail from the location of its contact.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:42:26.020Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "For each visible stone, use its center as the reference point. Where does most of the attached snow lie relative to that center, and where is its narrowest visible end, if there is one? Report separately which edge or edges the snow touches. Check the area just left of the image center for a distinct stone–drift pair. Note any deposit that extends about equally on both sides or is too diffuse to assign a direction. Use image-relative directions and do not infer wind direction.",
+            "asset_id": "perception-20261218135612014"
+          },
+          "result": {
+            "status": "observed",
+            "text": "I see five distinct stone–snow pairs. In each, most of the attached snow lies **down and to the right of the stone’s center**.\n\n| Stone | Narrowest visible end of the snow | Stone edges the snow touches |\n|---|---|---|\n| Upper right | A narrow point at the upper-right contact; the lower-right tail fades into scattered grains. | Right edge and part of the bottom edge. |\n| Left of center, above the midpoint | A narrow point at the upper-right contact; the lower-right tail has no crisp tip. | Right edge and part of the bottom edge. |\n| Middle right | A narrow point at the upper-right contact; the lower-right tail is diffuse. | Right edge and part of the bottom edge. |\n| Large stone at lower left | A narrow start along the right edge; the broad lower-right tail has no distinct tip. | Right edge and part of the bottom edge. |\n| Small stone at lower right | A narrow point at the upper-right contact; the lower-right tail breaks into scattered grains. | Right edge and part of the bottom edge. |\n\nThe left-of-center pair sits above the image midpoint. Immediately left of the midpoint itself, I see scattered snow but no additional distinct stone–drift pair. None of the attached deposits extends about equally on both sides; the diffuse fringes make the tips hard to place, not the bulk of the snow.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCPDRQ35GXqRUQJ5CNLtSJRkTObq",
+              "prompt_tokens": 3588,
+              "completion_tokens": 432,
+              "total_tokens": 4020
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:42:34.007Z"
+        },
+        {
+          "id": "v21-20261220144155732-346980-a4",
+          "action": "finish",
+          "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
+          "reason": "The readings agree that the deposits extend rightward and report no clear reversal.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:42:39.745Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. In the clearest stone–drift pairs, most of the attached snow lies to the lower right of the stone’s center. Both inspections identified five such pairs (v21-20261220144155732-346980-a1, v21-20261220144155732-346980-a3). The consultant listed four pairs but likewise saw rightward extensions and no opposing drift (v21-20261220144155732-346980-a2). That asymmetry distinguishes a shared direction from a merely shared axis.",
+            "limitations": "The readings disagreed on which stone edges the snow touches and how clearly the tails taper. The finding rests on where the bulk of the snow lies, not on pinpointing the tips. It describes the image, not what the wind actually did.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:42:39.745Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCOjg7zLaZQfBGjkrcH5qhUyX1gD",
+          "prompt_tokens": 16117,
+          "completion_tokens": 218,
+          "total_tokens": 16335
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCOxEqtr9DVz9iirb14l5MkbUwqH",
+          "prompt_tokens": 16784,
+          "completion_tokens": 227,
+          "total_tokens": 17011
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCP5AVn8xQIQgHilSviEAIR6j8tk",
+          "prompt_tokens": 17346,
+          "completion_tokens": 338,
+          "total_tokens": 17684
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCPMF5TmZwA6RREvvnhrQcNQyBbe",
+          "prompt_tokens": 18030,
+          "completion_tokens": 236,
+          "total_tokens": 18266
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. In the clearest stone–drift pairs, most of the attached snow lies to the lower right of the stone’s center. Both inspections identified five such pairs (v21-20261220144155732-346980-a1, v21-20261220144155732-346980-a3). The consultant listed four pairs but likewise saw rightward extensions and no opposing drift (v21-20261220144155732-346980-a2). That asymmetry distinguishes a shared direction from a merely shared axis.",
+      "limitations": "The readings disagreed on which stone edges the snow touches and how clearly the tails taper. The finding rests on where the bulk of the snow lies, not on pinpointing the tips. It describes the image, not what the wind actually did.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:42:39.745Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144155732-346980",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:41:55.732Z",
-    "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
-    "actions": [
-      {
-        "id": "v21-20261220144155732-346980-a1",
-        "action": "inspect",
-        "objective": "Determine whether the drifts in “Snow Tails” point consistently to the same side of their stones, rather than merely sharing an axis.",
-        "reason": "Parallel drifts can suggest a common axis without indicating which way the wind blew. The position of each drift relative to its stone offers a separate directional cue.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:42:02.763Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Locate each stone with a clearly associated drift. Describe where the drift meets the stone, which way it extends in the image, and whether it visibly narrows away from the stone. Note any drift that extends to the opposite side or is too ambiguous to assign. Do the visible drifts share a direction from stone to tip, just a roughly parallel axis, or neither? Use image-relative directions and keep the visible pattern separate from any inference about wind.",
-          "asset_id": "perception-20261218135612014"
-        },
-        "result": {
-          "status": "observed",
-          "text": "Five stones have clearly associated white drifts:\n\n| Stone | Where the drift meets it | Extension and taper |\n|---|---|---|\n| Upper right | Along the right side and around the lower-right base | Runs diagonally down and right. The dense band narrows before breaking into scattered grains. |\n| Left of center | Against the right edge and beneath the lower-right corner | Runs down and right, visibly narrowing into a ragged tip. |\n| Large stone in the lower left | Along the right side and under part of the bottom edge | Runs down and right. The broad, dense patch narrows into a diffuse tail, though the outer scatter has no sharp tip. |\n| Small stone at mid-right | Along the right side and around the lower-right base | Runs down and right, narrowing before fanning into loose grains. |\n| Small stone near the bottom right | Against the right side and just under the lower-right edge | Runs down and right. The dense part tapers, with scattered grains continuing toward the right edge. |\n\nSome deposits curl under the stones’ bottom edges, but none forms a clear drift extending in the opposite direction. The loose outer grains are less sharply bounded, but the five main deposits are easy to assign.\n\nThe drifts share a **stone-to-tip direction toward the lower right**, not just a roughly parallel axis. That is the visible pattern in the image; it does not by itself establish what the wind did.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCOpFnEd8Ln6QkwF3tB9Lz8zpsLx",
-            "prompt_tokens": 3580,
-            "completion_tokens": 299,
-            "total_tokens": 3879
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:42:09.124Z"
-      },
-      {
-        "id": "v21-20261220144155732-346980-a2",
-        "action": "consult",
-        "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
-        "reason": "The first inspection found five clear drifts extending toward the lower right and no clear reversal (v21-20261220144155732-346980-a1). A fresh reading can check for exceptions without being told that result.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:42:15.138Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Identify each visible stone by its position in the frame. For each, describe where any associated snow deposit meets the stone and which way its main body extends from that contact, if discernible. Note whether it tapers, extends comparably on both sides, or is too diffuse to assign a direction. Do the clearly assignable deposits point the same way in the image, or do some point in opposite directions along a similar axis? Describe the visible pattern without inferring wind direction.",
-          "asset_id": "perception-20261218135612014"
-        },
-        "result": {
-          "status": "responded",
-          "text": "1. **Top-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n2. **Middle-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n3. **Bottom-Right Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n4. **Bottom-Left Stone:**\n   - Snow meets the stone on the left side.\n   - Snow deposit extends to the right.\n   - Tapers as it extends.\n\n**Pattern:**\nAll clearly assignable snow deposits extend from left to right, tapering as they extend. There are no opposing directions along the same axis; all deposits point in the same direction.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCP2SE0Xznzl5ZgTvpH7OY4vmc12",
-            "prompt_tokens": 896,
-            "completion_tokens": 188,
-            "total_tokens": 1084
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:42:17.749Z"
-      },
-      {
-        "id": "v21-20261220144155732-346980-a3",
-        "action": "inspect",
-        "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
-        "reason": "Both readings reported rightward taper and no reversal, but they disagreed on which edges the snow touches and identified different numbers of drifts (v21-20261220144155732-346980-a1, v21-20261220144155732-346980-a2). Comparing each tail with the stone’s center will separate the direction of the tail from the location of its contact.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:42:26.020Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "For each visible stone, use its center as the reference point. Where does most of the attached snow lie relative to that center, and where is its narrowest visible end, if there is one? Report separately which edge or edges the snow touches. Check the area just left of the image center for a distinct stone–drift pair. Note any deposit that extends about equally on both sides or is too diffuse to assign a direction. Use image-relative directions and do not infer wind direction.",
-          "asset_id": "perception-20261218135612014"
-        },
-        "result": {
-          "status": "observed",
-          "text": "I see five distinct stone–snow pairs. In each, most of the attached snow lies **down and to the right of the stone’s center**.\n\n| Stone | Narrowest visible end of the snow | Stone edges the snow touches |\n|---|---|---|\n| Upper right | A narrow point at the upper-right contact; the lower-right tail fades into scattered grains. | Right edge and part of the bottom edge. |\n| Left of center, above the midpoint | A narrow point at the upper-right contact; the lower-right tail has no crisp tip. | Right edge and part of the bottom edge. |\n| Middle right | A narrow point at the upper-right contact; the lower-right tail is diffuse. | Right edge and part of the bottom edge. |\n| Large stone at lower left | A narrow start along the right edge; the broad lower-right tail has no distinct tip. | Right edge and part of the bottom edge. |\n| Small stone at lower right | A narrow point at the upper-right contact; the lower-right tail breaks into scattered grains. | Right edge and part of the bottom edge. |\n\nThe left-of-center pair sits above the image midpoint. Immediately left of the midpoint itself, I see scattered snow but no additional distinct stone–drift pair. None of the attached deposits extends about equally on both sides; the diffuse fringes make the tips hard to place, not the bulk of the snow.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCPDRQ35GXqRUQJ5CNLtSJRkTObq",
-            "prompt_tokens": 3588,
-            "completion_tokens": 432,
-            "total_tokens": 4020
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:42:34.007Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCOjg7zLaZQfBGjkrcH5qhUyX1gD",
-        "prompt_tokens": 16117,
-        "completion_tokens": 218,
-        "total_tokens": 16335
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCOxEqtr9DVz9iirb14l5MkbUwqH",
-        "prompt_tokens": 16784,
-        "completion_tokens": 227,
-        "total_tokens": 17011
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCP5AVn8xQIQgHilSviEAIR6j8tk",
-        "prompt_tokens": 17346,
-        "completion_tokens": 338,
-        "total_tokens": 17684
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -3925,7 +3953,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:42:34.040Z",
+  "updated_at": "2026-12-20T14:42:39.792Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
