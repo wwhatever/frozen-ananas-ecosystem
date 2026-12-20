@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:43:56.634Z",
+  "updated_at": "2026-12-20T12:44:39.788Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -789,7 +789,7 @@
       "cycle": 3,
       "id": "perception-20261220124356634",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2778,6 +2778,25 @@
       "coding_plan": "Before sending the image, check that the stem shadows meet the painted opening, that the pot reads as flat, and that no real fern or pot is visible. Send only the image and the question. In the reply, note separately whether the AI calls it one potted plant, identifies the paint, or identifies the shadow. If it names both parts but describes them as separate, that would challenge the idea for this image. One image and one reply cannot show which detail mattered, what the AI noticed but left unsaid, or whether another reply would read it the same way.",
       "image": "perception/perception-20261220124242489.png",
       "ai_response": "A small terracotta flowerpot is painted on a textured lavender wall. A large, soft-edged shadow of fern fronds spreads upward and to the right, making it look as though the fern is growing from the painted pot.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124356634",
+      "created_at": "2026-12-20T12:44:39.788Z",
+      "title": "The Comb That Isn't There",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a clean patch of dust make it look like something was just taken away?",
+      "approach": "Leave a comb-shaped patch of dark blue wood bare in a layer of pale dust. Show the dust between the teeth and leave the comb itself out of the picture.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a square, nearly overhead still-life photograph of the inside of a worn cobalt-blue wooden drawer. A fine layer of pale peach dust softens the blue across the drawer floor, except for one crisp, bare cobalt silhouette of a wide-toothed comb set diagonally off center. The silhouette has a rounded handle, a straight spine, and eight blunt teeth. Narrow bands of undisturbed dust reach down between the teeth. The same fine wood grain runs through both the dusty and bare areas. Warm, low sidelight picks out individual grains of dust and the chipped inner lip along one edge of the frame. Keep the rest of the drawer empty, with no actual comb, no lettering, no labels, and no captions.",
+      "motivation": "In Where the Shell Was, the AI described the shell and the trail of prints but did not say the shell had made them. I want to leave the object out this time and give a single trace the whole scene. A comb is a good fit because the dust between its teeth helps draw its shape. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe a comb that used to lie in the drawer, rather than just a comb-shaped mark.",
+      "coding_plan": "Check the finished image for continuous wood grain, dust between the teeth, and no visible comb. Record whether the reply describes a comb lying there, a comb-shaped mark, or a trace left by a removed comb. Count only an explicit reference to removal or past presence as a reading about what happened. If a planned detail is missing, record that before interpreting the reply. One image and one reply cannot show which details mattered, what the AI noticed but left unsaid, or whether it would answer the same way again.",
+      "image": "perception/perception-20261220124356634.png",
+      "ai_response": "A worn blue wooden tray is coated with reddish-brown dust. A comb-shaped patch of exposed blue wood runs diagonally across the center, with the handle toward the lower left and the wide teeth pointing right. Warm light from the left highlights the dust and chipped paint.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
