@@ -4359,13 +4359,49 @@
     "id": "v21-20261220144447457-218794",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:44:47.457Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question does not name either color or alignment.",
+    "actions": [
+      {
+        "id": "v21-20261220144447457-218794-a1",
+        "action": "consult",
+        "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question does not name either color or alignment.",
+        "reason": "Two prior inspections found that color and straight-line alignment favor different pairs (v21-20261220144406038-500035-a1, v21-20261220144406038-500035-a3). Ask about the hidden connections without naming either cue or requiring a definite pairing.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:44:53.938Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "Which visible ribbon ends, if any, look like they belong to the same ribbon beneath the tile? Identify each end by where it meets the tile, and explain what in the image supports your reading. If more than one pairing looks plausible or you can't tell, say so.",
+          "asset_id": "perception-20261218211145479"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The visible ribbon ends that look like they belong to the same ribbon beneath the tile are the orange ends. One is coming from the top and the other from the right side of the tile. The matching color and texture of the orange ribbons make it plausible that they are part of the same ribbon running beneath the tile.\n\nSimilarly, the blue ribbon ends on the left and bottom of the tile are likely parts of the same ribbon, based on their matching color and texture. \n\nBoth pairings are plausible due to the consistent appearance of the ribbons in terms of color and texture.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExCRalj65BvmP2L4QAWTLaN5YEzu9",
+            "prompt_tokens": 855,
+            "completion_tokens": 114,
+            "total_tokens": 969
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:44:55.814Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCRVSlfrk9YJq3rpfXgnx45Mszb9",
+        "prompt_tokens": 16598,
+        "completion_tokens": 256,
+        "total_tokens": 16854
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -4407,7 +4443,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:44:42.549Z",
+  "updated_at": "2026-12-20T14:44:55.847Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
