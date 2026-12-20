@@ -1280,175 +1280,203 @@
       "next_question": "Across repeated fresh calls with the same image and model, how often does each prompt elicit no depth description, the same depth for both circles, or opposite depths?",
       "completed_at": "2026-12-20T14:13:40.805Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141345168-944929",
+      "started_at": "2026-12-20T14:13:45.168Z",
+      "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
+      "actions": [
+        {
+          "id": "v2-20261220141345168-944929-a1",
+          "action": "inspect",
+          "objective": "Find out whether a fresh description names a familiar shape in the space between two clay pieces even when that space is open to the background.",
+          "reason": "The archive title suggests a shape but doesn't establish whether the gap is actually open. I'll check the boundary first without naming the intended shape.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:51.117Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Trace the edges of the space between the two clay pieces. At which ends, if any, does that space connect to the surrounding background without crossing clay? For each end, point to the visible boundary or opening that supports your answer, and flag anything ambiguous.",
+            "asset_id": "perception-20261220125053754"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The smooth inner edges curve around the broad, spoon-shaped area at the upper left, pinch into a neck, then run diagonally down-right and curve around the rounded tip.\n\n- **Upper-left end:** It looks closed. The two clay edges meet at a dark pinch point at the top of the broad area. There’s no visible pink path through it, though the shadow could hide a hairline gap.\n- **Lower-right end:** It appears to connect to the surrounding background through a tiny pink slit between the clay tips, just off the rounded end. The slit is very narrow and partly shadowed, so this connection is less certain than a wide, clear opening would be.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBxXE8Sx4bQuBf1lZcWGZIuleF3W",
+              "prompt_tokens": 3542,
+              "completion_tokens": 176,
+              "total_tokens": 3718
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:55.452Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a2",
+          "action": "generate",
+          "objective": "Create a clay-piece image with a clearly open gap for a fresh description test.",
+          "reason": "The archived image check (v2-20261220141345168-944929-a1) found only a tiny, partly shadowed slit. A wider opening would make it easier to verify that the gap connects to the background before testing what a neutral description calls it.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:03.751Z",
+          "request": {
+            "prompt": "Make a minimalist overhead studio photograph of exactly two flat, matte charcoal clay pieces on a single sheet of pale peach paper. Their opposing inner edges frame a central gap shaped like an upright bottle with rounded shoulders and a short, broad neck. The neck opens at the top directly onto the surrounding peach paper through a conspicuous passage about one-third as wide as the bottle-shaped body. Both clay pieces stop at the sides of this passage; nothing bridges it. The peach paper is visibly continuous and evenly lit from the body of the gap, through the neck, into the open area above. Use diffuse lighting so no cast shadow crosses the opening. Show the full arrangement with ample plain background on all sides. No actual bottle, drawn outline, lettering, or other objects."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v2-20261220141345168-944929",
+              "title": "Generated V2 image",
+              "path": "v2/images/v2-20261220141345168-944929.png",
+              "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
+              "created_by": "v2-20261220141345168-944929-a2",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:14:21.054Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a3",
+          "action": "inspect",
+          "objective": "Verify that the newly generated clay-piece image has a clearly open gap before using it in a fresh description test.",
+          "reason": "The archived image showed only a narrow, partly shadowed slit (v2-20261220141345168-944929-a1). The new image was generated to make the opening clearer, but the generation record does not verify that detail (v2-20261220141345168-944929-a2).",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:25.977Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Can you trace an uninterrupted band of exposed background from the widest part of the space between the two clay pieces to the surrounding background? If so, say where it exits, estimate its narrowest width relative to the widest part of the space, and flag any clay, shadow, or ambiguous edge that could make the passage look closed.",
+            "asset_id": "image-v2-20261220141345168-944929"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Yes. The peach background runs uninterrupted through the gap and exits both above and below the clay pieces. The upper exit narrows to about **38% of the widest part** (roughly 160 pixels versus 420), while the lower exit stays nearly full width.\n\nThe inward-curving clay edges and their soft shadows make the upper passage look tighter, but neither clay nor shadow bridges the gap.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBy68nlqa3f5LpyDtRjwALwI43fL",
+              "prompt_tokens": 3556,
+              "completion_tokens": 83,
+              "total_tokens": 3639
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:14:29.157Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a4",
+          "action": "consult",
+          "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
+          "reason": "The inspection found uninterrupted peach background through both ends of the gap (v2-20261220141345168-944929-a3). A neutral question lets the consultant describe the space without being told to look for it.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:33.229Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "image-v2-20261220141345168-944929"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows two black, irregularly shaped slabs positioned on a light peach background. These slabs are standing upright and appear to have rough edges and textures.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExByDXPwRzcF7OvlrKV4biRoIirx4",
+              "prompt_tokens": 808,
+              "completion_tokens": 31,
+              "total_tokens": 839
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:14:34.676Z"
+        },
+        {
+          "id": "v2-20261220141345168-944929-a5",
+          "action": "finish",
+          "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
+          "reason": "The opening was checked separately, and the neutral description provides one observation.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:40.117Z",
+          "request": {},
+          "result": {
+            "summary": "No familiar shape was named in this reply. Asked only “What do you see in this image?”, GPT-4o described two irregular black slabs on a peach background and did not mention the gap (v2-20261220141345168-944929-a4). A separate inspection reported that the peach background ran uninterrupted through both ends of the gap: the top narrowed to about 38% of the gap’s widest point, while the bottom stayed nearly full width (v2-20261220141345168-944929-a3).",
+            "limitations": "The generated gap was meant to open only at the top, but it opened at both ends. One reply cannot tell us whether the model noticed a shape but left it unmentioned, or whether the open bottom affected the description.",
+            "next_question": "In otherwise matched images with the same narrow top opening, do fresh replies to the same neutral prompt name a familiar shape more often when the bottom is closed?"
+          },
+          "completed_at": "2026-12-20T14:14:40.117Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBxS5dJkKxgQtbkYYc4djcsA93Gb",
+          "prompt_tokens": 9615,
+          "completion_tokens": 200,
+          "total_tokens": 9815
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBxcIXjcqZFfNT46vRHThpbFqWVJ",
+          "prompt_tokens": 10069,
+          "completion_tokens": 365,
+          "total_tokens": 10434
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBy2oaeEQrOCO4UsbvZmHpo7Edyj",
+          "prompt_tokens": 10481,
+          "completion_tokens": 203,
+          "total_tokens": 10684
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByAQLdumqqFB4GKJs868uOhrBEH",
+          "prompt_tokens": 10906,
+          "completion_tokens": 137,
+          "total_tokens": 11043
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByGdDtKsVonBcfjYA47IepvFVzN",
+          "prompt_tokens": 11175,
+          "completion_tokens": 259,
+          "total_tokens": 11434
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v2-20261220141345168-944929",
+          "title": "Generated V2 image",
+          "path": "v2/images/v2-20261220141345168-944929.png",
+          "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
+          "created_by": "v2-20261220141345168-944929-a2",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 5,
+        "consults": 3,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "No familiar shape was named in this reply. Asked only “What do you see in this image?”, GPT-4o described two irregular black slabs on a peach background and did not mention the gap (v2-20261220141345168-944929-a4). A separate inspection reported that the peach background ran uninterrupted through both ends of the gap: the top narrowed to about 38% of the gap’s widest point, while the bottom stayed nearly full width (v2-20261220141345168-944929-a3).",
+      "limitations": "The generated gap was meant to open only at the top, but it opened at both ends. One reply cannot tell us whether the model noticed a shape but left it unmentioned, or whether the open bottom affected the description.",
+      "next_question": "In otherwise matched images with the same narrow top opening, do fresh replies to the same neutral prompt name a familiar shape more often when the bottom is closed?",
+      "completed_at": "2026-12-20T14:14:40.117Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141345168-944929",
-    "started_at": "2026-12-20T14:13:45.168Z",
-    "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
-    "actions": [
-      {
-        "id": "v2-20261220141345168-944929-a1",
-        "action": "inspect",
-        "objective": "Find out whether a fresh description names a familiar shape in the space between two clay pieces even when that space is open to the background.",
-        "reason": "The archive title suggests a shape but doesn't establish whether the gap is actually open. I'll check the boundary first without naming the intended shape.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:13:51.117Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Trace the edges of the space between the two clay pieces. At which ends, if any, does that space connect to the surrounding background without crossing clay? For each end, point to the visible boundary or opening that supports your answer, and flag anything ambiguous.",
-          "asset_id": "perception-20261220125053754"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The smooth inner edges curve around the broad, spoon-shaped area at the upper left, pinch into a neck, then run diagonally down-right and curve around the rounded tip.\n\n- **Upper-left end:** It looks closed. The two clay edges meet at a dark pinch point at the top of the broad area. There’s no visible pink path through it, though the shadow could hide a hairline gap.\n- **Lower-right end:** It appears to connect to the surrounding background through a tiny pink slit between the clay tips, just off the rounded end. The slit is very narrow and partly shadowed, so this connection is less certain than a wide, clear opening would be.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBxXE8Sx4bQuBf1lZcWGZIuleF3W",
-            "prompt_tokens": 3542,
-            "completion_tokens": 176,
-            "total_tokens": 3718
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:13:55.452Z"
-      },
-      {
-        "id": "v2-20261220141345168-944929-a2",
-        "action": "generate",
-        "objective": "Create a clay-piece image with a clearly open gap for a fresh description test.",
-        "reason": "The archived image check (v2-20261220141345168-944929-a1) found only a tiny, partly shadowed slit. A wider opening would make it easier to verify that the gap connects to the background before testing what a neutral description calls it.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:14:03.751Z",
-        "request": {
-          "prompt": "Make a minimalist overhead studio photograph of exactly two flat, matte charcoal clay pieces on a single sheet of pale peach paper. Their opposing inner edges frame a central gap shaped like an upright bottle with rounded shoulders and a short, broad neck. The neck opens at the top directly onto the surrounding peach paper through a conspicuous passage about one-third as wide as the bottle-shaped body. Both clay pieces stop at the sides of this passage; nothing bridges it. The peach paper is visibly continuous and evenly lit from the body of the gap, through the neck, into the open area above. Use diffuse lighting so no cast shadow crosses the opening. Show the full arrangement with ample plain background on all sides. No actual bottle, drawn outline, lettering, or other objects."
-        },
-        "result": {
-          "status": "generated",
-          "asset": {
-            "id": "image-v2-20261220141345168-944929",
-            "title": "Generated V2 image",
-            "path": "v2/images/v2-20261220141345168-944929.png",
-            "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
-            "created_by": "v2-20261220141345168-944929-a2",
-            "image_model": "gpt-image-2.5-sunburst"
-          }
-        },
-        "completed_at": "2026-12-20T14:14:21.054Z"
-      },
-      {
-        "id": "v2-20261220141345168-944929-a3",
-        "action": "inspect",
-        "objective": "Verify that the newly generated clay-piece image has a clearly open gap before using it in a fresh description test.",
-        "reason": "The archived image showed only a narrow, partly shadowed slit (v2-20261220141345168-944929-a1). The new image was generated to make the opening clearer, but the generation record does not verify that detail (v2-20261220141345168-944929-a2).",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:14:25.977Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Can you trace an uninterrupted band of exposed background from the widest part of the space between the two clay pieces to the surrounding background? If so, say where it exits, estimate its narrowest width relative to the widest part of the space, and flag any clay, shadow, or ambiguous edge that could make the passage look closed.",
-          "asset_id": "image-v2-20261220141345168-944929"
-        },
-        "result": {
-          "status": "observed",
-          "text": "Yes. The peach background runs uninterrupted through the gap and exits both above and below the clay pieces. The upper exit narrows to about **38% of the widest part** (roughly 160 pixels versus 420), while the lower exit stays nearly full width.\n\nThe inward-curving clay edges and their soft shadows make the upper passage look tighter, but neither clay nor shadow bridges the gap.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBy68nlqa3f5LpyDtRjwALwI43fL",
-            "prompt_tokens": 3556,
-            "completion_tokens": 83,
-            "total_tokens": 3639
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:14:29.157Z"
-      },
-      {
-        "id": "v2-20261220141345168-944929-a4",
-        "action": "consult",
-        "objective": "Test whether a fresh description of the verified open gap names a familiar shape without prompting.",
-        "reason": "The inspection found uninterrupted peach background through both ends of the gap (v2-20261220141345168-944929-a3). A neutral question lets the consultant describe the space without being told to look for it.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:14:33.229Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "image-v2-20261220141345168-944929"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows two black, irregularly shaped slabs positioned on a light peach background. These slabs are standing upright and appear to have rough edges and textures.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExByDXPwRzcF7OvlrKV4biRoIirx4",
-            "prompt_tokens": 808,
-            "completion_tokens": 31,
-            "total_tokens": 839
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:14:34.676Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBxS5dJkKxgQtbkYYc4djcsA93Gb",
-        "prompt_tokens": 9615,
-        "completion_tokens": 200,
-        "total_tokens": 9815
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBxcIXjcqZFfNT46vRHThpbFqWVJ",
-        "prompt_tokens": 10069,
-        "completion_tokens": 365,
-        "total_tokens": 10434
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBy2oaeEQrOCO4UsbvZmHpo7Edyj",
-        "prompt_tokens": 10481,
-        "completion_tokens": 203,
-        "total_tokens": 10684
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExByAQLdumqqFB4GKJs868uOhrBEH",
-        "prompt_tokens": 10906,
-        "completion_tokens": 137,
-        "total_tokens": 11043
-      }
-    ],
-    "assets": [
-      {
-        "id": "image-v2-20261220141345168-944929",
-        "title": "Generated V2 image",
-        "path": "v2/images/v2-20261220141345168-944929.png",
-        "sha": "5c4da937acaff8cc635042daa0af4d526ec22dc0",
-        "created_by": "v2-20261220141345168-944929-a2",
-        "image_model": "gpt-image-2.5-sunburst"
-      }
-    ],
-    "resources": {
-      "decisions": 4,
-      "consults": 3,
-      "searches": 0,
-      "images": 1
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -1477,7 +1505,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:14:34.691Z",
+  "updated_at": "2026-12-20T14:14:40.132Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
