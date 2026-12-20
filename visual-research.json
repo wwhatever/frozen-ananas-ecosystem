@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:51:33.643Z",
+  "updated_at": "2026-12-20T12:51:43.449Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2095,7 +2095,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:51:33.643Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6089,6 +6089,32 @@
       "relevance": "The reply places the cord beneath the paper but does not explicitly say whether all three glimpses belong to one cord. The study helps clarify why those are separate observations.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:50:36.842Z"
+    },
+    {
+      "id": "perception-20261220125053754-W2080778775",
+      "experiment_id": "perception-20261220125053754",
+      "work_id": "https://openalex.org/W2080778775",
+      "title": "Using Extremal Edge to Decouple Closeness and Shape in Figure-Ground Perception",
+      "year": 2014,
+      "url": "https://doi.org/10.1167/14.10.253",
+      "observation": "In divided displays, observers were less likely to choose the side marked by an extremal edge when asked which side had a shape than when asked which side appeared closer. Shape and apparent nearness did not always go together.",
+      "limitations": "The meeting abstract describes controlled two-region displays and separate judgments of shape and depth, not spontaneous descriptions of a clay composition.",
+      "relevance": "This supports distinguishing two features of the description: the pink region has a recognizable spoon outline, but it is described as exposed tabletop rather than as a solid spoon.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:51:43.449Z"
+    },
+    {
+      "id": "perception-20261220125053754-W2050216538",
+      "experiment_id": "perception-20261220125053754",
+      "work_id": "https://openalex.org/W2050216538",
+      "title": "Neural Coding of Border-Ownership in Natural Scenes",
+      "year": 2012,
+      "url": "https://doi.org/10.1167/12.9.121",
+      "observation": "In macaque recordings with natural-scene images, a subset of V1 and V2 neurons responded differently depending on which side of a contour contained the object. The abstract reports that wider image context accounted for most of that response difference.",
+      "limitations": "The meeting abstract reports neural responses to occlusion contours, not object naming or the interpretation of spoon-shaped openings.",
+      "relevance": "It gives a reason to consider the whole composition, not just the bowl-and-handle outline: the matching pink tabletop and surrounding clay are part of what visually distinguishes an opening from a pink object.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:51:43.449Z"
     }
   ],
   "findings": [
@@ -10495,6 +10521,17 @@
       ],
       "reason": "",
       "at": "2026-12-20T12:50:47.626Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:51:33.643Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220125053754",
+      "query": "\"figure-ground perception\" (\"shape of a hole\" OR \"border ownership\")",
+      "reason": "The response named the spoon shape while describing it as exposed tabletop, not a solid object. Research on how viewers recognize the shapes of holes could inspire a new composition: break the clay rim at the handle tip so the spoon-shaped space opens onto the surrounding tabletop.",
+      "accepted": 2,
+      "at": "2026-12-20T12:51:43.449Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
