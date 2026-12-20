@@ -1040,102 +1040,130 @@
       "next_question": "Across fresh calls to the same model, how often is opposite depth described with a neutral prompt versus a prompt that asks about depth without naming a bulge or a hollow?",
       "completed_at": "2026-12-20T14:12:52.931Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141256741-215380",
+      "started_at": "2026-12-20T14:12:56.741Z",
+      "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+      "actions": [
+        {
+          "id": "v2-20261220141256741-215380-a1",
+          "action": "consult",
+          "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+          "reason": "Two neutral replies in v2-20261220141157798-580032-a2 and v2-20261220141157798-580032-a3 described a rounded distortion without naming a transparent object. Keeping the image and model fixed lets me check what a material question brings out.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:02.594Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? Does any part of the image suggest a particular material? If so, what visible detail suggests it? If not, say so.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a pattern of diagonal lines with a wavy or distorted area in the center, creating an optical illusion. The lines are consistent and evenly spaced except for the distortions. There are no explicit suggestions of a particular material in the image; it appears to be a digital drawing or graphic design.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBwlEQyIVTYSA8idWbhIBsjc6yzN",
+              "prompt_tokens": 834,
+              "completion_tokens": 61,
+              "total_tokens": 895
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:04.339Z"
+        },
+        {
+          "id": "v2-20261220141256741-215380-a2",
+          "action": "consult",
+          "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+          "reason": "The first material-focused reply explicitly said no particular material was suggested and described the image as a digital graphic (v2-20261220141256741-215380-a1). Repeating the exact prompt in a fresh call checks whether that response recurs before comparing it with the two earlier neutral replies.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:09.020Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? Does any part of the image suggest a particular material? If so, what visible detail suggests it? If not, say so.",
+            "asset_id": "perception-20261218090359471"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image features a series of diagonal blue lines on a light background, creating a pattern that is disrupted by a wavy distortion in the center. This distortion gives a three-dimensional appearance to that part of the image, somewhat resembling a ripple or a wave effect. \n\nThe overall pattern does not specifically suggest a particular material, as it appears more like a digital or abstract design rather than something depicting a physical material with texture. The lines and the optical illusion effect suggest a graphic or artistic style rather than an indication of a specific substance.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBwrZz0QcTWoQJLorTkhGhT30lgD",
+              "prompt_tokens": 834,
+              "completion_tokens": 106,
+              "total_tokens": 940
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:13:10.790Z"
+        },
+        {
+          "id": "v2-20261220141256741-215380-a3",
+          "action": "finish",
+          "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
+          "reason": "Two material-focused replies can be compared with two earlier neutral replies on the same image.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:13:16.690Z",
+          "request": {},
+          "result": {
+            "summary": "Asking about material elicited an explicit answer about material, but neither reply named glass or another transparent object. The two neutral replies described a sphere-like distortion (v2-20261220141157798-580032-a2, v2-20261220141157798-580032-a3). Both material-focused replies said the image did not suggest a particular material and described it as a digital or abstract graphic. One called the distortion an optical illusion; the other still described a three-dimensional, ripple-like effect (v2-20261220141256741-215380-a1, v2-20261220141256741-215380-a2).",
+            "limitations": "Two replies per prompt on one image do not establish a reliable wording effect. The follow-up explicitly invited the model to say if no material was suggested, so those denials show what it reported when asked, not whether it perceived the image differently.",
+            "next_question": "Across more fresh calls on the same image, does the material question change how often GPT-4o describes the distortion as a distinct object rather than as an effect in the pattern?"
+          },
+          "completed_at": "2026-12-20T14:13:16.690Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwgrKNPZC4x9Tz8SKk3SBdokSdr",
+          "prompt_tokens": 9118,
+          "completion_tokens": 231,
+          "total_tokens": 9349
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwoJsinVV41aH8rlKArNeQQN1lr",
+          "prompt_tokens": 9501,
+          "completion_tokens": 177,
+          "total_tokens": 9678
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBwut0iRb2kXYqoUTmddaPIk6BAh",
+          "prompt_tokens": 9910,
+          "completion_tokens": 304,
+          "total_tokens": 10214
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Asking about material elicited an explicit answer about material, but neither reply named glass or another transparent object. The two neutral replies described a sphere-like distortion (v2-20261220141157798-580032-a2, v2-20261220141157798-580032-a3). Both material-focused replies said the image did not suggest a particular material and described it as a digital or abstract graphic. One called the distortion an optical illusion; the other still described a three-dimensional, ripple-like effect (v2-20261220141256741-215380-a1, v2-20261220141256741-215380-a2).",
+      "limitations": "Two replies per prompt on one image do not establish a reliable wording effect. The follow-up explicitly invited the model to say if no material was suggested, so those denials show what it reported when asked, not whether it perceived the image differently.",
+      "next_question": "Across more fresh calls on the same image, does the material question change how often GPT-4o describes the distortion as a distinct object rather than as an effect in the pattern?",
+      "completed_at": "2026-12-20T14:13:16.690Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141256741-215380",
-    "started_at": "2026-12-20T14:12:56.741Z",
-    "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
-    "actions": [
-      {
-        "id": "v2-20261220141256741-215380-a1",
-        "action": "consult",
-        "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
-        "reason": "Two neutral replies in v2-20261220141157798-580032-a2 and v2-20261220141157798-580032-a3 described a rounded distortion without naming a transparent object. Keeping the image and model fixed lets me check what a material question brings out.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:13:02.594Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image? Does any part of the image suggest a particular material? If so, what visible detail suggests it? If not, say so.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a pattern of diagonal lines with a wavy or distorted area in the center, creating an optical illusion. The lines are consistent and evenly spaced except for the distortions. There are no explicit suggestions of a particular material in the image; it appears to be a digital drawing or graphic design.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBwlEQyIVTYSA8idWbhIBsjc6yzN",
-            "prompt_tokens": 834,
-            "completion_tokens": 61,
-            "total_tokens": 895
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:13:04.339Z"
-      },
-      {
-        "id": "v2-20261220141256741-215380-a2",
-        "action": "consult",
-        "objective": "Test whether asking about material, without naming glass or transparency, changes how GPT-4o describes the archived distorted-line image.",
-        "reason": "The first material-focused reply explicitly said no particular material was suggested and described the image as a digital graphic (v2-20261220141256741-215380-a1). Repeating the exact prompt in a fresh call checks whether that response recurs before comparing it with the two earlier neutral replies.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:13:09.020Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image? Does any part of the image suggest a particular material? If so, what visible detail suggests it? If not, say so.",
-          "asset_id": "perception-20261218090359471"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image features a series of diagonal blue lines on a light background, creating a pattern that is disrupted by a wavy distortion in the center. This distortion gives a three-dimensional appearance to that part of the image, somewhat resembling a ripple or a wave effect. \n\nThe overall pattern does not specifically suggest a particular material, as it appears more like a digital or abstract design rather than something depicting a physical material with texture. The lines and the optical illusion effect suggest a graphic or artistic style rather than an indication of a specific substance.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBwrZz0QcTWoQJLorTkhGhT30lgD",
-            "prompt_tokens": 834,
-            "completion_tokens": 106,
-            "total_tokens": 940
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:13:10.790Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBwgrKNPZC4x9Tz8SKk3SBdokSdr",
-        "prompt_tokens": 9118,
-        "completion_tokens": 231,
-        "total_tokens": 9349
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBwoJsinVV41aH8rlKArNeQQN1lr",
-        "prompt_tokens": 9501,
-        "completion_tokens": 177,
-        "total_tokens": 9678
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -1164,7 +1192,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:13:10.805Z",
+  "updated_at": "2026-12-20T14:13:16.728Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
