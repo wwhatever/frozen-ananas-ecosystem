@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:41:27.341Z",
+  "updated_at": "2026-12-20T12:42:09.925Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -775,7 +775,7 @@
       "cycle": 1,
       "id": "perception-20261220124127341",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2726,6 +2726,25 @@
       "coding_plan": "Before sending the image, check that it shows one solid shell, five distinct impressions, and a gradual turn in the prints themselves, not just a curved layout. Record separately whether the reply names the prints, links them to the shell, and mentions a change in angle or a turning motion. A curved trail alone does not count as a turn. If the image misses the planned details, note that before interpreting the reply. One image and one reply cannot show what caused the description, what went unspoken, or whether it would recur.",
       "image": "perception/perception-20261218212159514.png",
       "ai_response": "A cream-colored scallop shell rests on dark, wet sand at the lower right. Five fan-shaped shell impressions trail diagonally toward the upper left, with warm golden light highlighting their ridges and the texture of the sand.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124127341",
+      "created_at": "2026-12-20T12:42:09.925Z",
+      "title": "At the Lip",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a bead sitting still look like it’s about to fall?",
+      "approach": "Rest a red glass bead at the low end of a sloping brass strip. Put a shallow blue dish below, leaving enough empty space to show that the bead hasn’t dropped.",
+      "question": "What do you see in this image?",
+      "image_prompt": "A spare, sculptural studio still life in portrait format, viewed from the side and slightly above. A narrow strip of brushed brass with its long edges curled shallowly upward projects from a chalky lilac plaster block in the upper left, sloping gently down to a blunt open end near the center. One translucent vermilion glass bead rests at that end, visibly touching the brass, with a sliver of its round outline extending past the lip. The open center of a shallow, broad cobalt ceramic dish sits directly below the lip, with a clear gap of warm gray air between them. Keep the broad blue oval in the lower third and give the little red bead room to stand out. Use soft side light to pick out the bead’s contact with the brass, the fine scratches on the strip, and the uneven glaze on the dish. No motion blur, drawn paths, arrows, captions, or lettering.",
+      "motivation": "In Where the Shell Was, the AI described a trail of prints but didn’t mention turning. The record doesn’t confirm that the prints changed angle as planned. Rather than make a clearer trail, I want to look ahead instead of back: nothing has moved yet, but the dish gives the bead somewhere to go. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe the bead as about to roll or drop into the dish, even while describing it as resting on the brass.",
+      "coding_plan": "Check that the finished image shows the slope, the bead touching the lip, and the dish below. Give the independent AI only the image and the neutral question. Record whether it describes positions alone, says the bead is about to move, names the dish as its destination, or describes it as already falling. If the bead looks airborne in the finished image, a reply about falling won’t tell us much about whether a resting bead can suggest motion. One image and one reply can’t show which detail prompted the wording or whether the description would recur. Silence about motion doesn’t mean the AI didn’t notice the possibility.",
+      "image": "perception/perception-20261220124127341.png",
+      "ai_response": "A translucent red marble rests at the curved tip of a brass-colored chute, directly above a shallow, deep-blue ceramic bowl. The chute slopes down from a notch in a rough lavender block on the left, against a plain beige background.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
