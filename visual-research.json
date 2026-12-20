@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:50:26.136Z",
+  "updated_at": "2026-12-20T12:50:36.842Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2077,7 +2077,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:50:26.136Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -6032,6 +6032,45 @@
       "relevance": "The study offers a design analogy for the aligned square edges: they give the eye a line to follow across the ceramic-to-wool transition even as the surface texture changes.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:49:29.520Z"
+    },
+    {
+      "id": "perception-20261220124945883-W2025660462",
+      "experiment_id": "perception-20261220124945883",
+      "work_id": "https://openalex.org/W2025660462",
+      "title": "Probing the amodal completion of asymmetrically occluded angles: A test of interpolation models",
+      "year": 2001,
+      "url": "https://doi.org/10.1167/1.3.461",
+      "observation": "In displays with partly hidden right angles, observers' tangent settings were consistent with a smooth path behind the occluder.",
+      "limitations": "The study estimated hidden paths for two sides of an angle; it did not test whether three glimpses are grouped as one object.",
+      "relevance": "This supports checking the thread's direction where it meets each cut edge, not just whether the three windows line up diagonally.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:50:36.842Z"
+    },
+    {
+      "id": "perception-20261220124945883-W2952047106",
+      "experiment_id": "perception-20261220124945883",
+      "work_id": "https://openalex.org/W2952047106",
+      "title": "The Limiting Case of Amodal Completion: The Phenomenal Salience and the Role of Contrast Polarity",
+      "year": 2019,
+      "url": "https://doi.org/10.3390/brainsci9060149",
+      "observation": "In the study's specially designed displays, contrast polarity—whether a region was lighter or darker than its surround—outweighed good continuation, T-junctions, and regularity.",
+      "limitations": "The result comes from deliberately constructed limiting cases; it does not establish which cue dominates in this still life.",
+      "relevance": "When checking the finished image, it is useful to note whether the thread stays lighter or darker than the stone in the same way across all three windows, rather than judging curve alignment alone.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:50:36.842Z"
+    },
+    {
+      "id": "perception-20261220124945883-W2057650891",
+      "experiment_id": "perception-20261220124945883",
+      "work_id": "https://openalex.org/W2057650891",
+      "title": "Factors influencing perceived occlusion between amodally completable objects",
+      "year": 2008,
+      "url": "https://doi.org/10.1167/8.6.823",
+      "observation": "In displays of interrupted rectangles, larger gaps made the interruption look more like an occluding surface. Reversing contrast polarity across a gap generally weakened that impression.",
+      "limitations": "The comparisons measured whether a gap looked like an occluder, not whether the interrupted pieces looked like one object.",
+      "relevance": "The reply places the cord beneath the paper but does not explicitly say whether all three glimpses belong to one cord. The study helps clarify why those are separate observations.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:50:36.842Z"
     }
   ],
   "findings": [
@@ -10394,6 +10433,17 @@
       "source_ids": [],
       "reason": "",
       "at": "2026-12-20T12:49:40.178Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:50:26.136Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124945883",
+      "query": "\"amodal completion\" (\"contour relatability\" OR \"good continuation\") (occlusion OR \"T-junctions\")",
+      "reason": "Research on amodal completion addresses when visible fragments appear to belong to one object behind an occluder. The description calls each glimpse a section of orange cord without explicitly linking all three. A follow-up composition could keep the window layout and paper shadows fixed while rotating the middle segment to disrupt the implied curve.",
+      "accepted": 3,
+      "at": "2026-12-20T12:50:36.842Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
