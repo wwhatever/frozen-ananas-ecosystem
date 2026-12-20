@@ -1666,6 +1666,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:15:54.556Z"
+      },
+      {
+        "id": "v2-20261220141541915-133655-a2",
+        "action": "consult",
+        "objective": "Find out whether the archived clay image gives a visible basis for saying which mark came first, and whether fresh descriptions mention that order.",
+        "reason": "The inspection found that fern details stop at the groove while the groove continues through the crossing (v2-20261220141541915-133655-a1). A neutral prompt tests whether a fresh description mentions a sequence without being asked about one.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:15:59.029Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image?",
+          "asset_id": "perception-20261218071433093"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows an impression of a fern leaf on a flat surface of reddish-brown clay. A section of the clay has been smoothed out in a straight line, revealing a different texture compared to the detailed pattern of the fern. The overall look is artistic, capturing the intricate design of the fern leaves pressed into the clay.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExBzbrvrX3gNLsf6dKzS4ym7hjL7U",
+            "prompt_tokens": 808,
+            "completion_tokens": 66,
+            "total_tokens": 874
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:16:00.831Z"
       }
     ],
     "decision_calls": [
@@ -1675,12 +1702,19 @@
         "prompt_tokens": 10109,
         "completion_tokens": 188,
         "total_tokens": 10297
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBzYJ6tv62FImms49E3JGdR9kfMI",
+        "prompt_tokens": 10668,
+        "completion_tokens": 141,
+        "total_tokens": 10809
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 1,
-      "consults": 1,
+      "decisions": 2,
+      "consults": 2,
       "searches": 0,
       "images": 0
     },
@@ -1722,7 +1756,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:15:54.577Z",
+  "updated_at": "2026-12-20T14:16:00.851Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
