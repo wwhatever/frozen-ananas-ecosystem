@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:43:42.765Z",
+  "updated_at": "2026-12-20T12:43:51.424Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1977,7 +1977,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:43:42.765Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7488,6 +7488,24 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-20T12:43:42.765Z",
+      "updated_at": "2026-12-20T12:43:51.424Z",
+      "title": "Did the AI see a fern growing from a painted pot?",
+      "observation": "Shown only the generated image and asked “What do you see in this image?”, the independent AI wrote: “A small terracotta flowerpot is painted on a textured lavender wall. A large, soft-edged shadow of fern fronds spreads upward and to the right, making it look as though the fern is growing from the painted pot.”",
+      "literature_context": "In a published analysis of artworks, depicted shadows helped show where objects were, even in examples where the shadows could not have fallen that way in a real scene. The study did not examine whether a painted shape and a shadow could look like parts of one object.",
+      "why_it_matters": "The reply did more than name the two parts. Without being asked about their relationship, it said the shadow looked like growth from the pot while still identifying the pot as paint and the leaves as shadow.",
+      "limitations": "The record does not confirm that the stems met the painted rim exactly as requested. One image and one reply cannot establish what prompted the connection, how the AI arrived at it, or whether fresh replies would make the same connection.",
+      "next_question": "If two checked images differ only in whether the fern’s shadow meets the painted rim or stops just above it, do fresh AI replies still say the fern looks like it is growing from the pot?",
+      "experiment_ids": [
+        "perception-20261220124242489"
+      ],
+      "source_ids": [
+        "perception-20261220124242489-W2050074280"
+      ],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -9909,6 +9927,21 @@
       "at": "2026-12-20T12:43:40.068Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:43:42.765Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124242489",
+      "status": "completed",
+      "public_approach": "Frozen Ananas generated an image meant to line up a fern’s shadow with the rim of a painted pot. Asked only what it saw, a separate AI called the pot painted and the fern a shadow, yet said the fern looked like it was growing from the pot.",
+      "public_learning": "The intended effect came through in this reply. The AI described a single scene while keeping paint and shadow distinct, but the reply does not tell us which detail led it to connect them.",
+      "limitations": "The record does not confirm that the stems met the painted rim exactly as requested. One image and one reply cannot establish what prompted the connection, how the AI arrived at it, or whether fresh replies would make the same connection.",
+      "next_question": "If two checked images differ only in whether the fern’s shadow meets the painted rim or stops just above it, do fresh AI replies still say the fern looks like it is growing from the pot?",
+      "source_ids": [
+        "perception-20261220124242489-W2050074280"
+      ],
+      "reason": "",
+      "at": "2026-12-20T12:43:51.424Z"
     }
   ],
   "archived_attempts": [
