@@ -4042,137 +4042,165 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:43:14.529Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144319141-036746",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:43:19.141Z",
+      "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
+      "actions": [
+        {
+          "id": "v21-20261220144319141-036746-a1",
+          "action": "inspect",
+          "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
+          "reason": "A thread crossing the gap is not necessarily attached to both sides. Where each thread meets the cloth is the clearest place to check what supports the mending interpretation.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:43:27.083Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Choose two or three of the clearest threads near the split and locate each one. Trace each thread from one side to the other. At each end, does it visibly enter the cloth, disappear under an edge, rest on the surface, or become too faint to follow? Separately, do any stripes resume across the split at matching positions and angles? Distinguish visible connections from inferred ones.",
+            "asset_id": "perception-20261218071808817"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The clearest threads are the orange stitches. Counting the five stitches from upper left to lower right:\n\n| Thread | From the navy side (lower left) | Across the split and into the cream side (upper right) |\n|---|---|---|\n| **First**, beside the upper-left opening | The orange thread disappears into a small dimple in the navy cloth. | It runs visibly over the frayed edges and disappears into a puckered spot in the cream cloth. |\n| **Third**, the middle stitch | The thread disappears into a shadowed crease in the navy cloth. The exact entry point is less clear here. | The orange span is continuous over the split, then disappears into a distinct dimple in the cream cloth. |\n| **Fifth**, just before the split opens wide at lower right | The thread runs down-left from the split and disappears into a dark dimple in the navy cloth. | Traced back up-right, it visibly crosses the frayed edges and ends in a small pucker in the cream cloth. |\n\nThe orange spans are visible connections. The dimples make the ends look like they enter the fabric rather than lie loose on top, but the thread’s path beneath the surface isn’t visible.\n\n**Stripes:** The navy and cream bands run at roughly the same diagonal angle as the split. Along the stitched section, cream borders the split on the upper-right side and navy on the lower-left. No stripe boundary visibly resumes across the opening at a matching position and angle. The overall pattern is consistent on both sides, but any continuation across the missing cloth is inferred.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCQCJHW4ZtIJqJVSrhsS1meHu24z",
+              "prompt_tokens": 3570,
+              "completion_tokens": 329,
+              "total_tokens": 3899
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:43:34.294Z"
+        },
+        {
+          "id": "v21-20261220144319141-036746-a2",
+          "action": "consult",
+          "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
+          "reason": "The first inspection reported apparent entry points on both sides for several threads, though one was less clear (v21-20261220144319141-036746-a1). A fresh reading can check those endpoints without being told what the first inspection saw.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:43:40.351Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Trace the clearest threads that cross the split. Locate each by its position along the split, and describe what you can see where it meets the cloth on each side. Which, if any, appear anchored on both sides, and which only visibly cross the gap? Flag endpoints you cannot resolve, and distinguish visible cues from any inferred path beneath the fabric.",
+            "asset_id": "perception-20261218071808817"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a fabric with blue and white stripes, split in the center, stitched together with red thread. Here's the breakdown:\n\n1. **First Thread (Topmost)**\n   - **Left Side:** The thread enters the fabric at the edge of a white stripe.\n   - **Right Side:** Anchored on the blue stripe.\n   - **Anchored on both sides.**\n\n2. **Second Thread**\n   - **Left Side:** Enters at the border of a blue and white stripe.\n   - **Right Side:** Emerges on the blue stripe.\n   - **Anchored on both sides.**\n\n3. **Third Thread**\n   - **Left Side:** Appears at the center of a blue stripe.\n   - **Right Side:** Comes out on the white stripe.\n   - **Anchored on both sides.**\n\n4. **Fourth Thread (Bottommost)**\n   - **Left Side:** Penetrates the fabric on the blue stripe close to the boundary with a white stripe.\n   - **Right Side:** Secured on the edge of a white stripe.\n   - **Anchored on both sides.**\n\nEach thread is visible at both entry and exit points, indicating they are all anchored on both sides without any endpoints unresolved. There are no visually inferred paths beneath the fabric; all threads clearly cross the gap.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCQPsdyQBnX3UwnT5mR4buX1ZqKk",
+              "prompt_tokens": 871,
+              "completion_tokens": 271,
+              "total_tokens": 1142
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:43:42.981Z"
+        },
+        {
+          "id": "v21-20261220144319141-036746-a3",
+          "action": "inspect",
+          "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
+          "reason": "Both readings saw apparent anchoring, but they disagreed on the stitch count and how clearly the endpoints could be seen (v21-20261220144319141-036746-a1, v21-20261220144319141-036746-a2). Two crossings identified by location rather than number can provide a more direct check.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:43:49.439Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Examine the thread crossing nearest each end of the stitched section. Locate each crossing in the frame. At each of its two cloth contacts, describe the last visible bit of thread and the fabric immediately around it. Does the thread end visibly on the surface, disappear at a dimple or fold, or become too faint to follow? Report the cue at each contact before judging whether the thread appears anchored on both sides.",
+            "asset_id": "perception-20261218071808817"
+          },
+          "result": {
+            "status": "observed",
+            "text": "- **Upper-left crossing** (about 30% from the left and one-third down, just below the upper opening): On the **cream side**, the rounded orange thread disappears into a small dimple, with the weave pinched toward it. On the **navy side**, the last orange fibers narrow and darken against a shallow crease in the raised cloth. The exact entry point is less distinct there, but there’s no clear loose tip lying on the surface. The crossing appears anchored on both sides.\n- **Lower-right crossing** (about 64% from the left and 63% down, just above the lower opening): On the **cream side**, the orange thread disappears into a tight pucker just back from the frayed edge. On the **navy side**, the last visible orange bit tapers into the shadow of a fold beside the tear; it’s hard to follow all the way into the weave, but no free end is visible. This crossing also appears anchored on both sides, though the navy-side contact is less clear.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCQYe5yr8u8aRNrfKWZ2WQZBYRSD",
+              "prompt_tokens": 3573,
+              "completion_tokens": 216,
+              "total_tokens": 3789
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:43:54.404Z"
+        },
+        {
+          "id": "v21-20261220144319141-036746-a4",
+          "action": "finish",
+          "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
+          "reason": "The close-up readings identified cues at both cloth contacts, though the navy-side contacts were less distinct.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:44:00.874Z",
+          "request": {},
+          "result": {
+            "summary": "Yes, the clearest threads look anchored to both sides, not simply laid across the split. Near the upper-left and lower-right ends of the stitched section, each thread visibly spans the gap, then disappears into a dimple or pucker on the cream side and into a crease or fold shadow on the navy side. Neither crossing shows a clear loose tip (v21-20261220144319141-036746-a1, v21-20261220144319141-036746-a3).",
+            "limitations": "The navy-side entry points are harder to resolve, and the thread paths beneath the weave are not visible. The consultant also saw anchoring on both sides but counted four stitches rather than the first inspection’s five, so the finding applies to the two crossings checked by location, not necessarily to every stitch (v21-20261220144319141-036746-a1, v21-20261220144319141-036746-a2, v21-20261220144319141-036746-a3).",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:44:00.875Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCQ5WSXAj6YRQdwI6hbro2jYIfnR",
+          "prompt_tokens": 16316,
+          "completion_tokens": 244,
+          "total_tokens": 16560
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCQKZp40K7bpzN4RPVvB0Myl0HM6",
+          "prompt_tokens": 17000,
+          "completion_tokens": 207,
+          "total_tokens": 17207
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCQT5Xs8wXTm7vQDz7ncfCleFKYL",
+          "prompt_tokens": 17634,
+          "completion_tokens": 255,
+          "total_tokens": 17889
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCQeC6nDtnDrFjh5JqQxrvEWoCNW",
+          "prompt_tokens": 18205,
+          "completion_tokens": 292,
+          "total_tokens": 18497
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes, the clearest threads look anchored to both sides, not simply laid across the split. Near the upper-left and lower-right ends of the stitched section, each thread visibly spans the gap, then disappears into a dimple or pucker on the cream side and into a crease or fold shadow on the navy side. Neither crossing shows a clear loose tip (v21-20261220144319141-036746-a1, v21-20261220144319141-036746-a3).",
+      "limitations": "The navy-side entry points are harder to resolve, and the thread paths beneath the weave are not visible. The consultant also saw anchoring on both sides but counted four stitches rather than the first inspection’s five, so the finding applies to the two crossings checked by location, not necessarily to every stitch (v21-20261220144319141-036746-a1, v21-20261220144319141-036746-a2, v21-20261220144319141-036746-a3).",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:44:00.875Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144319141-036746",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:43:19.141Z",
-    "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
-    "actions": [
-      {
-        "id": "v21-20261220144319141-036746-a1",
-        "action": "inspect",
-        "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
-        "reason": "A thread crossing the gap is not necessarily attached to both sides. Where each thread meets the cloth is the clearest place to check what supports the mending interpretation.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:43:27.083Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Choose two or three of the clearest threads near the split and locate each one. Trace each thread from one side to the other. At each end, does it visibly enter the cloth, disappear under an edge, rest on the surface, or become too faint to follow? Separately, do any stripes resume across the split at matching positions and angles? Distinguish visible connections from inferred ones.",
-          "asset_id": "perception-20261218071808817"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The clearest threads are the orange stitches. Counting the five stitches from upper left to lower right:\n\n| Thread | From the navy side (lower left) | Across the split and into the cream side (upper right) |\n|---|---|---|\n| **First**, beside the upper-left opening | The orange thread disappears into a small dimple in the navy cloth. | It runs visibly over the frayed edges and disappears into a puckered spot in the cream cloth. |\n| **Third**, the middle stitch | The thread disappears into a shadowed crease in the navy cloth. The exact entry point is less clear here. | The orange span is continuous over the split, then disappears into a distinct dimple in the cream cloth. |\n| **Fifth**, just before the split opens wide at lower right | The thread runs down-left from the split and disappears into a dark dimple in the navy cloth. | Traced back up-right, it visibly crosses the frayed edges and ends in a small pucker in the cream cloth. |\n\nThe orange spans are visible connections. The dimples make the ends look like they enter the fabric rather than lie loose on top, but the thread’s path beneath the surface isn’t visible.\n\n**Stripes:** The navy and cream bands run at roughly the same diagonal angle as the split. Along the stitched section, cream borders the split on the upper-right side and navy on the lower-left. No stripe boundary visibly resumes across the opening at a matching position and angle. The overall pattern is consistent on both sides, but any continuation across the missing cloth is inferred.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCQCJHW4ZtIJqJVSrhsS1meHu24z",
-            "prompt_tokens": 3570,
-            "completion_tokens": 329,
-            "total_tokens": 3899
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:43:34.294Z"
-      },
-      {
-        "id": "v21-20261220144319141-036746-a2",
-        "action": "consult",
-        "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
-        "reason": "The first inspection reported apparent entry points on both sides for several threads, though one was less clear (v21-20261220144319141-036746-a1). A fresh reading can check those endpoints without being told what the first inspection saw.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:43:40.351Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Trace the clearest threads that cross the split. Locate each by its position along the split, and describe what you can see where it meets the cloth on each side. Which, if any, appear anchored on both sides, and which only visibly cross the gap? Flag endpoints you cannot resolve, and distinguish visible cues from any inferred path beneath the fabric.",
-          "asset_id": "perception-20261218071808817"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a fabric with blue and white stripes, split in the center, stitched together with red thread. Here's the breakdown:\n\n1. **First Thread (Topmost)**\n   - **Left Side:** The thread enters the fabric at the edge of a white stripe.\n   - **Right Side:** Anchored on the blue stripe.\n   - **Anchored on both sides.**\n\n2. **Second Thread**\n   - **Left Side:** Enters at the border of a blue and white stripe.\n   - **Right Side:** Emerges on the blue stripe.\n   - **Anchored on both sides.**\n\n3. **Third Thread**\n   - **Left Side:** Appears at the center of a blue stripe.\n   - **Right Side:** Comes out on the white stripe.\n   - **Anchored on both sides.**\n\n4. **Fourth Thread (Bottommost)**\n   - **Left Side:** Penetrates the fabric on the blue stripe close to the boundary with a white stripe.\n   - **Right Side:** Secured on the edge of a white stripe.\n   - **Anchored on both sides.**\n\nEach thread is visible at both entry and exit points, indicating they are all anchored on both sides without any endpoints unresolved. There are no visually inferred paths beneath the fabric; all threads clearly cross the gap.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCQPsdyQBnX3UwnT5mR4buX1ZqKk",
-            "prompt_tokens": 871,
-            "completion_tokens": 271,
-            "total_tokens": 1142
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:43:42.981Z"
-      },
-      {
-        "id": "v21-20261220144319141-036746-a3",
-        "action": "inspect",
-        "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
-        "reason": "Both readings saw apparent anchoring, but they disagreed on the stitch count and how clearly the endpoints could be seen (v21-20261220144319141-036746-a1, v21-20261220144319141-036746-a2). Two crossings identified by location rather than number can provide a more direct check.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:43:49.439Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Examine the thread crossing nearest each end of the stitched section. Locate each crossing in the frame. At each of its two cloth contacts, describe the last visible bit of thread and the fabric immediately around it. Does the thread end visibly on the surface, disappear at a dimple or fold, or become too faint to follow? Report the cue at each contact before judging whether the thread appears anchored on both sides.",
-          "asset_id": "perception-20261218071808817"
-        },
-        "result": {
-          "status": "observed",
-          "text": "- **Upper-left crossing** (about 30% from the left and one-third down, just below the upper opening): On the **cream side**, the rounded orange thread disappears into a small dimple, with the weave pinched toward it. On the **navy side**, the last orange fibers narrow and darken against a shallow crease in the raised cloth. The exact entry point is less distinct there, but there’s no clear loose tip lying on the surface. The crossing appears anchored on both sides.\n- **Lower-right crossing** (about 64% from the left and 63% down, just above the lower opening): On the **cream side**, the orange thread disappears into a tight pucker just back from the frayed edge. On the **navy side**, the last visible orange bit tapers into the shadow of a fold beside the tear; it’s hard to follow all the way into the weave, but no free end is visible. This crossing also appears anchored on both sides, though the navy-side contact is less clear.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCQYe5yr8u8aRNrfKWZ2WQZBYRSD",
-            "prompt_tokens": 3573,
-            "completion_tokens": 216,
-            "total_tokens": 3789
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:43:54.404Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCQ5WSXAj6YRQdwI6hbro2jYIfnR",
-        "prompt_tokens": 16316,
-        "completion_tokens": 244,
-        "total_tokens": 16560
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCQKZp40K7bpzN4RPVvB0Myl0HM6",
-        "prompt_tokens": 17000,
-        "completion_tokens": 207,
-        "total_tokens": 17207
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCQT5Xs8wXTm7vQDz7ncfCleFKYL",
-        "prompt_tokens": 17634,
-        "completion_tokens": 255,
-        "total_tokens": 17889
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -4201,7 +4229,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:43:54.431Z",
+  "updated_at": "2026-12-20T14:44:00.923Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
