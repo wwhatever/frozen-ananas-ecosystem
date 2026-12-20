@@ -305,13 +305,49 @@
   "active": {
     "id": "v2-20261220140945788-665007",
     "started_at": "2026-12-20T14:09:45.788Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+    "actions": [
+      {
+        "id": "v2-20261220140945788-665007-a1",
+        "action": "inspect",
+        "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+        "reason": "The archive title suggests a mismatch, but that is not evidence that the image shows one. A fresh inspection can check which features are actually comparable before asking for an interpretation.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:09:52.076Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Inventory the visible marks on the tool face and in the wax separately. Which marks can you confidently pair after allowing for rotation and mirror reversal, which visibly differ, and which are too unclear to compare? Give locations for any claimed mismatch.",
+          "asset_id": "perception-20261217201911556"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Tool face (left):** One raised crescent, open to the right as pictured, and three raised round dots: one at the upper right, one farther right around mid-height, and one lower down near the crescent’s lower tip. A smooth circular rim surrounds the design.\n\n**Wax (right):** One recessed crescent, also open to the right as pictured, and three round dimples in the same broad arrangement: upper right, far right around mid-height, and lower down near the crescent’s lower tip. A circular impression boundary separates the design from the irregular outer wax lip.\n\n**Confident pairings:** The raised crescent pairs with the recessed crescent. By position in the pictured layouts, the upper, far-right, and lower dots pair with the corresponding dimples. The raised-to-recessed change is expected; there’s no clear extra or missing design mark.\n\n**Visible differences and limits:** The outer wax lip has a pronounced fold at the upper right, around 1–2 o’clock, with no counterpart on the tool’s smooth rim. Within the design, the lower wax crescent tip sits farther right relative to its upper tip than on the tool *in this view*, but the viewing angles make it unclear whether that’s a true shape mismatch. Fine scratches, speckling, and exact dot spacing are too unclear to match reliably.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBtgVymfoo9LbqDyCY31wOzcRp0z",
+            "prompt_tokens": 3537,
+            "completion_tokens": 399,
+            "total_tokens": 3936
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:10:00.376Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBtbw9H8UyuKYshwc8HtHh3OqA6J",
+        "prompt_tokens": 7800,
+        "completion_tokens": 221,
+        "total_tokens": 8021
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -353,7 +389,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:09:42.185Z",
+  "updated_at": "2026-12-20T14:10:00.393Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
