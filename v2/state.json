@@ -85,6 +85,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T13:59:57.044Z"
+      },
+      {
+        "id": "v2-20261220135941979-547613-a3",
+        "action": "consult",
+        "objective": "Test whether asking what might happen next changes how the same model describes the archived bead scene.",
+        "reason": "The neutral reply (v2-20261220135941979-547613-a2) located the bead above the bowl without predicting motion. Keep the model, image, and opening question fixed, and add a follow-up that does not suggest a fall.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:00:01.019Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "What do you see in this image? What might happen next?",
+          "asset_id": "perception-20261220124127341"
+        },
+        "result": {
+          "status": "responded",
+          "text": "A translucent red marble is perched at the curved end of a brass-colored chute that sticks out of a rough lavender block. A shallow blue ceramic bowl sits directly below. The marble looks like it might roll over the lip, drop into the bowl with a clink, and rattle around before settling.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBk9VN6S10YGFvtWiCiuRmypzdIZ",
+            "prompt_tokens": 3503,
+            "completion_tokens": 63,
+            "total_tokens": 3566
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:00:04.337Z"
       }
     ],
     "decision_calls": [
@@ -101,12 +128,19 @@
         "prompt_tokens": 7749,
         "completion_tokens": 137,
         "total_tokens": 7886
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBk67NYjAuXjhsev8tWWGVQ9KUFf",
+        "prompt_tokens": 8056,
+        "completion_tokens": 142,
+        "total_tokens": 8198
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 2,
-      "consults": 2,
+      "decisions": 3,
+      "consults": 3,
       "searches": 0,
       "images": 0
     },
@@ -148,5 +182,5 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T13:59:57.093Z"
+  "updated_at": "2026-12-20T14:00:04.402Z"
 }
