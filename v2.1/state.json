@@ -3828,6 +3828,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:42:17.749Z"
+      },
+      {
+        "id": "v21-20261220144155732-346980-a3",
+        "action": "inspect",
+        "objective": "Check whether the drifts in “Snow Tails” extend consistently to the same side of their stones, rather than merely sharing an axis.",
+        "reason": "Both readings reported rightward taper and no reversal, but they disagreed on which edges the snow touches and identified different numbers of drifts (v21-20261220144155732-346980-a1, v21-20261220144155732-346980-a2). Comparing each tail with the stone’s center will separate the direction of the tail from the location of its contact.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:42:26.020Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "For each visible stone, use its center as the reference point. Where does most of the attached snow lie relative to that center, and where is its narrowest visible end, if there is one? Report separately which edge or edges the snow touches. Check the area just left of the image center for a distinct stone–drift pair. Note any deposit that extends about equally on both sides or is too diffuse to assign a direction. Use image-relative directions and do not infer wind direction.",
+          "asset_id": "perception-20261218135612014"
+        },
+        "result": {
+          "status": "observed",
+          "text": "I see five distinct stone–snow pairs. In each, most of the attached snow lies **down and to the right of the stone’s center**.\n\n| Stone | Narrowest visible end of the snow | Stone edges the snow touches |\n|---|---|---|\n| Upper right | A narrow point at the upper-right contact; the lower-right tail fades into scattered grains. | Right edge and part of the bottom edge. |\n| Left of center, above the midpoint | A narrow point at the upper-right contact; the lower-right tail has no crisp tip. | Right edge and part of the bottom edge. |\n| Middle right | A narrow point at the upper-right contact; the lower-right tail is diffuse. | Right edge and part of the bottom edge. |\n| Large stone at lower left | A narrow start along the right edge; the broad lower-right tail has no distinct tip. | Right edge and part of the bottom edge. |\n| Small stone at lower right | A narrow point at the upper-right contact; the lower-right tail breaks into scattered grains. | Right edge and part of the bottom edge. |\n\nThe left-of-center pair sits above the image midpoint. Immediately left of the midpoint itself, I see scattered snow but no additional distinct stone–drift pair. None of the attached deposits extends about equally on both sides; the diffuse fringes make the tips hard to place, not the bulk of the snow.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCPDRQ35GXqRUQJ5CNLtSJRkTObq",
+            "prompt_tokens": 3588,
+            "completion_tokens": 432,
+            "total_tokens": 4020
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:42:34.007Z"
       }
     ],
     "decision_calls": [
@@ -3844,12 +3871,19 @@
         "prompt_tokens": 16784,
         "completion_tokens": 227,
         "total_tokens": 17011
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCP5AVn8xQIQgHilSviEAIR6j8tk",
+        "prompt_tokens": 17346,
+        "completion_tokens": 338,
+        "total_tokens": 17684
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 2,
-      "consults": 2,
+      "decisions": 3,
+      "consults": 3,
       "searches": 0,
       "images": 0
     },
@@ -3891,7 +3925,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:42:17.772Z",
+  "updated_at": "2026-12-20T14:42:34.040Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
