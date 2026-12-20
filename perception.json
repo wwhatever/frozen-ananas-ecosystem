@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:42:42.489Z",
+  "updated_at": "2026-12-20T12:43:25.994Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -782,7 +782,7 @@
       "cycle": 2,
       "id": "perception-20261220124242489",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2752,6 +2752,25 @@
       "coding_plan": "Check that the finished image shows the slope, the bead touching the lip, and the dish below. Give the independent AI only the image and the neutral question. Record whether it describes positions alone, says the bead is about to move, names the dish as its destination, or describes it as already falling. If the bead looks airborne in the finished image, a reply about falling won’t tell us much about whether a resting bead can suggest motion. One image and one reply can’t show which detail prompted the wording or whether the description would recur. Silence about motion doesn’t mean the AI didn’t notice the possibility.",
       "image": "perception/perception-20261220124127341.png",
       "ai_response": "A translucent red marble rests at the curved tip of a brass-colored chute, directly above a shallow, deep-blue ceramic bowl. The chute slopes down from a notch in a rough lavender block on the left, against a plain beige background.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124242489",
+      "created_at": "2026-12-20T12:43:25.994Z",
+      "title": "A Fern with No Roots",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can a painted pot and a real shadow look like one potted plant?",
+      "approach": "Paint a small orange pot on a pale wall. Cast the shadow of a fern from outside the frame so its stems meet the painted rim and its leaves spread across the bare wall.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Create a vertical, straight-on photograph of a spare wall installation. A small burnt-orange flowerpot is painted directly onto chalky pale lilac plaster, low and just left of center. The pot is a flat, brushy shape with a thin dark oval for its opening; plaster grain shows through the paint. A single directional light casts the shadow of an off-camera fern onto the wall. The slender stem shadows meet the dark opening exactly, with no gap, then fan out into large, finely divided fronds that sweep up and right. The shadow is a muted violet-gray, with crisp edges near the painted opening and slightly softer tips. A faint plaster repair line remains visible through both lit and shaded areas. Give the tiny warm pot and the broad cool fan plenty of blank wall around them. Do not show the fern itself, a real pot, a shelf, or a floor. No captions, lettering, or watermarks.",
+      "motivation": "In The Shadow Has a Hinge, the AI named both the hanging rod and the bend in its shadow. I want to leave the object casting the shadow out of sight and give the shadow something else to belong to: a pot made of paint. I like the contrast between the squat orange pot and the airy fronds. This is a new composition, not a controlled test.",
+      "hypothesis": "I expect the reply to describe a fern growing from a pot, even if it also identifies the fronds as a shadow and the pot as paint.",
+      "coding_plan": "Before sending the image, check that the stem shadows meet the painted opening, that the pot reads as flat, and that no real fern or pot is visible. Send only the image and the question. In the reply, note separately whether the AI calls it one potted plant, identifies the paint, or identifies the shadow. If it names both parts but describes them as separate, that would challenge the idea for this image. One image and one reply cannot show which detail mattered, what the AI noticed but left unsaid, or whether another reply would read it the same way.",
+      "image": "perception/perception-20261220124242489.png",
+      "ai_response": "A small terracotta flowerpot is painted on a textured lavender wall. A large, soft-edged shadow of fern fronds spreads upward and to the right, making it look as though the fern is growing from the painted pot.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
