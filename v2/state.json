@@ -618,13 +618,49 @@
   "active": {
     "id": "v2-20261220141122050-493722",
     "started_at": "2026-12-20T14:11:22.051Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+    "actions": [
+      {
+        "id": "v2-20261220141122050-493722-a1",
+        "action": "inspect",
+        "objective": "Test whether asking how a dust pattern formed changes a fresh model’s description from naming a shape to inferring that an object was removed.",
+        "reason": "The archived comb scene offers a useful distinction: describing a comb-shaped patch is not the same as saying a comb once lay there. First, check what is visibly present before comparing prompts on the same image.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:11:29.672Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Describe the visible surface, the boundary of the exposed area, and any objects resting on it. Does the exposed area look flat or raised? Separate visible details from uncertainty, and do not infer how the pattern formed.",
+          "asset_id": "perception-20261220124356634"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Visible:** A dark blue, scratched surface sits inside a rectangular frame with chipped blue paint. Fine tan dust covers most of the surface. The exposed blue area runs diagonally from lower left to upper right, with a rounded, handle-like end and a row of finger-like projections along one side. Its boundary is distinct overall but slightly uneven and grainy. A few specks remain on the exposed area, and small clumps are scattered in the surrounding dust. No separate comb or other object is visibly resting on the blue area.\n\n**Uncertain:** The exposed area looks flat rather than raised. There’s no obvious raised edge or shadow around it, though the image alone can’t rule out a slight difference in height.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBvHxF1YVPeAHG8RyzUZjlC1avX6",
+            "prompt_tokens": 3533,
+            "completion_tokens": 148,
+            "total_tokens": 3681
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:11:34.184Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBv9I5cbR24yQhnHTkqU6b6XnqnT",
+        "prompt_tokens": 8325,
+        "completion_tokens": 279,
+        "total_tokens": 8604
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -666,7 +702,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:11:18.472Z",
+  "updated_at": "2026-12-20T14:11:34.204Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
