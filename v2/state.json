@@ -2352,136 +2352,164 @@
       "next_question": "If asked only which ends, if any, seem connected beneath the tile, do fresh readings favor matching colors, straight alignment, or neither?",
       "completed_at": "2026-12-20T14:18:40.766Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141844579-294059",
+      "started_at": "2026-12-20T14:18:44.579Z",
+      "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+      "actions": [
+        {
+          "id": "v2-20261220141844579-294059-a1",
+          "action": "consult",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "Two prior readings agreed that color and alignment pair the ribbon ends differently (v2-20261220141817368-177791-a1, v2-20261220141817368-177791-a2). This question asks for a pairing without steering the reader toward either cue.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:49.630Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The ribbon ends that look like they connect beneath the tile are the ones positioned at the top and bottom of the tile (vertical orange ribbon) and the ones on the left and right of the tile (horizontal blue ribbon).\n\nHere's what supports this conclusion:\n\n1. **Alignment and Color**: The orange and blue ribbons match in color and continue directly into one another beneath the tile, indicating a connection.\n\n2. **Symmetry and Positioning**: Both ribbons are symmetrically placed across the tile. The top and bottom orange ribbon ends align vertically, while the left and right blue ribbon ends align horizontally, suggesting an unbroken line beneath the tile.\n\nThese are the plausible pairings due to their alignment and visual continuity.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC2M6fW44NhLS1IrlcG4PNW1yhG2",
+              "prompt_tokens": 843,
+              "completion_tokens": 145,
+              "total_tokens": 988
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:51.975Z"
+        },
+        {
+          "id": "v2-20261220141844579-294059-a2",
+          "action": "consult",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "The first fresh reply chose the straight-across pairings but also described them as matching in color, contrary to the two earlier readings (v2-20261220141844579-294059-a1; v2-20261220141817368-177791-a1; v2-20261220141817368-177791-a2). Repeat the exact question with the same model to see whether that pattern recurs without cueing a correction.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:18:57.337Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a cross made from two orange ribbons and two blue ribbons positioned under a tile. The ribbons are oriented vertically and horizontally.\n\nFrom the visible ends:\n\n1. The top and right ends are orange.\n2. The left and bottom ends are blue.\n\nThe way the ribbons are laid out, it appears that the top orange end connects with the bottom blue end, and the left blue end connects with the right orange end. This is supported by their positions directly opposite each other, implying continuity beneath the tile.\n\nBoth pairings (top-bottom, left-right) are plausible due to the way they are symmetrically arranged around the tile.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC2UuU4Vwv6ytuOZFv4G9JYtCUzE",
+              "prompt_tokens": 843,
+              "completion_tokens": 129,
+              "total_tokens": 972
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:18:59.493Z"
+        },
+        {
+          "id": "v2-20261220141844579-294059-a3",
+          "action": "consult",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "Both replies chose the straight-across pairs, but the first described those pairs as matching in color, while the second explicitly paired different colors (v2-20261220141844579-294059-a1, v2-20261220141844579-294059-a2). A third call with the same wording can check whether the pairing and its stated basis recur.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:04.948Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a tile with an orange and a blue ribbon placed beneath it, forming a cross shape. Here's an analysis of the connections:\n\n1. **Orange Ribbon (Top and Right):** \n   - The top end of the orange ribbon appears to align with the right end, suggesting they might be the same ribbon passing beneath the tile. This is supported by the consistent width and texture of the ribbon in both visible parts.\n\n2. **Blue Ribbon (Left and Bottom):**\n   - Similarly, the left and bottom ends of the blue ribbon appear to connect beneath the tile. The consistency in color and texture helps support this conclusion.\n\nEach ribbon's matching color and texture make it plausible that the top and right orange ribbon ends connect beneath the tile, as well as the left and bottom blue ribbon ends. Both pairings are plausible, given the symmetry and structure of the image.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC2bgVTXEBnhi4sCA3Y6D6xJwR9Y",
+              "prompt_tokens": 843,
+              "completion_tokens": 177,
+              "total_tokens": 1020
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:19:07.321Z"
+        },
+        {
+          "id": "v2-20261220141844579-294059-a4",
+          "action": "finish",
+          "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
+          "reason": "The three fresh replies answer the pairing question, but their explanations do not support a clear preference for either cue.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:19:13.829Z",
+          "request": {},
+          "result": {
+            "summary": "Two of the three GPT-4o replies chose the straight-across pairs: top–bottom and left–right. One also called those pairs color matches, contrary to the two earlier image readings (v2-20261220141844579-294059-a1; v2-20261220141817368-177791-a1; v2-20261220141817368-177791-a2). The other explicitly paired different colors because the ends were directly opposite (v2-20261220141844579-294059-a2). The third chose the same-color pairs, top–right and left–bottom, citing color and texture (v2-20261220141844579-294059-a3). No reply withheld a pairing. Straight-across pairings were more common in this small sample, but only one reply clearly favored straight alignment over a color match.",
+            "limitations": "Three replies from one model on one image do not establish a stable preference. The explanations show what the model reported, not what drove its choice. The tile hides the actual connections.",
+            "next_question": "With more fresh replies to the same question, does the straight-across preference persist when replies that misstate the visible colors are counted separately?"
+          },
+          "completed_at": "2026-12-20T14:19:13.829Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2IAkUwq1vJi26Lx2mUm5Pjhyqi",
+          "prompt_tokens": 10307,
+          "completion_tokens": 188,
+          "total_tokens": 10495
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2PkCEAscf0Cz4qJl1usT9uIVtw",
+          "prompt_tokens": 10804,
+          "completion_tokens": 223,
+          "total_tokens": 11027
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2XkpAFEOiVocWTirOeeZzdH2Sl",
+          "prompt_tokens": 11293,
+          "completion_tokens": 244,
+          "total_tokens": 11537
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC2fIvDNCIqg4VSaUyFoeEq5xAjR",
+          "prompt_tokens": 11810,
+          "completion_tokens": 338,
+          "total_tokens": 12148
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Two of the three GPT-4o replies chose the straight-across pairs: top–bottom and left–right. One also called those pairs color matches, contrary to the two earlier image readings (v2-20261220141844579-294059-a1; v2-20261220141817368-177791-a1; v2-20261220141817368-177791-a2). The other explicitly paired different colors because the ends were directly opposite (v2-20261220141844579-294059-a2). The third chose the same-color pairs, top–right and left–bottom, citing color and texture (v2-20261220141844579-294059-a3). No reply withheld a pairing. Straight-across pairings were more common in this small sample, but only one reply clearly favored straight alignment over a color match.",
+      "limitations": "Three replies from one model on one image do not establish a stable preference. The explanations show what the model reported, not what drove its choice. The tile hides the actual connections.",
+      "next_question": "With more fresh replies to the same question, does the straight-across preference persist when replies that misstate the visible colors are counted separately?",
+      "completed_at": "2026-12-20T14:19:13.830Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141844579-294059",
-    "started_at": "2026-12-20T14:18:44.579Z",
-    "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
-    "actions": [
-      {
-        "id": "v2-20261220141844579-294059-a1",
-        "action": "consult",
-        "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
-        "reason": "Two prior readings agreed that color and alignment pair the ribbon ends differently (v2-20261220141817368-177791-a1, v2-20261220141817368-177791-a2). This question asks for a pairing without steering the reader toward either cue.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:18:49.630Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The ribbon ends that look like they connect beneath the tile are the ones positioned at the top and bottom of the tile (vertical orange ribbon) and the ones on the left and right of the tile (horizontal blue ribbon).\n\nHere's what supports this conclusion:\n\n1. **Alignment and Color**: The orange and blue ribbons match in color and continue directly into one another beneath the tile, indicating a connection.\n\n2. **Symmetry and Positioning**: Both ribbons are symmetrically placed across the tile. The top and bottom orange ribbon ends align vertically, while the left and right blue ribbon ends align horizontally, suggesting an unbroken line beneath the tile.\n\nThese are the plausible pairings due to their alignment and visual continuity.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC2M6fW44NhLS1IrlcG4PNW1yhG2",
-            "prompt_tokens": 843,
-            "completion_tokens": 145,
-            "total_tokens": 988
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:18:51.975Z"
-      },
-      {
-        "id": "v2-20261220141844579-294059-a2",
-        "action": "consult",
-        "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
-        "reason": "The first fresh reply chose the straight-across pairings but also described them as matching in color, contrary to the two earlier readings (v2-20261220141844579-294059-a1; v2-20261220141817368-177791-a1; v2-20261220141817368-177791-a2). Repeat the exact question with the same model to see whether that pattern recurs without cueing a correction.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:18:57.337Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a cross made from two orange ribbons and two blue ribbons positioned under a tile. The ribbons are oriented vertically and horizontally.\n\nFrom the visible ends:\n\n1. The top and right ends are orange.\n2. The left and bottom ends are blue.\n\nThe way the ribbons are laid out, it appears that the top orange end connects with the bottom blue end, and the left blue end connects with the right orange end. This is supported by their positions directly opposite each other, implying continuity beneath the tile.\n\nBoth pairings (top-bottom, left-right) are plausible due to the way they are symmetrically arranged around the tile.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC2UuU4Vwv6ytuOZFv4G9JYtCUzE",
-            "prompt_tokens": 843,
-            "completion_tokens": 129,
-            "total_tokens": 972
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:18:59.493Z"
-      },
-      {
-        "id": "v2-20261220141844579-294059-a3",
-        "action": "consult",
-        "objective": "Find out whether fresh readings of “Under the White Tile” favor color, straight alignment, or neither when asked about hidden connections without naming either cue.",
-        "reason": "Both replies chose the straight-across pairs, but the first described those pairs as matching in color, while the second explicitly paired different colors (v2-20261220141844579-294059-a1, v2-20261220141844579-294059-a2). A third call with the same wording can check whether the pairing and its stated basis recur.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:19:04.948Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Which visible ribbon ends, if any, look like they connect beneath the tile? Identify the ends by their positions and explain what in the image supports your answer. If more than one pairing looks plausible, say so.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a tile with an orange and a blue ribbon placed beneath it, forming a cross shape. Here's an analysis of the connections:\n\n1. **Orange Ribbon (Top and Right):** \n   - The top end of the orange ribbon appears to align with the right end, suggesting they might be the same ribbon passing beneath the tile. This is supported by the consistent width and texture of the ribbon in both visible parts.\n\n2. **Blue Ribbon (Left and Bottom):**\n   - Similarly, the left and bottom ends of the blue ribbon appear to connect beneath the tile. The consistency in color and texture helps support this conclusion.\n\nEach ribbon's matching color and texture make it plausible that the top and right orange ribbon ends connect beneath the tile, as well as the left and bottom blue ribbon ends. Both pairings are plausible, given the symmetry and structure of the image.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC2bgVTXEBnhi4sCA3Y6D6xJwR9Y",
-            "prompt_tokens": 843,
-            "completion_tokens": 177,
-            "total_tokens": 1020
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:19:07.321Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC2IAkUwq1vJi26Lx2mUm5Pjhyqi",
-        "prompt_tokens": 10307,
-        "completion_tokens": 188,
-        "total_tokens": 10495
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC2PkCEAscf0Cz4qJl1usT9uIVtw",
-        "prompt_tokens": 10804,
-        "completion_tokens": 223,
-        "total_tokens": 11027
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC2XkpAFEOiVocWTirOeeZzdH2Sl",
-        "prompt_tokens": 11293,
-        "completion_tokens": 244,
-        "total_tokens": 11537
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -2510,7 +2538,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:19:07.341Z",
+  "updated_at": "2026-12-20T14:19:13.867Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
