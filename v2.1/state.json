@@ -4049,13 +4049,49 @@
     "id": "v21-20261220144319141-036746",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:43:19.141Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
+    "actions": [
+      {
+        "id": "v21-20261220144319141-036746-a1",
+        "action": "inspect",
+        "objective": "Check whether the stitches in “A Little Bridge of Thread” visibly connect the two sides of the split, rather than merely lying across it.",
+        "reason": "A thread crossing the gap is not necessarily attached to both sides. Where each thread meets the cloth is the clearest place to check what supports the mending interpretation.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:43:27.083Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Choose two or three of the clearest threads near the split and locate each one. Trace each thread from one side to the other. At each end, does it visibly enter the cloth, disappear under an edge, rest on the surface, or become too faint to follow? Separately, do any stripes resume across the split at matching positions and angles? Distinguish visible connections from inferred ones.",
+          "asset_id": "perception-20261218071808817"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The clearest threads are the orange stitches. Counting the five stitches from upper left to lower right:\n\n| Thread | From the navy side (lower left) | Across the split and into the cream side (upper right) |\n|---|---|---|\n| **First**, beside the upper-left opening | The orange thread disappears into a small dimple in the navy cloth. | It runs visibly over the frayed edges and disappears into a puckered spot in the cream cloth. |\n| **Third**, the middle stitch | The thread disappears into a shadowed crease in the navy cloth. The exact entry point is less clear here. | The orange span is continuous over the split, then disappears into a distinct dimple in the cream cloth. |\n| **Fifth**, just before the split opens wide at lower right | The thread runs down-left from the split and disappears into a dark dimple in the navy cloth. | Traced back up-right, it visibly crosses the frayed edges and ends in a small pucker in the cream cloth. |\n\nThe orange spans are visible connections. The dimples make the ends look like they enter the fabric rather than lie loose on top, but the thread’s path beneath the surface isn’t visible.\n\n**Stripes:** The navy and cream bands run at roughly the same diagonal angle as the split. Along the stitched section, cream borders the split on the upper-right side and navy on the lower-left. No stripe boundary visibly resumes across the opening at a matching position and angle. The overall pattern is consistent on both sides, but any continuation across the missing cloth is inferred.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExCQCJHW4ZtIJqJVSrhsS1meHu24z",
+            "prompt_tokens": 3570,
+            "completion_tokens": 329,
+            "total_tokens": 3899
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:43:34.294Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCQ5WSXAj6YRQdwI6hbro2jYIfnR",
+        "prompt_tokens": 16316,
+        "completion_tokens": 244,
+        "total_tokens": 16560
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -4097,7 +4133,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:43:14.575Z",
+  "updated_at": "2026-12-20T14:43:34.326Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
