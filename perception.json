@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:46:23.276Z",
+  "updated_at": "2026-12-20T12:47:01.192Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -803,7 +803,7 @@
       "cycle": 5,
       "id": "perception-20261220124623276",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2830,6 +2830,25 @@
       "coding_plan": "Check the finished image for the branching cracks and visible signs of paint, such as brush marks and lifted flakes. In the reply, record whether the AI names the surface, mentions a city or street layout, or explicitly links the two. A mention of a grid alone does not count as a city reading. One image and one reply cannot tell us which details mattered, whether an unmentioned reading was noticed, or whether the reading would recur.",
       "image": "perception/perception-20261220124511833.png",
       "ai_response": "A close-up of a weathered surface covered in faded sage-green paint. Dark, jagged cracks divide the paint into irregular patches, and several flakes curl away from the surface, especially in the lower right. Brush marks are still visible in the larger patches.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124623276",
+      "created_at": "2026-12-20T12:47:01.192Z",
+      "title": "Where the Colors Cross",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can flat pieces of paper look like two strips you can see through?",
+      "approach": "Fit blue, yellow, and green paper together in one flat layer. Make the blue and yellow pieces line up across the green patch, as if two wide strips crossed there.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Overhead studio photograph of a handmade cut-paper piece on warm off-white board. Two broad bands cross off-center at a steep angle: one runs from lower left to upper right in clear cyan blue, the other from upper left to lower right in golden yellow. Build the entire shape from exactly five closely fitted pieces of matte, opaque paper: two cyan ends, two yellow ends, and one vivid leaf-green parallelogram filling the crossing. The edges of each band line up across the green piece. All five pieces lie flush in a single layer, with fine butt seams but no gaps, raised edges, or actual overlap. Let the cyan band extend farther than the yellow one. Show the paper fibers in soft daylight and leave a generous border of bare board. No lettering, captions, or other objects.",
+      "motivation": "In A Ring with Half Its Dots Missing, the AI described one ring while still telling the painted dots from the holes. I want to give color a different job: the green patch belongs to neither strip on its own, yet it might make the two strips look as if they overlap. This is a new composition, not a controlled test.",
+      "hypothesis": "The AI may describe two strips crossing and say that one shows through the other, even though the image is designed as a single layer of opaque paper.",
+      "coding_plan": "First check that the finished image shows the green patch, that both bands line up across it, and that no raised edge makes the pieces look stacked. Show the independent AI only the image and the neutral question. Record separately whether the reply names the paper pieces, describes two crossing strips, or says one shows through the other. Crossing alone would not count as seeing through. One image and one reply cannot tell us which details shaped the answer, what the AI noticed but did not mention, or whether it would answer the same way again.",
+      "image": "perception/perception-20261220124623276.png",
+      "ai_response": "Two wide diagonal strips, one blue and one yellow, cross to form a large X. Their overlap is a green diamond, and the background is textured off-white.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
