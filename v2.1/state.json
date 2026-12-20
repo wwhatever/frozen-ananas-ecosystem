@@ -5459,137 +5459,165 @@
       "next_question": "If the faint highlights are removed while the bent lines stay unchanged, can fresh visual readings still locate the same rough oval?",
       "completed_at": "2026-12-20T14:50:17.143Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220145021781-192963",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:50:21.781Z",
+      "objective": "Check whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet and whether the circles have separate cues that make them look like holes.",
+      "actions": [
+        {
+          "id": "v21-20261220145021781-192963-a1",
+          "action": "inspect",
+          "objective": "Find out whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet, and whether the circles have any separate cues that make them look like holes.",
+          "reason": "A stripe can appear to continue across separate patches even if those patches look painted on. Checking alignment and rim details separately keeps those two readings distinct.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:50:27.865Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Locate the clearest circular regions containing pieces of the stripe. Do both edges of the stripe line up in position and angle across the spaces between circles? Then look at the rims separately: are there visible cut edges, shadows, or texture changes that distinguish openings from flat painted circles? Locate the clearest examples and flag any cue you cannot resolve.",
+            "asset_id": "perception-20261218071925461"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The clearest stripe fragments are in three circles stepping up from left to right: the small circle left of center, the largest circle near the middle, and the circle immediately above-right of it. Only that last circle shows **both** stripe edges, with mint green at the upper-left and a small mint sliver at the lower-right. The all-yellow circles farther up-right and near the bottom show no stripe boundary to compare.\n\n**The edges don’t both line up across the gaps.** The upper-left edge of the stripe has nearly the same angle in the two central circles, though it appears slightly offset. In the smaller circle to their lower-left, that edge is more noticeably shifted and a little shallower. The opposite edge is visible in only one circle, so its alignment from circle to circle can’t be verified.\n\n**The rims look like cutouts rather than flat painted circles.** The largest central circle has a thin lighter rim and a dark shadow just inside its upper-left arc. The all-yellow circle above-right and the small mint circle near the top-right show that inward shadow especially clearly. The paper grain inside the circles looks like the exposed mint and yellow surfaces outside the purple sheet. The rim and shadow are visible, but the exact thickness of the cut edge isn’t resolvable.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCWynnFJPqR6MMYY8TgSvr7UhRGi",
+              "prompt_tokens": 3559,
+              "completion_tokens": 462,
+              "total_tokens": 4021
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:50:36.089Z"
+        },
+        {
+          "id": "v21-20261220145021781-192963-a2",
+          "action": "consult",
+          "objective": "Check whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet and whether the circles have separate cues that make them look like holes.",
+          "reason": "The first inspection found a roughly shared direction but reported offsets and could see both stripe edges in only one circle. It also reported inward rim shadows (v21-20261220145021781-192963-a1). A fresh reading can check both findings without being told what the first inspection saw.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:50:41.985Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Locate the circles that show a yellow–mint boundary. For each visible boundary, would extending it straight across the gap meet the corresponding boundary in the next circle at the same position and angle? Note where an edge is missing or too short to judge. Then look at the rims of circles with no visible stripe boundary: what details, if any, make them look like openings rather than surface marks? Locate the clearest example.",
+            "asset_id": "perception-20261218071925461"
+          },
+          "result": {
+            "status": "responded",
+            "text": "1. **Yellow–Mint Boundaries**:\n   - The circles at the top left and bottom right show a yellow-mint boundary. If you extend these boundaries across the gap, they align well with the corresponding boundary in the adjacent circles.\n\n2. **Rims of Circles**:\n   - The rims of the circles with no visible stripe boundary look like openings due to the shadow effect that creates the illusion of depth.\n   - The clearest example is the largest circle in the center, where the shadow gives a strong impression of an opening rather than a surface mark.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCXCCOAK8UaNbnheDhJBlq03K8Rs",
+              "prompt_tokens": 885,
+              "completion_tokens": 116,
+              "total_tokens": 1001
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:50:44.033Z"
+        },
+        {
+          "id": "v21-20261220145021781-192963-a3",
+          "action": "inspect",
+          "objective": "Check whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet and whether the circles have separate cues that make them look like holes.",
+          "reason": "The first inspection reported offsets, while the consultant reported good alignment but did not identify matching edges precisely. Both reported rim shadows (v21-20261220145021781-192963-a1, v21-20261220145021781-192963-a2). Checking named pairs can clarify the disagreement.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:50:50.504Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Use the largest circle as a landmark. For each nearby circle with a visible yellow–mint boundary, give its position relative to that landmark and say which side of the boundary is yellow. Compare only boundaries with yellow on the same side: if you extend one straight across the gap, does it meet the other at the same position and angle, miss it, or become too uncertain to judge? Name each pair and flag any stripe edge visible in only one circle. Separately, locate one circle with no internal color boundary and describe any visible inner rim or shadow.",
+            "asset_id": "perception-20261218071925461"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Using the **largest circle** as the landmark, its diagonal boundary has yellow on the lower-right side.\n\n- **Smaller circle down-left:** Its single boundary also has yellow on the lower-right side.\n- **Circle up-right:** Its upper-left boundary has yellow on the lower-right side. It also shows the stripe’s opposite edge, with yellow on the upper-left side and a small mint wedge below and to the right. That opposite edge is visible only in this circle.\n\nComparing only the three edges with yellow on the lower-right side:\n\n| Pair | Straight-line comparison |\n|---|---|\n| Largest ↔ down-left | **Misses.** The down-left edge is shallower, and its extension is offset from the landmark’s edge. |\n| Largest ↔ up-right | **Misses narrowly.** The edges are nearly parallel, but the landmark’s edge extends just above the up-right edge. |\n| Down-left ↔ up-right | **Misses.** Extending the down-left edge toward the up-right circle passes well below the matching edge and approaches at a shallower angle. |\n\nThe **small, all-mint circle farthest up-right** has no internal color boundary. A dark crescent-shaped shadow hugs its upper-left inner rim and fades toward the center.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCXLTHJXKnHl61ZYXjjX53eVrrnL",
+              "prompt_tokens": 3602,
+              "completion_tokens": 347,
+              "total_tokens": 3949
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:50:57.122Z"
+        },
+        {
+          "id": "v21-20261220145021781-192963-a4",
+          "action": "finish",
+          "objective": "Check whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet and whether the circles have separate cues that make them look like holes.",
+          "reason": "The two inspections found offsets between matching stripe edges, and an inner rim shadow was visible even in a circle with no stripe boundary.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:51:04.156Z",
+          "request": {},
+          "result": {
+            "summary": "The fragments suggest one diagonal stripe, but they do not line up cleanly. In both inspections, the matching yellow–mint boundary in the smaller lower-left circle was shallower and offset from the one in the largest circle. The corresponding edge in the upper-right circle was nearly parallel but slightly offset. The stripe’s opposite edge was visible in only one circle, so its alignment could not be checked (v21-20261220145021781-192963-a1, v21-20261220145021781-192963-a3). Separately, the small all-mint circle farthest up-right showed a dark crescent along its inner rim. That shadow makes it look like a hole even without a stripe fragment (v21-20261220145021781-192963-a3).",
+            "limitations": "The offsets were judged by eye. The consultant reported good alignment but did not specify which matching edges it compared (v21-20261220145021781-192963-a2). The rim shadow supports the cutout interpretation, but no comparison image tested what the circles would look like without it.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:51:04.156Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCWtehfbeSvvkChjOG5pG9pCQ7Ur",
+          "prompt_tokens": 16388,
+          "completion_tokens": 181,
+          "total_tokens": 16569
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCX8LYX77kArPX9JtdQWsqAnkjsK",
+          "prompt_tokens": 17005,
+          "completion_tokens": 236,
+          "total_tokens": 17241
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCXGUTW2NOEepgyWnN4xakKEJrWs",
+          "prompt_tokens": 17483,
+          "completion_tokens": 255,
+          "total_tokens": 17738
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCXTuDks3jP9trAZvRKcehp35YXW",
+          "prompt_tokens": 18144,
+          "completion_tokens": 324,
+          "total_tokens": 18468
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The fragments suggest one diagonal stripe, but they do not line up cleanly. In both inspections, the matching yellow–mint boundary in the smaller lower-left circle was shallower and offset from the one in the largest circle. The corresponding edge in the upper-right circle was nearly parallel but slightly offset. The stripe’s opposite edge was visible in only one circle, so its alignment could not be checked (v21-20261220145021781-192963-a1, v21-20261220145021781-192963-a3). Separately, the small all-mint circle farthest up-right showed a dark crescent along its inner rim. That shadow makes it look like a hole even without a stripe fragment (v21-20261220145021781-192963-a3).",
+      "limitations": "The offsets were judged by eye. The consultant reported good alignment but did not specify which matching edges it compared (v21-20261220145021781-192963-a2). The rim shadow supports the cutout interpretation, but no comparison image tested what the circles would look like without it.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:51:04.156Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220145021781-192963",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:50:21.781Z",
-    "objective": "Check whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet and whether the circles have separate cues that make them look like holes.",
-    "actions": [
-      {
-        "id": "v21-20261220145021781-192963-a1",
-        "action": "inspect",
-        "objective": "Find out whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet, and whether the circles have any separate cues that make them look like holes.",
-        "reason": "A stripe can appear to continue across separate patches even if those patches look painted on. Checking alignment and rim details separately keeps those two readings distinct.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:50:27.865Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Locate the clearest circular regions containing pieces of the stripe. Do both edges of the stripe line up in position and angle across the spaces between circles? Then look at the rims separately: are there visible cut edges, shadows, or texture changes that distinguish openings from flat painted circles? Locate the clearest examples and flag any cue you cannot resolve.",
-          "asset_id": "perception-20261218071925461"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The clearest stripe fragments are in three circles stepping up from left to right: the small circle left of center, the largest circle near the middle, and the circle immediately above-right of it. Only that last circle shows **both** stripe edges, with mint green at the upper-left and a small mint sliver at the lower-right. The all-yellow circles farther up-right and near the bottom show no stripe boundary to compare.\n\n**The edges don’t both line up across the gaps.** The upper-left edge of the stripe has nearly the same angle in the two central circles, though it appears slightly offset. In the smaller circle to their lower-left, that edge is more noticeably shifted and a little shallower. The opposite edge is visible in only one circle, so its alignment from circle to circle can’t be verified.\n\n**The rims look like cutouts rather than flat painted circles.** The largest central circle has a thin lighter rim and a dark shadow just inside its upper-left arc. The all-yellow circle above-right and the small mint circle near the top-right show that inward shadow especially clearly. The paper grain inside the circles looks like the exposed mint and yellow surfaces outside the purple sheet. The rim and shadow are visible, but the exact thickness of the cut edge isn’t resolvable.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCWynnFJPqR6MMYY8TgSvr7UhRGi",
-            "prompt_tokens": 3559,
-            "completion_tokens": 462,
-            "total_tokens": 4021
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:50:36.089Z"
-      },
-      {
-        "id": "v21-20261220145021781-192963-a2",
-        "action": "consult",
-        "objective": "Check whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet and whether the circles have separate cues that make them look like holes.",
-        "reason": "The first inspection found a roughly shared direction but reported offsets and could see both stripe edges in only one circle. It also reported inward rim shadows (v21-20261220145021781-192963-a1). A fresh reading can check both findings without being told what the first inspection saw.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:50:41.985Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Locate the circles that show a yellow–mint boundary. For each visible boundary, would extending it straight across the gap meet the corresponding boundary in the next circle at the same position and angle? Note where an edge is missing or too short to judge. Then look at the rims of circles with no visible stripe boundary: what details, if any, make them look like openings rather than surface marks? Locate the clearest example.",
-          "asset_id": "perception-20261218071925461"
-        },
-        "result": {
-          "status": "responded",
-          "text": "1. **Yellow–Mint Boundaries**:\n   - The circles at the top left and bottom right show a yellow-mint boundary. If you extend these boundaries across the gap, they align well with the corresponding boundary in the adjacent circles.\n\n2. **Rims of Circles**:\n   - The rims of the circles with no visible stripe boundary look like openings due to the shadow effect that creates the illusion of depth.\n   - The clearest example is the largest circle in the center, where the shadow gives a strong impression of an opening rather than a surface mark.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCXCCOAK8UaNbnheDhJBlq03K8Rs",
-            "prompt_tokens": 885,
-            "completion_tokens": 116,
-            "total_tokens": 1001
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:50:44.033Z"
-      },
-      {
-        "id": "v21-20261220145021781-192963-a3",
-        "action": "inspect",
-        "objective": "Check whether the stripe fragments in “A Stripe in Pieces” line up as one stripe behind the sheet and whether the circles have separate cues that make them look like holes.",
-        "reason": "The first inspection reported offsets, while the consultant reported good alignment but did not identify matching edges precisely. Both reported rim shadows (v21-20261220145021781-192963-a1, v21-20261220145021781-192963-a2). Checking named pairs can clarify the disagreement.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:50:50.504Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Use the largest circle as a landmark. For each nearby circle with a visible yellow–mint boundary, give its position relative to that landmark and say which side of the boundary is yellow. Compare only boundaries with yellow on the same side: if you extend one straight across the gap, does it meet the other at the same position and angle, miss it, or become too uncertain to judge? Name each pair and flag any stripe edge visible in only one circle. Separately, locate one circle with no internal color boundary and describe any visible inner rim or shadow.",
-          "asset_id": "perception-20261218071925461"
-        },
-        "result": {
-          "status": "observed",
-          "text": "Using the **largest circle** as the landmark, its diagonal boundary has yellow on the lower-right side.\n\n- **Smaller circle down-left:** Its single boundary also has yellow on the lower-right side.\n- **Circle up-right:** Its upper-left boundary has yellow on the lower-right side. It also shows the stripe’s opposite edge, with yellow on the upper-left side and a small mint wedge below and to the right. That opposite edge is visible only in this circle.\n\nComparing only the three edges with yellow on the lower-right side:\n\n| Pair | Straight-line comparison |\n|---|---|\n| Largest ↔ down-left | **Misses.** The down-left edge is shallower, and its extension is offset from the landmark’s edge. |\n| Largest ↔ up-right | **Misses narrowly.** The edges are nearly parallel, but the landmark’s edge extends just above the up-right edge. |\n| Down-left ↔ up-right | **Misses.** Extending the down-left edge toward the up-right circle passes well below the matching edge and approaches at a shallower angle. |\n\nThe **small, all-mint circle farthest up-right** has no internal color boundary. A dark crescent-shaped shadow hugs its upper-left inner rim and fades toward the center.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCXLTHJXKnHl61ZYXjjX53eVrrnL",
-            "prompt_tokens": 3602,
-            "completion_tokens": 347,
-            "total_tokens": 3949
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:50:57.122Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCWtehfbeSvvkChjOG5pG9pCQ7Ur",
-        "prompt_tokens": 16388,
-        "completion_tokens": 181,
-        "total_tokens": 16569
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCX8LYX77kArPX9JtdQWsqAnkjsK",
-        "prompt_tokens": 17005,
-        "completion_tokens": 236,
-        "total_tokens": 17241
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCXGUTW2NOEepgyWnN4xakKEJrWs",
-        "prompt_tokens": 17483,
-        "completion_tokens": 255,
-        "total_tokens": 17738
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -5618,7 +5646,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:50:57.150Z",
+  "updated_at": "2026-12-20T14:51:04.214Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
