@@ -305,7 +305,7 @@
   "active": {
     "id": "v2-20261220140945788-665007",
     "started_at": "2026-12-20T14:09:45.788Z",
-    "objective": "Investigate whether a wax stamp and a nearby impression can look related even when one visible detail does not match.",
+    "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
     "actions": [
       {
         "id": "v2-20261220140945788-665007-a1",
@@ -383,6 +383,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:10:40.082Z"
+      },
+      {
+        "id": "v2-20261220140945788-665007-a4",
+        "action": "consult",
+        "objective": "Test whether a fresh model describes the stamp and wax impression as related without being told about the mismatched mark.",
+        "reason": "The inspection found a corresponding three-leaf motif and two outer marks, plus a third dimple in the wax with no visible round counterpart on the stamp (v2-20261220140945788-665007-a3). An open-ended description can show whether a fresh model spontaneously links the two; it cannot establish that the stamp made the impression.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:10:44.736Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image?",
+          "asset_id": "image-v2-20261220140945788-665007"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows a brass wax seal stamp and a red wax seal impression. The stamp has a design featuring three leaves and two dots, which is mirrored in the wax seal impression on the right. The background is a textured dark surface.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExBuX8riHSrCUTOzMZSq4zxefCGH4",
+            "prompt_tokens": 808,
+            "completion_tokens": 47,
+            "total_tokens": 855
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:10:46.353Z"
       }
     ],
     "decision_calls": [
@@ -406,6 +433,13 @@
         "prompt_tokens": 8846,
         "completion_tokens": 184,
         "total_tokens": 9030
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBuTh1m6EhcetalwHHqlye9jkTGw",
+        "prompt_tokens": 9384,
+        "completion_tokens": 162,
+        "total_tokens": 9546
       }
     ],
     "assets": [
@@ -419,8 +453,8 @@
       }
     ],
     "resources": {
-      "decisions": 3,
-      "consults": 2,
+      "decisions": 4,
+      "consults": 3,
       "searches": 0,
       "images": 1
     },
@@ -462,7 +496,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:10:40.098Z",
+  "updated_at": "2026-12-20T14:10:46.367Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
