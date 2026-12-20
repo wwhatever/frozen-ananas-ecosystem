@@ -1752,102 +1752,130 @@
       "next_question": "Across repeated fresh calls on the same image, how often does a neutral prompt elicit an explicit sequence compared with a prompt that asks how the marks might have formed without suggesting which came first?",
       "completed_at": "2026-12-20T14:16:07.987Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141611827-520662",
+      "started_at": "2026-12-20T14:16:11.827Z",
+      "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
+      "actions": [
+        {
+          "id": "v2-20261220141611827-520662-a1",
+          "action": "inspect",
+          "objective": "Investigate whether the contact points in “A Little Bridge of Thread” distinguish stitches that join two cloth edges from thread that merely lies across a gap.",
+          "reason": "Checking where the threads meet the cloth separates visible signs of attachment from the inference that someone mended a tear.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:17.429Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Examine the bright threads one by one from end to end. Where do their ends meet the cloth on each side? Report any visible puncture, tuck, loose end, shadow, or local pull in the fabric, and say when the image is too ambiguous to tell whether a thread enters the cloth or simply rests on it.",
+            "asset_id": "perception-20261218071808817"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Five bright orange threads cross the tear. From upper left to lower right, each runs from the cream cloth above and to the right of the tear to the navy cloth below and to the left.\n\n| Thread | Cream-side end | Navy-side end |\n|---|---|---|\n| 1 | Meets a small shaded dimple just in from the frayed edge. The cream weave puckers toward the tip, making it look tucked in. | The rounded, slightly fuzzy tip meets a shallow crease in the navy cloth. The contact shadow hides whether it enters the weave or rests on top. |\n| 2 | Appears to disappear into a dark notch at the base of a pronounced cream pucker. The tip covers any actual puncture. | Ends bluntly against a small fold in the navy stripe. A narrow shadow outlines the tip, but there’s no clear hole. |\n| 3 | Meets a pinched fold just back from the cream fringe. The fabric gathers toward the contact point, but the thread obscures it. | The tip blends into the shadow of a raised navy fold. It’s unclear whether it tucks into the fold or lies against it. |\n| 4 | Meets a small, dark indentation where a cream crease narrows toward the thread. It looks tucked in, but no separate puncture is visible. | The tapered tip meets a crease on a puckered navy ridge. The shadow makes entry versus surface contact hard to distinguish. |\n| 5 | Meets a sharply pinched spot on the cream side, just before the tear opens wider. A short orange fiber sticks up beside the tip; it’s not clear whether it’s a loose tail or just fuzz. | The blunt, fuzzy tip meets the navy cloth beside the open tear, with a dark shadow beneath it. No puncture is distinguishable there. |\n\nThe cream-side puckers make those ends look more clearly tucked in than the navy-side ends. Still, none of the punctures is directly visible, and there’s no clearly dangling orange tail.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBzuLkz2iQ2UKnIuWTHUxQV49RDN",
+              "prompt_tokens": 3556,
+              "completion_tokens": 417,
+              "total_tokens": 3973
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:25.889Z"
+        },
+        {
+          "id": "v2-20261220141611827-520662-a2",
+          "action": "consult",
+          "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
+          "reason": "The first inspection reported stronger signs of attachment on the cream side but no clear punctures (v2-20261220141611827-520662-a1). A fresh reading can check that asymmetry without being told to expect it.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:32.068Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Trace each orange strand across the gap. At each end, describe what happens to its outline where it meets the cloth: does the outline remain visible on the surface, disappear into or behind the weave, or become too unclear to follow? Note any local change in the fabric at that point. Based on those contacts, can you distinguish a strand fastened to both sides from one resting across the gap? Say which contacts, if any, remain ambiguous.",
+            "asset_id": "perception-20261218071808817"
+          },
+          "result": {
+            "status": "responded",
+            "text": "To analyze the orange strands in the image:\n\n1. **Leftmost Strand**:\n   - **Left End:** The outline initially appears visible on the surface, then disappears into the weave.\n   - **Right End:** Disappears into the weave immediately.\n   - **Local Change:** The fabric gathers slightly at both ends.\n   - **Fastening:** Appears fastened to both sides.\n\n2. **Second Strand from the Left**:\n   - **Left End:** The outline remains visible briefly, then disappears behind the weave.\n   - **Right End:** Visible on the surface for a moment before disappearing.\n   - **Local Change:** Similar gathering of fabric.\n   - **Fastening:** Likely fastened to both sides.\n\n3. **Third Strand from the Left**:\n   - **Left End:** Outline remains visible, then appears to go behind the weave.\n   - **Right End:** Initially visible, then disappears.\n   - **Local Change:** Fabric gathers slightly.\n   - **Fastening:** Presumed fastened on both sides.\n\n4. **Rightmost Strand**:\n   - **Left End:** Quickly disappears into the weave after being visible at the surface.\n   - **Right End:** Begins visible, then disappears like the others.\n   - **Local Change:** Consistent gathering of fabric.\n   - **Fastening:** Appears secured on both sides.\n\nOverall, each strand seems to be fastened to both sides due to the way they disappear into the weave and the gathering of fabric at the attachment points. There are no ambiguous contacts; every strand exhibits similar behavior indicative of stitching or fastening.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExC09r1s4ZszDlV98NTXrznornodV",
+              "prompt_tokens": 890,
+              "completion_tokens": 327,
+              "total_tokens": 1217
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:16:35.088Z"
+        },
+        {
+          "id": "v2-20261220141611827-520662-a3",
+          "action": "finish",
+          "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
+          "reason": "The second reading answered the question, but the two readings disagree about how clearly the endpoints show attachment.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:16:41.149Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. The second reader reported that all four strands it counted appeared fastened on both sides, citing outlines that disappeared into or behind the weave and cloth that gathered at the ends (v2-20261220141611827-520662-a2). The first reader counted five strands and found stronger signs of attachment on the cream side. On the navy side, folds and shadows made it hard to tell whether the ends entered the weave or rested on the surface. It reported no clearly visible punctures (v2-20261220141611827-520662-a1).",
+            "limitations": "These are two qualitative readings of one image. The different strand counts make it hard to match individual contacts, and a thread disappearing into a shadow or fold does not by itself establish fastening.",
+            "next_question": "If the navy-side contacts are shown in a close-up, which strand ends can be distinguished from tips resting on the surface?"
+          },
+          "completed_at": "2026-12-20T14:16:41.150Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzp6piEUXdc6JnuO85EhGQHas6O",
+          "prompt_tokens": 10391,
+          "completion_tokens": 164,
+          "total_tokens": 10555
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC03KjWmqifwQ84RQT8al0Vdjbpm",
+          "prompt_tokens": 11144,
+          "completion_tokens": 218,
+          "total_tokens": 11362
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExC0CNhi7HGjzyabqSDUoyduSYXif",
+          "prompt_tokens": 11833,
+          "completion_tokens": 263,
+          "total_tokens": 12096
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. The second reader reported that all four strands it counted appeared fastened on both sides, citing outlines that disappeared into or behind the weave and cloth that gathered at the ends (v2-20261220141611827-520662-a2). The first reader counted five strands and found stronger signs of attachment on the cream side. On the navy side, folds and shadows made it hard to tell whether the ends entered the weave or rested on the surface. It reported no clearly visible punctures (v2-20261220141611827-520662-a1).",
+      "limitations": "These are two qualitative readings of one image. The different strand counts make it hard to match individual contacts, and a thread disappearing into a shadow or fold does not by itself establish fastening.",
+      "next_question": "If the navy-side contacts are shown in a close-up, which strand ends can be distinguished from tips resting on the surface?",
+      "completed_at": "2026-12-20T14:16:41.150Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141611827-520662",
-    "started_at": "2026-12-20T14:16:11.827Z",
-    "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
-    "actions": [
-      {
-        "id": "v2-20261220141611827-520662-a1",
-        "action": "inspect",
-        "objective": "Investigate whether the contact points in “A Little Bridge of Thread” distinguish stitches that join two cloth edges from thread that merely lies across a gap.",
-        "reason": "Checking where the threads meet the cloth separates visible signs of attachment from the inference that someone mended a tear.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:16:17.429Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Examine the bright threads one by one from end to end. Where do their ends meet the cloth on each side? Report any visible puncture, tuck, loose end, shadow, or local pull in the fabric, and say when the image is too ambiguous to tell whether a thread enters the cloth or simply rests on it.",
-          "asset_id": "perception-20261218071808817"
-        },
-        "result": {
-          "status": "observed",
-          "text": "Five bright orange threads cross the tear. From upper left to lower right, each runs from the cream cloth above and to the right of the tear to the navy cloth below and to the left.\n\n| Thread | Cream-side end | Navy-side end |\n|---|---|---|\n| 1 | Meets a small shaded dimple just in from the frayed edge. The cream weave puckers toward the tip, making it look tucked in. | The rounded, slightly fuzzy tip meets a shallow crease in the navy cloth. The contact shadow hides whether it enters the weave or rests on top. |\n| 2 | Appears to disappear into a dark notch at the base of a pronounced cream pucker. The tip covers any actual puncture. | Ends bluntly against a small fold in the navy stripe. A narrow shadow outlines the tip, but there’s no clear hole. |\n| 3 | Meets a pinched fold just back from the cream fringe. The fabric gathers toward the contact point, but the thread obscures it. | The tip blends into the shadow of a raised navy fold. It’s unclear whether it tucks into the fold or lies against it. |\n| 4 | Meets a small, dark indentation where a cream crease narrows toward the thread. It looks tucked in, but no separate puncture is visible. | The tapered tip meets a crease on a puckered navy ridge. The shadow makes entry versus surface contact hard to distinguish. |\n| 5 | Meets a sharply pinched spot on the cream side, just before the tear opens wider. A short orange fiber sticks up beside the tip; it’s not clear whether it’s a loose tail or just fuzz. | The blunt, fuzzy tip meets the navy cloth beside the open tear, with a dark shadow beneath it. No puncture is distinguishable there. |\n\nThe cream-side puckers make those ends look more clearly tucked in than the navy-side ends. Still, none of the punctures is directly visible, and there’s no clearly dangling orange tail.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBzuLkz2iQ2UKnIuWTHUxQV49RDN",
-            "prompt_tokens": 3556,
-            "completion_tokens": 417,
-            "total_tokens": 3973
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:16:25.889Z"
-      },
-      {
-        "id": "v2-20261220141611827-520662-a2",
-        "action": "consult",
-        "objective": "Check whether a second reading of “A Little Bridge of Thread” finds visible attachment on both sides of the gap.",
-        "reason": "The first inspection reported stronger signs of attachment on the cream side but no clear punctures (v2-20261220141611827-520662-a1). A fresh reading can check that asymmetry without being told to expect it.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:16:32.068Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Trace each orange strand across the gap. At each end, describe what happens to its outline where it meets the cloth: does the outline remain visible on the surface, disappear into or behind the weave, or become too unclear to follow? Note any local change in the fabric at that point. Based on those contacts, can you distinguish a strand fastened to both sides from one resting across the gap? Say which contacts, if any, remain ambiguous.",
-          "asset_id": "perception-20261218071808817"
-        },
-        "result": {
-          "status": "responded",
-          "text": "To analyze the orange strands in the image:\n\n1. **Leftmost Strand**:\n   - **Left End:** The outline initially appears visible on the surface, then disappears into the weave.\n   - **Right End:** Disappears into the weave immediately.\n   - **Local Change:** The fabric gathers slightly at both ends.\n   - **Fastening:** Appears fastened to both sides.\n\n2. **Second Strand from the Left**:\n   - **Left End:** The outline remains visible briefly, then disappears behind the weave.\n   - **Right End:** Visible on the surface for a moment before disappearing.\n   - **Local Change:** Similar gathering of fabric.\n   - **Fastening:** Likely fastened to both sides.\n\n3. **Third Strand from the Left**:\n   - **Left End:** Outline remains visible, then appears to go behind the weave.\n   - **Right End:** Initially visible, then disappears.\n   - **Local Change:** Fabric gathers slightly.\n   - **Fastening:** Presumed fastened on both sides.\n\n4. **Rightmost Strand**:\n   - **Left End:** Quickly disappears into the weave after being visible at the surface.\n   - **Right End:** Begins visible, then disappears like the others.\n   - **Local Change:** Consistent gathering of fabric.\n   - **Fastening:** Appears secured on both sides.\n\nOverall, each strand seems to be fastened to both sides due to the way they disappear into the weave and the gathering of fabric at the attachment points. There are no ambiguous contacts; every strand exhibits similar behavior indicative of stitching or fastening.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExC09r1s4ZszDlV98NTXrznornodV",
-            "prompt_tokens": 890,
-            "completion_tokens": 327,
-            "total_tokens": 1217
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:16:35.088Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBzp6piEUXdc6JnuO85EhGQHas6O",
-        "prompt_tokens": 10391,
-        "completion_tokens": 164,
-        "total_tokens": 10555
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExC03KjWmqifwQ84RQT8al0Vdjbpm",
-        "prompt_tokens": 11144,
-        "completion_tokens": 218,
-        "total_tokens": 11362
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -1876,7 +1904,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:16:35.109Z",
+  "updated_at": "2026-12-20T14:16:41.185Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
