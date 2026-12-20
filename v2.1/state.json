@@ -4352,103 +4352,131 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:44:42.490Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144447457-218794",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:44:47.457Z",
+      "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question names neither color nor alignment.",
+      "actions": [
+        {
+          "id": "v21-20261220144447457-218794-a1",
+          "action": "consult",
+          "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question does not name either color or alignment.",
+          "reason": "Two prior inspections found that color and straight-line alignment favor different pairs (v21-20261220144406038-500035-a1, v21-20261220144406038-500035-a3). Ask about the hidden connections without naming either cue or requiring a definite pairing.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:44:53.938Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they belong to the same ribbon beneath the tile? Identify each end by where it meets the tile, and explain what in the image supports your reading. If more than one pairing looks plausible or you can't tell, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The visible ribbon ends that look like they belong to the same ribbon beneath the tile are the orange ends. One is coming from the top and the other from the right side of the tile. The matching color and texture of the orange ribbons make it plausible that they are part of the same ribbon running beneath the tile.\n\nSimilarly, the blue ribbon ends on the left and bottom of the tile are likely parts of the same ribbon, based on their matching color and texture. \n\nBoth pairings are plausible due to the consistent appearance of the ribbons in terms of color and texture.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCRalj65BvmP2L4QAWTLaN5YEzu9",
+              "prompt_tokens": 855,
+              "completion_tokens": 114,
+              "total_tokens": 969
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:44:55.814Z"
+        },
+        {
+          "id": "v21-20261220144447457-218794-a2",
+          "action": "consult",
+          "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question does not name either color or alignment.",
+          "reason": "The first reply paired top with right and left with bottom, citing matching appearance (v21-20261220144447457-218794-a1). Repeat the same prompt with a fresh call to the same model to see whether it reports those pairings again.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:45:01.228Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Which visible ribbon ends, if any, look like they belong to the same ribbon beneath the tile? Identify each end by where it meets the tile, and explain what in the image supports your reading. If more than one pairing looks plausible or you can't tell, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The visible ribbon ends that look like they belong to the same ribbon beneath the tile are:\n\n1. **Top and Right ends**: These are both orange and have similar textures and widths, suggesting they are parts of the same ribbon.\n\n2. **Left and Bottom ends**: These are both blue and similarly match in texture and width, indicating they likely belong to the same ribbon.\n\nThe consistent color and texture pairing support the idea that each set of ends on opposite sides of the tile is connected beneath it.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCRi0rGErTLelzTdf8078pvCKDqy",
+              "prompt_tokens": 855,
+              "completion_tokens": 102,
+              "total_tokens": 957
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:45:03.445Z"
+        },
+        {
+          "id": "v21-20261220144447457-218794-a3",
+          "action": "finish",
+          "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question names neither color nor alignment.",
+          "reason": "Two fresh GPT-4o calls with the same image and question named the same pairs.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:45:10.598Z",
+          "request": {},
+          "result": {
+            "summary": "Both replies paired the top with the right (orange) and the left with the bottom (blue). Both cited matching color and texture, and the second also cited width. Neither offered the straight-across alternative: top with bottom and left with right (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2). The second reply called its pairs “opposite sides” in its closing sentence, but the edge pairs it explicitly listed are adjacent.",
+            "limitations": "The question asked about connections, so this was not an open-ended description. Two replies from one model on one image show what it reported, not which feature drove the pairing or how often it would recur. The tile hides the actual ribbon paths.",
+            "next_question": "With the same question, do fresh replies switch to straight-across pairings when the ends have the same color, texture, and width but keep their original positions and angles?"
+          },
+          "completed_at": "2026-12-20T14:45:10.598Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCRVSlfrk9YJq3rpfXgnx45Mszb9",
+          "prompt_tokens": 16598,
+          "completion_tokens": 256,
+          "total_tokens": 16854
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCRdGTC7lbhwIQ19tpLgiGKRkjeT",
+          "prompt_tokens": 17069,
+          "completion_tokens": 200,
+          "total_tokens": 17269
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCRl676VD6VF6nLEeJCuts6ufTtW",
+          "prompt_tokens": 17494,
+          "completion_tokens": 310,
+          "total_tokens": 17804
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Both replies paired the top with the right (orange) and the left with the bottom (blue). Both cited matching color and texture, and the second also cited width. Neither offered the straight-across alternative: top with bottom and left with right (v21-20261220144447457-218794-a1, v21-20261220144447457-218794-a2). The second reply called its pairs “opposite sides” in its closing sentence, but the edge pairs it explicitly listed are adjacent.",
+      "limitations": "The question asked about connections, so this was not an open-ended description. Two replies from one model on one image show what it reported, not which feature drove the pairing or how often it would recur. The tile hides the actual ribbon paths.",
+      "next_question": "With the same question, do fresh replies switch to straight-across pairings when the ends have the same color, texture, and width but keep their original positions and angles?",
+      "completed_at": "2026-12-20T14:45:10.598Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144447457-218794",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:44:47.457Z",
-    "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question does not name either color or alignment.",
-    "actions": [
-      {
-        "id": "v21-20261220144447457-218794-a1",
-        "action": "consult",
-        "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question does not name either color or alignment.",
-        "reason": "Two prior inspections found that color and straight-line alignment favor different pairs (v21-20261220144406038-500035-a1, v21-20261220144406038-500035-a3). Ask about the hidden connections without naming either cue or requiring a definite pairing.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:44:53.938Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Which visible ribbon ends, if any, look like they belong to the same ribbon beneath the tile? Identify each end by where it meets the tile, and explain what in the image supports your reading. If more than one pairing looks plausible or you can't tell, say so.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The visible ribbon ends that look like they belong to the same ribbon beneath the tile are the orange ends. One is coming from the top and the other from the right side of the tile. The matching color and texture of the orange ribbons make it plausible that they are part of the same ribbon running beneath the tile.\n\nSimilarly, the blue ribbon ends on the left and bottom of the tile are likely parts of the same ribbon, based on their matching color and texture. \n\nBoth pairings are plausible due to the consistent appearance of the ribbons in terms of color and texture.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCRalj65BvmP2L4QAWTLaN5YEzu9",
-            "prompt_tokens": 855,
-            "completion_tokens": 114,
-            "total_tokens": 969
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:44:55.814Z"
-      },
-      {
-        "id": "v21-20261220144447457-218794-a2",
-        "action": "consult",
-        "objective": "Find out how fresh model replies pair the visible ribbon ends in “Under the White Tile” when the question does not name either color or alignment.",
-        "reason": "The first reply paired top with right and left with bottom, citing matching appearance (v21-20261220144447457-218794-a1). Repeat the same prompt with a fresh call to the same model to see whether it reports those pairings again.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:45:01.228Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Which visible ribbon ends, if any, look like they belong to the same ribbon beneath the tile? Identify each end by where it meets the tile, and explain what in the image supports your reading. If more than one pairing looks plausible or you can't tell, say so.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The visible ribbon ends that look like they belong to the same ribbon beneath the tile are:\n\n1. **Top and Right ends**: These are both orange and have similar textures and widths, suggesting they are parts of the same ribbon.\n\n2. **Left and Bottom ends**: These are both blue and similarly match in texture and width, indicating they likely belong to the same ribbon.\n\nThe consistent color and texture pairing support the idea that each set of ends on opposite sides of the tile is connected beneath it.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCRi0rGErTLelzTdf8078pvCKDqy",
-            "prompt_tokens": 855,
-            "completion_tokens": 102,
-            "total_tokens": 957
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:45:03.445Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCRVSlfrk9YJq3rpfXgnx45Mszb9",
-        "prompt_tokens": 16598,
-        "completion_tokens": 256,
-        "total_tokens": 16854
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCRdGTC7lbhwIQ19tpLgiGKRkjeT",
-        "prompt_tokens": 17069,
-        "completion_tokens": 200,
-        "total_tokens": 17269
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -4477,7 +4505,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:45:03.485Z",
+  "updated_at": "2026-12-20T14:45:10.656Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
