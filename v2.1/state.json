@@ -3921,103 +3921,131 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:42:39.745Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144245038-613373",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:42:45.038Z",
+      "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
+      "actions": [
+        {
+          "id": "v21-20261220144245038-613373-a1",
+          "action": "inspect",
+          "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
+          "reason": "A lighter mark can suggest a copy, but a fold transfer also predicts where distinctive features should land on the opposite side of the crease.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:42:54.012Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Locate the visible crease and the two blue marks. For each mark, identify two or three distinctive landmarks you can see clearly, such as a hooked tip, notch, or isolated fleck. Using the crease as the reference, would those landmarks meet their counterparts if the sheet were folded, or do the marks look more like copies with the same orientation? Note any shifts or landmarks with no clear counterpart. If perspective, paper curvature, or faint ink makes the comparison uncertain, say so. Separate the visible correspondence from any inference about how the marks were made.",
+            "asset_id": "perception-20261218071650476"
+          },
+          "result": {
+            "status": "observed",
+            "text": "The crease runs nearly vertically down the center of the sheet, between the dark blue mark on the left and the much paler, speckled blue mark on the right.\n\n| Landmark | Left mark | Right mark |\n|---|---|---|\n| Tall upper stroke | Sweeps up and left to a ragged tip with a small raised nub. | Sweeps up and right to a similarly ragged tip with a nub. |\n| Base nearest the crease | The strokes converge at a sharp point that hooks slightly downward. | The strokes converge at about the same height, but the downward point is faint and broken. |\n| Detached dot | A solid, roughly round dot sits below the short lower stroke. | A speckled dot sits at nearly the same height and distance from the crease. |\n\n**Visible correspondence:** The landmarks look mirrored, not like copies facing the same way. The main tips and dots appear close to where they would meet if the sheet were folded along the crease. There’s no obvious overall shift, but some fine edge teeth and brush streaks on the dark mark have no clear counterpart on the pale one. The faint ink and slight paper curvature make exact alignment hard to judge from the photo.\n\n**How they were made:** The mirrored shapes and lighter right-hand mark are consistent with ink transfer during folding, but the image alone doesn’t establish that.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCPeR02AaOQ61p13r3FrCCSV3n8L",
+              "prompt_tokens": 3601,
+              "completion_tokens": 281,
+              "total_tokens": 3882
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:42:59.764Z"
+        },
+        {
+          "id": "v21-20261220144245038-613373-a2",
+          "action": "consult",
+          "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
+          "reason": "The first inspection found several apparent mirror matches but could not establish exact alignment (v21-20261220144245038-613373-a1). A fresh reading can check for offsets without being told which features appeared to match.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:43:05.892Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Use the visible crease as a fixed mirror axis. Pick two or three distinctive features of the blue marks and describe where each sits along the crease and how far it lies from it. For each feature, is there a counterpart directly opposite at about the same perpendicular distance, or is it shifted, missing, or too faint to judge? Note whether the shapes reverse orientation. Compare them as pictured, without sliding or rotating either mark to improve the fit, and flag any limits due to perspective or paper curvature.",
+            "asset_id": "perception-20261218071650476"
+          },
+          "result": {
+            "status": "responded",
+            "text": "Examining the blue marks with the crease as the mirror axis, we identify the following distinctive features:\n\n1. **Top Curved Brush Stroke:**\n   - **Location & Distance:** The top brush stroke on the left is near the top of the page and curves outward from the crease. The stroke is approximately an inch from the crease.\n   - **Counterpart:** The counterpart on the right side is directly opposite and at a similar distance from the crease. The shape mirrors the left's curve orientation, suggesting a symmetrical reflection.\n\n2. **Middle Curved Brush Stroke:**\n   - **Location & Distance:** Positioned centrally, the middle stroke on the left is about halfway down and curves downward, roughly an inch from the crease.\n   - **Counterpart:** The counterpart on the right appears directly opposite, sharing a similar distance from the crease. The orientation mirrors that on the left side.\n\n3. **Solid Dot:**\n   - **Location & Distance:** A solid dot on the left is located near the bottom, approximately two inches from the crease.\n   - **Counterpart:** On the right, the dot is in the same relative position and distance from the crease. It mirrors the position on the left without any orientation reversal due to its circular shape.\n\n**Comparison Observations:**\n- **Shape Orientation:** The curved brush strokes reverse orientation but maintain symmetry about the crease.\n- **Perspective/Curvature Limits:** There is minor paper curvature at the bottom right corner, yet it does not significantly affect the symmetry or position comparison.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCPqYmNwf4rZwOCcJJZh0qNPAY5d",
+              "prompt_tokens": 900,
+              "completion_tokens": 308,
+              "total_tokens": 1208
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:43:08.624Z"
+        },
+        {
+          "id": "v21-20261220144245038-613373-a3",
+          "action": "finish",
+          "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
+          "reason": "Both readings found that the strokes reverse direction and that distinctive features sit roughly opposite each other across the crease.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:43:14.529Z",
+          "request": {},
+          "result": {
+            "summary": "Yes, approximately. In both readings, the upper stroke curves away from the crease on each side, and the detached dots sit at about the same height and distance from the crease (v21-20261220144245038-613373-a1, v21-20261220144245038-613373-a2). That combination supports a mirror match rather than two similar marks facing the same way.",
+            "limitations": "Neither reading measured alignment. The paler mark is broken in places, some fine details have no clear counterpart, and slight paper curvature makes exact overlap hard to judge. The match is consistent with ink transfer during folding, but does not establish how the marks were made.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:43:14.529Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCPX1UziVIgufwm2hYVAyYApNA1T",
+          "prompt_tokens": 16328,
+          "completion_tokens": 321,
+          "total_tokens": 16649
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCPlZiZOLpmw6Hyiz987M3U8Rq8z",
+          "prompt_tokens": 16994,
+          "completion_tokens": 233,
+          "total_tokens": 17227
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCPu0AEPBhrBdimymj3FwPa9L277",
+          "prompt_tokens": 17676,
+          "completion_tokens": 221,
+          "total_tokens": 17897
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes, approximately. In both readings, the upper stroke curves away from the crease on each side, and the detached dots sit at about the same height and distance from the crease (v21-20261220144245038-613373-a1, v21-20261220144245038-613373-a2). That combination supports a mirror match rather than two similar marks facing the same way.",
+      "limitations": "Neither reading measured alignment. The paler mark is broken in places, some fine details have no clear counterpart, and slight paper curvature makes exact overlap hard to judge. The match is consistent with ink transfer during folding, but does not establish how the marks were made.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:43:14.529Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144245038-613373",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:42:45.038Z",
-    "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
-    "actions": [
-      {
-        "id": "v21-20261220144245038-613373-a1",
-        "action": "inspect",
-        "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
-        "reason": "A lighter mark can suggest a copy, but a fold transfer also predicts where distinctive features should land on the opposite side of the crease.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:42:54.012Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Locate the visible crease and the two blue marks. For each mark, identify two or three distinctive landmarks you can see clearly, such as a hooked tip, notch, or isolated fleck. Using the crease as the reference, would those landmarks meet their counterparts if the sheet were folded, or do the marks look more like copies with the same orientation? Note any shifts or landmarks with no clear counterpart. If perspective, paper curvature, or faint ink makes the comparison uncertain, say so. Separate the visible correspondence from any inference about how the marks were made.",
-          "asset_id": "perception-20261218071650476"
-        },
-        "result": {
-          "status": "observed",
-          "text": "The crease runs nearly vertically down the center of the sheet, between the dark blue mark on the left and the much paler, speckled blue mark on the right.\n\n| Landmark | Left mark | Right mark |\n|---|---|---|\n| Tall upper stroke | Sweeps up and left to a ragged tip with a small raised nub. | Sweeps up and right to a similarly ragged tip with a nub. |\n| Base nearest the crease | The strokes converge at a sharp point that hooks slightly downward. | The strokes converge at about the same height, but the downward point is faint and broken. |\n| Detached dot | A solid, roughly round dot sits below the short lower stroke. | A speckled dot sits at nearly the same height and distance from the crease. |\n\n**Visible correspondence:** The landmarks look mirrored, not like copies facing the same way. The main tips and dots appear close to where they would meet if the sheet were folded along the crease. There’s no obvious overall shift, but some fine edge teeth and brush streaks on the dark mark have no clear counterpart on the pale one. The faint ink and slight paper curvature make exact alignment hard to judge from the photo.\n\n**How they were made:** The mirrored shapes and lighter right-hand mark are consistent with ink transfer during folding, but the image alone doesn’t establish that.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCPeR02AaOQ61p13r3FrCCSV3n8L",
-            "prompt_tokens": 3601,
-            "completion_tokens": 281,
-            "total_tokens": 3882
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:42:59.764Z"
-      },
-      {
-        "id": "v21-20261220144245038-613373-a2",
-        "action": "consult",
-        "objective": "Check whether the two blue marks in “The Blue the Fold Borrowed” line up as mirror images across the crease, rather than simply looking alike.",
-        "reason": "The first inspection found several apparent mirror matches but could not establish exact alignment (v21-20261220144245038-613373-a1). A fresh reading can check for offsets without being told which features appeared to match.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:43:05.892Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Use the visible crease as a fixed mirror axis. Pick two or three distinctive features of the blue marks and describe where each sits along the crease and how far it lies from it. For each feature, is there a counterpart directly opposite at about the same perpendicular distance, or is it shifted, missing, or too faint to judge? Note whether the shapes reverse orientation. Compare them as pictured, without sliding or rotating either mark to improve the fit, and flag any limits due to perspective or paper curvature.",
-          "asset_id": "perception-20261218071650476"
-        },
-        "result": {
-          "status": "responded",
-          "text": "Examining the blue marks with the crease as the mirror axis, we identify the following distinctive features:\n\n1. **Top Curved Brush Stroke:**\n   - **Location & Distance:** The top brush stroke on the left is near the top of the page and curves outward from the crease. The stroke is approximately an inch from the crease.\n   - **Counterpart:** The counterpart on the right side is directly opposite and at a similar distance from the crease. The shape mirrors the left's curve orientation, suggesting a symmetrical reflection.\n\n2. **Middle Curved Brush Stroke:**\n   - **Location & Distance:** Positioned centrally, the middle stroke on the left is about halfway down and curves downward, roughly an inch from the crease.\n   - **Counterpart:** The counterpart on the right appears directly opposite, sharing a similar distance from the crease. The orientation mirrors that on the left side.\n\n3. **Solid Dot:**\n   - **Location & Distance:** A solid dot on the left is located near the bottom, approximately two inches from the crease.\n   - **Counterpart:** On the right, the dot is in the same relative position and distance from the crease. It mirrors the position on the left without any orientation reversal due to its circular shape.\n\n**Comparison Observations:**\n- **Shape Orientation:** The curved brush strokes reverse orientation but maintain symmetry about the crease.\n- **Perspective/Curvature Limits:** There is minor paper curvature at the bottom right corner, yet it does not significantly affect the symmetry or position comparison.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCPqYmNwf4rZwOCcJJZh0qNPAY5d",
-            "prompt_tokens": 900,
-            "completion_tokens": 308,
-            "total_tokens": 1208
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:43:08.624Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCPX1UziVIgufwm2hYVAyYApNA1T",
-        "prompt_tokens": 16328,
-        "completion_tokens": 321,
-        "total_tokens": 16649
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCPlZiZOLpmw6Hyiz987M3U8Rq8z",
-        "prompt_tokens": 16994,
-        "completion_tokens": 233,
-        "total_tokens": 17227
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -4046,7 +4074,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:43:08.646Z",
+  "updated_at": "2026-12-20T14:43:14.575Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
