@@ -1194,6 +1194,33 @@
           "context": "Fresh model call using the chosen question and optional image only"
         },
         "completed_at": "2026-12-20T14:13:29.111Z"
+      },
+      {
+        "id": "v2-20261220141321534-113190-a2",
+        "action": "consult",
+        "objective": "Test whether asking about depth changes how GPT-4o describes the two circles in “One Dot In, One Dot Out.”",
+        "reason": "The neutral reply described eye-like objects without assigning opposite depth (v2-20261220141321534-113190-a1). Keep the image and model fixed and add a depth question without suggesting a dent, a bump, or a contrast.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:13:33.551Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image? What impression of depth, if any, does each circle give?",
+          "asset_id": "perception-20261217220705761"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image features two circular objects with gradient shading from darker in the center to lighter towards the edges, creating an impression of concave depth. The circles are placed on a red surface, and each has a small golden cylindrical object next to it, enhancing the perception of three-dimensionality. The gradient shading gives each circle a recessed or indented look.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExBxGUrpyLPOriuk0a1IgsOMzoyo4",
+            "prompt_tokens": 821,
+            "completion_tokens": 70,
+            "total_tokens": 891
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:13:35.208Z"
       }
     ],
     "decision_calls": [
@@ -1203,12 +1230,19 @@
         "prompt_tokens": 9389,
         "completion_tokens": 256,
         "total_tokens": 9645
+      },
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBxCzQaYYL53AijDogSb5EyYTN2f",
+        "prompt_tokens": 9733,
+        "completion_tokens": 154,
+        "total_tokens": 9887
       }
     ],
     "assets": [],
     "resources": {
-      "decisions": 1,
-      "consults": 1,
+      "decisions": 2,
+      "consults": 2,
       "searches": 0,
       "images": 0
     },
@@ -1250,7 +1284,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:13:29.131Z",
+  "updated_at": "2026-12-20T14:13:35.223Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
