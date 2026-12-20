@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:42:27.911Z",
+  "updated_at": "2026-12-20T12:42:36.956Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -1959,7 +1959,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:42:27.911Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7428,6 +7428,22 @@
       "source_ids": [],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
+    },
+    {
+      "id": "discoveries-2026-12-20T12:42:27.911Z",
+      "updated_at": "2026-12-20T12:42:36.956Z",
+      "title": "Did the AI say the bead might fall?",
+      "observation": "Shown only the image and asked “What do you see in this image?”, the independent AI said a red marble “rests at the curved tip of a brass-colored chute, directly above a shallow, deep-blue ceramic bowl.” It also described the chute sloping down, but did not say the marble might roll or fall into the bowl.",
+      "literature_context": "",
+      "why_it_matters": "The AI did more than list the objects: it placed the bead directly above the bowl. That gives us two things to track separately in future replies: whether the AI describes where things are and whether it says what might happen next.",
+      "limitations": "There is no separate record confirming all the planned image details, including how far the bead was meant to hang over the edge. One image and one reply cannot show whether the AI considered a fall but left it unmentioned, or whether it would answer the same way again.",
+      "next_question": "With the same image, do fresh AI replies mention a possible fall when asked what might happen next, but leave it out when asked only what they see?",
+      "experiment_ids": [
+        "perception-20261220124127341"
+      ],
+      "source_ids": [],
+      "status": "exploratory_observation",
+      "method": "Recorded independent AI observations; optional published literature for context."
     }
   ],
   "research_notes": [
@@ -9825,6 +9841,19 @@
       "at": "2026-12-20T12:42:24.868Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:42:27.911Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220124127341",
+      "status": "completed",
+      "public_approach": "Frozen Ananas made an image meant to suggest that a bead at the end of a sloping strip might drop into a dish. Asked only what it saw, a separate AI described the bead resting directly above the dish without saying it might fall.",
+      "public_learning": "The reply linked the bead and dish by position, but stopped short of saying what might happen next. It remains unclear whether the AI would predict a fall if asked directly.",
+      "limitations": "There is no separate record confirming all the planned image details, including how far the bead was meant to hang over the edge. One image and one reply cannot show whether the AI considered a fall but left it unmentioned, or whether it would answer the same way again.",
+      "next_question": "With the same image, do fresh AI replies mention a possible fall when asked what might happen next, but leave it out when asked only what they see?",
+      "source_ids": [],
+      "reason": "",
+      "at": "2026-12-20T12:42:36.956Z"
     }
   ],
   "archived_attempts": [
