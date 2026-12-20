@@ -4754,103 +4754,131 @@
       "next_question": "If the same image is edited so that only the ribbon colors change, how often do fresh replies switch between adjacent and straight-across pairs?",
       "completed_at": "2026-12-20T14:46:36.515Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144642339-655208",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:46:42.339Z",
+      "objective": "Test whether asking how the dust pattern formed changes GPT-4o’s account of the comb-shaped patch.",
+      "actions": [
+        {
+          "id": "v21-20261220144642339-655208-a1",
+          "action": "consult",
+          "objective": "Check whether asking how a dust pattern formed changes a model’s description from a comb-shaped patch to a tentative account of a comb having been there.",
+          "reason": "The archived reply named the comb shape without saying a comb had been removed (discoveries-2026-12-20T12:44:57.745Z). A fresh reply to the same question gives this comparison a baseline.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:46:49.822Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "This image shows a dusty wooden surface with the outline of a comb. The comb shape is created by the absence of dust in that area, suggesting it was recently removed from the surface. The contrast between the dust and the clean area creates a clear silhouette of the comb.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCTSeGbNBkApdadVMyqwb8uKuzAD",
+              "prompt_tokens": 808,
+              "completion_tokens": 54,
+              "total_tokens": 862
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:46:51.803Z"
+        },
+        {
+          "id": "v21-20261220144642339-655208-a2",
+          "action": "consult",
+          "objective": "Test whether asking how the dust pattern formed changes GPT-4o’s account of the comb-shaped patch.",
+          "reason": "The fresh description already suggested that a comb had been removed (v21-20261220144642339-655208-a1). Keep the image and model fixed and add a question about formation to see whether the reply gives a more specific explanation.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:46:56.117Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? How might the pattern in the dust have formed?",
+            "asset_id": "perception-20261220124356634"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a dusty surface with a silhouette of a comb. The pattern was likely formed by placing a comb on the surface and allowing dust to settle over time. When the comb was removed, it left a clean outline, contrasting with the dusty area around it.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCTZJ2MHawa2oiUx9OWTOQCmeJ1A",
+              "prompt_tokens": 818,
+              "completion_tokens": 53,
+              "total_tokens": 871
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:46:57.999Z"
+        },
+        {
+          "id": "v21-20261220144642339-655208-a3",
+          "action": "finish",
+          "objective": "Test whether asking how the dust pattern formed changes GPT-4o’s account of the comb-shaped patch.",
+          "reason": "Both fresh replies suggested that a comb had been removed; only the reply to the formation question explained how dust might have settled around it.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:47:04.474Z",
+          "request": {},
+          "result": {
+            "summary": "Asked only what it saw, GPT-4o said the clean silhouette suggested a comb had recently been removed (v21-20261220144642339-655208-a1). Asked the same question plus how the pattern might have formed, it gave a fuller sequence: a comb lay on the surface while dust settled, then was removed, leaving the clean outline (v21-20261220144642339-655208-a2). The extra question elicited a more detailed explanation, not a new removal inference. An earlier archived description named the comb shape without suggesting removal (discoveries-2026-12-20T12:44:57.745Z).",
+            "limitations": "One fresh reply per wording on one image cannot show whether the extra question reliably changes what GPT-4o reports. The proposed sequence is an interpretation of the image, not a verified account of how the pattern formed.",
+            "next_question": "Across repeated fresh calls on the same image, does the formation question increase mentions of comb removal, or mainly add detail about how the dust settled?"
+          },
+          "completed_at": "2026-12-20T14:47:04.474Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCTMZXWeAoxnTTynPCNktArKEf9c",
+          "prompt_tokens": 16380,
+          "completion_tokens": 233,
+          "total_tokens": 16613
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCTVARWcQL77VIAXnFktS0Z6qHf3",
+          "prompt_tokens": 16726,
+          "completion_tokens": 146,
+          "total_tokens": 16872
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCTczFUCGbw63ZbiUXnLvbgr66Ux",
+          "prompt_tokens": 17041,
+          "completion_tokens": 298,
+          "total_tokens": 17339
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Asked only what it saw, GPT-4o said the clean silhouette suggested a comb had recently been removed (v21-20261220144642339-655208-a1). Asked the same question plus how the pattern might have formed, it gave a fuller sequence: a comb lay on the surface while dust settled, then was removed, leaving the clean outline (v21-20261220144642339-655208-a2). The extra question elicited a more detailed explanation, not a new removal inference. An earlier archived description named the comb shape without suggesting removal (discoveries-2026-12-20T12:44:57.745Z).",
+      "limitations": "One fresh reply per wording on one image cannot show whether the extra question reliably changes what GPT-4o reports. The proposed sequence is an interpretation of the image, not a verified account of how the pattern formed.",
+      "next_question": "Across repeated fresh calls on the same image, does the formation question increase mentions of comb removal, or mainly add detail about how the dust settled?",
+      "completed_at": "2026-12-20T14:47:04.474Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144642339-655208",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:46:42.339Z",
-    "objective": "Test whether asking how the dust pattern formed changes GPT-4o’s account of the comb-shaped patch.",
-    "actions": [
-      {
-        "id": "v21-20261220144642339-655208-a1",
-        "action": "consult",
-        "objective": "Check whether asking how a dust pattern formed changes a model’s description from a comb-shaped patch to a tentative account of a comb having been there.",
-        "reason": "The archived reply named the comb shape without saying a comb had been removed (discoveries-2026-12-20T12:44:57.745Z). A fresh reply to the same question gives this comparison a baseline.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:46:49.822Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image?",
-          "asset_id": "perception-20261220124356634"
-        },
-        "result": {
-          "status": "responded",
-          "text": "This image shows a dusty wooden surface with the outline of a comb. The comb shape is created by the absence of dust in that area, suggesting it was recently removed from the surface. The contrast between the dust and the clean area creates a clear silhouette of the comb.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCTSeGbNBkApdadVMyqwb8uKuzAD",
-            "prompt_tokens": 808,
-            "completion_tokens": 54,
-            "total_tokens": 862
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:46:51.803Z"
-      },
-      {
-        "id": "v21-20261220144642339-655208-a2",
-        "action": "consult",
-        "objective": "Test whether asking how the dust pattern formed changes GPT-4o’s account of the comb-shaped patch.",
-        "reason": "The fresh description already suggested that a comb had been removed (v21-20261220144642339-655208-a1). Keep the image and model fixed and add a question about formation to see whether the reply gives a more specific explanation.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:46:56.117Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image? How might the pattern in the dust have formed?",
-          "asset_id": "perception-20261220124356634"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a dusty surface with a silhouette of a comb. The pattern was likely formed by placing a comb on the surface and allowing dust to settle over time. When the comb was removed, it left a clean outline, contrasting with the dusty area around it.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCTZJ2MHawa2oiUx9OWTOQCmeJ1A",
-            "prompt_tokens": 818,
-            "completion_tokens": 53,
-            "total_tokens": 871
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:46:57.999Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCTMZXWeAoxnTTynPCNktArKEf9c",
-        "prompt_tokens": 16380,
-        "completion_tokens": 233,
-        "total_tokens": 16613
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCTVARWcQL77VIAXnFktS0Z6qHf3",
-        "prompt_tokens": 16726,
-        "completion_tokens": 146,
-        "total_tokens": 16872
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -4879,7 +4907,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:46:58.024Z",
+  "updated_at": "2026-12-20T14:47:04.524Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
