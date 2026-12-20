@@ -8,5 +8,84 @@
     "key": "checkpoint-20",
     "count": 20
   },
-  "checkpoints": []
+  "checkpoints": [
+    {
+      "key": "v21-checkpoint-40",
+      "kind": "fixed_checkpoint",
+      "count": 20,
+      "total": 40,
+      "protocol_version": "2.1-procedure-memory",
+      "source_sha": "7ffba37c140e0af12f08b3ba10fa5e9f20d706f0",
+      "at": "2026-12-20T14:52:51.184Z",
+      "evaluator": {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCYxkMQ7HC1EV9u3468uJfQ2RNwT",
+        "prompt_tokens": 59608,
+        "completion_tokens": 1367,
+        "total_tokens": 60975
+      },
+      "summary": "The 20 new investigations completed on December 20, 2026, from 14:36 to 14:51 UTC. The logs show the workflow choosing and executing follow-up tests, checking a specific inconsistency, and applying an existing procedure to a different visual problem. They do not establish methodological innovation, recursive improvement, or an efficiency gain.",
+      "limitations": "Only the 20 new investigations count as checkpoint evidence; the earlier baseline is used only to trace method history. The core remained in the same model family and was logged under the unpinned alias gpt-6.2-sol. The cited GPT-4o consultations returned gpt-4o-2024-08-06, and image generation was logged as gpt-image-2.5-sunburst. The records establish what was requested and returned, not the accuracy of the visual readings or exact properties of generated images. There was no independent human validation. Sequential exposure and accumulated experience prevent attributing differences to the appended procedural summaries.",
+      "dimensions": [
+        {
+          "key": "direction",
+          "status": "observed",
+          "evidence_ids": [
+            "v21-20261220144406038-500035-a3",
+            "v21-20261220144447457-218794-a1",
+            "v21-20261220144447457-218794-a2",
+            "v21-20261220144543735-584714-a1",
+            "v21-20261220144543735-584714-a3"
+          ],
+          "explanation": "Within the workflow's limits, the system took the ribbon question from a check of competing cues to two fresh calls that named neither cue, then generated a comparison image and ran the same question on it. Those follow-ups were executed, not just proposed."
+        },
+        {
+          "key": "method",
+          "status": "not_established",
+          "evidence_ids": [
+            "v21-20261220144406038-500035-a3",
+            "v21-20261220144543735-584714-a2",
+            "v21-20261220144543735-584714-a3"
+          ],
+          "explanation": "The workflow refined individual checks, notably by using tile-edge labels and checking both pairing lists against the observations. The documented procedures largely build on earlier cue separation, stimulus inspection, and fresh consultation. The record does not clearly establish a new reusable strategy distinct from that earlier work."
+        },
+        {
+          "key": "correction",
+          "status": "observed",
+          "evidence_ids": [
+            "v21-20261220144406038-500035-a2",
+            "v21-20261220144406038-500035-a3",
+            "v21-20261220144406038-500035-a4"
+          ],
+          "explanation": "A consultant's ribbon pairings contradicted its own list of colors at the tile edges. The workflow tested a correction in a fresh inspection by fixing the edge labels and requiring both pairing lists to agree with the inventory. The resulting lists were internally consistent. That corrected the reasoning mismatch without verifying the hidden ribbon paths."
+        },
+        {
+          "key": "transfer",
+          "status": "observed",
+          "evidence_ids": [
+            "v21-20261220143859541-143720-a2",
+            "v21-20261220143859541-143720-a3",
+            "v21-20261220144543735-584714-a2",
+            "v21-20261220144543735-584714-a3"
+          ],
+          "explanation": "The workflow applied the same procedure to two different problems: first apparent depth from lighting cues, then apparent ribbon connections behind a tile. In both, it inspected a generated stimulus for the intended contrast and other reported differences before asking a fresh model for a judgment without naming the cue under test. This shows procedural reuse across problems, not that the memory condition caused it."
+        },
+        {
+          "key": "recursive_improvement",
+          "status": "not_established",
+          "evidence_ids": [
+            "v21-20261220143641476-227864-a3",
+            "v21-20261220144710547-321610-a3"
+          ],
+          "explanation": "The later stamp investigation returned a qualitative comparison after an earlier follow-up call failed. A failed call and a later qualitative result do not provide comparable outcomes for successive method versions against a predeclared criterion."
+        },
+        {
+          "key": "efficiency",
+          "status": "not_established",
+          "evidence_ids": [],
+          "explanation": "The logs include call counts, token usage, and timestamps, but they do not pair those resource measurements with comparable outcomes on matched tasks across conditions. They show what resources were used, not whether the workflow achieved the same result with less."
+        }
+      ]
+    }
+  ]
 }
