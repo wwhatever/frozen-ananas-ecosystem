@@ -30,13 +30,49 @@
   "active": {
     "id": "v2-20261220135941979-547613",
     "started_at": "2026-12-20T13:59:41.979Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Test whether asking about what might happen next changes how the same model describes an archived bead scene.",
+    "actions": [
+      {
+        "id": "v2-20261220135941979-547613-a1",
+        "action": "inspect",
+        "objective": "Test whether asking about what might happen next changes how the same model describes an archived bead scene.",
+        "reason": "The archived report (discoveries-2026-12-20T12:42:27.911Z) says a neutral description located the bead at the chute tip without mentioning a fall. A fresh image check can establish whether the bead visibly overhangs the tip before two matched consultancy calls vary only the question.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T13:59:47.143Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Describe where the red bead sits relative to the very end of the chute and where the bowl sits relative to the bead. Does any part of the bead visibly extend past the chute tip, or is that unclear from this angle? Separate what is visible from what you infer.",
+          "asset_id": "perception-20261220124127341"
+        },
+        "result": {
+          "status": "observed",
+          "text": "**Visible:** The red bead sits right at the chute’s curved lower lip. The blue bowl is below it, with a clear gap between the bead and the bowl’s opening. The bead overlaps the lip in this view, but no part of it clearly extends past the chute’s outermost tip.\n\n**Inferred:** The bowl appears positioned to catch the bead if it drops. Whether the bead actually overhangs the lip is unclear from this angle.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBjw5y32VeoQHO8iw1zykQmDsHfU",
+            "prompt_tokens": 3544,
+            "completion_tokens": 94,
+            "total_tokens": 3638
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T13:59:50.642Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBjr8fpGpqvtdobFTmkEO78SiHRx",
+        "prompt_tokens": 7320,
+        "completion_tokens": 183,
+        "total_tokens": 7503
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -78,5 +114,5 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T13:59:25.602Z"
+  "updated_at": "2026-12-20T13:59:50.690Z"
 }
