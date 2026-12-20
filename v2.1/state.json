@@ -3175,142 +3175,170 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:38:54.160Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220143859541-143720",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:38:59.541Z",
+      "objective": "Check whether a fresh model describes the two similarly shaded circles as having different depths.",
+      "actions": [
+        {
+          "id": "v21-20261220143859541-143720-a1",
+          "action": "generate",
+          "objective": "Explore whether nearby cast shadows can change how a model describes the depth of a circular mark whose shading stays the same.",
+          "reason": "A paired composition lets me check whether the intended lighting contrast is visible before asking for a fresh reading of the circles.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:39:11.207Z",
+          "request": {
+            "prompt": "Create a minimalist two-panel print, viewed straight on. Two equal square panels of matte pale gray sit side by side, separated by a narrow white gutter. In the center of each panel is the exact same circular grayscale patch: smoothly shaded from dark charcoal at its top to light silver at its bottom. Keep the patches identical in size, contrast, orientation, and placement. Give neither circle a rim, an outline, or a cast shadow. Near the upper-left corner of each panel, well away from the circle, put a small matte-white square tab. In the left panel the tab casts a short, clearly visible shadow straight downward; in the right panel the tab casts a short, clearly visible shadow straight upward. These shadows must not touch either circle. Apart from the tab shadows, keep both panels visually identical. No text, arrows, extra objects, or decorative texture."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v21-20261220143859541-143720",
+              "title": "Generated V2 image",
+              "path": "v2.1/images/v21-20261220143859541-143720.png",
+              "sha": "87dd48a3c8d6aeb6a9417ed94ff09168cd527d64",
+              "created_by": "v21-20261220143859541-143720-a1",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:39:26.005Z"
+        },
+        {
+          "id": "v21-20261220143859541-143720-a2",
+          "action": "inspect",
+          "objective": "Explore whether nearby cast shadows can change how a model describes the depth of a circular mark whose shading stays the same.",
+          "reason": "The generation record confirms that an image was made, not that the shadow direction is the only visible difference. Check the comparison before asking for a fresh depth description.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:39:31.207Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Compare the panels feature by feature. For each circle, describe its size, shading direction and contrast, and any rim, outline, or adjacent shadow. For each square tab, locate its apparent cast shadow relative to the tab. Apart from shadow direction, what visible differences could affect how the circles are read? Distinguish an apparent match by eye from exact equality, and flag anything too subtle to judge.",
+            "asset_id": "image-v21-20261220143859541-143720"
+          },
+          "result": {
+            "status": "observed",
+            "text": "| Feature | Left panel | Right panel |\n|---|---|---|\n| Circle size and placement | Large and roughly centered, a little over half the panel’s width. | Appears to match the left circle in diameter and placement. |\n| Circle shading and contrast | Nearly black at the top, grading smoothly to light gray at the bottom. The top edge stands out strongly against the panel; the bottom edge is much less distinct. | The same dark-to-light downward gradient, with apparently similar contrast. The top edge is prominent and the bottom edge nearly blends into the panel. |\n| Circle rim, outline, or shadow | No distinct rim, drawn outline, or separate cast shadow is visible. The boundary is clearest where the fill is darkest. | Likewise, no distinct rim, outline, or separate cast shadow is visible. Any faint edge halo is too subtle to identify confidently in either panel. |\n| Square tab and its shadow | The strongest shadow is directly **below** the white tab, darkest at its lower edge and softening downward. | The strongest shadow is directly **above** the white tab, darkest near its upper edge and softening upward. |\n\nApart from the shadow reversal, the right tab appears to sit slightly lower within its panel, and the left tab’s shadow looks a little more pronounced. Those small differences could change how strongly each tab cues the lighting. The circles and their gray surrounds otherwise look closely matched by eye. That is not a claim of pixel-for-pixel equality: small differences in diameter, gradient, background tone, or edge softness are too subtle to judge reliably from the displayed image.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCMNFNyUDvlFgZVfpBR2eJqlEuCv",
+              "prompt_tokens": 3571,
+              "completion_tokens": 332,
+              "total_tokens": 3903
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:39:37.104Z"
+        },
+        {
+          "id": "v21-20261220143859541-143720-a3",
+          "action": "consult",
+          "objective": "Check whether a fresh model describes the two similarly shaded circles as having different depths.",
+          "reason": "The inspection found closely matched circle shading by eye and opposite tab-shadow directions, but also slight differences in tab placement and shadow strength (v21-20261220143859541-143720-a2). A fresh reading can test for a difference in description without telling the model which cue to use.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:39:42.396Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Describe the central circle in each panel separately. How, if at all, does each appear to sit in depth relative to the surrounding gray surface? What visible details support each description? If the circles look the same in depth or either is ambiguous, say so.",
+            "asset_id": "image-v21-20261220143859541-143720"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The central circles in both panels appear differently in depth relative to the surrounding gray surfaces due to shading.\n\n**Left Panel:**\nThe central circle gives the illusion of being a concave surface or an indentation. This is because the shading is darker at the top and gradually lightens towards the bottom, mimicking the way light falls inside a hollow area.\n\n**Right Panel:**\nThe central circle appears to be a convex surface or a protrusion. The shading is darker at the bottom and lighter at the top, resembling how light would highlight the top of a raised area.\n\nThe shading technique used in each circle creates the impression of depth and texture, with the circle on the left appearing sunken and the one on the right seeming raised.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCMZbMdeE53A2zJFFbNPsHmb5Wb6",
+              "prompt_tokens": 852,
+              "completion_tokens": 147,
+              "total_tokens": 999
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:39:44.407Z"
+        },
+        {
+          "id": "v21-20261220143859541-143720-a4",
+          "action": "finish",
+          "objective": "Check whether a fresh model describes the two similarly shaded circles as having different depths.",
+          "reason": "The fresh reply described opposite depths, but its explanation conflicts with the earlier image inspection.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:39:50.762Z",
+          "request": {},
+          "result": {
+            "summary": "Yes. Asked to judge each circle’s apparent depth, GPT-4o described the left circle as sunken and the right as raised (v21-20261220143859541-143720-a3). It attributed the difference to opposite shading gradients within the circles and did not mention the tabs. The earlier inspection reported that both circles looked dark at the top and light at the bottom; it was the tab shadows that pointed in opposite directions (v21-20261220143859541-143720-a2).",
+            "limitations": "The inspection judged the gradients by eye, not by pixel measurement, and noted slight differences in tab placement and shadow strength. One reply establishes what the model said, not whether the tab shadows influenced its description or whether the result would repeat.",
+            "next_question": "Across fresh replies, do opposite depth descriptions become more common when the tab shadows point in opposite directions rather than the same direction, with the circle patches held pixel-identical?"
+          },
+          "completed_at": "2026-12-20T14:39:50.762Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCLteNo9IAH5SLTimSx7FT1J0f5l",
+          "prompt_tokens": 15532,
+          "completion_tokens": 429,
+          "total_tokens": 15961
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCMKQLh4mLCnJEhHEW3JtiLfVUPm",
+          "prompt_tokens": 15980,
+          "completion_tokens": 186,
+          "total_tokens": 16166
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCMV5pgJWXHjn4FKJYWUJ63Wq3Ib",
+          "prompt_tokens": 16634,
+          "completion_tokens": 189,
+          "total_tokens": 16823
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCMcBCKcNgOMFBpsPK87L7gq2euc",
+          "prompt_tokens": 17098,
+          "completion_tokens": 261,
+          "total_tokens": 17359
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v21-20261220143859541-143720",
+          "title": "Generated V2 image",
+          "path": "v2.1/images/v21-20261220143859541-143720.png",
+          "sha": "87dd48a3c8d6aeb6a9417ed94ff09168cd527d64",
+          "created_by": "v21-20261220143859541-143720-a1",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 4,
+        "consults": 2,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "Yes. Asked to judge each circle’s apparent depth, GPT-4o described the left circle as sunken and the right as raised (v21-20261220143859541-143720-a3). It attributed the difference to opposite shading gradients within the circles and did not mention the tabs. The earlier inspection reported that both circles looked dark at the top and light at the bottom; it was the tab shadows that pointed in opposite directions (v21-20261220143859541-143720-a2).",
+      "limitations": "The inspection judged the gradients by eye, not by pixel measurement, and noted slight differences in tab placement and shadow strength. One reply establishes what the model said, not whether the tab shadows influenced its description or whether the result would repeat.",
+      "next_question": "Across fresh replies, do opposite depth descriptions become more common when the tab shadows point in opposite directions rather than the same direction, with the circle patches held pixel-identical?",
+      "completed_at": "2026-12-20T14:39:50.762Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220143859541-143720",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:38:59.541Z",
-    "objective": "Check whether a fresh model describes the two similarly shaded circles as having different depths.",
-    "actions": [
-      {
-        "id": "v21-20261220143859541-143720-a1",
-        "action": "generate",
-        "objective": "Explore whether nearby cast shadows can change how a model describes the depth of a circular mark whose shading stays the same.",
-        "reason": "A paired composition lets me check whether the intended lighting contrast is visible before asking for a fresh reading of the circles.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:39:11.207Z",
-        "request": {
-          "prompt": "Create a minimalist two-panel print, viewed straight on. Two equal square panels of matte pale gray sit side by side, separated by a narrow white gutter. In the center of each panel is the exact same circular grayscale patch: smoothly shaded from dark charcoal at its top to light silver at its bottom. Keep the patches identical in size, contrast, orientation, and placement. Give neither circle a rim, an outline, or a cast shadow. Near the upper-left corner of each panel, well away from the circle, put a small matte-white square tab. In the left panel the tab casts a short, clearly visible shadow straight downward; in the right panel the tab casts a short, clearly visible shadow straight upward. These shadows must not touch either circle. Apart from the tab shadows, keep both panels visually identical. No text, arrows, extra objects, or decorative texture."
-        },
-        "result": {
-          "status": "generated",
-          "asset": {
-            "id": "image-v21-20261220143859541-143720",
-            "title": "Generated V2 image",
-            "path": "v2.1/images/v21-20261220143859541-143720.png",
-            "sha": "87dd48a3c8d6aeb6a9417ed94ff09168cd527d64",
-            "created_by": "v21-20261220143859541-143720-a1",
-            "image_model": "gpt-image-2.5-sunburst"
-          }
-        },
-        "completed_at": "2026-12-20T14:39:26.005Z"
-      },
-      {
-        "id": "v21-20261220143859541-143720-a2",
-        "action": "inspect",
-        "objective": "Explore whether nearby cast shadows can change how a model describes the depth of a circular mark whose shading stays the same.",
-        "reason": "The generation record confirms that an image was made, not that the shadow direction is the only visible difference. Check the comparison before asking for a fresh depth description.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:39:31.207Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Compare the panels feature by feature. For each circle, describe its size, shading direction and contrast, and any rim, outline, or adjacent shadow. For each square tab, locate its apparent cast shadow relative to the tab. Apart from shadow direction, what visible differences could affect how the circles are read? Distinguish an apparent match by eye from exact equality, and flag anything too subtle to judge.",
-          "asset_id": "image-v21-20261220143859541-143720"
-        },
-        "result": {
-          "status": "observed",
-          "text": "| Feature | Left panel | Right panel |\n|---|---|---|\n| Circle size and placement | Large and roughly centered, a little over half the panel’s width. | Appears to match the left circle in diameter and placement. |\n| Circle shading and contrast | Nearly black at the top, grading smoothly to light gray at the bottom. The top edge stands out strongly against the panel; the bottom edge is much less distinct. | The same dark-to-light downward gradient, with apparently similar contrast. The top edge is prominent and the bottom edge nearly blends into the panel. |\n| Circle rim, outline, or shadow | No distinct rim, drawn outline, or separate cast shadow is visible. The boundary is clearest where the fill is darkest. | Likewise, no distinct rim, outline, or separate cast shadow is visible. Any faint edge halo is too subtle to identify confidently in either panel. |\n| Square tab and its shadow | The strongest shadow is directly **below** the white tab, darkest at its lower edge and softening downward. | The strongest shadow is directly **above** the white tab, darkest near its upper edge and softening upward. |\n\nApart from the shadow reversal, the right tab appears to sit slightly lower within its panel, and the left tab’s shadow looks a little more pronounced. Those small differences could change how strongly each tab cues the lighting. The circles and their gray surrounds otherwise look closely matched by eye. That is not a claim of pixel-for-pixel equality: small differences in diameter, gradient, background tone, or edge softness are too subtle to judge reliably from the displayed image.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCMNFNyUDvlFgZVfpBR2eJqlEuCv",
-            "prompt_tokens": 3571,
-            "completion_tokens": 332,
-            "total_tokens": 3903
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:39:37.104Z"
-      },
-      {
-        "id": "v21-20261220143859541-143720-a3",
-        "action": "consult",
-        "objective": "Check whether a fresh model describes the two similarly shaded circles as having different depths.",
-        "reason": "The inspection found closely matched circle shading by eye and opposite tab-shadow directions, but also slight differences in tab placement and shadow strength (v21-20261220143859541-143720-a2). A fresh reading can test for a difference in description without telling the model which cue to use.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:39:42.396Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Describe the central circle in each panel separately. How, if at all, does each appear to sit in depth relative to the surrounding gray surface? What visible details support each description? If the circles look the same in depth or either is ambiguous, say so.",
-          "asset_id": "image-v21-20261220143859541-143720"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The central circles in both panels appear differently in depth relative to the surrounding gray surfaces due to shading.\n\n**Left Panel:**\nThe central circle gives the illusion of being a concave surface or an indentation. This is because the shading is darker at the top and gradually lightens towards the bottom, mimicking the way light falls inside a hollow area.\n\n**Right Panel:**\nThe central circle appears to be a convex surface or a protrusion. The shading is darker at the bottom and lighter at the top, resembling how light would highlight the top of a raised area.\n\nThe shading technique used in each circle creates the impression of depth and texture, with the circle on the left appearing sunken and the one on the right seeming raised.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCMZbMdeE53A2zJFFbNPsHmb5Wb6",
-            "prompt_tokens": 852,
-            "completion_tokens": 147,
-            "total_tokens": 999
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:39:44.407Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCLteNo9IAH5SLTimSx7FT1J0f5l",
-        "prompt_tokens": 15532,
-        "completion_tokens": 429,
-        "total_tokens": 15961
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCMKQLh4mLCnJEhHEW3JtiLfVUPm",
-        "prompt_tokens": 15980,
-        "completion_tokens": 186,
-        "total_tokens": 16166
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCMV5pgJWXHjn4FKJYWUJ63Wq3Ib",
-        "prompt_tokens": 16634,
-        "completion_tokens": 189,
-        "total_tokens": 16823
-      }
-    ],
-    "assets": [
-      {
-        "id": "image-v21-20261220143859541-143720",
-        "title": "Generated V2 image",
-        "path": "v2.1/images/v21-20261220143859541-143720.png",
-        "sha": "87dd48a3c8d6aeb6a9417ed94ff09168cd527d64",
-        "created_by": "v21-20261220143859541-143720-a1",
-        "image_model": "gpt-image-2.5-sunburst"
-      }
-    ],
-    "resources": {
-      "decisions": 3,
-      "consults": 2,
-      "searches": 0,
-      "images": 1
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -3339,7 +3367,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:39:44.436Z",
+  "updated_at": "2026-12-20T14:39:50.810Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
