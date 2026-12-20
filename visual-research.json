@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:47:04.048Z",
+  "updated_at": "2026-12-20T12:47:14.786Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2023,7 +2023,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:47:04.048Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5887,6 +5887,45 @@
       "relevance": "It gives FA two distinct features to describe: how the cracks connect and what shapes they enclose. The reply described irregular paint patches but did not interpret the cracks as streets or the patches as city blocks.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:46:06.357Z"
+    },
+    {
+      "id": "perception-20261220124623276-W1976985148",
+      "experiment_id": "perception-20261220124623276",
+      "work_id": "https://openalex.org/W1976985148",
+      "title": "The Art of Transparency",
+      "year": 2011,
+      "url": "https://doi.org/10.1068/i0459aap",
+      "observation": "Artists have depicted transparency using X-junctions, where contours cross, and luminance relationships between regions seen directly and regions depicted as filtered. The authors also document depictions that depart from those physical constraints.",
+      "limitations": "The abstract gives no luminance measurements for this paper composition, and some of the principles proposed in the article are explicitly untested.",
+      "relevance": "The aligned band edges and the brightness of the green patch are two distinct features of the design. A description of an overlap identifies the crossing but does not, by itself, report that either strip shows through.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:47:14.786Z"
+    },
+    {
+      "id": "perception-20261220124623276-W4280514702",
+      "experiment_id": "perception-20261220124623276",
+      "work_id": "https://openalex.org/W4280514702",
+      "title": "Perceptual scale for transparency: Common fate overrides geometrical and color cues",
+      "year": 2022,
+      "url": "https://doi.org/10.1167/jov.22.6.6",
+      "observation": "In forced-preference experiments that varied junction geometry, relative motion, and color consistency, geometric cues often outweighed inconsistent colors in judgments of transparency.",
+      "limitations": "The experiments included motion and used forced choices. The abstract does not establish how much edge alignment or color contributes in a single static cut-paper image.",
+      "relevance": "The study gives a reason to consider the uninterrupted band contours separately from whether the green looks like a plausible blend of cyan and yellow.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:47:14.786Z"
+    },
+    {
+      "id": "perception-20261220124623276-W4313000318",
+      "experiment_id": "perception-20261220124623276",
+      "work_id": "https://openalex.org/W4313000318",
+      "title": "Amodal Completion of Color",
+      "year": 2022,
+      "url": "https://doi.org/10.2478/gth-2022-0007",
+      "observation": "Changing the geometry and light relationships around identical target figures could change their appearance. Some T-junction arrangements supported the impression that a hidden surface continued with a particular color; the author suggests that some X-junctions may support a related effect.",
+      "limitations": "The paper concerns the perceived color of obscured surfaces, not transparency itself, and the claim about X-junctions is tentative.",
+      "relevance": "It helps distinguish seeing the two ends as parts of one continuing strip from seeing that strip through another. Those are separate readings of the same crossing.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:47:14.786Z"
     }
   ],
   "findings": [
@@ -10121,6 +10160,17 @@
       "source_ids": [],
       "reason": "The reply records that no city comparison was made, but the intended crack layout was not verified. It does not support a separate finding about when the AI makes that connection.",
       "at": "2026-12-20T12:46:16.790Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:47:04.048Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124623276",
+      "query": "\"perceptual transparency\" color (\"X-junctions\" OR \"chromatic transparency\")",
+      "reason": "Research on color and X-junctions can help distinguish seeing two bands as overlapping from seeing one through the other. The reply named an overlap but did not explicitly describe transparency. A follow-up could keep the cut-paper geometry fixed and vary only the green patch to explore which colors make the see-through effect more convincing.",
+      "accepted": 3,
+      "at": "2026-12-20T12:47:14.786Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
