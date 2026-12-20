@@ -3182,15 +3182,56 @@
     "id": "v21-20261220143859541-143720",
     "protocol_version": "2.1-procedure-memory",
     "started_at": "2026-12-20T14:38:59.541Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
-    "assets": [],
+    "objective": "Explore whether nearby cast shadows can change how a model describes the depth of a circular mark whose shading stays the same.",
+    "actions": [
+      {
+        "id": "v21-20261220143859541-143720-a1",
+        "action": "generate",
+        "objective": "Explore whether nearby cast shadows can change how a model describes the depth of a circular mark whose shading stays the same.",
+        "reason": "A paired composition lets me check whether the intended lighting contrast is visible before asking for a fresh reading of the circles.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:39:11.207Z",
+        "request": {
+          "prompt": "Create a minimalist two-panel print, viewed straight on. Two equal square panels of matte pale gray sit side by side, separated by a narrow white gutter. In the center of each panel is the exact same circular grayscale patch: smoothly shaded from dark charcoal at its top to light silver at its bottom. Keep the patches identical in size, contrast, orientation, and placement. Give neither circle a rim, an outline, or a cast shadow. Near the upper-left corner of each panel, well away from the circle, put a small matte-white square tab. In the left panel the tab casts a short, clearly visible shadow straight downward; in the right panel the tab casts a short, clearly visible shadow straight upward. These shadows must not touch either circle. Apart from the tab shadows, keep both panels visually identical. No text, arrows, extra objects, or decorative texture."
+        },
+        "result": {
+          "status": "generated",
+          "asset": {
+            "id": "image-v21-20261220143859541-143720",
+            "title": "Generated V2 image",
+            "path": "v2.1/images/v21-20261220143859541-143720.png",
+            "sha": "87dd48a3c8d6aeb6a9417ed94ff09168cd527d64",
+            "created_by": "v21-20261220143859541-143720-a1",
+            "image_model": "gpt-image-2.5-sunburst"
+          }
+        },
+        "completed_at": "2026-12-20T14:39:26.005Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExCLteNo9IAH5SLTimSx7FT1J0f5l",
+        "prompt_tokens": 15532,
+        "completion_tokens": 429,
+        "total_tokens": 15961
+      }
+    ],
+    "assets": [
+      {
+        "id": "image-v21-20261220143859541-143720",
+        "title": "Generated V2 image",
+        "path": "v2.1/images/v21-20261220143859541-143720.png",
+        "sha": "87dd48a3c8d6aeb6a9417ed94ff09168cd527d64",
+        "created_by": "v21-20261220143859541-143720-a1",
+        "image_model": "gpt-image-2.5-sunburst"
+      }
+    ],
     "resources": {
-      "decisions": 0,
+      "decisions": 1,
       "consults": 0,
       "searches": 0,
-      "images": 0
+      "images": 1
     },
     "core_model": "gpt-6.2-sol",
     "advisory_models": [
@@ -3230,7 +3271,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:38:54.203Z",
+  "updated_at": "2026-12-20T14:39:26.028Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
