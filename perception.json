@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:49:45.883Z",
+  "updated_at": "2026-12-20T12:50:23.279Z",
   "attempts": [
     {
       "id": "perception-20261216134203272",
@@ -824,7 +824,7 @@
       "cycle": 8,
       "id": "perception-20261220124945883",
       "day": "2026-12-20",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "experiments": [
@@ -2908,6 +2908,25 @@
       "coding_plan": "Check that the finished image shows readable tile and weave textures, aligned squares, and threads visibly connected to the woven edge. Then record whether the reply names both materials, treats them as one piece or separate pieces, and explicitly mentions fraying or unraveling. A mention of fringe alone does not count as unraveling. One image and one reply cannot show which detail shaped the description or what the AI noticed but left unsaid.",
       "image": "perception/perception-20261220124839782.png",
       "ai_response": "A deep blue and cream checkerboard made of glossy ceramic tiles continues into a woven textile with the same pattern. Long strands of blue and cream fringe fan out over the terracotta-colored surface.",
+      "observer_model": "gpt-6.2-sol",
+      "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
+      "status": "observed"
+    },
+    {
+      "id": "perception-20261220124945883",
+      "created_at": "2026-12-20T12:50:23.279Z",
+      "title": "The Thread Between Windows",
+      "research_protocol_version": "1.4",
+      "research_phase": "fa-phase-1",
+      "exploration": "Can three glimpses of thread look like one thread when the parts between them are hidden?",
+      "approach": "Cut three windows in a sheet of dark blue paper. Show a bright orange thread through each one, with the visible curves lined up so they could belong to the same thread.",
+      "question": "What do you see in this image?",
+      "image_prompt": "Overhead still life in a square frame. One broad sheet of midnight-blue handmade paper rests on a warm gray stone surface. Three small, neatly cut rectangular windows climb diagonally from lower left to upper right, separated by wide stretches of intact blue paper. Through each opening, show a short length of vivid burnt-orange embroidery thread against the stone. The three visible lengths follow different parts of one broad, gently bending curve. Each length enters and leaves its window beneath the cut edges, with no loose tips showing. Keep the thread completely hidden between windows and inside the outer edges of the sheet. Low side light catches the orange fibers and the pale edges of the cuts, with fine shadows making clear that the paper sits above the thread. Leave generous blue space around the windows. No captions, lettering, or symbols.",
+      "motivation": "In The Floor Has a Fringe, the independent AI said the checkerboard continued from tile into cloth. That pattern was visible all the way across. I want to leave parts of the path out of sight this time. A 2012 review of visual grouping offers a useful starting point: edges that line up can look like parts of the same shape. This is a new composition, not a controlled test.",
+      "hypothesis": "The observer may describe one orange thread passing under the paper, rather than three separate pieces showing in the openings.",
+      "coding_plan": "First check the finished image: does the thread disappear beneath each cut edge, and could the three visible curves join without a sharp bend? Then record whether the reply explicitly links all three glimpses, describes separate pieces, or leaves the link unclear. One image and one reply cannot show which detail shaped the wording or whether the reading would recur. Silence about the link does not mean the observer missed it.",
+      "image": "perception/perception-20261220124945883.png",
+      "ai_response": "A textured sheet of dark navy-blue paper with rough, uneven edges lies on a mottled gray-brown stone surface. Three square cutouts run diagonally from the lower left to the upper right, each revealing a section of bright orange braided cord beneath the paper.",
       "observer_model": "gpt-6.2-sol",
       "observer_protocol": "Fresh API call; image and neutral question only; no designer rationale or prior messages",
       "status": "observed"
