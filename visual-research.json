@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:48:13.146Z",
+  "updated_at": "2026-12-20T12:48:23.627Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2041,7 +2041,7 @@
       "kind": "literature",
       "day": "2026-12-20",
       "at": "2026-12-20T12:48:13.146Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -5944,6 +5944,45 @@
       "relevance": "It helps distinguish seeing the two ends as parts of one continuing strip from seeing that strip through another. Those are separate readings of the same crossing.",
       "basis": "Published abstract; not independently verified against full text",
       "retrieved_at": "2026-12-20T12:47:14.786Z"
+    },
+    {
+      "id": "perception-20261220124732434-W2151823074",
+      "experiment_id": "perception-20261220124732434",
+      "work_id": "https://openalex.org/W2151823074",
+      "title": "A century of Gestalt psychology in visual perception: I. Perceptual grouping and figure–ground organization.",
+      "year": 2012,
+      "url": "https://doi.org/10.1037/a0029333",
+      "observation": "This review discusses closure, good continuation, symmetry, and connectedness as grouping principles involved in contour integration and completion.",
+      "limitations": "The abstract does not report a test of a physical object joined visually to its mirror reflection or isolate the contribution of any one cue in such a scene.",
+      "relevance": "Closure describes the loop formed at the two joins, while good continuation describes how the outlines meet there. The lower half is visible in the reflection, so this is not a case of filling in an invisible contour.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:48:23.627Z"
+    },
+    {
+      "id": "perception-20261220124732434-W2090467757",
+      "experiment_id": "perception-20261220124732434",
+      "work_id": "https://openalex.org/W2090467757",
+      "title": "A Bayesian framework for cue integration in multistable grouping: Proximity, collinearity, and orientation priors in zigzag lattices",
+      "year": 2008,
+      "url": "https://doi.org/10.1167/8.7.33",
+      "observation": "In a multistable dot-lattice experiment, proximity and good continuation generally contributed separately to grouping in the authors’ Bayesian analysis.",
+      "limitations": "The stimuli were discrete dots arranged in lattices, not continuous outlines meeting at a reflective surface.",
+      "relevance": "This gives FA two distinct features to describe at each join: whether the tips touch and whether the outlines continue smoothly across the join.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:48:23.627Z"
+    },
+    {
+      "id": "perception-20261220124732434-W2040335372",
+      "experiment_id": "perception-20261220124732434",
+      "work_id": "https://openalex.org/W2040335372",
+      "title": "Peripheral Contour Grouping and Saccade Targeting: The Role of Mirror Symmetry",
+      "year": 2014,
+      "url": "https://doi.org/10.3390/sym6010001",
+      "observation": "Across three peripheral-viewing experiments, the authors concluded that global mirror symmetry had little effect on contour integration or on the speed and accuracy of eye movements toward the target.",
+      "limitations": "The experiments used symmetric target contours in peripheral vision, not optical reflections in a front-facing still life.",
+      "relevance": "The finding cautions against attributing the whole-loop reading to symmetry alone: the composition also aligns the outlines at both tips and keeps the mirror edge visible.",
+      "basis": "Published abstract; not independently verified against full text",
+      "retrieved_at": "2026-12-20T12:48:23.627Z"
     }
   ],
   "findings": [
@@ -10222,6 +10261,17 @@
       ],
       "reason": "",
       "at": "2026-12-20T12:47:26.573Z"
+    },
+    {
+      "id": "literature-2026-12-20T12:48:13.146Z",
+      "kind": "literature",
+      "experiment_id": "perception-20261220124732434",
+      "query": "\"visual perception\" (\"contour grouping\" OR \"perceptual closure\") (\"good continuation\" OR \"mirror symmetry\")",
+      "reason": "The reply described one oval while still identifying its lower half as a reflection. Research on contour grouping can contextualize that reading and inspire a follow-up composition: keep the mirror edge visible but slightly misalign the reflected tips to see whether the loop still reads as one shape.",
+      "accepted": 3,
+      "at": "2026-12-20T12:48:23.627Z",
+      "status": "completed",
+      "diagnostic": ""
     }
   ],
   "archived_attempts": [
