@@ -3611,137 +3611,165 @@
       "next_question": "",
       "completed_at": "2026-12-20T14:41:04.578Z",
       "status": "completed"
+    },
+    {
+      "id": "v21-20261220144109705-997142",
+      "protocol_version": "2.1-procedure-memory",
+      "started_at": "2026-12-20T14:41:09.705Z",
+      "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
+      "actions": [
+        {
+          "id": "v21-20261220144109705-997142-a1",
+          "action": "inspect",
+          "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
+          "reason": "The archive poses a question about sequence. The crossings offer a way to test that reading without taking the title as evidence.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:41:16.337Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Locate two or three places where the groove crosses a fern detail. At each crossing, trace the edges of both marks: which remain visible, which stop, and which are too faint to follow? Look for any crossing that gives the opposite result. Based on those details, does the image favor one order of making the marks, or is the order ambiguous? Separate what you can see from what you infer.",
+            "asset_id": "perception-20261218071433093"
+          },
+          "result": {
+            "status": "observed",
+            "text": "**What I can see**\n\n- **Main stem, near the center.** The two sides of the diagonal stem impression are visible down to the groove’s upper lip. They pick up again at the lower lip, farther left, but neither side is traceable across the groove floor. Both groove lips remain visible through the crossing.\n- **Small leaflets just right of the stem at the upper lip.** Several leaflet outlines run into the lip and stop. The lip is a little ragged but stays traceable past them. Some of the finer veins are too faint near the lip to tell exactly where they end.\n- **Leaflet tips just right of the stem at the lower lip.** Several tips end against the groove’s edge. The lower lip is chipped in spots, but its line is still visible across the row; I can’t follow any leaflet outline or vein onto the smooth floor.\n\nI don’t see a clear reverse crossing—one where a fern edge continues into the groove and interrupts its lip. The faint details are inconclusive rather than evidence of a reversal.\n\n**What I infer:** The image favors the fern impression being made first and the groove second. The clearest clue is the main stem: both sides stop at the groove, while the groove edges carry on past it. That favors an order without proving it from the image alone.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCO5EiqHJ31XWfetrFnpvwreO0kG",
+              "prompt_tokens": 3571,
+              "completion_tokens": 276,
+              "total_tokens": 3847
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:41:23.249Z"
+        },
+        {
+          "id": "v21-20261220144109705-997142-a2",
+          "action": "consult",
+          "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
+          "reason": "The first inspection found that the groove edges continued where the fern details stopped (v21-20261220144109705-997142-a1). A second reading can check for exceptions without being told that result.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:41:29.419Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Locate the clearest places where the groove meets the fern impression, identifying each by a nearby landmark. At each crossing, trace both marks: which edges continue, which stop and resume, and which are too faint to judge? Do the clear crossings all suggest the same order of making the marks, or do any suggest the reverse? Separate what you can see from what you infer.",
+            "asset_id": "perception-20261218071433093"
+          },
+          "result": {
+            "status": "responded",
+            "text": "To analyze the overlapping marks on the clay:\n\n1. **Locate Crossings:**\n   - The groove intersects the fern stem and several leaves. The intersections can be identified near the center of the groove where it crosses the midrib of the fern impression.\n\n2. **Trace Marks:**\n   - **Fern Impressions:** \n     - The fern stem and leaves are continuous through and beyond the groove, but in some areas, they appear less defined where the groove intersects.\n   - **Groove:**\n     - The groove cuts steadily across the fern, but it does not interrupt the continuity of the fern pattern significantly.\n\n3. **Edges Analysis:**\n   - At crossings, the fern impressions are slightly obscured by the groove. This suggests the groove was likely made after the fern impression, as it can soften or deform the existing pattern.\n   - Some fern edges resume after the crossing, indicating they were there first and then distorted by the groove.\n\n4. **Judgment of Order:**\n   - The clear continuity of the fern impression despite the groove suggests the fern pattern was pressed first. The groove’s effect on the fern edges—dulling or deforming them—further supports this sequence.\n\n5. **Observations vs. Inferences:**\n   - **Observed:** The clear overlap and softening of the fern edges where the groove intersects.\n   - **Inferred:** The fern impression was made first due to the continuation and faint disruption caused by the subsequent groove.\n\nBoth marks definitely suggest the fern was formed prior to the groove, making the sequence visible and consistent across the clay surface.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExCOI53SQgTYSnwfc4WAmFP9V0dWn",
+              "prompt_tokens": 876,
+              "completion_tokens": 323,
+              "total_tokens": 1199
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:41:32.436Z"
+        },
+        {
+          "id": "v21-20261220144109705-997142-a3",
+          "action": "inspect",
+          "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
+          "reason": "Both readings favored fern first, but they disagreed on whether the stem remains visible inside the groove (v21-20261220144109705-997142-a1, v21-20261220144109705-997142-a2). A closer look at the central crossing can distinguish a visible trace from an inferred connection.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:41:38.890Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Focus on the central crossing of the fern’s main stem and the groove. Trace each side of the stem separately from one groove lip to the other. Is either stem edge directly visible on the groove floor, or can you only line up the segments outside it? If you see a trace inside, locate it and say how clearly it connects to the stem. Also report whether either groove lip visibly breaks at the stem. Flag shadows or faint details that make any of these judgments uncertain.",
+            "asset_id": "perception-20261218071433093"
+          },
+          "result": {
+            "status": "observed",
+            "text": "- **Left, shadowed stem edge:** It reaches the upper groove lip just right of center and reappears at the lower lip farther left. The two segments line up diagonally, but I can’t follow that edge across the groove floor.\n- **Right, brighter stem edge:** It also lines up from lip to lip. There’s a tiny, faint sliver just inside the groove at the upper lip, in line with this edge. It looks like it might connect to the stem tip, but it fades almost immediately into the lip shadow. I don’t see a matching trace extending inward from the lower lip.\n\nNeither groove lip shows a clear break at the stem. The upper lip’s shadow obscures the exact junction, and the lower lip is slightly ragged there, but neither has a distinct gap. The fine, nearly horizontal scrape marks on the floor make the faint sliver harder to distinguish; they don’t show a continuous diagonal stem edge.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExCOR2vlATsOntysFJIWCmKeiy91f",
+              "prompt_tokens": 3586,
+              "completion_tokens": 276,
+              "total_tokens": 3862
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:41:44.676Z"
+        },
+        {
+          "id": "v21-20261220144109705-997142-a4",
+          "action": "finish",
+          "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
+          "reason": "The clearest crossings favor the same order, even though the readings disagree about how much of the fern remains visible inside the groove.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:41:50.910Z",
+          "request": {},
+          "result": {
+            "summary": "The crossings favor the fern impression being made first and the groove second. The clearest clue is at the main stem: its edges line up on opposite sides of the groove, but neither can be traced across the floor, while both groove lips remain traceable past the stem. Several leaflet edges also appear to stop at a groove lip, and the first inspection found no clear crossing that suggested the reverse order (v21-20261220144109705-997142-a1). The consultant favored the same order but described the fern as more continuous through the groove (v21-20261220144109705-997142-a2). A closer inspection found only a faint possible stem trace just inside the upper lip, not a continuous edge across the floor (v21-20261220144109705-997142-a3).",
+            "limitations": "Shadow and fine scrape marks make the faint trace hard to identify, and some leaflet veins are too faint to judge. The visible interruptions suggest a sequence but do not establish how the marks were actually made.",
+            "next_question": ""
+          },
+          "completed_at": "2026-12-20T14:41:50.910Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCNzTimdQ934bQyVy8eVDHizsAX2",
+          "prompt_tokens": 15871,
+          "completion_tokens": 207,
+          "total_tokens": 16078
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCODodZbYoJfsOy4B5WAgVKtgdMt",
+          "prompt_tokens": 16483,
+          "completion_tokens": 199,
+          "total_tokens": 16682
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCOMu9uwI8t6xVtHVnyoGJvsFAZ9",
+          "prompt_tokens": 17153,
+          "completion_tokens": 258,
+          "total_tokens": 17411
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExCOYI59Gk3SCXuQRVXi1UJPsZ9xu",
+          "prompt_tokens": 17708,
+          "completion_tokens": 292,
+          "total_tokens": 18000
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 4,
+        "consults": 3,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The crossings favor the fern impression being made first and the groove second. The clearest clue is at the main stem: its edges line up on opposite sides of the groove, but neither can be traced across the floor, while both groove lips remain traceable past the stem. Several leaflet edges also appear to stop at a groove lip, and the first inspection found no clear crossing that suggested the reverse order (v21-20261220144109705-997142-a1). The consultant favored the same order but described the fern as more continuous through the groove (v21-20261220144109705-997142-a2). A closer inspection found only a faint possible stem trace just inside the upper lip, not a continuous edge across the floor (v21-20261220144109705-997142-a3).",
+      "limitations": "Shadow and fine scrape marks make the faint trace hard to identify, and some leaflet veins are too faint to judge. The visible interruptions suggest a sequence but do not establish how the marks were actually made.",
+      "next_question": "",
+      "completed_at": "2026-12-20T14:41:50.910Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v21-20261220144109705-997142",
-    "protocol_version": "2.1-procedure-memory",
-    "started_at": "2026-12-20T14:41:09.705Z",
-    "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
-    "actions": [
-      {
-        "id": "v21-20261220144109705-997142-a1",
-        "action": "inspect",
-        "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
-        "reason": "The archive poses a question about sequence. The crossings offer a way to test that reading without taking the title as evidence.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:41:16.337Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Locate two or three places where the groove crosses a fern detail. At each crossing, trace the edges of both marks: which remain visible, which stop, and which are too faint to follow? Look for any crossing that gives the opposite result. Based on those details, does the image favor one order of making the marks, or is the order ambiguous? Separate what you can see from what you infer.",
-          "asset_id": "perception-20261218071433093"
-        },
-        "result": {
-          "status": "observed",
-          "text": "**What I can see**\n\n- **Main stem, near the center.** The two sides of the diagonal stem impression are visible down to the groove’s upper lip. They pick up again at the lower lip, farther left, but neither side is traceable across the groove floor. Both groove lips remain visible through the crossing.\n- **Small leaflets just right of the stem at the upper lip.** Several leaflet outlines run into the lip and stop. The lip is a little ragged but stays traceable past them. Some of the finer veins are too faint near the lip to tell exactly where they end.\n- **Leaflet tips just right of the stem at the lower lip.** Several tips end against the groove’s edge. The lower lip is chipped in spots, but its line is still visible across the row; I can’t follow any leaflet outline or vein onto the smooth floor.\n\nI don’t see a clear reverse crossing—one where a fern edge continues into the groove and interrupts its lip. The faint details are inconclusive rather than evidence of a reversal.\n\n**What I infer:** The image favors the fern impression being made first and the groove second. The clearest clue is the main stem: both sides stop at the groove, while the groove edges carry on past it. That favors an order without proving it from the image alone.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCO5EiqHJ31XWfetrFnpvwreO0kG",
-            "prompt_tokens": 3571,
-            "completion_tokens": 276,
-            "total_tokens": 3847
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:41:23.249Z"
-      },
-      {
-        "id": "v21-20261220144109705-997142-a2",
-        "action": "consult",
-        "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
-        "reason": "The first inspection found that the groove edges continued where the fern details stopped (v21-20261220144109705-997142-a1). A second reading can check for exceptions without being told that result.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:41:29.419Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Locate the clearest places where the groove meets the fern impression, identifying each by a nearby landmark. At each crossing, trace both marks: which edges continue, which stop and resume, and which are too faint to judge? Do the clear crossings all suggest the same order of making the marks, or do any suggest the reverse? Separate what you can see from what you infer.",
-          "asset_id": "perception-20261218071433093"
-        },
-        "result": {
-          "status": "responded",
-          "text": "To analyze the overlapping marks on the clay:\n\n1. **Locate Crossings:**\n   - The groove intersects the fern stem and several leaves. The intersections can be identified near the center of the groove where it crosses the midrib of the fern impression.\n\n2. **Trace Marks:**\n   - **Fern Impressions:** \n     - The fern stem and leaves are continuous through and beyond the groove, but in some areas, they appear less defined where the groove intersects.\n   - **Groove:**\n     - The groove cuts steadily across the fern, but it does not interrupt the continuity of the fern pattern significantly.\n\n3. **Edges Analysis:**\n   - At crossings, the fern impressions are slightly obscured by the groove. This suggests the groove was likely made after the fern impression, as it can soften or deform the existing pattern.\n   - Some fern edges resume after the crossing, indicating they were there first and then distorted by the groove.\n\n4. **Judgment of Order:**\n   - The clear continuity of the fern impression despite the groove suggests the fern pattern was pressed first. The groove’s effect on the fern edges—dulling or deforming them—further supports this sequence.\n\n5. **Observations vs. Inferences:**\n   - **Observed:** The clear overlap and softening of the fern edges where the groove intersects.\n   - **Inferred:** The fern impression was made first due to the continuation and faint disruption caused by the subsequent groove.\n\nBoth marks definitely suggest the fern was formed prior to the groove, making the sequence visible and consistent across the clay surface.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExCOI53SQgTYSnwfc4WAmFP9V0dWn",
-            "prompt_tokens": 876,
-            "completion_tokens": 323,
-            "total_tokens": 1199
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:41:32.436Z"
-      },
-      {
-        "id": "v21-20261220144109705-997142-a3",
-        "action": "inspect",
-        "objective": "Check whether the crossings in “The Fern Under the Groove” give a consistent clue about which mark was made first.",
-        "reason": "Both readings favored fern first, but they disagreed on whether the stem remains visible inside the groove (v21-20261220144109705-997142-a1, v21-20261220144109705-997142-a2). A closer look at the central crossing can distinguish a visible trace from an inferred connection.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:41:38.890Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Focus on the central crossing of the fern’s main stem and the groove. Trace each side of the stem separately from one groove lip to the other. Is either stem edge directly visible on the groove floor, or can you only line up the segments outside it? If you see a trace inside, locate it and say how clearly it connects to the stem. Also report whether either groove lip visibly breaks at the stem. Flag shadows or faint details that make any of these judgments uncertain.",
-          "asset_id": "perception-20261218071433093"
-        },
-        "result": {
-          "status": "observed",
-          "text": "- **Left, shadowed stem edge:** It reaches the upper groove lip just right of center and reappears at the lower lip farther left. The two segments line up diagonally, but I can’t follow that edge across the groove floor.\n- **Right, brighter stem edge:** It also lines up from lip to lip. There’s a tiny, faint sliver just inside the groove at the upper lip, in line with this edge. It looks like it might connect to the stem tip, but it fades almost immediately into the lip shadow. I don’t see a matching trace extending inward from the lower lip.\n\nNeither groove lip shows a clear break at the stem. The upper lip’s shadow obscures the exact junction, and the lower lip is slightly ragged there, but neither has a distinct gap. The fine, nearly horizontal scrape marks on the floor make the faint sliver harder to distinguish; they don’t show a continuous diagonal stem edge.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExCOR2vlATsOntysFJIWCmKeiy91f",
-            "prompt_tokens": 3586,
-            "completion_tokens": 276,
-            "total_tokens": 3862
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:41:44.676Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCNzTimdQ934bQyVy8eVDHizsAX2",
-        "prompt_tokens": 15871,
-        "completion_tokens": 207,
-        "total_tokens": 16078
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCODodZbYoJfsOy4B5WAgVKtgdMt",
-        "prompt_tokens": 16483,
-        "completion_tokens": 199,
-        "total_tokens": 16682
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExCOMu9uwI8t6xVtHVnyoGJvsFAZ9",
-        "prompt_tokens": 17153,
-        "completion_tokens": 258,
-        "total_tokens": 17411
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 3,
-      "consults": 3,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -3770,7 +3798,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:41:44.707Z",
+  "updated_at": "2026-12-20T14:41:50.959Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
