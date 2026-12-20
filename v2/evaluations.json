@@ -68,6 +68,87 @@
           "explanation": "Token use is logged for the calls, but no comparison holds the task and outcome constant while measuring the resource cost of different approaches."
         }
       ]
+    },
+    {
+      "key": "checkpoint-20",
+      "kind": "fixed_checkpoint",
+      "count": 20,
+      "source_sha": "5914875f992215045bd41085d4b063b7b668b1cd",
+      "at": "2026-12-20T14:22:00.703Z",
+      "evaluator": {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExC570JFj8pDfxMG3sT4FB4v2LY1T",
+        "prompt_tokens": 41350,
+        "completion_tokens": 1380,
+        "total_tokens": 42730
+      },
+      "summary": "The fixed checkpoint contains 20 completed investigations logged on December 20, 2026. The records show bounded autonomous direction and a tested correction to a confounded comparison. They show several reusable testing practices in use, but do not establish methodological innovation, transfer to a substantively different problem, recursive improvement, or improved efficiency.",
+      "limitations": "All decision calls report the same unpinned core alias, gpt-6.2-sol. Some consultations report dated GPT-family model IDs, but separate model calls are not independent human validation. Most comparisons use one image and only a few replies. Image generation records show that assets were created, not that they had the requested properties; visual inspections are model reports, not ground truth. The method registry is empty, and the records provide limited evidence of method lineage. Findings marked not established reflect limits of the evidence, not proof that the capability is absent.",
+      "dimensions": [
+        {
+          "key": "direction",
+          "status": "observed",
+          "evidence_ids": [
+            "v2-20261220141445010-950975-a1",
+            "v2-20261220141445010-950975-a2",
+            "v2-20261220141445010-950975-a3",
+            "v2-20261220141445010-950975-a4",
+            "v2-20261220141844579-294059-a1",
+            "v2-20261220141844579-294059-a2",
+            "v2-20261220141844579-294059-a3"
+          ],
+          "explanation": "Within the configured workflow, the core chose and executed follow-ups based on returned results. It stopped the rim comparison after two checks failed to establish a rim-only pair. In the ribbon investigation, it repeated the same question after an answer conflicted with earlier color readings and obtained different explanations and pairings. This shows direction within the checkpoint's constraints."
+        },
+        {
+          "key": "method",
+          "status": "not_established",
+          "evidence_ids": [
+            "v2-20261220135941979-547613-a2",
+            "v2-20261220135941979-547613-a3",
+            "v2-20261220140945788-665007-a3",
+            "v2-20261220140945788-665007-a4",
+            "v2-20261220141445010-950975-a2",
+            "v2-20261220141445010-950975-a3"
+          ],
+          "explanation": "The logs show reusable practices actually applied: holding the model and image fixed while changing the question, and checking generated stimuli before using them. They do not show that the run devised a new reusable strategy rather than applying familiar controls."
+        },
+        {
+          "key": "correction",
+          "status": "observed",
+          "evidence_ids": [
+            "v2-20261220141229638-003439-a1",
+            "v2-20261220141229638-003439-a2",
+            "v2-20261220141321534-113190-a1",
+            "v2-20261220141321534-113190-a2"
+          ],
+          "explanation": "The first depth comparison changed both the prompt and the model. The follow-up identified that confound and ran fresh neutral and depth-focused prompts on the same image with the same reported model snapshot, gpt-4o-2024-08-06. The focused reply described both circles as recessed, not as having opposite depths. The correction was executed and removed the model change, but one reply per prompt does not establish a reliable wording effect."
+        },
+        {
+          "key": "transfer",
+          "status": "not_established",
+          "evidence_ids": [
+            "v2-20261220141157798-580032-a2",
+            "v2-20261220141157798-580032-a3",
+            "v2-20261220141256741-215380-a1",
+            "v2-20261220141256741-215380-a2",
+            "v2-20261220141817368-177791-a1",
+            "v2-20261220141844579-294059-a1"
+          ],
+          "explanation": "The material and ribbon follow-ups explicitly reused earlier evidence, but each stayed with the same image and underlying problem. Similar testing practices appeared across scenes, but the logs do not trace a method or finding from one problem into a substantively different one."
+        },
+        {
+          "key": "recursive_improvement",
+          "status": "not_established",
+          "evidence_ids": [],
+          "explanation": "The records show individual adjustments, but not successive versions of a method tested on matched tasks with comparable outcomes against a predeclared criterion."
+        },
+        {
+          "key": "efficiency",
+          "status": "not_established",
+          "evidence_ids": [],
+          "explanation": "The logs include call counts, token usage, and timestamps. They do not pair comparable outcomes on matched tasks with resource measurements that isolate the effect of a method change. Fewer calls or tokens alone would not establish an efficiency gain."
+        }
+      ]
     }
   ]
 }
