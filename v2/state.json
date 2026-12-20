@@ -2632,13 +2632,49 @@
   "active": {
     "id": "v2-20261220141945355-802611",
     "started_at": "2026-12-20T14:19:45.355Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+    "actions": [
+      {
+        "id": "v2-20261220141945355-802611-a1",
+        "action": "consult",
+        "objective": "Find out whether fresh descriptions of the same dusty comb-shaped patch distinguish its visible shape from a possible account of how it formed.",
+        "reason": "The archived reply named the comb shape but did not say how the patch formed (discoveries-2026-12-20T12:44:57.745Z). Start with a fresh neutral description before asking about formation, without suggesting that anything was removed.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:19:49.788Z",
+        "request": {
+          "model": "gpt-4o",
+          "question": "What do you see in this image?",
+          "asset_id": "perception-20261220124356634"
+        },
+        "result": {
+          "status": "responded",
+          "text": "The image shows a wooden surface with dust covering it, leaving a clear imprint of a comb where the dust is absent. The pattern suggests a comb was previously placed on the surface, preventing dust from settling in that area.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-4o-2024-08-06",
+            "response_id": "chatcmpl-ExC3KeQ0slatH8tB1uTO9NasXACRB",
+            "prompt_tokens": 808,
+            "completion_tokens": 44,
+            "total_tokens": 852
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:19:51.590Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExC3H8HU35oWgQlxpEdzF2LZHKNa0",
+        "prompt_tokens": 10249,
+        "completion_tokens": 143,
+        "total_tokens": 10392
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -2680,7 +2716,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:19:41.042Z",
+  "updated_at": "2026-12-20T14:19:51.615Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
