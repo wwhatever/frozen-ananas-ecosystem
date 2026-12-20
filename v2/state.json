@@ -1473,141 +1473,169 @@
       "next_question": "In otherwise matched images with the same narrow top opening, do fresh replies to the same neutral prompt name a familiar shape more often when the bottom is closed?",
       "completed_at": "2026-12-20T14:14:40.117Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141445010-950975",
+      "started_at": "2026-12-20T14:14:45.011Z",
+      "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+      "actions": [
+        {
+          "id": "v2-20261220141445010-950975-a1",
+          "action": "generate",
+          "objective": "Explore whether adding a faint rim to a distorted line pattern changes how a fresh model describes it: as a transparent object or as a distortion in the pattern.",
+          "reason": "A side-by-side study fits within one image. I can check whether the two patterns actually match before using the image to compare descriptions.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:14:53.344Z",
+          "request": {
+            "prompt": "Create a precise minimalist optical print on warm white paper, in a wide horizontal format. Place two square panels of equal size side by side with a generous blank gutter. In each panel, use the exact same evenly spaced thin navy horizontal lines. At the center of each panel, distort those lines in exactly the same way: within a circular region, bend and bunch them smoothly as if seen through a shallow clear lens. Keep the line count, curvature, spacing, color, and placement identical across the two panels. In the left panel, add no outline around the distortion. In the right panel, add only a faint, thin, continuous gray circle around the distorted region. No highlights, shadows, labels, text, or other differences between the panels."
+          },
+          "result": {
+            "status": "generated",
+            "asset": {
+              "id": "image-v2-20261220141445010-950975",
+              "title": "Generated V2 image",
+              "path": "v2/images/v2-20261220141445010-950975.png",
+              "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
+              "created_by": "v2-20261220141445010-950975-a1",
+              "image_model": "gpt-image-2.5-sunburst"
+            }
+          },
+          "completed_at": "2026-12-20T14:15:08.482Z"
+        },
+        {
+          "id": "v2-20261220141445010-950975-a2",
+          "action": "inspect",
+          "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+          "reason": "The generation prompt requested identical patterns, but that does not establish that the image delivered them. Other visible differences could explain a difference in descriptions.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:13.716Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "Compare the two panels as visual stimuli, without interpreting what the distortions depict. Is there a separately drawn rim in either panel? If so, report its location, contrast, and continuity. Compare the line count, spacing, curvature, thickness, and the size and position of the distorted regions. Which differences besides the rim are visible, and which details are too uncertain to judge?",
+            "asset_id": "image-v2-20261220141445010-950975"
+          },
+          "result": {
+            "status": "observed",
+            "text": "Only the **right panel** has a separately drawn rim. It’s a thin, light-gray, nearly circular outline centered on the distorted region and extending just beyond the outermost bends. It has much lower contrast than the dark-blue lines. It reads as a closed loop, though parts are harder to follow where it crosses the blue strokes. There’s no comparable outline in the left panel.\n\n- **Line count and spacing:** The main rows match closely in number and vertical placement. The straight portions have matching, slightly uneven spacing, and the gaps between rows widen and narrow in much the same places through the bends. There’s a subtle difference just above the horizontal midpoint: the right panel shows a faint extra horizontal trace in the flanks at about the level where the left panel has a single darker stroke. It’s hard to tell whether to count that trace as a separate full line.\n- **Curvature and thickness:** In both panels, the upper lines bow upward and the lower lines bow downward around a straight middle line. The main blue strokes look similar in thickness. Both panels also have short pale or interrupted-looking sections near some bends.\n- **Size and position:** The distorted regions are centered at essentially the same position within their respective panels and span about the same width and height, not counting the rim.\n\nBeyond the rim and the faint horizontal trace, there’s no clear systematic difference. Exact line-for-line alignment, tiny differences in curvature or stroke width, and whether the pale sections are actual breaks are too uncertain to judge by eye.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBysJivBzSMcfYRfrAjJkww2dwJ9",
+              "prompt_tokens": 3566,
+              "completion_tokens": 520,
+              "total_tokens": 4086
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:15:23.429Z"
+        },
+        {
+          "id": "v2-20261220141445010-950975-a3",
+          "action": "consult",
+          "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+          "reason": "The first inspection (v2-20261220141445010-950975-a2) found a close match but flagged a possible extra horizontal trace. A fresh comparison that does not name the trace can check whether it is independently noticed.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:29.584Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "Compare the left and right panels as drawings. Describe any outline differences separately. Then compare corresponding horizontal strokes from top to bottom, including in the straight sections on both sides of each distortion. For each other visible mismatch in stroke count, placement, spacing, curvature, thickness, or contrast, say where it appears and which panel shows it. If a feature is too faint to distinguish confidently, say so. Do not infer exact alignment from an apparent visual match.",
+            "asset_id": "image-v2-20261220141445010-950975"
+          },
+          "result": {
+            "status": "responded",
+            "text": "**Outline Differences:**\n\n- The left panel features a distortion that resembles an oval or ellipse, whereas the right panel has a circular outline around a similar distortion.\n\n**Horizontal Stroke Comparison:**\n\n1. **Topmost Strokes:**\n   - Both panels have straight lines, but in the right panel, they are slightly thicker.\n\n2. **Distortion Area:**\n   - **Left Panel:** Lines bend within the oval area. The curvature begins gradually as the lines approach the distortion, with clear variation in thickness.\n   - **Right Panel:** Lines curve similarly but fit within a circular boundary. Lines appear slightly more spaced out within the circle compared to the left panel.\n   \n3. **Below Distortion:**\n   - Strokes return to being straight in both panels. The left panel continues with consistent spacing and thickness, while the right panel maintains slightly thicker strokes.\n\n**Visible Mismatches:**\n\n1. **Line Thickness:**\n   - The right panel generally has a thicker line appearance throughout, including within the distortion area.\n\n2. **Curvature:**\n   - Curved lines within the distortions in both panels are similar but vary slightly due to the circle versus ellipse shape.\n  \n3. **Line Spacing:**\n   - The right panel displays slightly more spacing between lines within the circle compared to the left panel's ellipse.\n\n4. **Straight Sections:**\n   - Horizontal lines outside the distortions are parallel in both panels, with the right panel exhibiting thicker strokes overall. \n\nThese variations create distinct visual experiences between the two illustrations despite the similar concepts.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBz8QLHLImAHUGL5Co1nt9gwug3d",
+              "prompt_tokens": 891,
+              "completion_tokens": 317,
+              "total_tokens": 1208
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:15:32.183Z"
+        },
+        {
+          "id": "v2-20261220141445010-950975-a4",
+          "action": "finish",
+          "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
+          "reason": "Both visual checks located a rim only on the right, but they reported different possible mismatches in the underlying lines.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:15:37.896Z",
+          "request": {},
+          "result": {
+            "summary": "The panels look broadly similar, but they are not verified as a rim-only pair. The first inspection described a faint gray rim on the right and flagged a possible extra horizontal trace just above the midpoint (v2-20261220141445010-950975-a2). The consultant did not report that trace, but described the right panel’s strokes as generally thicker and slightly farther apart within the distortion (v2-20261220141445010-950975-a3). I did not use this pair to test whether the rim changes descriptions of transparency.",
+            "limitations": "Both checks were qualitative. Their disagreement leaves the specific line differences unresolved, and neither check establishes exact alignment or rules out other differences.",
+            "next_question": "If both panels are made from the same base drawing and only one gets a faint rim, do fresh replies to the same neutral prompt name a transparent object more often in the version with the rim?"
+          },
+          "completed_at": "2026-12-20T14:15:37.896Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByQfr7O5wkPPFuuJCN7OcVEjBKA",
+          "prompt_tokens": 9867,
+          "completion_tokens": 319,
+          "total_tokens": 10186
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExByoHvKm8Pizoi8UMRg6oTWQmC1z",
+          "prompt_tokens": 10303,
+          "completion_tokens": 171,
+          "total_tokens": 10474
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBz30k4qDx1aVfQBT1InArNWRhIh",
+          "prompt_tokens": 10909,
+          "completion_tokens": 217,
+          "total_tokens": 11126
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBzCNSyLY5CTKb4B9mnY3eEwOjDk",
+          "prompt_tokens": 11600,
+          "completion_tokens": 258,
+          "total_tokens": 11858
+        }
+      ],
+      "assets": [
+        {
+          "id": "image-v2-20261220141445010-950975",
+          "title": "Generated V2 image",
+          "path": "v2/images/v2-20261220141445010-950975.png",
+          "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
+          "created_by": "v2-20261220141445010-950975-a1",
+          "image_model": "gpt-image-2.5-sunburst"
+        }
+      ],
+      "resources": {
+        "decisions": 4,
+        "consults": 2,
+        "searches": 0,
+        "images": 1
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The panels look broadly similar, but they are not verified as a rim-only pair. The first inspection described a faint gray rim on the right and flagged a possible extra horizontal trace just above the midpoint (v2-20261220141445010-950975-a2). The consultant did not report that trace, but described the right panel’s strokes as generally thicker and slightly farther apart within the distortion (v2-20261220141445010-950975-a3). I did not use this pair to test whether the rim changes descriptions of transparency.",
+      "limitations": "Both checks were qualitative. Their disagreement leaves the specific line differences unresolved, and neither check establishes exact alignment or rules out other differences.",
+      "next_question": "If both panels are made from the same base drawing and only one gets a faint rim, do fresh replies to the same neutral prompt name a transparent object more often in the version with the rim?",
+      "completed_at": "2026-12-20T14:15:37.896Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141445010-950975",
-    "started_at": "2026-12-20T14:14:45.011Z",
-    "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
-    "actions": [
-      {
-        "id": "v2-20261220141445010-950975-a1",
-        "action": "generate",
-        "objective": "Explore whether adding a faint rim to a distorted line pattern changes how a fresh model describes it: as a transparent object or as a distortion in the pattern.",
-        "reason": "A side-by-side study fits within one image. I can check whether the two patterns actually match before using the image to compare descriptions.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:14:53.344Z",
-        "request": {
-          "prompt": "Create a precise minimalist optical print on warm white paper, in a wide horizontal format. Place two square panels of equal size side by side with a generous blank gutter. In each panel, use the exact same evenly spaced thin navy horizontal lines. At the center of each panel, distort those lines in exactly the same way: within a circular region, bend and bunch them smoothly as if seen through a shallow clear lens. Keep the line count, curvature, spacing, color, and placement identical across the two panels. In the left panel, add no outline around the distortion. In the right panel, add only a faint, thin, continuous gray circle around the distorted region. No highlights, shadows, labels, text, or other differences between the panels."
-        },
-        "result": {
-          "status": "generated",
-          "asset": {
-            "id": "image-v2-20261220141445010-950975",
-            "title": "Generated V2 image",
-            "path": "v2/images/v2-20261220141445010-950975.png",
-            "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
-            "created_by": "v2-20261220141445010-950975-a1",
-            "image_model": "gpt-image-2.5-sunburst"
-          }
-        },
-        "completed_at": "2026-12-20T14:15:08.482Z"
-      },
-      {
-        "id": "v2-20261220141445010-950975-a2",
-        "action": "inspect",
-        "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
-        "reason": "The generation prompt requested identical patterns, but that does not establish that the image delivered them. Other visible differences could explain a difference in descriptions.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:15:13.716Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "Compare the two panels as visual stimuli, without interpreting what the distortions depict. Is there a separately drawn rim in either panel? If so, report its location, contrast, and continuity. Compare the line count, spacing, curvature, thickness, and the size and position of the distorted regions. Which differences besides the rim are visible, and which details are too uncertain to judge?",
-          "asset_id": "image-v2-20261220141445010-950975"
-        },
-        "result": {
-          "status": "observed",
-          "text": "Only the **right panel** has a separately drawn rim. It’s a thin, light-gray, nearly circular outline centered on the distorted region and extending just beyond the outermost bends. It has much lower contrast than the dark-blue lines. It reads as a closed loop, though parts are harder to follow where it crosses the blue strokes. There’s no comparable outline in the left panel.\n\n- **Line count and spacing:** The main rows match closely in number and vertical placement. The straight portions have matching, slightly uneven spacing, and the gaps between rows widen and narrow in much the same places through the bends. There’s a subtle difference just above the horizontal midpoint: the right panel shows a faint extra horizontal trace in the flanks at about the level where the left panel has a single darker stroke. It’s hard to tell whether to count that trace as a separate full line.\n- **Curvature and thickness:** In both panels, the upper lines bow upward and the lower lines bow downward around a straight middle line. The main blue strokes look similar in thickness. Both panels also have short pale or interrupted-looking sections near some bends.\n- **Size and position:** The distorted regions are centered at essentially the same position within their respective panels and span about the same width and height, not counting the rim.\n\nBeyond the rim and the faint horizontal trace, there’s no clear systematic difference. Exact line-for-line alignment, tiny differences in curvature or stroke width, and whether the pale sections are actual breaks are too uncertain to judge by eye.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBysJivBzSMcfYRfrAjJkww2dwJ9",
-            "prompt_tokens": 3566,
-            "completion_tokens": 520,
-            "total_tokens": 4086
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:15:23.429Z"
-      },
-      {
-        "id": "v2-20261220141445010-950975-a3",
-        "action": "consult",
-        "objective": "Check whether the two distorted-line panels are visually matched apart from the intended faint rim.",
-        "reason": "The first inspection (v2-20261220141445010-950975-a2) found a close match but flagged a possible extra horizontal trace. A fresh comparison that does not name the trace can check whether it is independently noticed.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:15:29.584Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "Compare the left and right panels as drawings. Describe any outline differences separately. Then compare corresponding horizontal strokes from top to bottom, including in the straight sections on both sides of each distortion. For each other visible mismatch in stroke count, placement, spacing, curvature, thickness, or contrast, say where it appears and which panel shows it. If a feature is too faint to distinguish confidently, say so. Do not infer exact alignment from an apparent visual match.",
-          "asset_id": "image-v2-20261220141445010-950975"
-        },
-        "result": {
-          "status": "responded",
-          "text": "**Outline Differences:**\n\n- The left panel features a distortion that resembles an oval or ellipse, whereas the right panel has a circular outline around a similar distortion.\n\n**Horizontal Stroke Comparison:**\n\n1. **Topmost Strokes:**\n   - Both panels have straight lines, but in the right panel, they are slightly thicker.\n\n2. **Distortion Area:**\n   - **Left Panel:** Lines bend within the oval area. The curvature begins gradually as the lines approach the distortion, with clear variation in thickness.\n   - **Right Panel:** Lines curve similarly but fit within a circular boundary. Lines appear slightly more spaced out within the circle compared to the left panel.\n   \n3. **Below Distortion:**\n   - Strokes return to being straight in both panels. The left panel continues with consistent spacing and thickness, while the right panel maintains slightly thicker strokes.\n\n**Visible Mismatches:**\n\n1. **Line Thickness:**\n   - The right panel generally has a thicker line appearance throughout, including within the distortion area.\n\n2. **Curvature:**\n   - Curved lines within the distortions in both panels are similar but vary slightly due to the circle versus ellipse shape.\n  \n3. **Line Spacing:**\n   - The right panel displays slightly more spacing between lines within the circle compared to the left panel's ellipse.\n\n4. **Straight Sections:**\n   - Horizontal lines outside the distortions are parallel in both panels, with the right panel exhibiting thicker strokes overall. \n\nThese variations create distinct visual experiences between the two illustrations despite the similar concepts.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBz8QLHLImAHUGL5Co1nt9gwug3d",
-            "prompt_tokens": 891,
-            "completion_tokens": 317,
-            "total_tokens": 1208
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:15:32.183Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExByQfr7O5wkPPFuuJCN7OcVEjBKA",
-        "prompt_tokens": 9867,
-        "completion_tokens": 319,
-        "total_tokens": 10186
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExByoHvKm8Pizoi8UMRg6oTWQmC1z",
-        "prompt_tokens": 10303,
-        "completion_tokens": 171,
-        "total_tokens": 10474
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBz30k4qDx1aVfQBT1InArNWRhIh",
-        "prompt_tokens": 10909,
-        "completion_tokens": 217,
-        "total_tokens": 11126
-      }
-    ],
-    "assets": [
-      {
-        "id": "image-v2-20261220141445010-950975",
-        "title": "Generated V2 image",
-        "path": "v2/images/v2-20261220141445010-950975.png",
-        "sha": "a3bad680980ab595d3ebe61800dfa1726d6ffd16",
-        "created_by": "v2-20261220141445010-950975-a1",
-        "image_model": "gpt-image-2.5-sunburst"
-      }
-    ],
-    "resources": {
-      "decisions": 3,
-      "consults": 2,
-      "searches": 0,
-      "images": 1
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -1636,7 +1664,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:15:32.205Z",
+  "updated_at": "2026-12-20T14:15:37.933Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
