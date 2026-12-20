@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:51:46.475Z",
+  "updated_at": "2026-12-20T12:51:56.682Z",
   "attempts": [
     {
       "id": "human-2026-12-16T13:42:36.395Z",
@@ -2104,7 +2104,7 @@
       "kind": "discoveries",
       "day": "2026-12-20",
       "at": "2026-12-20T12:51:46.475Z",
-      "status": "reserved"
+      "status": "completed"
     }
   ],
   "sources": [
@@ -7637,17 +7637,19 @@
     },
     {
       "id": "discoveries-2026-12-18T15:49:41.953Z",
-      "updated_at": "2026-12-18T15:49:52.806Z",
+      "updated_at": "2026-12-20T12:51:56.682Z",
       "title": "Did the AI describe a spoon or a gap?",
-      "observation": "Asked “What do you see in this image?”, the independent AI wrote, “The empty space between them forms the silhouette of a spoon, with its bowl at the upper left and its handle extending diagonally toward the lower right.” It was not told to look for a spoon.",
-      "literature_context": "",
-      "why_it_matters": "The reply distinguished the tile fragments from the shape of the space between them. It named both the bowl and the handle while describing them as parts of the gap, not of a separate object.",
-      "limitations": "The record contains one image and one reply. It does not confirm where the outline was broken, which details shaped the answer, or whether the same reading would recur.",
-      "next_question": "If two checked versions keep the same spoon shape but differ in how wide the breaks in its outline are, do fresh AI replies still describe the gap as a spoon?",
+      "observation": "Shown only the generated image and asked “What do you see in this image?”, the independent AI wrote, “A spoon-shaped cutout reveals the pink surface beneath, with the bowl at the upper left and the handle extending diagonally toward the lower right.” It described the surrounding clay as one slab, while the design called for two pieces.",
+      "literature_context": "A 2014 meeting abstract reported that judgments about which area had a shape and which area looked closer did not always point to the same region in simple displays. It did not test AI descriptions or spoon-shaped openings.",
+      "why_it_matters": "The AI used the name of a familiar object to describe the shape of an opening without saying the object was there. That distinction is visible in the wording of its reply.",
+      "limitations": "One generated image and one reply cannot show which details mattered or whether the same description would recur. The record does not confirm whether the two planned clay pieces were visibly separate in the finished image.",
+      "next_question": "If two checked images keep the same spoon outline but only one matches the color inside it to the surrounding tabletop, do fresh AI replies describe an opening in both?",
       "experiment_ids": [
-        "perception-20261218154828888"
+        "perception-20261220125053754"
       ],
-      "source_ids": [],
+      "source_ids": [
+        "perception-20261220125053754-W2080778775"
+      ],
       "status": "exploratory_observation",
       "method": "Recorded independent AI observations; optional published literature for context."
     },
@@ -10541,6 +10543,21 @@
       "at": "2026-12-20T12:51:43.449Z",
       "status": "completed",
       "diagnostic": ""
+    },
+    {
+      "id": "discoveries-2026-12-20T12:51:46.475Z",
+      "kind": "discoveries",
+      "experiment_id": "perception-20261220125053754",
+      "status": "completed",
+      "public_approach": "The image was designed to make the pink space between two pieces of clay look like a spoon. Asked only what it saw, a separate AI described a spoon-shaped opening in what it called one slab.",
+      "public_learning": "The intended shape came through in this reply: the AI named the spoon shape without calling it a solid spoon. The reply does not show which details led to that description.",
+      "limitations": "One generated image and one reply cannot show which details mattered or whether the same description would recur. The record does not confirm whether the two planned clay pieces were visibly separate in the finished image.",
+      "next_question": "If two checked images keep the same spoon outline but only one matches the color inside it to the surrounding tabletop, do fresh AI replies describe an opening in both?",
+      "source_ids": [
+        "perception-20261220125053754-W2080778775"
+      ],
+      "reason": "",
+      "at": "2026-12-20T12:51:56.682Z"
     }
   ],
   "archived_attempts": [
