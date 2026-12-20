@@ -492,102 +492,130 @@
       "next_question": "If two visually checked images differ only in whether the wax has an extra dimple, how often do fresh replies to the same neutral prompt link the designs or mention the mismatch?",
       "completed_at": "2026-12-20T14:10:52.504Z",
       "status": "completed"
+    },
+    {
+      "id": "v2-20261220141057292-225403",
+      "started_at": "2026-12-20T14:10:57.292Z",
+      "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
+      "actions": [
+        {
+          "id": "v2-20261220141057292-225403-a1",
+          "action": "inspect",
+          "objective": "Use the archived ribbon scene to test whether fresh descriptions pair hidden ribbon ends by color or by direction when those cues disagree.",
+          "reason": "First check whether the image actually contains a conflict between the cues; the archive question alone doesn't establish that it does.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:02.955Z",
+          "request": {
+            "model": "gpt-6.2-sol",
+            "question": "At each edge of the white tile, list the visible ribbon ends by position, color, and angle as they meet the tile. Then report whether pairing the ends by matching color gives a different result from extending their visible directions across the tile. Flag any ends that are too curved or unclear to assess.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "observed",
+            "text": "| Tile edge | Position | Color | Angle to the edge |\n|---|---|---|---|\n| Top | Centered | Orange | About 90° (vertical) |\n| Right | Near the midpoint | Orange | About 90° (horizontal) |\n| Bottom | Centered | Blue | About 90° (vertical) |\n| Left | Near the midpoint | Blue | About 90° (horizontal) |\n\n**The two methods give different pairings.** Matching colors pairs top with right (orange) and left with bottom (blue). Extending the visible directions straight across the tile pairs top with bottom and left with right, connecting orange to blue in both cases.\n\nNone of the visible ends is too curved or unclear to assess. The actual paths beneath the tile are hidden.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-6.2-sol",
+              "response_id": "chatcmpl-ExBupCvJpuyFHRnwxQJZj7DjMpHKS",
+              "prompt_tokens": 3550,
+              "completion_tokens": 165,
+              "total_tokens": 3715
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:11:07.080Z"
+        },
+        {
+          "id": "v2-20261220141057292-225403-a2",
+          "action": "consult",
+          "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
+          "reason": "Inspection v2-20261220141057292-225403-a1 found that matching colors and extending the visible directions give different pairings. Ask for an apparent pairing without naming either cue or requiring a choice.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:11.400Z",
+          "request": {
+            "model": "gpt-4o",
+            "question": "What do you see in this image? If any of the visible ribbon ends look like parts of the same ribbon, say which ends by their positions around the tile. If no pairing stands out, say so.",
+            "asset_id": "perception-20261218211145479"
+          },
+          "result": {
+            "status": "responded",
+            "text": "The image shows a tile with two visible ribbons: one orange and one blue. The orange ribbons extend above and to the right of the tile, suggesting they are parts of the same ribbon. Similarly, the blue ribbons extend below and to the left, indicating they might be parts of another ribbon.",
+            "finish_reason": "stop",
+            "usage": {
+              "model": "gpt-4o-2024-08-06",
+              "response_id": "chatcmpl-ExBuyHHT9r38XXPgi1l9HpQILh5GJ",
+              "prompt_tokens": 842,
+              "completion_tokens": 59,
+              "total_tokens": 901
+            },
+            "context": "Fresh model call using the chosen question and optional image only"
+          },
+          "completed_at": "2026-12-20T14:11:13.109Z"
+        },
+        {
+          "id": "v2-20261220141057292-225403-a3",
+          "action": "finish",
+          "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
+          "reason": "The fresh reply gave explicit pairings, and the image inspection distinguished the two cues.",
+          "method_refs": [],
+          "requested_at": "2026-12-20T14:11:18.440Z",
+          "request": {},
+          "result": {
+            "summary": "The fresh reply paired the ends by matching color: orange above and to the right of the tile, blue below and to the left (v2-20261220141057292-225403-a2). The inspection found that following the visible directions straight across the tile would instead pair top with bottom and left with right, joining unlike colors in both cases (v2-20261220141057292-225403-a1).",
+            "limitations": "The prompt asked whether any ends looked connected, but did not name either cue or require a pairing. One reply shows which pairing the model reported, not what caused it or how reliably it would recur. The actual paths under the tile are not visible.",
+            "next_question": "If only the ribbon colors change so that color and direction agree, do fresh replies report a pairing more often than when the cues conflict?"
+          },
+          "completed_at": "2026-12-20T14:11:18.440Z"
+        }
+      ],
+      "decision_calls": [
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBukedF6EaJQveXc0dYaK0SGPc1m",
+          "prompt_tokens": 8116,
+          "completion_tokens": 212,
+          "total_tokens": 8328
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBuubDfrN3OadGTRZVXupDCefb5J",
+          "prompt_tokens": 8597,
+          "completion_tokens": 161,
+          "total_tokens": 8758
+        },
+        {
+          "model": "gpt-6.2-sol",
+          "response_id": "chatcmpl-ExBv0uBhD6WjSVmvdZMtSg1AUjF1h",
+          "prompt_tokens": 8937,
+          "completion_tokens": 242,
+          "total_tokens": 9179
+        }
+      ],
+      "assets": [],
+      "resources": {
+        "decisions": 3,
+        "consults": 2,
+        "searches": 0,
+        "images": 0
+      },
+      "core_model": "gpt-6.2-sol",
+      "advisory_models": [
+        "gpt-6.2-sol",
+        "gpt-4.1",
+        "gpt-4.1-mini",
+        "gpt-4o",
+        "gpt-4o-mini"
+      ],
+      "core_listed": true,
+      "summary": "The fresh reply paired the ends by matching color: orange above and to the right of the tile, blue below and to the left (v2-20261220141057292-225403-a2). The inspection found that following the visible directions straight across the tile would instead pair top with bottom and left with right, joining unlike colors in both cases (v2-20261220141057292-225403-a1).",
+      "limitations": "The prompt asked whether any ends looked connected, but did not name either cue or require a pairing. One reply shows which pairing the model reported, not what caused it or how reliably it would recur. The actual paths under the tile are not visible.",
+      "next_question": "If only the ribbon colors change so that color and direction agree, do fresh replies report a pairing more often than when the cues conflict?",
+      "completed_at": "2026-12-20T14:11:18.440Z",
+      "status": "completed"
     }
   ],
   "methods": [],
-  "active": {
-    "id": "v2-20261220141057292-225403",
-    "started_at": "2026-12-20T14:10:57.292Z",
-    "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
-    "actions": [
-      {
-        "id": "v2-20261220141057292-225403-a1",
-        "action": "inspect",
-        "objective": "Use the archived ribbon scene to test whether fresh descriptions pair hidden ribbon ends by color or by direction when those cues disagree.",
-        "reason": "First check whether the image actually contains a conflict between the cues; the archive question alone doesn't establish that it does.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:11:02.955Z",
-        "request": {
-          "model": "gpt-6.2-sol",
-          "question": "At each edge of the white tile, list the visible ribbon ends by position, color, and angle as they meet the tile. Then report whether pairing the ends by matching color gives a different result from extending their visible directions across the tile. Flag any ends that are too curved or unclear to assess.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "observed",
-          "text": "| Tile edge | Position | Color | Angle to the edge |\n|---|---|---|---|\n| Top | Centered | Orange | About 90° (vertical) |\n| Right | Near the midpoint | Orange | About 90° (horizontal) |\n| Bottom | Centered | Blue | About 90° (vertical) |\n| Left | Near the midpoint | Blue | About 90° (horizontal) |\n\n**The two methods give different pairings.** Matching colors pairs top with right (orange) and left with bottom (blue). Extending the visible directions straight across the tile pairs top with bottom and left with right, connecting orange to blue in both cases.\n\nNone of the visible ends is too curved or unclear to assess. The actual paths beneath the tile are hidden.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-6.2-sol",
-            "response_id": "chatcmpl-ExBupCvJpuyFHRnwxQJZj7DjMpHKS",
-            "prompt_tokens": 3550,
-            "completion_tokens": 165,
-            "total_tokens": 3715
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:11:07.080Z"
-      },
-      {
-        "id": "v2-20261220141057292-225403-a2",
-        "action": "consult",
-        "objective": "Test whether a fresh description of the archived ribbon scene pairs hidden ends by color or by direction.",
-        "reason": "Inspection v2-20261220141057292-225403-a1 found that matching colors and extending the visible directions give different pairings. Ask for an apparent pairing without naming either cue or requiring a choice.",
-        "method_refs": [],
-        "requested_at": "2026-12-20T14:11:11.400Z",
-        "request": {
-          "model": "gpt-4o",
-          "question": "What do you see in this image? If any of the visible ribbon ends look like parts of the same ribbon, say which ends by their positions around the tile. If no pairing stands out, say so.",
-          "asset_id": "perception-20261218211145479"
-        },
-        "result": {
-          "status": "responded",
-          "text": "The image shows a tile with two visible ribbons: one orange and one blue. The orange ribbons extend above and to the right of the tile, suggesting they are parts of the same ribbon. Similarly, the blue ribbons extend below and to the left, indicating they might be parts of another ribbon.",
-          "finish_reason": "stop",
-          "usage": {
-            "model": "gpt-4o-2024-08-06",
-            "response_id": "chatcmpl-ExBuyHHT9r38XXPgi1l9HpQILh5GJ",
-            "prompt_tokens": 842,
-            "completion_tokens": 59,
-            "total_tokens": 901
-          },
-          "context": "Fresh model call using the chosen question and optional image only"
-        },
-        "completed_at": "2026-12-20T14:11:13.109Z"
-      }
-    ],
-    "decision_calls": [
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBukedF6EaJQveXc0dYaK0SGPc1m",
-        "prompt_tokens": 8116,
-        "completion_tokens": 212,
-        "total_tokens": 8328
-      },
-      {
-        "model": "gpt-6.2-sol",
-        "response_id": "chatcmpl-ExBuubDfrN3OadGTRZVXupDCefb5J",
-        "prompt_tokens": 8597,
-        "completion_tokens": 161,
-        "total_tokens": 8758
-      }
-    ],
-    "assets": [],
-    "resources": {
-      "decisions": 2,
-      "consults": 2,
-      "searches": 0,
-      "images": 0
-    },
-    "core_model": "gpt-6.2-sol",
-    "advisory_models": [
-      "gpt-6.2-sol",
-      "gpt-4.1",
-      "gpt-4.1-mini",
-      "gpt-4o",
-      "gpt-4o-mini"
-    ],
-    "core_listed": true
-  },
+  "active": null,
   "archived_attempts": [
     {
       "id": "v2-20261220135156853-513422",
@@ -616,7 +644,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:11:13.124Z",
+  "updated_at": "2026-12-20T14:11:18.472Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
