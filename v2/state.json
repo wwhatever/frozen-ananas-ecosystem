@@ -772,13 +772,49 @@
   "active": {
     "id": "v2-20261220141157798-580032",
     "started_at": "2026-12-20T14:11:57.798Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+    "actions": [
+      {
+        "id": "v2-20261220141157798-580032-a1",
+        "action": "inspect",
+        "objective": "Find out whether fresh descriptions of the archived line pattern name a transparent object or describe only the distortion.",
+        "reason": "Checking the line geometry first gives me a way to compare later descriptions with what is visibly drawn, without treating the intended glass disk as a fact.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:12:04.105Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Where do the lines change direction or spacing? Describe the shape of the affected region, and note whether its boundary is drawn as a separate contour or can only be traced from changes in the lines. Flag any parts you cannot tell apart.",
+          "asset_id": "perception-20261218090359471"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The lines change in a roughly oval patch above and to the right of center. Outside it, the blue lines are straight and evenly spaced; inside, they bow into curves, spreading farther apart through the middle and bunching together near parts of the rim.\n\nThere’s no separate outline. The oval is implied by where the lines bend, crowd together, or fade. In a few places along the rim, the thin blue strokes blur or overlap, so it’s hard to tell which segments belong to the same line or exactly where the patch ends.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExBvojQduAxE5LXUgG1dE9R4gzOnl",
+            "prompt_tokens": 3537,
+            "completion_tokens": 112,
+            "total_tokens": 3649
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:12:07.518Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExBvjo1zt2rDcPOpzJ63wxTnuYHdR",
+        "prompt_tokens": 8596,
+        "completion_tokens": 233,
+        "total_tokens": 8829
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -820,7 +856,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:11:53.356Z",
+  "updated_at": "2026-12-20T14:12:07.538Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
