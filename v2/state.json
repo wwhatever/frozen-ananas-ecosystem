@@ -1878,13 +1878,49 @@
   "active": {
     "id": "v2-20261220141644875-176271",
     "started_at": "2026-12-20T14:16:44.875Z",
-    "objective": null,
-    "actions": [],
-    "decision_calls": [],
+    "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+    "actions": [
+      {
+        "id": "v2-20261220141644875-176271-a1",
+        "action": "inspect",
+        "objective": "Find out whether the footprints in “The Missing Steps” support a particular sequence of events or merely show a break in a trail.",
+        "reason": "A break can suggest a story without showing which event came first. Checking the visible marks will help separate those two claims.",
+        "method_refs": [],
+        "requested_at": "2026-12-20T14:16:51.962Z",
+        "request": {
+          "model": "gpt-6.2-sol",
+          "question": "Describe the visible marks at and around the break in the trail. Do any marks overlap, cut across, or erase others? Point to the specific details that support a sequence, if any, and give an alternative explanation if the same details fit more than one sequence.",
+          "asset_id": "perception-20261218071308416"
+        },
+        "result": {
+          "status": "observed",
+          "text": "The boot prints stop at one snowy edge of the diagonal brick path and resume in roughly the same line on the other side. At the lower-right edge, the toe of the print nearest the bricks is clipped by the snow boundary. At the upper-left edge, it’s the heel of the nearest print that meets the boundary. There are faint whitish streaks on the bricks, mostly near the edges, but no clear boot tread across the gap.\n\nThe path cuts across the *line* of prints, but no print visibly overlaps another, and none of the streaks clearly crosses or erases a tread. The matching lug patterns, alignment, and toes pointing toward the upper left suggest someone walked from lower right to upper left across a path that was already clear. But the clipped prints could also fit a trail made before the path was cleared. The image shows where the tread stops, not whether it was removed or never recorded there.",
+          "finish_reason": "stop",
+          "usage": {
+            "model": "gpt-6.2-sol",
+            "response_id": "chatcmpl-ExC0Sbl7FVgvLAWCcXwOhSLn9QdRl",
+            "prompt_tokens": 3543,
+            "completion_tokens": 190,
+            "total_tokens": 3733
+          },
+          "context": "Fresh model call using the chosen question and optional image only"
+        },
+        "completed_at": "2026-12-20T14:16:57.649Z"
+      }
+    ],
+    "decision_calls": [
+      {
+        "model": "gpt-6.2-sol",
+        "response_id": "chatcmpl-ExC0MwIHF4UierUldO3PfljgK0Juq",
+        "prompt_tokens": 10379,
+        "completion_tokens": 227,
+        "total_tokens": 10606
+      }
+    ],
     "assets": [],
     "resources": {
-      "decisions": 0,
-      "consults": 0,
+      "decisions": 1,
+      "consults": 1,
       "searches": 0,
       "images": 0
     },
@@ -1926,7 +1962,7 @@
       "reason": "User reported API key spend-limit error; subsequent manual execution blocked by reservation guard. No successful decision or tool action recorded. Operator cleared reservation for new pilot after user adjusted limit."
     }
   ],
-  "updated_at": "2026-12-20T14:16:41.185Z",
+  "updated_at": "2026-12-20T14:16:57.669Z",
   "checkpoint_launch": {
     "at": "2026-12-20T14:06:55.050Z",
     "pilot_diagnostic": "pilot-1",
